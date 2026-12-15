@@ -1,0 +1,49 @@
+name: Kiểm tra mở app trên iPad ảo
+
+on:
+  workflow_dispatch:
+
+jobs:
+  simulator:
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Chuẩn bị
+        run: |
+          brew install xcodegen
+          bash scripts/fetch-sherpa.sh
+          xcodegen generate
+
+      - name: Dựng cho máy ảo
+        run: |
+          xcodebuild -project ENTSubtitleStudio.xcodeproj -scheme ENTSubtitleStudio \
+            -configuration Debug -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO build > sim-build.log 2>&1 || true
+          grep -E "error:|BUILD (SUCCEEDED|FAILED)" sim-build.log | sort -u | head -100 || true
+          grep -q "BUILD SUCCEEDED" sim-build.log
+
+      - name: Mở app trên iPad ảo
+        run: |
+          UDID=$(xcrun simctl list devices available -j | python3 -c '
+          import json,sys
+          d=json.load(sys.stdin)["devices"]
+          c=[x["udid"] for k,v in d.items() if "iOS" in k for x in v if "iPad" in x["name"]]
+          print(c[-1])')
+          echo "Máy ảo: $UDID"
+          xcrun simctl boot "$UDID"
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl install "$UDID" build/Build/Products/Debug-iphonesimulator/ENTSubtitleStudio.app
+          xcrun simctl launch --stdout=/tmp/app-out.txt --stderr=/tmp/app-err.txt "$UDID" vn.ent.subtitlestudio
+          sleep 25
+          echo "== Tiến trình app =="
+          xcrun simctl spawn "$UDID" launchctl list | grep -i subtitlestudio || echo "APP KHÔNG CÒN CHẠY"
+          echo "== stdout =="; tail -50 /tmp/app-out.txt || true
+          echo "== stderr =="; tail -80 /tmp/app-err.txt || true
+          echo "== Báo cáo lỗi =="
+          ls ~/Library/Logs/DiagnosticReports/ 2>/dev/null | grep -i ENTSubtitle && head -120 ~/Library/Logs/DiagnosticReports/*ENTSubtitle* || echo "không có"
+          xcrun simctl io "$UDID" screenshot /tmp/shot.png
+          sips -Z 900 -s format jpeg -s formatOptions 60 /tmp/shot.png --out /tmp/shot.jpg >/dev/null
+          echo "== ANH-BAT-DAU =="; base64 -i /tmp/shot.jpg | fold -w 1000; echo "== ANH-KET-THUC =="

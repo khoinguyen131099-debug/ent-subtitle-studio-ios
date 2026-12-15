@@ -225,7 +225,15 @@ struct VoiceView: View {
                     ForEach(FitMode.allCases) { f in Text(f.title).tag(f) }
                 }
                 if settings.fit != .natural {
-                    NumberRow(label: "Nhanh tối đa", value: $settings.maxSpeed, range: 1.05...2, step: 0.05, format: "×%.2f")
+                    NumberRow(label: "Nhanh tối đa", value: $settings.maxSpeed, range: 1.05...2.5, step: 0.05, format: "×%.2f")
+                    Picker("Câu dài được tăng tốc bằng cách nào", selection: $settings.stretch) {
+                        Text("Chỉnh tốc độ bằng app").tag(true)
+                        Text("Cho giọng đọc lại").tag(false)
+                    }
+                    Text(settings.stretch
+                         ? "Đọc câu một lần rồi app nén lại cho vừa, giữ nguyên cao độ giọng. Nhanh, giống mặc định của bản Windows."
+                         : "Giọng đọc lại câu với tốc độ nhanh hơn (tối đa 3 lần thử). Tự nhiên hơn một chút nhưng chậm hơn, giọng Google/CapCut tốn thêm lượt.")
+                        .font(.footnote).foregroundColor(Theme.muted)
                 }
                 if settings.fit == .slowVideo {
                     NumberRow(label: "Video giãn tối đa", value: $settings.maxSlow, range: 1...2, step: 0.05, format: "×%.2f")

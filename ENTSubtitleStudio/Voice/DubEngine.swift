@@ -32,6 +32,7 @@ final class VoiceSettings: ObservableObject {
     @Published var speed: Double { didSet { d.set(speed, forKey: "voice.speed") } }
     @Published var fit: FitMode { didSet { d.set(fit.rawValue, forKey: "voice.fit") } }
     @Published var maxSpeed: Double { didSet { d.set(maxSpeed, forKey: "voice.maxSpeed") } }
+    @Published var stretch: Bool { didSet { d.set(stretch, forKey: "voice.stretch") } }
     @Published var maxSlow: Double { didSet { d.set(maxSlow, forKey: "voice.maxSlow") } }
     @Published var tailSilence: Double { didSet { d.set(tailSilence, forKey: "voice.tail") } }
     @Published var joinSentences: Bool { didSet { d.set(joinSentences, forKey: "voice.join") } }
@@ -50,6 +51,7 @@ final class VoiceSettings: ObservableObject {
         speed = d.object(forKey: "voice.speed") as? Double ?? 1.0
         fit = FitMode(rawValue: d.string(forKey: "voice.fit") ?? "") ?? .natural
         maxSpeed = d.object(forKey: "voice.maxSpeed") as? Double ?? 1.4
+        stretch = d.object(forKey: "voice.stretch") as? Bool ?? true
         maxSlow = d.object(forKey: "voice.maxSlow") as? Double ?? 1.2
         tailSilence = d.object(forKey: "voice.tail") as? Double ?? 0
         joinSentences = d.object(forKey: "voice.join") as? Bool ?? false
@@ -62,6 +64,7 @@ final class VoiceSettings: ObservableObject {
         o.speed = speed
         o.maxSpeed = maxSpeed
         o.maxSlow = maxSlow
+        o.stretch = stretch
         o.tailSilence = tailSilence
         o.joinSentences = joinSentences
         return o

@@ -24,6 +24,18 @@ final class RenderSettings: ObservableObject {
     @Published var quality: RenderQuality { didSet { d.set(quality.rawValue, forKey: "ren.quality") } }
     @Published var exportSRT: Bool { didSet { d.set(exportSRT, forKey: "ren.srt") } }
     @Published var saveToPhotos: Bool { didSet { d.set(saveToPhotos, forKey: "ren.photos") } }
+    @Published var codec: VideoCodec { didSet { d.set(codec.rawValue, forKey: "ren.codec") } }
+    @Published var crf: Double { didSet { d.set(crf, forKey: "ren.crf") } }
+    @Published var useLogo: Bool { didSet { d.set(useLogo, forKey: "ren.useLogo") } }
+    @Published var logoFile: String { didSet { d.set(logoFile, forKey: "ren.logoFile") } }
+    @Published var logoX: Double { didSet { d.set(logoX, forKey: "ren.logoX") } }
+    @Published var logoY: Double { didSet { d.set(logoY, forKey: "ren.logoY") } }
+    @Published var logoWidth: Double { didSet { d.set(logoWidth, forKey: "ren.logoW") } }
+    @Published var logoOpacity: Double { didSet { d.set(logoOpacity, forKey: "ren.logoOpacity") } }
+    @Published var blurText: String { didSet { d.set(blurText, forKey: "ren.blur") } }
+    @Published var cropText: String { didSet { d.set(cropText, forKey: "ren.crop") } }
+    @Published var hflip: Bool { didSet { d.set(hflip, forKey: "ren.hflip") } }
+    @Published var folderBookmark: Data? { didSet { d.set(folderBookmark, forKey: "ren.folder") } }
 
     private init() {
         origVolume = d.object(forKey: "ren.orig") as? Double ?? 0.15
@@ -43,6 +55,53 @@ final class RenderSettings: ObservableObject {
         quality = RenderQuality(rawValue: d.string(forKey: "ren.quality") ?? "") ?? .original
         exportSRT = d.object(forKey: "ren.srt") as? Bool ?? true
         saveToPhotos = d.object(forKey: "ren.photos") as? Bool ?? false
+        codec = VideoCodec(rawValue: d.string(forKey: "ren.codec") ?? "") ?? .h264
+        crf = d.object(forKey: "ren.crf") as? Double ?? 23
+        useLogo = d.object(forKey: "ren.useLogo") as? Bool ?? false
+        logoFile = d.string(forKey: "ren.logoFile") ?? ""
+        logoX = d.object(forKey: "ren.logoX") as? Double ?? 20
+        logoY = d.object(forKey: "ren.logoY") as? Double ?? 20
+        logoWidth = d.object(forKey: "ren.logoW") as? Double ?? 0
+        logoOpacity = d.object(forKey: "ren.logoOpacity") as? Double ?? 1
+        blurText = d.string(forKey: "ren.blur") ?? ""
+        cropText = d.string(forKey: "ren.crop") ?? ""
+        hflip = d.object(forKey: "ren.hflip") as? Bool ?? false
+        folderBookmark = d.data(forKey: "ren.folder")
+    }
+
+    /// Ảnh logo được chép vào chỗ riêng của app nên vẫn dùng được ở lần mở sau.
+    var logoURL: URL? {
+        guard !logoFile.isEmpty else { return nil }
+        let url = AppPaths.support.appendingPathComponent(logoFile)
+        return FileManager.default.fileExists(atPath: url.path) ? url : nil
+    }
+
+    func setLogo(from picked: URL) throws {
+        let scoped = picked.startAccessingSecurityScopedResource()
+        defer { if scoped { picked.stopAccessingSecurityScopedResource() } }
+        let ext = picked.pathExtension.isEmpty ? "png" : picked.pathExtension.lowercased()
+        let name = "logo-\(Int(Date().timeIntervalSince1970)).\(ext)"
+        let dest = AppPaths.support.appendingPathComponent(name)
+        try FileManager.default.copyItem(at: picked, to: dest)
+        if let old = logoURL { try? FileManager.default.removeItem(at: old) }
+        logoFile = name
+        useLogo = true
+    }
+
+    /// Thư mục xuất người dùng chọn (nil = thư mục Xuất video của app).
+    func resolveFolder(refresh: Bool = true) -> URL? {
+        guard let data = folderBookmark else { return nil }
+        var stale = false
+        guard let url = try? URL(resolvingBookmarkData: data, bookmarkDataIsStale: &stale) else { return nil }
+        if refresh, stale, let fresh = try? url.bookmarkData() { folderBookmark = fresh }
+        return url
+    }
+
+    func setFolder(_ url: URL?) throws {
+        guard let url else { folderBookmark = nil; return }
+        let scoped = url.startAccessingSecurityScopedResource()
+        defer { if scoped { url.stopAccessingSecurityScopedResource() } }
+        folderBookmark = try url.bookmarkData()
     }
 
     var style: SubStyle {
@@ -93,7 +152,7 @@ final class RenderEngine: ObservableObject {
 
     let music = ScopedFile()
     let voiceFile = ScopedFile()
-    private var session: AVAssetExportSession?
+    let outFolder = ScopedFile()
     private var task: Task<Void, Never>?
 
     func addLog(_ text: String, error: Bool = false) {
@@ -102,12 +161,11 @@ final class RenderEngine: ObservableObject {
     }
 
     func stop() {
-        session?.cancelExport()
         task?.cancel()
         stage = "Đang dừng…"
     }
 
-    func start(_ input: RenderInput, options: RenderOptions, name: String, saveToPhotos: Bool) {
+    func start(_ input: RenderInput, options: RenderOptions, name: String, saveToPhotos: Bool, folder chosen: URL?) {
         guard !running else { return }
         running = true
         progress = 0
@@ -126,24 +184,39 @@ final class RenderEngine: ObservableObject {
             guard let self else { return }
             defer {
                 self.running = false
-                self.session = nil
                 if bg != .invalid { UIApplication.shared.endBackgroundTask(bg) }
             }
             do {
                 let started = Date()
-                try await VideoRenderer.render(input, options: options, to: dest) { s in
+                try await VideoRenderer.render(input, options: options, to: dest) { p in
                     Task { @MainActor in
-                        self.session = s
-                        self.watch(s)
+                        guard self.running else { return }
+                        self.progress = p
+                        self.stage = "Đang xuất video… \(Int(p * 100))%"
                     }
                 }
                 self.progress = 1
-                self.output = dest
+                var final = dest
+                var target = folder
+                if let chosen {
+                    // Chuyển sang thư mục bạn chọn (như ô thư mục xuất của bản Windows).
+                    self.outFolder.set(chosen)
+                    let moved = chosen.appendingPathComponent(dest.lastPathComponent)
+                    do {
+                        try? FileManager.default.removeItem(at: moved)
+                        try FileManager.default.moveItem(at: dest, to: moved)
+                        final = moved
+                        target = chosen
+                    } catch {
+                        self.addLog("Không chuyển được video sang thư mục \(chosen.lastPathComponent), video vẫn ở thư mục Xuất video của app: \(error.localizedDescription)", error: true)
+                    }
+                }
+                self.output = final
                 let secs = Int(Date().timeIntervalSince(started))
                 self.stage = "Xong sau \(secs) giây"
-                self.addLog("Đã xuất \(dest.lastPathComponent) vào thư mục Xuất video của app.")
+                self.addLog("Đã xuất \(final.lastPathComponent) vào thư mục \(target == folder ? "Xuất video của app" : target.lastPathComponent).")
                 if options.exportSRT, !input.cues.isEmpty {
-                    let srt = folder.appendingPathComponent(name + "_vi.srt")
+                    let srt = target.appendingPathComponent(name + "_vi.srt")
                     do {
                         // phụ đề đi kèm phải khớp video đã làm chậm
                         try SRTText.data(TimeWarp.cues(input.cues, input.warps)).write(to: srt, options: .atomic)
@@ -155,7 +228,7 @@ final class RenderEngine: ObservableObject {
                 }
                 if saveToPhotos {
                     do {
-                        try await VideoRenderer.saveToPhotos(dest)
+                        try await VideoRenderer.saveToPhotos(final)
                         self.addLog("Đã lưu video vào ứng dụng Ảnh.")
                     } catch {
                         self.addLog(error.localizedDescription, error: true)
@@ -166,19 +239,9 @@ final class RenderEngine: ObservableObject {
                 self.stage = "Đã dừng"
                 self.addLog("Đã dừng theo yêu cầu.")
             } catch {
+                try? FileManager.default.removeItem(at: dest)
                 self.stage = "Lỗi"
                 self.addLog(error.localizedDescription, error: true)
-            }
-        }
-    }
-
-    private func watch(_ s: AVAssetExportSession) {
-        Task { [weak self] in
-            while s.status == .waiting || s.status == .exporting || s.status == .unknown {
-                guard let self, self.running else { return }
-                self.progress = Double(s.progress)
-                self.stage = "Đang xuất video… \(Int(s.progress * 100))%"
-                try? await Task.sleep(nanoseconds: 400_000_000)
             }
         }
     }
@@ -199,6 +262,7 @@ struct RenderView: View {
     @State private var musicName = ""
     @State private var otherVoiceName = ""
     @State private var showSettings = false
+    @State private var videoDims: CGSize? = nil
 
     private var compact: Bool { hsc == .compact }
 
@@ -267,6 +331,20 @@ struct RenderView: View {
                 engine.voiceFile.set(url)
                 otherVoiceName = url.lastPathComponent
                 useVoice = true
+            case .logo:
+                do {
+                    try settings.setLogo(from: url)
+                    engine.addLog("Đã chọn logo \(url.lastPathComponent).")
+                } catch {
+                    engine.addLog("Không chép được ảnh logo: \(error.localizedDescription)", error: true)
+                }
+            case .folder:
+                do {
+                    try settings.setFolder(url)
+                    engine.addLog("Video sẽ được lưu vào thư mục \(url.lastPathComponent).")
+                } catch {
+                    engine.addLog("Không nhớ được thư mục này: \(error.localizedDescription)", error: true)
+                }
             }
         }
         .sheet(isPresented: $showSettings) {
@@ -283,6 +361,14 @@ struct RenderView: View {
         }
         .onChange(of: video) { v in
             if let v, !engine.running { player.open(v) }
+        }
+        .task(id: video) {
+            videoDims = nil
+            guard let v = video, let track = try? await AVURLAsset(url: v).loadTracks(withMediaType: .video).first,
+                  let size = try? await track.load(.naturalSize),
+                  let tf = try? await track.load(.preferredTransform) else { return }
+            let shown = size.applying(tf)
+            videoDims = CGSize(width: abs(shown.width).rounded(), height: abs(shown.height).rounded())
         }
     }
 
@@ -399,14 +485,14 @@ struct RenderView: View {
     private var settingsPanel: some View {
         VStack(spacing: 12) {
             GroupBoxView(title: "Âm thanh") {
-                PercentRow(label: "Âm gốc của video", value: $settings.origVolume, range: 0...1)
-                PercentRow(label: "Giọng đọc", value: $settings.voiceVolume, range: 0...1)
+                PercentRow(label: "Âm gốc của video", value: $settings.origVolume, range: 0...4)
+                PercentRow(label: "Giọng đọc", value: $settings.voiceVolume, range: 0...4)
                 Toggle("Giảm âm gốc khi có giọng đọc", isOn: $settings.ducking)
                 if settings.ducking {
                     PercentRow(label: "Âm gốc còn lại khi có giọng", value: $settings.duckingLevel, range: 0...1)
                 }
-                PercentRow(label: "Nhạc nền", value: $settings.musicVolume, range: 0...1)
-                Text("Trên iPad mức to nhất là 100% (bản Windows cho tới 400%).")
+                PercentRow(label: "Nhạc nền", value: $settings.musicVolume, range: 0...4)
+                Text("Cho tới 400% như bản Windows. Trên 100% là khuếch đại, tiếng quá to sẽ bị chặn ở mức tối đa nên có thể rè.")
                     .font(.footnote).foregroundColor(Theme.muted)
             }
             GroupBoxView(title: "Phụ đề trên hình") {
@@ -428,15 +514,82 @@ struct RenderView: View {
                     NumberRow(label: "Cách mép", value: $settings.marginV, range: 0...120, step: 5, format: "%.0f")
                 }
             }
+            imageBox
             GroupBoxView(title: "Tệp xuất") {
                 Picker("Chất lượng", selection: $settings.quality) {
                     ForEach(RenderQuality.allCases) { q in Text(q.title).tag(q) }
                 }
+                Picker("Bộ nén", selection: $settings.codec) {
+                    ForEach(VideoCodec.allCases) { c in Text(c.title).tag(c) }
+                }
+                NumberRow(label: "Độ nén (nhỏ = nét hơn)", value: $settings.crf, range: 0...51, step: 1, format: "%.0f")
+                HStack(spacing: 8) {
+                    FileRow(label: "Lưu vào", name: settings.resolveFolder(refresh: false)?.lastPathComponent ?? "Xuất video (của app)",
+                            button: "Chọn thư mục") { pick(.folder) }
+                    if settings.folderBookmark != nil {
+                        Button { try? settings.setFolder(nil) } label: { Image(systemName: "xmark.circle") }
+                            .buttonStyle(.borderless)
+                    }
+                }
                 Toggle("Xuất kèm file SRT", isOn: $settings.exportSRT)
                 Toggle("Lưu thêm vào ứng dụng Ảnh", isOn: $settings.saveToPhotos)
-                Text("Logo, làm mờ vùng, cắt khung, lật hình của bản Windows chưa có trên iPad. Nếu bước 3 dùng chế độ làm chậm video, các đoạn đó được làm chậm khi xuất (cả âm gốc và phụ đề).")
+                Text("Độ nén giống bản Windows: 23 là mặc định, 18 rất nét (tệp to), 28 tệp nhỏ hơn. iPad dùng bộ nén phần cứng nên không có mục \"Tốc độ xuất\" và \"NVIDIA\". Bỏ trống thư mục thì video nằm ở Tệp > Trên iPad > ENT Subtitle Studio > Xuất video. Nếu bước 3 dùng chế độ làm chậm video, các đoạn đó được làm chậm khi xuất (cả âm gốc và phụ đề).")
                     .font(.footnote).foregroundColor(Theme.muted)
             }
+        }
+    }
+
+    private var imageBox: some View {
+        GroupBoxView(title: "Hình ảnh") {
+            Toggle("Chèn logo", isOn: $settings.useLogo)
+            if settings.useLogo {
+                HStack(spacing: 8) {
+                    FileRow(label: "Ảnh logo", name: settings.logoURL == nil ? "" : "Đã chọn",
+                            button: "Chọn ảnh") { pick(.logo) }
+                    if let u = settings.logoURL, let img = UIImage(contentsOfFile: u.path) {
+                        Image(uiImage: img).resizable().scaledToFit().frame(width: 36, height: 36)
+                    }
+                }
+                NumberRow(label: "Cách mép trái (X)", value: $settings.logoX, range: 0...4000, step: 10, format: "%.0f")
+                NumberRow(label: "Cách mép trên (Y)", value: $settings.logoY, range: 0...4000, step: 10, format: "%.0f")
+                NumberRow(label: "Chiều rộng (0 = cỡ gốc)", value: $settings.logoWidth, range: 0...2000, step: 10, format: "%.0f")
+                PercentRow(label: "Độ rõ của logo", value: $settings.logoOpacity, range: 0.05...1)
+            }
+            VStack(alignment: .leading, spacing: 4) {
+                Text("Làm mờ vùng")
+                TextField("x,y,rộng,cao; x,y,rộng,cao", text: $settings.blurText)
+                    .textFieldStyle(.roundedBorder).keyboardType(.numbersAndPunctuation)
+                    .autocorrectionDisabled().textInputAutocapitalization(.never)
+                if let err = boxError(settings.blurText, single: false) {
+                    Text(err).font(.footnote).foregroundColor(Theme.danger)
+                }
+            }
+            VStack(alignment: .leading, spacing: 4) {
+                Text("Cắt khung")
+                TextField("x,y,rộng,cao (để trống = giữ nguyên)", text: $settings.cropText)
+                    .textFieldStyle(.roundedBorder).keyboardType(.numbersAndPunctuation)
+                    .autocorrectionDisabled().textInputAutocapitalization(.never)
+                if let err = boxError(settings.cropText, single: true) {
+                    Text(err).font(.footnote).foregroundColor(Theme.danger)
+                }
+            }
+            Toggle("Lật ngang hình", isOn: $settings.hflip)
+            Text("Số đo bằng điểm ảnh của video gốc, tính từ góc trên bên trái, giống bản Windows\(videoSizeText). Thứ tự làm: cắt khung, lật hình, làm mờ, in phụ đề, chèn logo; vị trí làm mờ và logo tính trên khung đã cắt.")
+                .font(.footnote).foregroundColor(Theme.muted)
+        }
+    }
+
+    private var videoSizeText: String {
+        guard let s = videoDims else { return "" }
+        return " (video đang chọn cỡ \(Int(s.width))×\(Int(s.height)))"
+    }
+
+    private func boxError(_ text: String, single: Bool) -> String? {
+        switch PixelRect.parseList(text) {
+        case .failure(let e): return e.localizedDescription
+        case .success(let list):
+            if single && list.count > 1 { return "Cắt khung chỉ nhận một vùng." }
+            return nil
         }
     }
 
@@ -444,11 +597,13 @@ struct RenderView: View {
 
     /// Một hộp chọn tệp cho cả ba loại (SwiftUI trên iOS 16 chỉ chạy đúng một fileImporter mỗi màn hình).
     enum PickKind {
-        case video, music, voice
+        case video, music, voice, logo, folder
         var types: [UTType] {
             switch self {
             case .video: return [.movie, .video, .mpeg4Movie, .quickTimeMovie]
             case .music, .voice: return [.audio, .mp3, .mpeg4Audio, .wav]
+            case .logo: return [.png, .jpeg, .heic, .image]
+            case .folder: return [.folder]
             }
         }
     }
@@ -490,7 +645,34 @@ struct RenderView: View {
         o.style = settings.style
         o.exportSRT = settings.exportSRT
         o.quality = settings.quality
+        o.codec = settings.codec
+        o.crf = Int(settings.crf.rounded())
+        o.hflip = settings.hflip
+        switch PixelRect.parseList(settings.blurText) {
+        case .success(let list): o.blurBoxes = list
+        case .failure(let e): engine.addLog("Làm mờ vùng: " + e.localizedDescription, error: true); return
+        }
+        switch PixelRect.parseList(settings.cropText) {
+        case .success(let list):
+            if list.count > 1 { engine.addLog("Cắt khung chỉ nhận một vùng.", error: true); return }
+            o.crop = list.first
+        case .failure(let e): engine.addLog("Cắt khung: " + e.localizedDescription, error: true); return
+        }
+        if settings.useLogo {
+            guard let url = settings.logoURL else {
+                engine.addLog("Đã bật chèn logo nhưng chưa chọn ảnh logo.", error: true); return
+            }
+            o.logo = LogoOptions(url: url, x: settings.logoX, y: settings.logoY,
+                                 width: settings.logoWidth, opacity: settings.logoOpacity)
+        }
+        var effects: [String] = []
+        if o.crop != nil { effects.append("cắt khung") }
+        if o.hflip { effects.append("lật hình") }
+        if !o.blurBoxes.isEmpty { effects.append("làm mờ \(o.blurBoxes.count) vùng") }
+        if o.logo != nil { effects.append("chèn logo") }
+        if !effects.isEmpty { engine.addLog("Hình: " + effects.joined(separator: ", ") + ".") }
         let input = RenderInput(video: v, voice: voice, voiceSpans: spans, cues: cues, warps: warps)
-        engine.start(input, options: o, name: outputName, saveToPhotos: settings.saveToPhotos)
+        engine.start(input, options: o, name: outputName, saveToPhotos: settings.saveToPhotos,
+                     folder: settings.resolveFolder())
     }
 }

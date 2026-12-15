@@ -2,9 +2,15 @@
 // (máy ảo trên GitHub Actions dùng). Bản cài lên iPad (Release) không có phần này.
 #if DEBUG
 import Foundation
+import AVFoundation
+import UIKit
 
 enum SelfTest {
     static func runIfRequested() {
+        if ProcessInfo.processInfo.arguments.contains("-rendertest") {
+            Task.detached { () -> Void in await renderTest() }
+            return
+        }
         guard ProcessInfo.processInfo.arguments.contains("-selftest") else { return }
         Task.detached { () -> Void in
             await run()
@@ -22,6 +28,109 @@ enum SelfTest {
             try? h.close()
         } else {
             try? Data(line.utf8).write(to: url)
+        }
+    }
+
+    /// Thử bước 3 (nén giọng bằng app) và bước 4 (cắt, lật, làm mờ, logo, âm lượng 300%, độ nén, bộ nén).
+    /// Máy ảo chép sẵn test.mp4 (và rot.mp4 quay dọc nếu có), logo.png vào thư mục Tài liệu.
+    private static func renderTest() async {
+        let docs = AppPaths.documents
+        log("RENDER bắt đầu")
+        // 1) nén giọng 1,6 lần giữ cao độ
+        let sr = AudioTools.sampleRate
+        let tone = (0..<Int(sr * 2)).map { Float(0.3 * sin(2 * Double.pi * 220 * Double($0) / sr)) }
+        do {
+            let t0 = Date()
+            let out = try AudioTools.timeStretch(tone, tempo: 1.6)
+            let peak = out.reduce(Float(0)) { max($0, abs($1)) }
+            log(String(format: "NEN-GIONG vào %.3f giây → ra %.3f giây (mong %.3f), đỉnh %.2f, mất %.2f giây",
+                       AudioTools.seconds(tone), AudioTools.seconds(out), 2 / 1.6, peak, Date().timeIntervalSince(t0)))
+        } catch {
+            log("NEN-GIONG lỗi: \(error.localizedDescription)")
+        }
+        let video = docs.appendingPathComponent("test.mp4")
+        let cues = [Cue(start: 0.5, end: 3.5, text: "Phụ đề thử nghiệm trên hình"), Cue(start: 4, end: 7.5, text: "Câu thứ hai")]
+        func run(_ name: String, _ src: URL, _ o: RenderOptions, warps: [Warp] = []) async -> URL? {
+            let out = docs.appendingPathComponent(name)
+            let t0 = Date()
+            do {
+                try await VideoRenderer.render(RenderInput(video: src, voice: nil, voiceSpans: [], cues: cues, warps: warps),
+                                               options: o, to: out) { _ in }
+                let asset = AVURLAsset(url: out)
+                let d = try await asset.load(.duration).seconds
+                let vt = try await asset.loadTracks(withMediaType: .video).first
+                let size = try await vt?.load(.naturalSize) ?? .zero
+                let bytes = (try? FileManager.default.attributesOfItem(atPath: out.path)[.size] as? Int) ?? 0
+                let rms = await audioRMS(out)
+                log(String(format: "%@ ok: %.2f giây, %dx%d, %d KB, âm lượng RMS %.4f, mất %.1f giây", name, d,
+                           Int(size.width), Int(size.height), bytes / 1024, rms, Date().timeIntervalSince(t0)))
+                return out
+            } catch {
+                log("\(name) LỖI: \(error.localizedDescription)")
+                return nil
+            }
+        }
+        var base = RenderOptions()
+        base.origVolume = 1
+        base.exportSRT = false
+        _ = await run("r1-goc.mp4", video, base)
+        var loud = base
+        loud.origVolume = 3
+        _ = await run("r2-to300.mp4", video, loud)
+        var fx = base
+        fx.crop = PixelRect(x: 160, y: 60, w: 960, h: 600)
+        fx.hflip = true
+        fx.blurBoxes = [PixelRect(x: 40, y: 40, w: 300, h: 200)]
+        fx.logo = LogoOptions(url: docs.appendingPathComponent("logo.png"), x: 600, y: 20, width: 240, opacity: 0.6)
+        fx.crf = 28
+        fx.quality = .p720
+        fx.codec = .hevc
+        if let out = await run("r3-hieu-ung.mp4", video, fx, warps: [Warp(start: 2, end: 4, factor: 1.5)]) {
+            await saveFrame(out, at: 1.5, name: "khung-r3.jpg")
+        }
+        var hq = base
+        hq.crf = 18
+        _ = await run("r4-crf18.mp4", video, hq)
+        var lq = base
+        lq.crf = 35
+        _ = await run("r5-crf35.mp4", video, lq)
+        let rot = docs.appendingPathComponent("rot.mp4")
+        if FileManager.default.fileExists(atPath: rot.path) {
+            var r = base
+            r.blurBoxes = [PixelRect(x: 0, y: 0, w: 200, h: 200)]
+            if let out = await run("r6-quay-doc.mp4", rot, r) { await saveFrame(out, at: 1.5, name: "khung-r6.jpg") }
+        }
+        log("DONE")
+    }
+
+    private static func audioRMS(_ url: URL) async -> Double {
+        let asset = AVURLAsset(url: url)
+        guard let track = try? await asset.loadTracks(withMediaType: .audio).first,
+              let reader = try? AVAssetReader(asset: asset) else { return -1 }
+        let out = AVAssetReaderTrackOutput(track: track, outputSettings: [
+            AVFormatIDKey: kAudioFormatLinearPCM, AVLinearPCMBitDepthKey: 32, AVLinearPCMIsFloatKey: true,
+            AVLinearPCMIsNonInterleaved: false, AVLinearPCMIsBigEndianKey: false])
+        reader.add(out)
+        reader.startReading()
+        var sum = 0.0, n = 0
+        while let sb = out.copyNextSampleBuffer(), let block = CMSampleBufferGetDataBuffer(sb) {
+            let len = CMBlockBufferGetDataLength(block)
+            var data = [Float](repeating: 0, count: len / 4)
+            _ = data.withUnsafeMutableBytes { CMBlockBufferCopyDataBytes(block, atOffset: 0, dataLength: len, destination: $0.baseAddress!) }
+            for v in data { sum += Double(v * v) }
+            n += data.count
+        }
+        return n > 0 ? (sum / Double(n)).squareRoot() : 0
+    }
+
+    private static func saveFrame(_ url: URL, at seconds: Double, name: String) async {
+        let gen = AVAssetImageGenerator(asset: AVURLAsset(url: url))
+        gen.appliesPreferredTrackTransform = true
+        gen.requestedTimeToleranceBefore = .zero
+        gen.requestedTimeToleranceAfter = .zero
+        if let cg = try? gen.copyCGImage(at: CMTime(seconds: seconds, preferredTimescale: 600), actualTime: nil),
+           let data = UIImage(cgImage: cg).jpegData(compressionQuality: 0.7) {
+            try? data.write(to: AppPaths.documents.appendingPathComponent(name))
         }
     }
 

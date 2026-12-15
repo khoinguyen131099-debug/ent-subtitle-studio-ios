@@ -200,6 +200,63 @@ enum AudioTools {
     }
 
     static func seconds(_ samples: [Float]) -> Double { Double(samples.count) / sampleRate }
+
+    /// Đổi tốc độ mà giữ nguyên cao độ giọng (giống atempo của ffmpeg ở bản Windows).
+    /// tempo 1,5 = đọc nhanh gấp 1,5 lần (ngắn đi còn 2/3).
+    static func timeStretch(_ samples: [Float], tempo: Double) throws -> [Float] {
+        guard tempo > 1.001 || tempo < 0.999, !samples.isEmpty else { return samples }
+        let fmt = monoFormat
+        let engine = AVAudioEngine()
+        let player = AVAudioPlayerNode()
+        let pitch = AVAudioUnitTimePitch()
+        pitch.rate = Float(min(32, max(1.0 / 32, tempo)))
+        pitch.overlap = 16
+        engine.attach(player)
+        engine.attach(pitch)
+        engine.connect(player, to: pitch, format: fmt)
+        engine.connect(pitch, to: engine.mainMixerNode, format: fmt)
+        let chunk: AVAudioFrameCount = 4096
+        try engine.enableManualRenderingMode(.offline, format: fmt, maximumFrameCount: chunk)
+        // thêm khoảng lặng ở cuối để bộ đổi tốc độ nhả hết phần đuôi
+        let pad = Int(sampleRate * 0.5)
+        let total = samples.count + pad
+        guard let input = AVAudioPCMBuffer(pcmFormat: fmt, frameCapacity: AVAudioFrameCount(total)),
+              let out = AVAudioPCMBuffer(pcmFormat: engine.manualRenderingFormat, frameCapacity: chunk) else {
+            throw AudioError.message("Không đổi được tốc độ giọng đọc.")
+        }
+        input.frameLength = AVAudioFrameCount(total)
+        let dst = input.floatChannelData![0]
+        for i in 0..<total { dst[i] = i < samples.count ? samples[i] : 0 }
+        try engine.start()
+        player.scheduleBuffer(input, completionHandler: nil)
+        player.play()
+        let latency = max(0, Int((pitch.auAudioUnit.latency * sampleRate).rounded()))
+        let want = Int((Double(samples.count) / tempo).rounded())
+        let need = want + latency
+        var result: [Float] = []
+        result.reserveCapacity(need + Int(chunk))
+        var guardLoops = 0
+        while result.count < need && guardLoops < 100_000 {
+            guardLoops += 1
+            let frames = min(chunk, AVAudioFrameCount(max(1, need - result.count)))
+            let status = try engine.renderOffline(frames, to: out)
+            if status == .error { throw AudioError.message("Không đổi được tốc độ giọng đọc.") }
+            let n = Int(out.frameLength)
+            if n > 0, let ch = out.floatChannelData?[0] {
+                result.append(contentsOf: UnsafeBufferPointer(start: ch, count: n))
+            }
+            if status == .insufficientDataFromInputNode && n == 0 { break }
+        }
+        player.stop()
+        engine.stop()
+        engine.disableManualRenderingMode()
+        if latency > 0 && result.count > latency { result.removeFirst(latency) }
+        if result.count > want { result.removeLast(result.count - want) }
+        for k in result.indices {
+            if result[k] > 1 { result[k] = 1 } else if result[k] < -1 { result[k] = -1 }
+        }
+        return result
+    }
 }
 
 /// Giữ quyền đọc một tệp người dùng chọn từ ứng dụng Tệp cho tới khi chọn tệp khác.

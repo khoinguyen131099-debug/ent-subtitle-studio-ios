@@ -22,6 +22,7 @@ struct DubOptions {
     var maxSlow = 1.2        // đoạn video dài ra tối đa bấy nhiêu lần (1.2 = phát ở 0,83×)
     var tailSilence = 0.0    // khoảng lặng tối thiểu sau mỗi câu
     var joinSentences = false
+    var stretch = true       // true = chỉnh tốc độ bằng app (mặc định bản Windows); false = cho giọng đọc lại nhanh hơn
 }
 
 struct DubLine: Hashable {
@@ -131,6 +132,19 @@ struct DubBuilder {
         var dur = AudioTools.seconds(audio)
         guard options.fit != .natural, room > 0, dur > room else { return (audio, 1) }
         let natural = dur
+        if options.stretch {
+            // Chỉnh tốc độ bằng app: nén câu đã đọc một lần, giữ nguyên cao độ (như bản Windows).
+            let tempo = min(options.maxSpeed, dur / room)
+            let key = String(format: "~stretch %.4f|", tempo) + text
+            if let a = cache.get(key, options.speed) {
+                audio = a
+            } else {
+                audio = try AudioTools.timeStretch(audio, tempo: tempo)
+                cache.set(key, options.speed, audio)
+            }
+            dur = AudioTools.seconds(audio)
+            return (audio, dur > 0 ? natural / dur : 1)
+        }
         var scale = 1.0
         for _ in 0..<3 {
             scale = min(options.maxSpeed, scale * dur / room)

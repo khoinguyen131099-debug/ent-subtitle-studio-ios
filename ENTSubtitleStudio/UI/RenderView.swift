@@ -1,0 +1,496 @@
+// Bước 4. Xuất video: ghép giọng đọc, nhạc nền, in phụ đề tiếng Việt lên hình, lưu MP4.
+import SwiftUI
+import AVKit
+import UniformTypeIdentifiers
+
+final class RenderSettings: ObservableObject {
+    static let shared = RenderSettings()
+    private let d = UserDefaults.standard
+
+    @Published var origVolume: Double { didSet { d.set(origVolume, forKey: "ren.orig") } }
+    @Published var voiceVolume: Double { didSet { d.set(voiceVolume, forKey: "ren.voice") } }
+    @Published var ducking: Bool { didSet { d.set(ducking, forKey: "ren.duck") } }
+    @Published var duckingLevel: Double { didSet { d.set(duckingLevel, forKey: "ren.duckLevel") } }
+    @Published var musicVolume: Double { didSet { d.set(musicVolume, forKey: "ren.music") } }
+    @Published var burnSubs: Bool { didSet { d.set(burnSubs, forKey: "ren.burn") } }
+    @Published var size: Double { didSet { d.set(size, forKey: "ren.size") } }
+    @Published var color: String { didSet { d.set(color, forKey: "ren.color") } }
+    @Published var outlineColor: String { didSet { d.set(outlineColor, forKey: "ren.outlineColor") } }
+    @Published var outline: Double { didSet { d.set(outline, forKey: "ren.outline") } }
+    @Published var box: Bool { didSet { d.set(box, forKey: "ren.box") } }
+    @Published var boxColor: String { didSet { d.set(boxColor, forKey: "ren.boxColor") } }
+    @Published var marginV: Double { didSet { d.set(marginV, forKey: "ren.margin") } }
+    @Published var position: SubPosition { didSet { d.set(position.rawValue, forKey: "ren.pos") } }
+    @Published var quality: RenderQuality { didSet { d.set(quality.rawValue, forKey: "ren.quality") } }
+    @Published var exportSRT: Bool { didSet { d.set(exportSRT, forKey: "ren.srt") } }
+    @Published var saveToPhotos: Bool { didSet { d.set(saveToPhotos, forKey: "ren.photos") } }
+
+    private init() {
+        origVolume = d.object(forKey: "ren.orig") as? Double ?? 0.15
+        voiceVolume = d.object(forKey: "ren.voice") as? Double ?? 1
+        ducking = d.object(forKey: "ren.duck") as? Bool ?? false
+        duckingLevel = d.object(forKey: "ren.duckLevel") as? Double ?? 0.5
+        musicVolume = d.object(forKey: "ren.music") as? Double ?? 0.3
+        burnSubs = d.object(forKey: "ren.burn") as? Bool ?? true
+        size = d.object(forKey: "ren.size") as? Double ?? 22
+        color = d.string(forKey: "ren.color") ?? "#FFFFFF"
+        outlineColor = d.string(forKey: "ren.outlineColor") ?? "#000000"
+        outline = d.object(forKey: "ren.outline") as? Double ?? 2
+        box = d.object(forKey: "ren.box") as? Bool ?? false
+        boxColor = d.string(forKey: "ren.boxColor") ?? "#000000"
+        marginV = d.object(forKey: "ren.margin") as? Double ?? 30
+        position = SubPosition(rawValue: d.string(forKey: "ren.pos") ?? "") ?? .bottom
+        quality = RenderQuality(rawValue: d.string(forKey: "ren.quality") ?? "") ?? .original
+        exportSRT = d.object(forKey: "ren.srt") as? Bool ?? true
+        saveToPhotos = d.object(forKey: "ren.photos") as? Bool ?? false
+    }
+
+    var style: SubStyle {
+        var s = SubStyle()
+        s.size = size
+        s.color = UIColor(hex: color)
+        s.outlineColor = UIColor(hex: outlineColor)
+        s.outline = outline
+        s.box = box
+        s.boxColor = UIColor(hex: boxColor)
+        s.marginV = marginV
+        s.position = position
+        return s
+    }
+}
+
+extension UIColor {
+    convenience init(hex: String) {
+        var s = hex.trimmingCharacters(in: .whitespaces)
+        if s.hasPrefix("#") { s.removeFirst() }
+        let v = UInt32(s, radix: 16) ?? 0xFFFFFF
+        self.init(red: CGFloat((v >> 16) & 0xFF) / 255, green: CGFloat((v >> 8) & 0xFF) / 255,
+                  blue: CGFloat(v & 0xFF) / 255, alpha: 1)
+    }
+
+    var hexString: String {
+        var r: CGFloat = 0, g: CGFloat = 0, b: CGFloat = 0, a: CGFloat = 0
+        getRed(&r, green: &g, blue: &b, alpha: &a)
+        func c(_ x: CGFloat) -> Int { Int((min(1, max(0, x)) * 255).rounded()) }
+        return String(format: "#%02X%02X%02X", c(r), c(g), c(b))
+    }
+}
+
+/// Màu lưu dạng "#RRGGBB" nhưng chọn bằng bảng màu của iPad.
+func hexColorBinding(_ value: Binding<String>) -> Binding<Color> {
+    Binding(get: { Color(UIColor(hex: value.wrappedValue)) },
+            set: { value.wrappedValue = UIColor($0).hexString })
+}
+
+@MainActor
+final class RenderEngine: ObservableObject {
+    @Published var running = false
+    @Published var progress = 0.0
+    @Published var stage = ""
+    @Published var log: [LogLine] = []
+    @Published var output: URL? = nil
+    @Published var srtOutput: URL? = nil
+
+    let music = ScopedFile()
+    let voiceFile = ScopedFile()
+    private var session: AVAssetExportSession?
+    private var task: Task<Void, Never>?
+
+    func addLog(_ text: String, error: Bool = false) {
+        log.append(LogLine(time: Date(), text: text, isError: error))
+        if log.count > 400 { log.removeFirst(log.count - 400) }
+    }
+
+    func stop() {
+        session?.cancelExport()
+        task?.cancel()
+        stage = "Đang dừng…"
+    }
+
+    func start(_ input: RenderInput, options: RenderOptions, name: String, saveToPhotos: Bool) {
+        guard !running else { return }
+        running = true
+        progress = 0
+        stage = "Đang chuẩn bị…"
+        output = nil
+        srtOutput = nil
+        addLog("Xuất video \(input.video.lastPathComponent)" + (input.voice != nil ? " kèm giọng đọc" : "")
+               + (options.music != nil ? ", có nhạc nền" : "") + (options.burnSubs ? ", in phụ đề lên hình" : "") + ".")
+        let folder = AudioTools.documentsFolder("Xuất video")
+        let dest = folder.appendingPathComponent(name + "_vi.mp4")
+        var bg = UIBackgroundTaskIdentifier.invalid
+        bg = UIApplication.shared.beginBackgroundTask(withName: "xuat-video") {
+            UIApplication.shared.endBackgroundTask(bg)
+        }
+        task = Task { [weak self] in
+            guard let self else { return }
+            defer {
+                self.running = false
+                self.session = nil
+                if bg != .invalid { UIApplication.shared.endBackgroundTask(bg) }
+            }
+            do {
+                let started = Date()
+                try await VideoRenderer.render(input, options: options, to: dest) { s in
+                    Task { @MainActor in
+                        self.session = s
+                        self.watch(s)
+                    }
+                }
+                self.progress = 1
+                self.output = dest
+                let secs = Int(Date().timeIntervalSince(started))
+                self.stage = "Xong sau \(secs) giây"
+                self.addLog("Đã xuất \(dest.lastPathComponent) vào thư mục Xuất video của app.")
+                if options.exportSRT, !input.cues.isEmpty {
+                    let srt = folder.appendingPathComponent(name + "_vi.srt")
+                    do {
+                        // phụ đề đi kèm phải khớp video đã làm chậm
+                        try SRTText.data(TimeWarp.cues(input.cues, input.warps)).write(to: srt, options: .atomic)
+                        self.srtOutput = srt
+                        self.addLog("Đã lưu kèm \(srt.lastPathComponent).")
+                    } catch {
+                        self.addLog("Không lưu được tệp SRT: \(error.localizedDescription)", error: true)
+                    }
+                }
+                if saveToPhotos {
+                    do {
+                        try await VideoRenderer.saveToPhotos(dest)
+                        self.addLog("Đã lưu video vào ứng dụng Ảnh.")
+                    } catch {
+                        self.addLog(error.localizedDescription, error: true)
+                    }
+                }
+            } catch is CancellationError {
+                try? FileManager.default.removeItem(at: dest)
+                self.stage = "Đã dừng"
+                self.addLog("Đã dừng theo yêu cầu.")
+            } catch {
+                self.stage = "Lỗi"
+                self.addLog(error.localizedDescription, error: true)
+            }
+        }
+    }
+
+    private func watch(_ s: AVAssetExportSession) {
+        Task { [weak self] in
+            while s.status == .waiting || s.status == .exporting || s.status == .unknown {
+                guard let self, self.running else { return }
+                self.progress = Double(s.progress)
+                self.stage = "Đang xuất video… \(Int(s.progress * 100))%"
+                try? await Task.sleep(nanoseconds: 400_000_000)
+            }
+        }
+    }
+}
+
+struct RenderView: View {
+    @Binding var step: AppStep
+    @EnvironmentObject var project: ProjectModel
+    @EnvironmentObject var media: MediaStore
+    @StateObject private var engine = RenderEngine()
+    @StateObject private var settings = RenderSettings.shared
+    @StateObject private var player = PlayerModel()
+    @Environment(\.horizontalSizeClass) private var hsc
+
+    @State private var picking = false
+    @State private var pickKind = PickKind.video
+    @State private var useVoice = true
+    @State private var musicName = ""
+    @State private var otherVoiceName = ""
+    @State private var showSettings = false
+
+    private var compact: Bool { hsc == .compact }
+
+    private var video: URL? { media.video ?? project.videoURL }
+
+    private var voiceURL: URL? {
+        guard useVoice else { return nil }
+        return engine.voiceFile.url ?? media.voiceTrack
+    }
+
+    /// Phụ đề tiếng Việt từ bước 2 (chỉ dòng đã dịch).
+    private var cues: [Cue] {
+        project.doc.entries.compactMap { e in
+            guard !e.parseError, let s = e.startSeconds, let end = e.endSeconds else { return nil }
+            let text = e.translatedText.trimmingCharacters(in: .whitespacesAndNewlines)
+            return text.isEmpty ? nil : Cue(start: s, end: end, text: text)
+        }
+    }
+
+    private var outputName: String {
+        if media.video != nil { return media.videoStem }
+        if let v = project.videoURL { return v.deletingPathExtension().lastPathComponent }
+        return "video"
+    }
+
+    var body: some View {
+        VStack(spacing: 0) {
+            toolbar
+            HStack(spacing: 0) {
+                ScrollView {
+                    VStack(spacing: 12) {
+                        if let v = video {
+                            previewBox(v)
+                        } else {
+                            VStack(spacing: 10) {
+                                Image(systemName: "film").font(.system(size: 40)).foregroundColor(Theme.progress)
+                                Text("Chọn video cần xuất.").foregroundColor(Theme.muted)
+                            }
+                            .frame(maxWidth: .infinity).padding(.vertical, 40)
+                        }
+                        inputsBox
+                        if let out = engine.output { resultBox(out) }
+                    }
+                    .padding(10)
+                }
+                if !compact {
+                    Divider()
+                    ScrollView { settingsPanel.padding(10) }.frame(width: 360).background(Theme.background)
+                }
+            }
+            StepLogPanel(title: "Tiến độ", lines: engine.log, progress: engine.running ? engine.progress : nil,
+                         stage: engine.stage)
+                .frame(height: compact ? 150 : 170)
+        }
+        .fileImporter(isPresented: $picking, allowedContentTypes: pickKind.types) { r in
+            guard case .success(let url) = r else { return }
+            switch pickKind {
+            case .video:
+                media.setVideo(url)
+                player.open(url)
+                engine.addLog("Đã chọn video \(url.lastPathComponent).")
+            case .music:
+                engine.music.set(url)
+                musicName = url.lastPathComponent
+            case .voice:
+                engine.voiceFile.set(url)
+                otherVoiceName = url.lastPathComponent
+                useVoice = true
+            }
+        }
+        .sheet(isPresented: $showSettings) {
+            NavigationStack {
+                ScrollView { settingsPanel.padding(12) }
+                    .background(Theme.background)
+                    .navigationTitle("Cài đặt xuất video")
+                    .navigationBarTitleDisplayMode(.inline)
+                    .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Xong") { showSettings = false } } }
+            }
+        }
+        .onAppear {
+            if player.url == nil, let v = video { player.open(v) }
+        }
+        .onChange(of: video) { v in
+            if let v, !engine.running { player.open(v) }
+        }
+    }
+
+    // MARK: thanh công cụ
+
+    private var toolbar: some View {
+        ScrollView(.horizontal, showsIndicators: false) {
+            HStack(spacing: 8) {
+                Button { pick(.video) } label: { Label("Chọn video", systemImage: "film") }
+                    .buttonStyle(SoftButtonStyle())
+                    .disabled(engine.running)
+                if engine.running {
+                    Button { engine.stop() } label: { Label("Dừng", systemImage: "stop.fill") }
+                        .buttonStyle(PrimaryButtonStyle(color: Theme.danger))
+                } else {
+                    Button { start() } label: { Label("Xuất video", systemImage: "square.and.arrow.up.on.square") }
+                        .buttonStyle(PrimaryButtonStyle())
+                        .disabled(video == nil)
+                }
+                if let out = engine.output {
+                    ShareLink(item: out) { Label("Chia sẻ video", systemImage: "square.and.arrow.up") }
+                        .buttonStyle(SoftButtonStyle())
+                }
+                if compact {
+                    Button { showSettings = true } label: { Label("Cài đặt", systemImage: "slider.horizontal.3") }
+                        .buttonStyle(SoftButtonStyle())
+                }
+            }
+            .padding(.horizontal, 10).padding(.vertical, 8)
+        }
+        .background(Theme.panel)
+    }
+
+    // MARK: xem trước (phụ đề vẽ gần đúng như khi xuất)
+
+    private func previewBox(_ v: URL) -> some View {
+        let t = player.time
+        // Đang xem video đã xuất thì chữ đã nằm trong hình, không vẽ thêm.
+        let showOverlay = settings.burnSubs && (player.url == nil || player.url != engine.output)
+        let text = showOverlay ? (cues.first(where: { $0.start <= t && t < $0.end })?.text ?? "") : ""
+        return GeometryReader { geo in
+            ZStack {
+                VideoPlayer(player: player.player)
+                if !text.isEmpty {
+                    let unit = geo.size.height / 288
+                    VStack {
+                        if settings.position != .top { Spacer() }
+                        Text(text)
+                            .font(.custom("ArialMT", size: max(8, settings.size * unit)))
+                            .multilineTextAlignment(.center)
+                            .foregroundColor(Color(UIColor(hex: settings.color)))
+                            .shadow(color: settings.box ? .clear : Color(UIColor(hex: settings.outlineColor)),
+                                    radius: settings.outline * unit * 0.6)
+                            .padding(.horizontal, settings.box ? 6 : 0).padding(.vertical, settings.box ? 3 : 0)
+                            .background(settings.box ? Color(UIColor(hex: settings.boxColor)).opacity(0.65) : Color.clear)
+                            .frame(maxWidth: geo.size.width * 0.9)
+                            .padding(settings.position == .middle ? 0 : settings.marginV * unit)
+                        if settings.position != .bottom { Spacer() }
+                    }
+                    .allowsHitTesting(false)
+                }
+            }
+        }
+        .frame(height: compact ? 220 : 340)
+        .clipShape(RoundedRectangle(cornerRadius: 8))
+    }
+
+    private var inputsBox: some View {
+        GroupBoxView(title: "Những gì được ghép") {
+            FileRow(label: "Video", name: video?.lastPathComponent ?? "", button: "Chọn") { pick(.video) }
+            Toggle("Ghép giọng đọc", isOn: $useVoice)
+            if useVoice {
+                FileRow(label: "Giọng đọc",
+                        name: otherVoiceName.isEmpty ? (media.voiceTrack?.lastPathComponent ?? "") : otherVoiceName,
+                        button: "Chọn tệp khác") { pick(.voice) }
+                if voiceURL == nil {
+                    Text("Chưa có giọng đọc. Tạo ở bước 3, hoặc chọn một tệp âm thanh.")
+                        .font(.footnote).foregroundColor(Theme.muted)
+                }
+            }
+            HStack(spacing: 8) {
+                FileRow(label: "Nhạc nền", name: musicName, button: "Chọn") { pick(.music) }
+                if !musicName.isEmpty {
+                    Button { engine.music.set(nil); musicName = "" } label: { Image(systemName: "xmark.circle") }
+                        .buttonStyle(.borderless)
+                }
+            }
+            Text(cues.isEmpty ? "Bước 2 chưa có phụ đề đã dịch nên sẽ không in phụ đề lên hình."
+                              : "Có \(cues.count) phụ đề tiếng Việt từ bước 2.")
+                .font(.footnote).foregroundColor(Theme.muted)
+        }
+    }
+
+    private func resultBox(_ out: URL) -> some View {
+        GroupBoxView(title: "Đã xuất") {
+            Text(out.lastPathComponent).foregroundColor(Theme.text)
+            Text("Mở bằng ứng dụng Tệp: Trên iPad > ENT Subtitle Studio > Xuất video.")
+                .font(.footnote).foregroundColor(Theme.muted)
+            HStack {
+                ShareLink(item: out) { Label("Chia sẻ video", systemImage: "square.and.arrow.up") }
+                    .buttonStyle(SoftButtonStyle())
+                if let srt = engine.srtOutput {
+                    ShareLink(item: srt) { Label("Chia sẻ SRT", systemImage: "doc.text") }
+                        .buttonStyle(SoftButtonStyle())
+                }
+                Button { player.open(out) } label: { Label("Xem video đã xuất", systemImage: "play.rectangle") }
+                    .buttonStyle(SoftButtonStyle())
+            }
+        }
+    }
+
+    // MARK: cài đặt
+
+    private var settingsPanel: some View {
+        VStack(spacing: 12) {
+            GroupBoxView(title: "Âm thanh") {
+                PercentRow(label: "Âm gốc của video", value: $settings.origVolume, range: 0...1)
+                PercentRow(label: "Giọng đọc", value: $settings.voiceVolume, range: 0...1)
+                Toggle("Giảm âm gốc khi có giọng đọc", isOn: $settings.ducking)
+                if settings.ducking {
+                    PercentRow(label: "Âm gốc còn lại khi có giọng", value: $settings.duckingLevel, range: 0...1)
+                }
+                PercentRow(label: "Nhạc nền", value: $settings.musicVolume, range: 0...1)
+                Text("Trên iPad mức to nhất là 100% (bản Windows cho tới 400%).")
+                    .font(.footnote).foregroundColor(Theme.muted)
+            }
+            GroupBoxView(title: "Phụ đề trên hình") {
+                Toggle("In phụ đề tiếng Việt lên hình", isOn: $settings.burnSubs)
+                if settings.burnSubs {
+                    NumberRow(label: "Cỡ chữ", value: $settings.size, range: 10...60, step: 1, format: "%.0f")
+                    ColorPicker("Màu chữ", selection: hexColorBinding($settings.color), supportsOpacity: false)
+                    Toggle("Nền hộp sau chữ", isOn: $settings.box)
+                    if settings.box {
+                        ColorPicker("Màu nền", selection: hexColorBinding($settings.boxColor), supportsOpacity: false)
+                    } else {
+                        ColorPicker("Màu viền", selection: hexColorBinding($settings.outlineColor), supportsOpacity: false)
+                        NumberRow(label: "Độ dày viền", value: $settings.outline, range: 0...6, step: 0.5)
+                    }
+                    Picker("Vị trí", selection: $settings.position) {
+                        ForEach(SubPosition.allCases) { p in Text(p.title).tag(p) }
+                    }
+                    .pickerStyle(.segmented)
+                    NumberRow(label: "Cách mép", value: $settings.marginV, range: 0...120, step: 5, format: "%.0f")
+                }
+            }
+            GroupBoxView(title: "Tệp xuất") {
+                Picker("Chất lượng", selection: $settings.quality) {
+                    ForEach(RenderQuality.allCases) { q in Text(q.title).tag(q) }
+                }
+                Toggle("Xuất kèm file SRT", isOn: $settings.exportSRT)
+                Toggle("Lưu thêm vào ứng dụng Ảnh", isOn: $settings.saveToPhotos)
+                Text("Logo, làm mờ vùng, cắt khung, lật hình của bản Windows chưa có trên iPad. Nếu bước 3 dùng chế độ làm chậm video, các đoạn đó được làm chậm khi xuất (cả âm gốc và phụ đề).")
+                    .font(.footnote).foregroundColor(Theme.muted)
+            }
+        }
+    }
+
+    // MARK: hành động
+
+    /// Một hộp chọn tệp cho cả ba loại (SwiftUI trên iOS 16 chỉ chạy đúng một fileImporter mỗi màn hình).
+    enum PickKind {
+        case video, music, voice
+        var types: [UTType] {
+            switch self {
+            case .video: return [.movie, .video, .mpeg4Movie, .quickTimeMovie]
+            case .music, .voice: return [.audio, .mp3, .mpeg4Audio, .wav]
+            }
+        }
+    }
+
+    private func pick(_ kind: PickKind) {
+        pickKind = kind
+        picking = true
+    }
+
+    private func start() {
+        guard let v = video else { return }
+        player.player.pause()
+        let voice = voiceURL
+        var spans = media.voiceSpans
+        var warps: [Warp] = []
+        if let vf = voice {
+            if vf == media.voiceTrack {
+                warps = media.voiceWarps
+            } else {
+                // Tệp giọng chọn ngoài: đọc tệp nhịp đi kèm nếu có (cùng định dạng với bản Windows).
+                do { warps = try TimeWarp.load(for: vf) } catch { engine.addLog(error.localizedDescription, error: true) }
+            }
+        }
+        if voice != media.voiceTrack || spans.isEmpty {
+            // Tệp giọng chọn ngoài: lấy mốc phụ đề làm vị trí có giọng.
+            spans = TimeWarp.cues(cues, warps).map { ($0.start, $0.end) }
+        }
+        if !warps.isEmpty {
+            engine.addLog("Làm chậm \(warps.count) đoạn video cho câu dài theo tệp giọng đọc.")
+        }
+        var o = RenderOptions()
+        o.origVolume = settings.origVolume
+        o.voiceVolume = settings.voiceVolume
+        o.ducking = settings.ducking
+        o.duckingLevel = settings.duckingLevel
+        o.music = engine.music.url
+        o.musicVolume = settings.musicVolume
+        o.burnSubs = settings.burnSubs
+        o.style = settings.style
+        o.exportSRT = settings.exportSRT
+        o.quality = settings.quality
+        let input = RenderInput(video: v, voice: voice, voiceSpans: spans, cues: cues, warps: warps)
+        engine.start(input, options: o, name: outputName, saveToPhotos: settings.saveToPhotos)
+    }
+}

@@ -1,0 +1,74 @@
+name: ENTSubtitleStudio
+options:
+  bundleIdPrefix: vn.ent
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "5.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  ENTSubtitleStudio:
+    type: application
+    platform: iOS
+    sources:
+      - path: ENTSubtitleStudio
+      # Dữ liệu espeak-ng cho giọng Piper (scripts/fetch-sherpa.sh tải về), giữ nguyên cấu trúc thư mục
+      - path: Vendor/espeak-ng-data
+        type: folder
+        buildPhase: resources
+        optional: true
+    dependencies:
+      # Thư viện tĩnh cho giọng Piper chạy trên máy (scripts/fetch-sherpa.sh tải về)
+      - framework: Vendor/sherpa-onnx.xcframework
+        embed: false
+      - framework: Vendor/onnxruntime.xcframework
+        embed: false
+      - sdk: CoreML.framework
+      - sdk: Accelerate.framework
+    settings:
+      base:
+        OTHER_LDFLAGS: ["$(inherited)", "-lc++", "-lz"]
+        PRODUCT_BUNDLE_IDENTIFIER: vn.ent.subtitlestudio
+        PRODUCT_NAME: ENTSubtitleStudio
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_FILE: ENTSubtitleStudio/Info.plist
+        CODE_SIGN_STYLE: Manual
+        ENABLE_BITCODE: NO
+    info:
+      path: ENTSubtitleStudio/Info.plist
+      properties:
+        CFBundleDisplayName: ENT Subtitle Studio
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UIRequiresFullScreen: false
+        NSSpeechRecognitionUsageDescription: App nhận dạng lời nói trong video để tạo phụ đề (bước 1).
+        NSPhotoLibraryAddUsageDescription: App lưu video đã xuất vào ứng dụng Ảnh khi bạn bật tùy chọn này (bước 4).
+        UTExportedTypeDeclarations:
+          - UTTypeIdentifier: vn.ent.subtitlestudio.project
+            UTTypeDescription: Dự án ENT Subtitle Studio
+            UTTypeConformsTo:
+              - public.data
+              - public.content
+            UTTypeTagSpecification:
+              public.filename-extension:
+                - entproj
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: Dự án ENT Subtitle Studio
+            LSHandlerRank: Owner
+            LSItemContentTypes:
+              - vn.ent.subtitlestudio.project

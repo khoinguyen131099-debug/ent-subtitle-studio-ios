@@ -1,0 +1,56 @@
+name: Dựng file IPA
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Cài XcodeGen
+        run: brew install xcodegen
+
+      - name: Tải thư viện giọng Piper (sherpa-onnx, espeak-ng-data)
+        run: bash scripts/fetch-sherpa.sh
+
+      - name: Tạo dự án Xcode
+        run: xcodegen generate
+
+      - name: Dựng app (chưa ký)
+        run: |
+          set -o pipefail
+          xcodebuild -project ENTSubtitleStudio.xcodeproj \
+            -scheme ENTSubtitleStudio \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            build | tee xcodebuild.log | grep -E "error:|warning: unre|BUILD (SUCCEEDED|FAILED)" || true
+          test -d build/Build/Products/Release-iphoneos/ENTSubtitleStudio.app
+
+      - name: Đóng gói IPA
+        run: |
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/ENTSubtitleStudio.app Payload/
+          zip -qr ENTSubtitleStudio.ipa Payload
+          ls -la ENTSubtitleStudio.ipa
+
+      - name: Tải IPA lên
+        uses: actions/upload-artifact@v4
+        with:
+          name: ENTSubtitleStudio-ipa
+          path: ENTSubtitleStudio.ipa
+          retention-days: 30
+
+      - name: Lưu nhật ký khi lỗi
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xcodebuild-log
+          path: xcodebuild.log

@@ -1,0 +1,132 @@
+{
+  "format": 1,
+  "name": "Mũi xoang",
+  "status": "approved",
+  "terms": [
+    {
+      "en": "Ethmoid bulla",
+      "vi": "Bóng sàng",
+      "note": "không dịch bulla là \"bóng khí\""
+    },
+    {
+      "en": "Uncinate process",
+      "vi": "Mỏm móc",
+      "note": "không dùng \"mỏm liềm\""
+    },
+    {
+      "en": "Basal lamella",
+      "vi": "Mảnh nền",
+      "note": "còn gọi là lamella nền của cuốn giữa"
+    },
+    {
+      "en": "Ground lamella",
+      "vi": "Mảnh nền",
+      "note": ""
+    },
+    {
+      "en": "Agger nasi",
+      "vi": "Agger nasi",
+      "note": "giữ nguyên"
+    },
+    {
+      "en": "Frontal recess",
+      "vi": "Ngách trán",
+      "note": "không phải \"ống trán\""
+    },
+    {
+      "en": "Frontal sinus drainage pathway",
+      "vi": "Đường dẫn lưu xoang trán",
+      "note": "khác với ngách trán"
+    },
+    {
+      "en": "Lamina papyracea",
+      "vi": "Xương giấy",
+      "note": ""
+    },
+    {
+      "en": "Medial orbital wall",
+      "vi": "Thành trong hốc mắt",
+      "note": ""
+    },
+    {
+      "en": "Cribriform plate",
+      "vi": "Mảnh sàng",
+      "note": ""
+    },
+    {
+      "en": "Fovea ethmoidalis",
+      "vi": "Trần sàng",
+      "note": ""
+    },
+    {
+      "en": "Onodi cell",
+      "vi": "Tế bào Onodi",
+      "note": ""
+    },
+    {
+      "en": "Suprabullar cell",
+      "vi": "Tế bào trên bóng",
+      "note": ""
+    },
+    {
+      "en": "Pterygopalatine fossa",
+      "vi": "Hố chân bướm - khẩu cái",
+      "note": ""
+    },
+    {
+      "en": "Palatovaginal nerve",
+      "vi": "Nhánh hầu của hạch chân bướm khẩu cái",
+      "note": ""
+    },
+    {
+      "en": "Palatovaginal artery",
+      "vi": "Động mạch khẩu cái - bao",
+      "note": ""
+    },
+    {
+      "en": "Palatovaginal canal",
+      "vi": "Ống khẩu cái - bao",
+      "note": "vaginal = bao (vaginal process), không liên quan cơ quan sinh dục"
+    },
+    {
+      "en": "Vaginal plate",
+      "vi": "Mảnh bao",
+      "note": ""
+    },
+    {
+      "en": "Maxillary ostium",
+      "vi": "Lỗ thông xoang hàm",
+      "note": ""
+    },
+    {
+      "en": "Sphenoid rostrum",
+      "vi": "Mào xoang bướm",
+      "note": ""
+    },
+    {
+      "en": "Sphenoethmoidal recess",
+      "vi": "Ngách bướm sàng",
+      "note": ""
+    },
+    {
+      "en": "Nasolacrimal duct",
+      "vi": "Ống lệ mũi",
+      "note": ""
+    },
+    {
+      "en": "Olfactory cleft",
+      "vi": "Khe khứu giác",
+      "note": ""
+    },
+    {
+      "en": "Olfactory mucosa",
+      "vi": "Niêm mạc vùng khứu",
+      "note": ""
+    },
+    {
+      "en": "Back-biter",
+      "vi": "Back biter",
+      "note": "tên dụng cụ, giữ nguyên"
+    }
+  ]
+}

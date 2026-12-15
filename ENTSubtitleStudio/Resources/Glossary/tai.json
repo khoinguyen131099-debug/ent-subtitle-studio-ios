@@ -1,0 +1,107 @@
+{
+  "format": 1,
+  "name": "Tai",
+  "status": "approved",
+  "terms": [
+    {
+      "en": "basal turn of the cochlea",
+      "vi": "vòng đáy ốc tai",
+      "note": ""
+    },
+    {
+      "en": "base turn of the cochlea",
+      "vi": "vòng đáy ốc tai",
+      "note": ""
+    },
+    {
+      "en": "pyramid",
+      "vi": "mỏm tháp",
+      "note": ""
+    },
+    {
+      "en": "promontory",
+      "vi": "ụ nhô",
+      "note": ""
+    },
+    {
+      "en": "aditus ad antrum",
+      "vi": "sào đạo",
+      "note": ""
+    },
+    {
+      "en": "attic",
+      "vi": "thượng nhĩ",
+      "note": ""
+    },
+    {
+      "en": "antrum",
+      "vi": "hang chũm",
+      "note": ""
+    },
+    {
+      "en": "mastoid antrum",
+      "vi": "sào bào",
+      "note": ""
+    },
+    {
+      "en": "saccule",
+      "vi": "cầu nang",
+      "note": ""
+    },
+    {
+      "en": "utricle",
+      "vi": "soan nang",
+      "note": ""
+    },
+    {
+      "en": "footplate",
+      "vi": "đế đạp",
+      "note": ""
+    },
+    {
+      "en": "cutting bur",
+      "vi": "mũi khoan cắt",
+      "note": ""
+    },
+    {
+      "en": "grommet",
+      "vi": "ống thông khí",
+      "note": ""
+    },
+    {
+      "en": "long process of incus",
+      "vi": "ngành xuống xương đe",
+      "note": ""
+    },
+    {
+      "en": "short process of incus",
+      "vi": "ngành ngang xương đe",
+      "note": ""
+    },
+    {
+      "en": "ENoG",
+      "vi": "điện thần kinh",
+      "note": ""
+    },
+    {
+      "en": "electroneuronography",
+      "vi": "điện thần kinh",
+      "note": ""
+    },
+    {
+      "en": "electroneurography",
+      "vi": "điện thần kinh",
+      "note": ""
+    },
+    {
+      "en": "EMG",
+      "vi": "điện cơ",
+      "note": ""
+    },
+    {
+      "en": "electromyography",
+      "vi": "điện cơ",
+      "note": ""
+    }
+  ]
+}

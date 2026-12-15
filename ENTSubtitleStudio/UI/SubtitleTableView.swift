@@ -9,7 +9,10 @@ struct SubtitleTableView: View {
     var onOpen: (Int) -> Void
     @Environment(\.horizontalSizeClass) private var hsc
 
-    private let idW: CGFloat = 54, timeW: CGFloat = 108, statusW: CGFloat = 112
+    private let idW: CGFloat = 54, timeW: CGFloat = 120, statusW: CGFloat = 112
+    /// Bảng hẹp (iPad cầm dọc): gộp Bắt đầu/Kết thúc thành một cột Thời gian, mỗi mốc một dòng.
+    @State private var tableWidth: CGFloat = 1000
+    private var narrow: Bool { tableWidth < 820 }
 
     var body: some View {
         ScrollViewReader { proxy in
@@ -28,6 +31,11 @@ struct SubtitleTableView: View {
                 }
             }
             .background(Theme.panel)
+            .background(GeometryReader { g in
+                Color.clear
+                    .onAppear { tableWidth = g.size.width }
+                    .onChange(of: g.size.width) { w in tableWidth = w }
+            })
             .onChange(of: scrollRequest) { pos in
                 guard let pos = pos else { return }
                 withAnimation(.easeInOut(duration: 0.25)) { proxy.scrollTo(pos, anchor: .center) }
@@ -39,8 +47,12 @@ struct SubtitleTableView: View {
     private var header: some View {
         HStack(spacing: 0) {
             cell("ID", width: idW)
-            cell("Bắt đầu", width: timeW)
-            cell("Kết thúc", width: timeW)
+            if narrow {
+                cell("Thời gian", width: timeW)
+            } else {
+                cell("Bắt đầu", width: timeW)
+                cell("Kết thúc", width: timeW)
+            }
             cell("Phụ đề tiếng Anh", width: nil)
             cell("Bản dịch tiếng Việt", width: nil)
             cell("Trạng thái", width: statusW)
@@ -65,14 +77,27 @@ struct SubtitleTableView: View {
         return Theme.rowColor(e.status)
     }
 
+    private func timeText(_ t: String) -> some View {
+        Text(t).font(.system(size: 13, design: .monospaced))
+            .lineLimit(1).minimumScaleFactor(0.75)
+    }
+
     private func row(_ e: SubtitleEntry) -> some View {
         HStack(alignment: .top, spacing: 0) {
             Text(e.displayID).monospacedDigit()
                 .padding(8).frame(width: idW, alignment: .leading)
-            Text(e.startTimestamp).font(.system(size: 13, design: .monospaced))
+            if narrow {
+                VStack(alignment: .leading, spacing: 2) {
+                    timeText(e.startTimestamp)
+                    timeText(e.endTimestamp).foregroundColor(Theme.muted)
+                }
                 .padding(8).frame(width: timeW, alignment: .leading)
-            Text(e.endTimestamp).font(.system(size: 13, design: .monospaced))
-                .padding(8).frame(width: timeW, alignment: .leading)
+            } else {
+                timeText(e.startTimestamp)
+                    .padding(8).frame(width: timeW, alignment: .leading)
+                timeText(e.endTimestamp)
+                    .padding(8).frame(width: timeW, alignment: .leading)
+            }
             Text(e.parseError ? e.rawBlock.joined(separator: "\n") : e.originalText)
                 .foregroundColor(e.parseError ? Theme.danger : Theme.text)
                 .padding(8).frame(maxWidth: .infinity, alignment: .leading)

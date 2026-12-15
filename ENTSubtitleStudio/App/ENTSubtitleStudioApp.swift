@@ -10,9 +10,19 @@ struct ENTSubtitleStudioApp: App {
 
     init() {
         GlossaryStore.installBundled()
+        ENTSubtitleStudioApp.clearTemporaryFiles()
         #if DEBUG
         SelfTest.runIfRequested()
         #endif
+    }
+
+    /// Mỗi lần mở app: xóa tệp tạm của lần chạy trước (tệp nghe thử, âm thanh tách tạm…).
+    /// Không đụng tới Tệp > ENT Subtitle Studio (giọng đọc, video xuất, giọng Piper) và dự án.
+    static func clearTemporaryFiles() {
+        let fm = FileManager.default
+        let tmp = fm.temporaryDirectory
+        guard let items = try? fm.contentsOfDirectory(at: tmp, includingPropertiesForKeys: nil) else { return }
+        for url in items { try? fm.removeItem(at: url) }
     }
 
     var body: some Scene {

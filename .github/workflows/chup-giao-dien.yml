@@ -48,7 +48,10 @@ jobs:
             sips -Z 1400 -s format jpeg -s formatOptions 70 "/tmp/$NAME.png" --out "/tmp/$NAME.jpg" >/dev/null
             echo "== ANH-BAT-DAU $NAME =="; base64 -i "/tmp/$NAME.jpg" | fold -w 1000; echo "== ANH-KET-THUC $NAME =="
           }
+          DATA=$(xcrun simctl get_app_container "$UDID" vn.ent.subtitlestudio data)
+          mkdir -p "$DATA/tmp" && echo thu > "$DATA/tmp/tep-tam-thu.wav"
           shoot doc-1-lay-phu-de -tab 1
+          if [ -e "$DATA/tmp/tep-tam-thu.wav" ]; then echo "DON-TEP-TAM: CON"; else echo "DON-TEP-TAM: DA XOA"; fi
           shoot doc-2-dich-srt -tab 2
           shoot doc-3-giong-doc -tab 3
           shoot doc-4-xuat-video -tab 4

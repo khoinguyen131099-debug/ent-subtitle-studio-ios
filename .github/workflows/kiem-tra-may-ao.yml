@@ -37,8 +37,9 @@ jobs:
           xcrun simctl bootstatus "$UDID" -b
           xcrun simctl install "$UDID" build/Build/Products/Debug-iphonesimulator/ENTSubtitleStudio.app
           xcrun simctl launch --stdout=/tmp/app-out.txt --stderr=/tmp/app-err.txt "$UDID" vn.ent.subtitlestudio -selftest
-          for i in $(seq 1 40); do grep -q "SELFTEST DONE" /tmp/app-out.txt 2>/dev/null && break; sleep 5; done
-          echo "== Tự kiểm tra =="; grep SELFTEST /tmp/app-out.txt || echo "không có dòng SELFTEST"
+          DATA=$(xcrun simctl get_app_container "$UDID" vn.ent.subtitlestudio data)
+          for i in $(seq 1 48); do grep -q "SELFTEST DONE" "$DATA/Documents/selftest.log" 2>/dev/null && break; sleep 5; done
+          echo "== Tự kiểm tra =="; cat "$DATA/Documents/selftest.log" 2>/dev/null || echo "không có tệp selftest.log"
           echo "== Tiến trình app =="
           xcrun simctl spawn "$UDID" launchctl list | grep -i subtitlestudio || echo "APP KHÔNG CÒN CHẠY"
           echo "== stdout =="; tail -50 /tmp/app-out.txt || true

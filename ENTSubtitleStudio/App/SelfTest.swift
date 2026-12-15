@@ -12,8 +12,17 @@ enum SelfTest {
     }
 
     private static func log(_ s: String) {
-        print("SELFTEST " + s)
-        fflush(stdout)
+        let line = "SELFTEST " + s + "\n"
+        NSLog("%@", line)
+        let docs = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
+        let url = docs.appendingPathComponent("selftest.log")
+        if let h = try? FileHandle(forWritingTo: url) {
+            h.seekToEndOfFile()
+            h.write(Data(line.utf8))
+            try? h.close()
+        } else {
+            try? Data(line.utf8).write(to: url)
+        }
     }
 
     private static func run() async {

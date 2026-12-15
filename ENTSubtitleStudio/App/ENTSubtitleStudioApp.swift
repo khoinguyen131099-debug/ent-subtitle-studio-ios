@@ -10,6 +10,9 @@ struct ENTSubtitleStudioApp: App {
 
     init() {
         GlossaryStore.installBundled()
+        #if DEBUG
+        SelfTest.runIfRequested()
+        #endif
     }
 
     var body: some Scene {

@@ -1,0 +1,66 @@
+name: Chụp ảnh giao diện trên iPad ảo
+
+on:
+  workflow_dispatch:
+
+jobs:
+  screenshots:
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Chuẩn bị
+        run: |
+          brew install xcodegen
+          bash scripts/fetch-sherpa.sh
+          xcodegen generate
+
+      - name: Dựng cho máy ảo
+        run: |
+          xcodebuild -project ENTSubtitleStudio.xcodeproj -scheme ENTSubtitleStudio \
+            -configuration Debug -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO build > sim-build.log 2>&1 || true
+          grep -E "error:|BUILD (SUCCEEDED|FAILED)" sim-build.log | sort -u | head -100 || true
+          grep -q "BUILD SUCCEEDED" sim-build.log
+
+      - name: Chụp từng màn hình
+        run: |
+          UDID=$(xcrun simctl list devices available -j | python3 -c '
+          import json,sys
+          d=json.load(sys.stdin)["devices"]
+          c=[(x["name"],x["udid"]) for k,v in d.items() if "iOS" in k for x in v if "iPad" in x["name"]]
+          pick=[u for n,u in c if "Air" in n] or [u for n,u in c]
+          print(pick[-1])')
+          xcrun simctl list devices | grep "$UDID"
+          xcrun simctl boot "$UDID"
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl status_bar "$UDID" override --time "9:41" --batteryState charged --batteryLevel 100 || true
+          xcrun simctl install "$UDID" build/Build/Products/Debug-iphonesimulator/ENTSubtitleStudio.app
+          shoot() {
+            NAME=$1; shift
+            xcrun simctl terminate "$UDID" vn.ent.subtitlestudio 2>/dev/null || true
+            sleep 1
+            xcrun simctl launch "$UDID" vn.ent.subtitlestudio -demo "$@"
+            sleep 7
+            xcrun simctl io "$UDID" screenshot "/tmp/$NAME.png"
+            sips -Z 1400 -s format jpeg -s formatOptions 70 "/tmp/$NAME.png" --out "/tmp/$NAME.jpg" >/dev/null
+            echo "== ANH-BAT-DAU $NAME =="; base64 -i "/tmp/$NAME.jpg" | fold -w 1000; echo "== ANH-KET-THUC $NAME =="
+          }
+          shoot doc-1-lay-phu-de -tab 1
+          shoot doc-2-dich-srt -tab 2
+          shoot doc-3-giong-doc -tab 3
+          shoot doc-4-xuat-video -tab 4
+          shoot doc-5-khoa-api -tab 2 -keys
+          # Thử xoay ngang bằng cửa sổ Simulator (có thể không được trên máy dựng).
+          open -a Simulator --args -CurrentDeviceUDID "$UDID" || true
+          sleep 8
+          osascript -e 'tell application "Simulator" to activate' \
+            -e 'delay 1' \
+            -e 'tell application "System Events" to key code 124 using command down' || echo "KHÔNG XOAY ĐƯỢC"
+          sleep 3
+          shoot ngang-1-lay-phu-de -tab 1
+          shoot ngang-2-dich-srt -tab 2
+          shoot ngang-3-giong-doc -tab 3
+          shoot ngang-4-xuat-video -tab 4

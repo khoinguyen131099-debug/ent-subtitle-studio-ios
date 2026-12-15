@@ -52,6 +52,11 @@ struct MainView: View {
         .background(Theme.background.ignoresSafeArea())
         .foregroundColor(Theme.text)
         .onChange(of: step) { s in visited.insert(s) }
+        .onAppear {
+            #if DEBUG
+            applyDebugLaunchArgs()
+            #endif
+        }
         .sheet(isPresented: $showKeys) { KeysSheet() }
         .alert("ENT Subtitle Studio", isPresented: $showAbout) {
             Button("Đóng", role: .cancel) {}
@@ -59,6 +64,53 @@ struct MainView: View {
             Text("Phiên bản 5.0 cho iPad và iPhone.\nBản dịch y khoa cần người có chuyên môn rà soát.")
         }
     }
+
+    #if DEBUG
+    /// Chỉ dùng khi chụp ảnh màn hình trên máy ảo: -demo nạp phụ đề mẫu, -tab N mở bước N, -keys mở bảng khóa API.
+    private func applyDebugLaunchArgs() {
+        let args = ProcessInfo.processInfo.arguments
+        if args.contains("-demo"), project.isEmpty {
+            let srt = """
+            1
+            00:00:01,000 --> 00:00:04,200
+            Today we will look at the anatomy of the middle ear.
+
+            2
+            00:00:04,400 --> 00:00:08,100
+            The tympanic membrane separates the external and middle ear.
+
+            3
+            00:00:08,300 --> 00:00:12,000
+            Behind it are the three ossicles: malleus, incus and stapes.
+
+            4
+            00:00:12,200 --> 00:00:16,500
+            Otitis media with effusion is common in young children.
+
+            5
+            00:00:16,700 --> 00:00:20,900
+            Tympanometry usually shows a flat, type B curve.
+
+            6
+            00:00:21,100 --> 00:00:25,000
+            Persistent cases may need ventilation tubes.
+
+            """
+            try? project.openSRT(data: Data(srt.utf8), name: "tai-giua-demo.srt")
+            project.edit(position: 1, text: "Hôm nay chúng ta sẽ tìm hiểu giải phẫu tai giữa.")
+            project.edit(position: 2, text: "Màng nhĩ ngăn cách tai ngoài và tai giữa.")
+            project.edit(position: 3, text: "Phía sau là ba xương con: xương búa, xương đe và xương bàn đạp.")
+        }
+        if let i = args.firstIndex(of: "-tab"), i + 1 < args.count,
+           let n = Int(args[i + 1]), let s = AppStep(rawValue: n) {
+            visited.insert(s)
+            step = s
+        }
+        if args.contains("-keys") {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { showKeys = true }
+        }
+    }
+    #endif
 
     @ViewBuilder
     private func stepView(_ s: AppStep) -> some View {

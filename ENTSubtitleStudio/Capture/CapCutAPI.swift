@@ -258,8 +258,19 @@ enum CapCut {
         let signed = "x-amz-date;x-amz-security-token"
         let canonHeaders = "x-amz-date:\(amzDate)\nx-amz-security-token:\(token)\n"
         let items = URLComponents(url: url, resolvingAgainstBaseURL: false)?.queryItems ?? []
-        let pairs = items.map { ($0.name, $0.value ?? "") }.sorted { $0.0 == $1.0 ? $0.1 < $1.1 : $0.0 < $1.0 }
-        let canonQuery = pairs.map { rfc3986($0.0) + "=" + rfc3986($0.1) }.joined(separator: "&")
+        var pairs: [(String, String)] = []
+        for item in items { pairs.append((item.name, item.value ?? "")) }
+        pairs.sort { (a: (String, String), b: (String, String)) -> Bool in
+            if a.0 == b.0 { return a.1 < b.1 }
+            return a.0 < b.0
+        }
+        var parts: [String] = []
+        for (name, value) in pairs {
+            let encodedName: String = rfc3986(name)
+            let encodedValue: String = rfc3986(value)
+            parts.append(encodedName + "=" + encodedValue)
+        }
+        let canonQuery: String = parts.joined(separator: "&")
         let request = [method, url.path, canonQuery, canonHeaders, signed, sha256Hex(body)].joined(separator: "\n")
         let toSign = ["AWS4-HMAC-SHA256", amzDate, scope, sha256Hex(Data(request.utf8))].joined(separator: "\n")
         var key = hmac(Data(("AWS4" + secret).utf8), dateStamp)

@@ -430,7 +430,6 @@ enum VideoRenderer {
         }
         let y = frameHeight - CGFloat(logo.y) - img.extent.height
         return img.transformed(by: CGAffineTransform(translationX: CGFloat(logo.x), y: y))
-        }
     }
 
     /// Nhân âm thanh đã trộn lên `gain` lần (cho mức trên 100%), chặn ở mức tối đa để không méo vỡ tiếng.

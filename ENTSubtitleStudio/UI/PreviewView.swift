@@ -99,12 +99,28 @@ final class PreviewModel: ObservableObject {
             if let p = pendingSeek { at = p; pendingSeek = nil }
             player.open(item: item, url: video, at: at)
             if wasPlaying { player.player.play() }
+            #if DEBUG
+            debugLog("dựng xong: dài \(String(format: "%.1f", total.seconds))s, giọng=\(gTrack != nil), làm chậm=\(warps.count), mở ở \(at)s")
+            Task { @MainActor in
+                try? await Task.sleep(nanoseconds: 4_000_000_000)
+                debugLog("sau 4 giây: trạng thái=\(item.status.rawValue) lỗi=\(item.error?.localizedDescription ?? "không") thời gian=\(String(format: "%.2f", self.player.player.currentTime().seconds))")
+            }
+            #endif
         } catch {
             errorText = "Không mở được video để xem thử: \(error.localizedDescription)"
             player.close()
             total = 0
         }
     }
+
+    #if DEBUG
+    func debugLog(_ line: String) {
+        let url = AppPaths.documents.appendingPathComponent("xem-thu.log")
+        let data = Data((line + "\n").utf8)
+        if let h = try? FileHandle(forWritingTo: url) { h.seekToEndOfFile(); h.write(data); try? h.close() }
+        else { try? data.write(to: url) }
+    }
+    #endif
 
     /// Đổi âm lượng ngay khi đang phát, không ghép lại.
     func applyMix(_ mix: PreviewMix) {

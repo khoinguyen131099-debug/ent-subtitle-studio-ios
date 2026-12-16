@@ -73,6 +73,7 @@ jobs:
           xcrun simctl install "$PHONE" "$APP"
           D=$(xcrun simctl get_app_container "$PHONE" vn.ent.subtitlestudio data); mkdir -p "$D/Documents"; cp /tmp/thu/test.mp4 /tmp/thu/giong.m4a "$D/Documents/"
           shoot "$PHONE" iphone-7-xem-thu -tab 6 -demovideo -previewat 5.5
+          echo "== Nhật ký xem thử =="; cat "$D/Documents/xem-thu.log" || echo "không có"
           shoot "$PHONE" iphone-1-menu-mo -tab 5 -demobook -menu
           shoot "$PHONE" iphone-2-sach-thu-vien -tab 5 -demobook
           shoot "$PHONE" iphone-3-sach-dang-doc -tab 5 -demobook -openbook

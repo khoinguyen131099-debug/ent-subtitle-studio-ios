@@ -30,6 +30,9 @@ final class PlayerModel: ObservableObject {
                 self.readyObserver = nil
                 self.time = seconds
                 self.seek(seconds)
+                #if DEBUG
+                NSLog("XEMTHU nhảy tới %.2f", seconds)
+                #endif
             }
         }
     }

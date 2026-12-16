@@ -277,7 +277,7 @@ struct RenderView: View {
     private var cues: [Cue] {
         project.doc.entries.compactMap { e in
             guard !e.parseError, let s = e.startSeconds, let end = e.endSeconds else { return nil }
-            let text = e.translatedText.trimmingCharacters(in: .whitespacesAndNewlines)
+            let text = project.spokenText(e).trimmingCharacters(in: .whitespacesAndNewlines)
             return text.isEmpty ? nil : Cue(start: s, end: end, text: text)
         }
     }
@@ -456,7 +456,7 @@ struct RenderView: View {
                         .buttonStyle(.borderless)
                 }
             }
-            Text(cues.isEmpty ? "Bước 2 chưa có phụ đề đã dịch nên sẽ không in phụ đề lên hình."
+            Text(cues.isEmpty ? "Chưa có phụ đề đã dịch (hoặc chưa bật \"File SRT này đã là tiếng Việt\" ở bước 3) nên sẽ không in phụ đề lên hình."
                               : "Có \(cues.count) phụ đề tiếng Việt từ bước 2.")
                 .font(.footnote).foregroundColor(Theme.muted)
         }

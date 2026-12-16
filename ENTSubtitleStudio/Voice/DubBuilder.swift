@@ -91,10 +91,10 @@ struct DubBuilder {
     let options: DubOptions
     let rules: TTSRules
 
-    static func lines(from entries: [SubtitleEntry]) -> [DubLine] {
+    static func lines(from entries: [SubtitleEntry], text: (SubtitleEntry) -> String = { $0.translatedText }) -> [DubLine] {
         entries.compactMap { e in
             guard !e.parseError, let s = e.startSeconds, let end = e.endSeconds else { return nil }
-            return DubLine(position: e.position, start: s, end: end, text: e.translatedText)
+            return DubLine(position: e.position, start: s, end: end, text: text(e))
         }
     }
 

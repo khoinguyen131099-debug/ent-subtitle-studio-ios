@@ -18,6 +18,7 @@ struct ProjectFile: Codable {
     var sourceBytes: Data?
     var tokensIn = 0
     var tokensOut = 0
+    var asSource: Bool? = nil   // tệp SRT đã là tiếng Việt: bước 3, 4 đọc thẳng nội dung tệp
 }
 
 @MainActor
@@ -29,6 +30,8 @@ final class ProjectModel: ObservableObject {
     @Published var tokensOut = 0
     @Published var videoURL: URL? = nil
     @Published var lastMessage: String? = nil
+    /// "File SRT này đã là tiếng Việt": bước 3 đọc và bước 4 in thẳng nội dung tệp, không cần dịch (như bản Windows).
+    @Published var sourceIsVietnamese = false { didSet { if oldValue != sourceIsVietnamese { autosave() } } }
 
     private(set) var sourceBytes: Data? = nil
     private var undoStack: [(Int, String, TranslationStatus)] = []
@@ -60,7 +63,10 @@ final class ProjectModel: ObservableObject {
         isEmpty = false
         tokensIn = 0
         tokensOut = 0
+        sourceIsVietnamese = parsed.entries.allSatisfy { $0.translatedText.isEmpty }
+            && ProjectModel.looksVietnamese(parsed.entries.map { $0.originalText })
         clearUndo()
+        if sourceIsVietnamese { addLog("Tệp này đã là tiếng Việt: bước 3 và 4 dùng thẳng nội dung tệp, không cần dịch.") }
         addLog("Đã mở \(name): \(parsed.entries.count) phụ đề, bảng mã \(parsed.encodingName)"
                + (parsed.byteExact ? "" : " (lưu ý: xuất lại không trùng từng byte)"))
         if !parsed.issues.isEmpty {
@@ -87,7 +93,8 @@ final class ProjectModel: ObservableObject {
     }
 
     func projectData() throws -> Data {
-        let file = ProjectFile(document: doc, sourceBytes: sourceBytes, tokensIn: tokensIn, tokensOut: tokensOut)
+        let file = ProjectFile(document: doc, sourceBytes: sourceBytes, tokensIn: tokensIn, tokensOut: tokensOut,
+                               asSource: sourceIsVietnamese)
         let enc = JSONEncoder()
         enc.dateEncodingStrategy = .iso8601
         return try enc.encode(file)
@@ -101,6 +108,7 @@ final class ProjectModel: ObservableObject {
         sourceBytes = file.sourceBytes
         tokensIn = file.tokensIn
         tokensOut = file.tokensOut
+        sourceIsVietnamese = file.asSource ?? false
         isEmpty = doc.entries.isEmpty
         // dòng đang dịch dở khi đóng app -> trở về chờ dịch
         for i in doc.entries.indices where doc.entries[i].status == .translating { doc.entries[i].status = .pending }
@@ -115,10 +123,30 @@ final class ProjectModel: ObservableObject {
         isEmpty = true
         tokensIn = 0
         tokensOut = 0
+        sourceIsVietnamese = false
         videoURL = nil
         clearUndo()
         addLog("Dự án mới.")
         try? FileManager.default.removeItem(at: ProjectModel.autosaveURL)
+    }
+
+    /// Giống looks_vietnamese của bản Windows: quá nửa số câu (xét 50 câu đầu) có chữ cái riêng của tiếng Việt.
+    static func looksVietnamese(_ texts: [String]) -> Bool {
+        let marks = Set("ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ")
+        let sample = texts.filter { !$0.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }.prefix(50)
+        guard !sample.isEmpty else { return false }
+        let hits = sample.filter { $0.lowercased().contains(where: { marks.contains($0) }) }.count
+        return Double(hits) > Double(sample.count) / 2
+    }
+
+    /// Chữ dùng ở bước 3 và 4: bản dịch; nếu tệp đã là tiếng Việt thì nội dung tệp (câu đã sửa ở bước 3 vẫn được ưu tiên).
+    func spokenText(_ e: SubtitleEntry) -> String { ProjectModel.spoken(e, asSource: sourceIsVietnamese) }
+
+    nonisolated static func spoken(_ e: SubtitleEntry, asSource: Bool) -> String {
+        if asSource && e.translatedText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+            return e.originalText
+        }
+        return e.translatedText
     }
 
     func autosave() {

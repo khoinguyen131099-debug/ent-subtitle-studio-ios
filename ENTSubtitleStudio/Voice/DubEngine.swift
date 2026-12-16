@@ -99,6 +99,7 @@ final class DubEngine: ObservableObject {
     @Published var trackURL: URL? = nil
     @Published var playing = false
     @Published var previewing: Int? = nil
+    @Published var sampling = false
 
     private var task: Task<Void, Never>?
     private var cache: SpeechCache? = nil
@@ -230,7 +231,7 @@ final class DubEngine: ObservableObject {
     func preview(text: String, position: Int, settings s: VoiceSettings) {
         let spoken = VNText.normalize(text, s.rules)
         guard !spoken.isEmpty else {
-            addLog("Câu \(position) không có chữ để đọc.")
+            addLog(position > 0 ? "Câu \(position) không có chữ để đọc." : "Sau khi bỏ các từ không cần đọc, câu nghe thử không còn chữ nào.")
             return
         }
         let engine: SpeechEngine
@@ -248,10 +249,75 @@ final class DubEngine: ObservableObject {
                 let url = AudioTools.tempURL("wav")
                 try AudioTools.write(audio, to: url)
                 self.play(url)
+                if position == 0 {
+                    self.addLog(spoken != text ? "Đã đọc thử bằng \(s.kind.title): \(spoken)" : "Đã đọc thử bằng \(s.kind.title).")
+                }
             } catch {
-                self.addLog("Không đọc được câu \(position): \(error.localizedDescription)", error: true)
+                self.addLog(position > 0 ? "Không đọc được câu \(position): \(error.localizedDescription)"
+                                         : "Không đọc thử được: \(error.localizedDescription)", error: true)
             }
             self.previewing = nil
+        }
+    }
+
+    /// Đọc thử một đoạn ngắn (mặc định 20 câu từ dòng chọn) đúng cách xếp câu như khi tạo cả rãnh, rồi phát luôn.
+    /// Không thay rãnh giọng đã tạo; các câu đọc rồi được nhớ nên lúc tạo cả rãnh không phải đọc lại.
+    func sample(lines all: [DubLine], from first: Int, count: Int = 20, settings s: VoiceSettings) {
+        guard !running, !sampling else { return }
+        let picked = Array(all.filter { $0.position >= first && !$0.text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
+            .sorted { ($0.start, $0.position) < ($1.start, $1.position) }
+            .prefix(count))
+        guard let head = picked.first, let tail = picked.last else {
+            addLog("Từ dòng \(first) trở đi chưa có câu nào để đọc.", error: true)
+            return
+        }
+        let engine: SpeechEngine
+        switch makeEngine(s) {
+        case .success(let e): engine = e
+        case .failure(let e):
+            addLog(e.localizedDescription, error: true)
+            return
+        }
+        // Dời cả đoạn về 0 giây để nghe ngay, không phải chờ khoảng lặng trước câu đầu.
+        let shift = head.start
+        let shifted = picked.map { DubLine(position: $0.position, start: $0.start - shift, end: $0.end - shift, text: $0.text) }
+        let builder = DubBuilder(engine: engine, cache: cacheFor(s), options: s.options, rules: s.rules)
+        stopPlaying()
+        sampling = true
+        stage = "Đang đọc thử…"
+        progress = 0
+        addLog("Đọc thử \(picked.count) câu, dòng \(head.position) đến \(tail.position), bằng \(s.kind.title).")
+        task = Task { [weak self] in
+            guard let self else { return }
+            defer { self.sampling = false }
+            let report: (Double, String) -> Void = { v, text in
+                Task { @MainActor in
+                    self.progress = v
+                    self.stage = text
+                }
+            }
+            do {
+                let track = try await builder.build(shifted, totalSeconds: tail.end - shift, progress: report)
+                let samples = track.samples
+                let url = AudioTools.tempURL("wav")
+                try await Task.detached(priority: .userInitiated) { try AudioTools.write(samples, to: url) }.value
+                self.progress = 1
+                self.stage = "Đang phát đoạn đọc thử"
+                self.play(url)
+                var notes: [String] = []
+                let sped = track.lines.filter { $0.speed > 1.01 }.count
+                if sped > 0 { notes.append("\(sped) câu đọc nhanh hơn") }
+                if !track.warps.isEmpty { notes.append("\(track.warps.count) đoạn video sẽ làm chậm") }
+                let fixes = track.lines.filter { $0.needsFix }.count
+                if fixes > 0 { notes.append("\(fixes) câu bị lùi hoặc đè câu sau") }
+                self.addLog("Đoạn đọc thử dài \(clockText(track.duration))" + (notes.isEmpty ? "." : ": " + notes.joined(separator: ", ") + "."))
+            } catch is CancellationError {
+                self.stage = "Đã dừng"
+                self.addLog("Đã dừng đọc thử.")
+            } catch {
+                self.stage = "Lỗi"
+                self.addLog("Không đọc thử được: \(error.localizedDescription)", error: true)
+            }
         }
     }
 

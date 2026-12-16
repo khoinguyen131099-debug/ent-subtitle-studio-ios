@@ -12,6 +12,9 @@ struct VoiceView: View {
     @Environment(\.horizontalSizeClass) private var hsc
 
     @State private var askCapCut = false
+    @State private var sampleAfterAsk = false
+    @AppStorage("voice.previewText") private var previewText = VoiceView.previewDefault
+    @AppStorage("voice.sampleFrom") private var sampleFrom = 1
     @State private var showSettings = false
     @State private var showRules = false
     @State private var onlyFixes = false
@@ -27,7 +30,10 @@ struct VoiceView: View {
 
     private var compact: Bool { hsc == .compact }
 
-    private var lines: [DubLine] { DubBuilder.lines(from: project.doc.entries) }
+    private var lines: [DubLine] {
+        let asSource = project.sourceIsVietnamese
+        return DubBuilder.lines(from: project.doc.entries, text: { ProjectModel.spoken($0, asSource: asSource) })
+    }
 
     private var spokenCount: Int {
         lines.filter { !$0.text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }.count
@@ -64,7 +70,7 @@ struct VoiceView: View {
                 .frame(height: compact ? 150 : 180)
         }
         .alert("Gửi chữ lên mạng", isPresented: $askCapCut) {
-            Button("Gửi lên CapCut") { start() }
+            Button("Gửi lên CapCut") { if sampleAfterAsk { runSample() } else { start() } }
             Button("Hủy", role: .cancel) {}
         } message: {
             Text("Bản dịch sẽ được gửi lên máy chủ của CapCut để đọc thành giọng. Đây là cách gọi không chính thức, CapCut có thể đổi hoặc chặn bất cứ lúc nào. Đừng dùng với nội dung có thông tin bệnh nhân chưa được phép chia sẻ.")
@@ -95,12 +101,12 @@ struct VoiceView: View {
     private var toolbar: some View {
         ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: 8) {
-                if engine.running {
+                if engine.running || engine.sampling {
                     Button { engine.stop() } label: { Label("Dừng", systemImage: "stop.fill") }
                         .buttonStyle(PrimaryButtonStyle(color: Theme.danger))
                 } else {
                     Button {
-                        if settings.kind == .capcut { askCapCut = true } else { start() }
+                        if settings.kind == .capcut { sampleAfterAsk = false; askCapCut = true } else { start() }
                     } label: { Label("Tạo giọng đọc", systemImage: "waveform") }
                         .buttonStyle(PrimaryButtonStyle())
                         .disabled(spokenCount == 0)
@@ -136,12 +142,24 @@ struct VoiceView: View {
     // MARK: danh sách câu
 
     private var lineList: some View {
+        VStack(spacing: 0) {
+            if !project.isEmpty {
+                Toggle("File SRT này đã là tiếng Việt: đọc thẳng nội dung file", isOn: $project.sourceIsVietnamese)
+                    .padding(.horizontal, 12).padding(.vertical, 8)
+                    .background(Theme.header)
+                Divider()
+            }
+            lineContent
+        }
+    }
+
+    private var lineContent: some View {
         Group {
             if project.isEmpty || spokenCount == 0 {
                 VStack(spacing: 10) {
                     Image(systemName: "waveform").font(.system(size: 40)).foregroundColor(Theme.progress)
-                    Text(project.isEmpty ? "Chưa có phụ đề. Mở SRT và dịch ở bước 2 trước."
-                                         : "Phụ đề chưa có bản dịch. Dịch ở bước 2 trước rồi quay lại đây.")
+                    Text(project.isEmpty ? "Chưa có phụ đề. Mở SRT ở bước 2 trước."
+                                         : "Phụ đề chưa có bản dịch. Nếu tệp SRT đã là tiếng Việt, bật công tắc \"File SRT này đã là tiếng Việt\" ở trên. Nếu chưa, dịch ở bước 2 rồi quay lại đây.")
                         .foregroundColor(Theme.muted).multilineTextAlignment(.center)
                     Button("Sang bước 2") { step = .translate }.buttonStyle(SoftButtonStyle())
                 }
@@ -219,6 +237,7 @@ struct VoiceView: View {
                 case .capcut: capcutSection
                 }
             }
+            GroupBoxView(title: "Nghe thử") { previewSection }
             GroupBoxView(title: "Tốc độ và cách xếp câu") {
                 PercentRow(label: "Tốc độ đọc", value: $settings.speed, range: 0.5...2)
                 Picker("Câu dài hơn chỗ trống", selection: $settings.fit) {
@@ -247,6 +266,62 @@ struct VoiceView: View {
                     .font(.footnote).foregroundColor(Theme.muted)
             }
         }
+    }
+
+    static let previewDefault = "Xin chào, đây là giọng đọc thử của Piper."
+
+    /// Nghe thử như bản Windows: một câu tự gõ, hoặc 20 câu của phụ đề từ dòng chọn.
+    private var previewSection: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text("Nghe thử giọng").font(.subheadline).foregroundColor(Theme.muted)
+            TextField(VoiceView.previewDefault, text: $previewText, axis: .vertical)
+                .lineLimit(1...4)
+                .textFieldStyle(.roundedBorder)
+                .onChange(of: previewText) { v in if v.count > 1000 { previewText = String(v.prefix(1000)) } }
+            HStack(spacing: 8) {
+                Button {
+                    let typed = previewText.split(whereSeparator: { $0.isWhitespace }).joined(separator: " ")
+                    engine.stopPlaying()
+                    engine.preview(text: typed.isEmpty ? VoiceView.previewDefault : typed, position: 0, settings: settings)
+                } label: {
+                    if engine.previewing == 0 { ProgressView() } else { Label("Nghe thử", systemImage: "speaker.wave.2") }
+                }
+                .buttonStyle(SoftButtonStyle())
+                .disabled(engine.previewing != nil || engine.running || engine.sampling)
+                Button { showRules = true } label: { Label("Quy tắc đọc", systemImage: "textformat.abc") }
+                    .buttonStyle(SoftButtonStyle())
+            }
+            Text("Chữ được xử lý theo quy tắc đọc và tốc độ đọc y như khi tạo giọng thật.")
+                .font(.footnote).foregroundColor(Theme.muted)
+            Divider()
+            Text("Nghe thử trước khi tạo cả rãnh").font(.subheadline).foregroundColor(Theme.muted)
+            Stepper(value: $sampleFrom, in: 1...999_999) {
+                HStack {
+                    Text("Từ dòng")
+                    TextField("1", value: $sampleFrom, format: .number)
+                        .keyboardType(.numberPad)
+                        .textFieldStyle(.roundedBorder)
+                        .frame(width: 80)
+                }
+            }
+            HStack(spacing: 8) {
+                Button {
+                    if settings.kind == .capcut { sampleAfterAsk = true; askCapCut = true } else { runSample() }
+                } label: {
+                    if engine.sampling { ProgressView() } else { Label("Đọc thử 20 câu", systemImage: "play.rectangle") }
+                }
+                .buttonStyle(SoftButtonStyle())
+                .disabled(engine.running || engine.sampling || spokenCount == 0)
+                Button { engine.stopPlaying() } label: { Label("Dừng nghe", systemImage: "stop.circle") }
+                    .buttonStyle(SoftButtonStyle())
+            }
+            Text("Đọc 20 câu liền nhau, xếp giờ y như khi tạo cả rãnh, rồi phát luôn. Câu đã đọc được nhớ lại nên lúc tạo cả rãnh không phải đọc lại.")
+                .font(.footnote).foregroundColor(Theme.muted)
+        }
+    }
+
+    private func runSample() {
+        engine.sample(lines: lines, from: max(1, sampleFrom), settings: settings)
     }
 
     private var appleSection: some View {

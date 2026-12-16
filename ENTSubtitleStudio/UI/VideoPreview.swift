@@ -115,8 +115,9 @@ struct VideoPreview: View {
     @ObservedObject var player: PlayerModel
     @State private var showTranslation = true
 
-    private var currentText: String {
-        let t = player.time
+    private var currentText: String { text(at: player.time) }
+
+    private func text(at t: Double) -> String {
         guard let e = project.doc.entries.first(where: { e in
             guard let s = e.startSeconds, let end = e.endSeconds else { return false }
             return s <= t && t <= end
@@ -145,7 +146,7 @@ struct VideoPreview: View {
             }
             .pickerStyle(.segmented).frame(width: 190).padding(8)
         }
-        .overlay(alignment: .topLeading) { SkipButtons(player: player) }
+        .overlay(alignment: .topLeading) { SkipButtons(player: player, fullScreenText: { t in text(at: t) }) }
         .clipShape(RoundedRectangle(cornerRadius: 8))
     }
 }
@@ -153,10 +154,24 @@ struct VideoPreview: View {
 /// Hai nút tua lùi, tua tới 5 giây đặt trên góc video.
 struct SkipButtons: View {
     @ObservedObject var player: PlayerModel
+    /// Chữ phụ đề ở giây t khi xem toàn màn hình (nil thì không có nút toàn màn hình).
+    var fullScreenText: ((Double) -> String)? = nil
     var body: some View {
         HStack(spacing: 8) {
             button("gobackward.5", "Tua lùi 5 giây", -5)
             button("goforward.5", "Tua tới 5 giây", 5)
+            if let fullScreenText {
+                Button { PlayerFullScreen.present(player, cueText: fullScreenText) } label: {
+                    Image(systemName: "arrow.up.left.and.arrow.down.right")
+                        .font(.system(size: 16, weight: .bold))
+                        .foregroundColor(.white)
+                        .frame(width: 40, height: 40)
+                        .background(Circle().fill(Color.black.opacity(0.45)))
+                        .overlay(Circle().strokeBorder(Color.white.opacity(0.35), lineWidth: 0.8))
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel("Xem toàn màn hình")
+            }
         }
         .padding(8)
         .opacity(player.url == nil ? 0 : 1)

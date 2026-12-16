@@ -200,7 +200,11 @@ struct CaptureView: View {
                     .padding(.bottom, 48).allowsHitTesting(false)
             }
         }
-        .overlay(alignment: .topLeading) { SkipButtons(player: player) }
+        .overlay(alignment: .topLeading) {
+            SkipButtons(player: player, fullScreenText: { t in
+                media.capturedCues.first(where: { $0.start <= t && t <= $0.end })?.text ?? ""
+            })
+        }
         .clipShape(RoundedRectangle(cornerRadius: 8))
     }
 

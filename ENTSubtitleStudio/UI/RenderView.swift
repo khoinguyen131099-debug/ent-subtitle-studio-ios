@@ -435,7 +435,13 @@ struct RenderView: View {
             }
         }
         .frame(height: compact ? 220 : 340)
-        .overlay(alignment: .topLeading) { SkipButtons(player: player) }
+        .overlay(alignment: .topLeading) {
+            SkipButtons(player: player, fullScreenText: { t in
+                // Video đã xuất có sẵn chữ trong hình thì không vẽ thêm.
+                let burned = player.url != nil && player.url == engine.output
+                return settings.burnSubs && !burned ? (cues.first(where: { $0.start <= t && t < $0.end })?.text ?? "") : ""
+            })
+        }
         .clipShape(RoundedRectangle(cornerRadius: 8))
     }
 

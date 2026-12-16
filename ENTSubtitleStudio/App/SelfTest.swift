@@ -185,6 +185,33 @@ enum SelfTest {
         PiperSpeech.unloadAll()
     }
 
+    /// Rãnh 300 câu như phụ đề thật: tự chọn số bản, đo thời gian, bộ nhớ; chạy lần hai phải dùng lại câu đã lưu.
+    private static func longTrackTest(_ voice: PiperVoice) async {
+        PiperSpeech.unloadAll()
+        let phrases = ["Âm thanh của thầy vẫn tốt", "chúng ta đang được ghi hình lại rồi ạ", "Vì vậy, mời thầy bắt đầu",
+                       "lớp chuyên đề về chóng mặt", "Trước hết,", "xin kính chào bác sĩ và các đồng nghiệp",
+                       "chúng tôi xin cảm ơn thầy đã nhận lời", "bệnh nhân bị viêm tai giữa ứ dịch kéo dài"]
+        let lines = (0..<300).map { i in
+            DubLine(position: i + 1, start: Double(i) * 2.2, end: Double(i) * 2.2 + 2.0, text: phrases[i % phrases.count] + " số \(i + 1)")
+        }
+        let cache = SpeechCache(engineKey: "selftest-long")
+        for f in (try? FileManager.default.contentsOfDirectory(atPath: SpeechCache.root.appendingPathComponent(SpeechCache.hash("selftest-long")).path)) ?? [] {
+            try? FileManager.default.removeItem(at: SpeechCache.root.appendingPathComponent(SpeechCache.hash("selftest-long")).appendingPathComponent(f))
+        }
+        var o = DubOptions()
+        o.fit = .speedUp
+        for round in 1...2 {
+            let b = DubBuilder(engine: PiperSpeech(voice: voice, speaker: 0, expressive: false), cache: cache, options: o, rules: TTSRules())
+            let t0 = Date()
+            var first = ""
+            do {
+                let track = try await b.build(lines, totalSeconds: 300 * 2.2) { _, text in if first.isEmpty { first = text } }
+                log(String(format: "RANH-DAI lần %d: 300 câu mất %.1f giây, rãnh %.0f giây, bộ nhớ app %.0f MB, %@", round,
+                           Date().timeIntervalSince(t0), track.duration, residentMB(), first))
+            } catch { log("RANH-DAI lần \(round) lỗi: \(error.localizedDescription)") }
+        }
+    }
+
     private static func residentMB() -> Double {
         var info = mach_task_basic_info()
         var count = mach_msg_type_number_t(MemoryLayout<mach_task_basic_info>.size / MemoryLayout<natural_t>.size)
@@ -212,6 +239,7 @@ enum SelfTest {
             log(samples.count > 10000 && peak > 0.01 ? "GIONG ok" : "GIONG lỗi: âm thanh rỗng")
             await speedTest(voice)
             await stepThreeTest(voice: v.id)
+            await longTrackTest(voice)
             let docs = AppPaths.documents
             for (name, rate) in [("aac-96k", 96000), ("aac-64k", 64000)] {
                 let url = docs.appendingPathComponent(name + ".m4a")

@@ -117,8 +117,8 @@ jobs:
             setup "$DEV"
             D=$(xcrun simctl get_app_container "$DEV" vn.ent.subtitlestudio data)
             run "$DEV" -tab 7; sleep 12; snap "$DEV" "video-thu-vien-$TAG"
-            run "$DEV" -tab 7 -playvideo -norotate; sleep 8; snap "$DEV" "video-phat-nut-$TAG"
-            sleep 6; snap "$DEV" "video-phat-phu-de-$TAG"
+            run "$DEV" -tab 7 -playvideo -norotate -keepcontrols; sleep 13; snap "$DEV" "video-phat-nut-$TAG"
+            sleep 5; snap "$DEV" "video-phat-phu-de-$TAG"
             sleep 4
             run "$DEV" -tab 7; sleep 12; snap "$DEV" "video-xem-tiep-$TAG"
             run "$DEV" -tab 7 -videodetail; sleep 12; snap "$DEV" "video-thong-tin-$TAG"

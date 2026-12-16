@@ -156,6 +156,8 @@ final class VideoLibrary: ObservableObject {
         for i in items.indices {
             let base = ((items[i].file as NSString).deletingPathExtension).lowercased()
             for s in srts where s.lowercased().hasPrefix(base) && !items[i].subtitles.contains(s) {
+                // Phụ đề đầu tiên tìm được thì bật sẵn, như Netflix.
+                if items[i].subtitles.isEmpty && items[i].chosenSubtitle == nil { items[i].chosenSubtitle = s }
                 items[i].subtitles.append(s)
                 changed = true
             }

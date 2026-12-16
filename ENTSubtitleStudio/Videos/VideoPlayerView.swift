@@ -430,6 +430,8 @@ struct VideoPlayerScreen: View {
 
     private func scheduleHide() {
         hideTask?.cancel()
+        // Chỉ dùng khi chụp ảnh thử: giữ các nút trên màn hình.
+        if ProcessInfo.processInfo.arguments.contains("-keepcontrols") { return }
         hideTask = Task {
             try? await Task.sleep(nanoseconds: 4_000_000_000)
             guard !Task.isCancelled else { return }

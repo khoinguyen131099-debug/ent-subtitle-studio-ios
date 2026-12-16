@@ -232,8 +232,11 @@ struct VideoView: View {
     private func hero(_ v: VideoItem) -> some View {
         let h: CGFloat = wide ? 420 : 300
         return ZStack(alignment: .bottomLeading) {
-            VideoPoster(item: v)
-                .frame(height: h).frame(maxWidth: .infinity)
+            // Khung cố định theo bề ngang màn hình rồi mới đặt ảnh vào, để ảnh rộng
+            // không đẩy cả trang tràn ra ngoài (lỗi trên iPhone).
+            Color.clear
+                .frame(maxWidth: .infinity).frame(height: h)
+                .overlay(VideoPoster(item: v))
                 .clipped()
             LinearGradient(colors: [.clear, .black.opacity(0.35), .black.opacity(0.92)], startPoint: .top, endPoint: .bottom)
             VStack(alignment: .leading, spacing: 10) {

@@ -77,14 +77,17 @@ jobs:
           xcrun simctl status_bar "$PHONE" override --time "9:41" --batteryState charged --batteryLevel 100 || true
           xcrun simctl install "$PHONE" "$APP"
           D=$(xcrun simctl get_app_container "$PHONE" vn.ent.subtitlestudio data); mkdir -p "$D/Documents"; cp /tmp/thu/test.mp4 /tmp/thu/giong.m4a "$D/Documents/"
+          # Lần mở đầu trên máy Intel rất chậm, iOS có thể tắt app: mở trước một lần cho ấm máy.
+          xcrun simctl launch "$PHONE" vn.ent.subtitlestudio -demo; sleep 25
+          rm -f "$D/Documents/xem-thu.log"
           shoot "$PHONE" iphone-10-xem-thu-toan-man-hinh -tab 6 -demovideo -previewat 5.5 -previewfull
           echo "== Nhật ký xem thử =="; cat "$D/Documents/xem-thu.log" || echo "không có"
           rm -f "$D/Documents/xem-thu.log"
           xcrun simctl terminate "$PHONE" vn.ent.subtitlestudio 2>/dev/null || true
           sleep 1
           xcrun simctl launch "$PHONE" vn.ent.subtitlestudio -demo -tab 5 -demobook -longbook -openbook -scrollaway
-          for t in 6 14 30; do
-            sleep $([ $t = 6 ] && echo 6 || ([ $t = 14 ] && echo 8 || echo 16))
+          for t in 8 16; do
+            sleep 8
             NAME=iphone-8-sach-$t-giay
             xcrun simctl io "$PHONE" screenshot "/tmp/$NAME.png" >/dev/null 2>&1
             sips -Z 1400 -s format jpeg -s formatOptions 72 "/tmp/$NAME.png" --out "/tmp/$NAME.jpg" >/dev/null

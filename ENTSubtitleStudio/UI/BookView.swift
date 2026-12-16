@@ -346,7 +346,9 @@ struct BookReaderView: View {
                         Text(b.chapters[k].title).font(.system(size: settings.fontSize + 4, weight: .bold))
                             .foregroundColor(Theme.groupTitle).padding(.bottom, 4)
                     }
-                    ForEach(paragraphs(range), id: \.first) { para in
+                    // Mỗi đoạn mang mã riêng (số âm) để danh sách biết trước cả những đoạn chưa vẽ,
+                    // nhờ vậy cuộn được tới đoạn ở rất xa.
+                    ForEach(paragraphs(range), id: \.[0].paragraphID) { para in
                         VStack(alignment: .leading, spacing: 2) {
                             ForEach(para, id: \.self) { i in
                                 Text(player.sentences.indices.contains(i) ? player.sentences[i] : "")
@@ -452,9 +454,9 @@ struct BookReaderView: View {
             if let d = duration { withAnimation(.easeInOut(duration: d)) { proxy.scrollTo(id, anchor: anchor) } }
             else { proxy.scrollTo(id, anchor: anchor) }
         }
-        if p == i { go(i); return }
-        proxy.scrollTo(p, anchor: anchor)
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.05) { go(i) }
+        // Cuộn tới đoạn trước (đoạn nào danh sách cũng biết), chờ vẽ xong rồi mới tới đúng câu.
+        proxy.scrollTo(p.paragraphID, anchor: anchor)
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.08) { go(i) }
     }
 
     /// Câu đang đọc không còn nằm trong phần chữ nhìn thấy (giữa hàng nút trên và thanh nghe dưới).
@@ -469,6 +471,7 @@ struct BookReaderView: View {
     #if DEBUG
     static func debugLog(_ line: String) { PlayerModel.debug(line) }
     #endif
+
 
     private var status: String {
         guard let b = book else { return "" }
@@ -742,4 +745,9 @@ struct UnknownWordsSheet: View {
 private struct CurrentSentenceFrame: PreferenceKey {
     static var defaultValue: CGRect? = nil
     static func reduce(value: inout CGRect?, nextValue: () -> CGRect?) { value = value ?? nextValue() }
+}
+
+private extension Int {
+    /// Mã của đoạn văn bắt đầu bằng câu này, khác hẳn mã của từng câu.
+    var paragraphID: Int { -1 - self }
 }

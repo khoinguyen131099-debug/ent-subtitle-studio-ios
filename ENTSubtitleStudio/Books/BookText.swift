@@ -25,6 +25,11 @@ enum BookText {
         for raw in normalized.split(separator: "\n", omittingEmptySubsequences: true) {
             let para = raw.split(whereSeparator: { $0.isWhitespace }).joined(separator: " ")
             guard !para.isEmpty, para.contains(where: { $0.isLetter || $0.isNumber }) else { continue }
+            // Dòng tên chương ("Chương 1. Cây khế") giữ nguyên một câu để làm tên chương.
+            if para.count < 120, RegexKit.firstGroups(chapterPattern, in: para, options: [.caseInsensitive]) != nil {
+                out.append(BookSentence(text: para, paragraphEnd: true))
+                continue
+            }
             var pieces = RegexKit.all("[^.!?…]+(?:[.!?…]+[\"'”’)\\]]*|$)", in: para)
             if pieces.isEmpty { pieces = [para] }
             var sents: [String] = []
@@ -296,8 +301,8 @@ extension RegexKit {
     }
 
     /// Các nhóm của chỗ khớp đầu tiên (nhóm 0 là cả chuỗi), nil nếu không khớp.
-    static func firstGroups(_ pattern: String, in text: String) -> [String]? {
-        guard let re = make(pattern) else { return nil }
+    static func firstGroups(_ pattern: String, in text: String, options: NSRegularExpression.Options = []) -> [String]? {
+        guard let re = make(pattern, options) else { return nil }
         let ns = text as NSString
         guard let m = re.firstMatch(in: text, range: NSRange(location: 0, length: ns.length)) else { return nil }
         return (0..<m.numberOfRanges).map { g in

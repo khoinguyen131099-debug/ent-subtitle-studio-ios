@@ -40,7 +40,7 @@ struct BookLibraryView: View {
             VStack(alignment: .leading, spacing: 12) {
                 GroupBoxView(title: "Thêm sách") {
                     HStack(spacing: 8) {
-                        Button { importing = true } label: { Label("Thêm tệp .txt, .epub", systemImage: "doc.badge.plus") }
+                        Button { importing = true } label: { Label("Thêm tệp", systemImage: "doc.badge.plus") }
                             .buttonStyle(PrimaryButtonStyle())
                         Button { pasting = true } label: { Label("Dán chữ", systemImage: "doc.on.clipboard") }
                             .buttonStyle(SoftButtonStyle())
@@ -49,7 +49,7 @@ struct BookLibraryView: View {
                             .buttonStyle(SoftButtonStyle())
                     }
                     if let busy { HStack { ProgressView(); Text(busy).font(.footnote).foregroundColor(Theme.muted) } }
-                    Text("Sách được chia chương và chia câu tự động, đọc bằng giọng Piper ngay trên máy, không cần mạng. Nghe tiếp được khi khóa màn hình; app nhớ chỗ bạn đang đọc.")
+                    Text("Nhận tệp .txt, .epub, .html. Sách được chia chương và chia câu tự động, đọc bằng giọng Piper ngay trên máy, không cần mạng. Nghe tiếp được khi khóa màn hình; app nhớ chỗ bạn đang đọc.")
                         .font(.footnote).foregroundColor(Theme.muted)
                 }
                 GroupBoxView(title: "Thư viện (\(library.books.count) cuốn)") {

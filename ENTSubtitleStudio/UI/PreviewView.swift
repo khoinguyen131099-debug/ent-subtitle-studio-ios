@@ -38,8 +38,12 @@ final class PreviewModel: ObservableObject {
     private var spans: [(Double, Double)] = []
 
     /// Ghép video với giọng đọc (chỉ trong bộ nhớ) rồi đưa vào máy phát, giữ nguyên chỗ đang xem.
-    func build(video: URL, voice: URL?, warps: [Warp], spans: [(Double, Double)], mix: PreviewMix) async {
-        let keep = player.url == video ? player.time : 0
+    /// Bộ tệp của lần ghép gần nhất, để không ghép lại (và mất chỗ đang xem) khi không có gì đổi.
+    private var lastBuiltKey: String? = nil
+
+    func build(key: String, video: URL, voice: URL?, warps: [Warp], spans: [(Double, Double)], mix: PreviewMix) async {
+        if key == lastBuiltKey, player.url == video, player.player.currentItem != nil { return }
+        let keep = player.url == video ? (player.targetTime ?? player.time) : 0
         let wasPlaying = player.player.rate != 0
         building = true
         defer { building = false }
@@ -98,6 +102,7 @@ final class PreviewModel: ObservableObject {
             var at = min(keep, max(0, total.seconds - 0.1))
             if let p = pendingSeek { at = p; pendingSeek = nil }
             player.open(item: item, url: video, at: at)
+            lastBuiltKey = key
             if wasPlaying { player.player.play() }
             #if DEBUG
             debugLog("dựng xong: dài \(String(format: "%.1f", total.seconds))s, giọng=\(gTrack != nil), làm chậm=\(warps.count), mở ở \(at)s")
@@ -108,6 +113,7 @@ final class PreviewModel: ObservableObject {
             #endif
         } catch {
             errorText = "Không mở được video để xem thử: \(error.localizedDescription)"
+            lastBuiltKey = nil
             player.close()
             total = 0
         }
@@ -261,7 +267,7 @@ struct PreviewView: View {
         .task(id: buildKey) {
             pickDefaults()
             guard let v = video else { model.player.close(); return }
-            await model.build(video: v, voice: voiceURL, warps: warps, spans: spans, mix: mix)
+            await model.build(key: buildKey, video: v, voice: voiceURL, warps: warps, spans: spans, mix: mix)
         }
         .onChange(of: mix) { m in model.applyMix(m) }
         .onChange(of: active) { a in if !a { model.player.player.pause() } }

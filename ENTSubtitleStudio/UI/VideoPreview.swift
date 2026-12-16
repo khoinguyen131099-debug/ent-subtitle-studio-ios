@@ -6,6 +6,8 @@ import AVKit
 final class PlayerModel: ObservableObject {
     @Published private(set) var url: URL? = nil
     @Published var time: Double = 0
+    /// Giây đang chờ nhảy tới (bản ghép chưa sẵn sàng); khi còn chờ thì đồng hồ không bị kéo về 0.
+    private(set) var targetTime: Double? = nil
     let player = AVPlayer()
     private var observer: Any?
     private var scopedURL: URL?
@@ -28,6 +30,7 @@ final class PlayerModel: ObservableObject {
         }
         attach(item, url: url)
         guard seconds > 0 else { return }
+        targetTime = seconds
         time = seconds
         // Dự phòng: khi bản ghép sẵn sàng mà vẫn đứng ở đầu thì nhảy lại.
         readyObserver = item.observe(\.status, options: [.new]) { [weak self] it, _ in
@@ -38,7 +41,13 @@ final class PlayerModel: ObservableObject {
                 self.readyObserver = nil
                 let now = it.currentTime().seconds
                 PlayerModel.debug("sẵn sàng, đang ở \(now)")
-                if abs(now - seconds) > 0.3 { self.seek(seconds) }
+                if abs(now - seconds) > 0.3 {
+                    self.player.seek(to: target, toleranceBefore: .zero, toleranceAfter: .zero) { _ in
+                        Task { @MainActor in if self.player.currentItem === it { self.targetTime = nil } }
+                    }
+                } else {
+                    self.targetTime = nil
+                }
                 self.time = seconds
             }
         }
@@ -58,11 +67,20 @@ final class PlayerModel: ObservableObject {
         player.replaceCurrentItem(with: item)
         self.url = url
         observer = player.addPeriodicTimeObserver(forInterval: CMTime(seconds: 0.2, preferredTimescale: 600), queue: .main) { [weak self] t in
-            Task { @MainActor in self?.time = t.seconds }
+            Task { @MainActor in
+                guard let self else { return }
+                if let g = self.targetTime {
+                    // Còn chờ nhảy tới giây đã chọn: chỉ nhận khi đã tới gần đó.
+                    guard abs(t.seconds - g) < 0.5 else { return }
+                    self.targetTime = nil
+                }
+                self.time = t.seconds
+            }
         }
     }
 
     func seek(_ seconds: Double) {
+        targetTime = nil
         player.seek(to: CMTime(seconds: seconds, preferredTimescale: 600), toleranceBefore: .zero, toleranceAfter: .zero)
     }
 
@@ -80,6 +98,7 @@ final class PlayerModel: ObservableObject {
 
     func close() {
         readyObserver = nil
+        targetTime = nil
         player.pause()
         if let o = observer { player.removeTimeObserver(o) }
         observer = nil

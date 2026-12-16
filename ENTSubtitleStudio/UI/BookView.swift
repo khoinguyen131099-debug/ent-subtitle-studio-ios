@@ -206,6 +206,11 @@ struct BookReaderView: View {
     /// Phần chữ nhìn thấy được (từ dưới hàng nút trên tới trên thanh nghe), theo tọa độ của khung cuộn.
     @State private var visible: ClosedRange<CGFloat> = 0...0
     @State private var lastAbove = false
+    /// Thanh nghe thu nhỏ thành bong bóng nổi để lướt cả trang; bấm bong bóng để mở lại.
+    @AppStorage("book.miniBar") private var miniBar = false
+    @AppStorage("book.bubbleLeft") private var bubbleLeft = false
+    @AppStorage("book.bubbleLift") private var bubbleLift: Double = 0
+    @State private var bubbleDrag: CGSize = .zero
 
     private var book: BookMeta? { player.book }
 
@@ -213,8 +218,84 @@ struct BookReaderView: View {
         // Chữ cuộn chạy bên dưới hàng nút trên và thanh nghe nổi ở dưới.
         text
             .safeAreaInset(edge: .top, spacing: 0) { topBar }
-            .safeAreaInset(edge: .bottom, spacing: 0) { playerBar }
+            .safeAreaInset(edge: .bottom, spacing: 0) {
+                if !miniBar {
+                    playerBar.transition(.move(edge: .bottom).combined(with: .opacity))
+                }
+            }
+            .overlay {
+                if miniBar {
+                    GeometryReader { g in
+                        bubble(maxLift: max(0, g.size.height - 150))
+                            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: bubbleLeft ? .bottomLeading : .bottomTrailing)
+                    }
+                    .transition(.scale(scale: 0.4, anchor: bubbleLeft ? .bottomLeading : .bottomTrailing).combined(with: .opacity))
+                }
+            }
+            .animation(.spring(response: 0.38, dampingFraction: 0.82), value: miniBar)
             .sheet(isPresented: $showSettings, onDismiss: { player.settingsChanged() }) { BookSettingsSheet() }
+            #if DEBUG
+            .onAppear {
+                if ProcessInfo.processInfo.arguments.contains("-minibar") { miniBar = true }
+            }
+            #endif
+    }
+
+    /// Bong bóng nghe sách: vòng ngoài là phần sách đã nghe, chấm xanh khi đang đọc.
+    /// Bấm để mở lại thanh nghe, nhấn giữ để đọc hoặc tạm dừng, kéo để dời chỗ.
+    private func bubble(maxLift: CGFloat) -> some View {
+        let progress = book.map { Double(player.current + 1) / Double(max(1, $0.count)) } ?? 0
+        return Button {
+            miniBar = false
+        } label: {
+            ZStack {
+                Circle().stroke(Theme.muted.opacity(0.25), lineWidth: 4)
+                Circle().trim(from: 0, to: min(1, max(0.02, progress)))
+                    .stroke(Theme.primary, style: StrokeStyle(lineWidth: 4, lineCap: .round))
+                    .rotationEffect(.degrees(-90))
+                Image(systemName: player.playing ? "headphones" : "book.fill")
+                    .font(.system(size: 22, weight: .semibold))
+                    .foregroundColor(Theme.primary)
+            }
+            .padding(7)
+            .frame(width: 64, height: 64)
+            .glass(Circle())
+            .overlay(alignment: .topTrailing) {
+                Image(systemName: player.playing ? "speaker.wave.2.fill" : "pause.fill")
+                    .font(.system(size: 9, weight: .bold))
+                    .foregroundColor(.white)
+                    .frame(width: 22, height: 22)
+                    .background(Circle().fill(player.playing ? Theme.progress : Theme.muted))
+                    .overlay(Circle().stroke(Color.white.opacity(0.9), lineWidth: 1.5))
+                    .offset(x: 2, y: -2)
+            }
+            .contentShape(Circle())
+        }
+        .buttonStyle(.plain)
+        .contextMenu {
+            Button { player.toggle() } label: {
+                Label(player.playing ? "Tạm dừng" : "Đọc", systemImage: player.playing ? "pause.fill" : "play.fill")
+            }
+            Button { player.skip(seconds: -5) } label: { Label("Tua lùi 5 giây", systemImage: "gobackward.5") }
+            Button { player.skip(seconds: 5) } label: { Label("Tua tới 5 giây", systemImage: "goforward.5") }
+            Button { miniBar = false } label: { Label("Mở thanh nghe", systemImage: "rectangle.expand.vertical") }
+        }
+        .accessibilityLabel(player.playing ? "Đang đọc. Mở thanh nghe" : "Đang dừng. Mở thanh nghe")
+        .padding(.horizontal, 16).padding(.bottom, 14)
+        .offset(x: bubbleDrag.width, y: bubbleDrag.height - CGFloat(min(bubbleLift, Double(maxLift))))
+        .gesture(
+            DragGesture(minimumDistance: 8)
+                .onChanged { v in bubbleDrag = v.translation }
+                .onEnded { v in
+                    withAnimation(.spring(response: 0.35, dampingFraction: 0.8)) {
+                        let dx = v.predictedEndTranslation.width
+                        if bubbleLeft && dx > 80 { bubbleLeft = false }
+                        else if !bubbleLeft && dx < -80 { bubbleLeft = true }
+                        bubbleLift = Double(min(maxLift, max(0, CGFloat(min(bubbleLift, Double(maxLift))) - v.translation.height)))
+                        bubbleDrag = .zero
+                    }
+                }
+        )
     }
 
     private var topBar: some View {
@@ -347,9 +428,12 @@ struct BookReaderView: View {
                 #if DEBUG
                 // Chụp ảnh: lướt xuống cuối chương để hiện nút "Về chỗ đang đọc".
                 if ProcessInfo.processInfo.arguments.contains("-scrollaway") {
-                    DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) {
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 3) {
                         following = false
-                        proxy.scrollTo(max(0, range.upperBound - 1), anchor: .bottom)
+                        guard let b = player.book else { return }
+                        let r = b.chapterRange(b.chapterIndex(of: player.current))
+                        BookReaderView.debugLog("lướt đi: câu đang đọc \(player.current), lướt tới \(r.upperBound - 1)")
+                        proxy.scrollTo(max(0, r.upperBound - 1), anchor: .bottom)
                     }
                 }
                 #endif
@@ -365,6 +449,10 @@ struct BookReaderView: View {
     }
 
     private var currentAbove: Bool { lastAbove }
+
+    #if DEBUG
+    static func debugLog(_ line: String) { PlayerModel.debug(line) }
+    #endif
 
     private var status: String {
         guard let b = book else { return "" }
@@ -423,6 +511,12 @@ struct BookReaderView: View {
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel("Giọng đọc và cài đặt")
+                Button { miniBar = true } label: {
+                    chip(Image(systemName: "chevron.down"))
+                        .glass(Capsule(), shadow: false)
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel("Thu nhỏ thanh nghe thành bong bóng")
             }
             ProgressView(value: min(1, player.bufferedSeconds / Double(max(1, settings.aheadMinutes * 60)))).tint(Theme.progress)
             HStack(spacing: 4) {

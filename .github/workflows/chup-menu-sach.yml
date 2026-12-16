@@ -80,6 +80,8 @@ jobs:
           xcrun simctl uninstall "$PHONE" vn.ent.subtitlestudio; xcrun simctl install "$PHONE" "$APP"
           D=$(xcrun simctl get_app_container "$PHONE" vn.ent.subtitlestudio data); mkdir -p "$D/Documents"; cp /tmp/thu/test.mp4 /tmp/thu/giong.m4a "$D/Documents/"
           shoot "$PHONE" iphone-8-sach-ve-cho-dang-doc -tab 5 -demobook -longbook -openbook -scrollaway
+          shoot "$PHONE" iphone-9-sach-bong-bong -tab 5 -demobook -longbook -openbook -minibar -scrollaway
+          echo "== Nhật ký sách =="; cat "$D/Documents/xem-thu.log" || echo "không có"
           shoot "$PHONE" iphone-4-buoc-3-menu-dong -tab 3
           shoot "$PHONE" iphone-6-buoc-2 -tab 2
           shoot "$PHONE" iphone-5-buoc-3-menu-mo -tab 3 -menu
@@ -103,3 +105,5 @@ jobs:
           shoot "$PAD" ipad-ngang-3-sach-dang-doc -tab 5 -demobook -openbook
           shoot "$PAD" ipad-ngang-4-sach-menu-mo -tab 5 -demobook -openbook -menu
           shoot "$PAD" ipad-ngang-5-xem-thu -tab 6 -demovideo -previewat 5.5
+          shoot "$PAD" ipad-ngang-6-sach-bong-bong -tab 5 -demobook -openbook -minibar
+          D=$(xcrun simctl get_app_container "$PAD" vn.ent.subtitlestudio data); echo "== Nhật ký iPad =="; cat "$D/Documents/xem-thu.log" || echo "không có"

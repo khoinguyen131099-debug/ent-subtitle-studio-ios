@@ -544,7 +544,8 @@ private struct PreviewFullScreen: View {
         .statusBarHidden(true)
         .persistentSystemOverlays(.hidden)
         .onAppear {
-            rotate(toLandscape: true)
+            // Chờ màn hình toàn phần hiện xong rồi mới xin xoay, xin sớm quá iOS bỏ qua.
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { rotate(toLandscape: true) }
             scheduleHide()
         }
         .onChange(of: player.player.rate) { _ in scheduleHide() }
@@ -574,7 +575,11 @@ private struct PreviewFullScreen: View {
         if toLandscape {
             guard scene.interfaceOrientation.isPortrait else { return }
             wasPortrait = true
-            scene.requestGeometryUpdate(.iOS(interfaceOrientations: .landscapeRight)) { _ in }
+            scene.windows.first?.rootViewController?.setNeedsUpdateOfSupportedInterfaceOrientations()
+            scene.requestGeometryUpdate(.iOS(interfaceOrientations: .landscapeRight)) { e in
+                PlayerModel.debug("xoay ngang lỗi: \(e.localizedDescription)")
+            }
+            PlayerModel.debug("xin xoay ngang")
         } else {
             scene.requestGeometryUpdate(.iOS(interfaceOrientations: .portrait)) { _ in }
         }

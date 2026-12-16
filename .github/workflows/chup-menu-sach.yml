@@ -77,10 +77,14 @@ jobs:
           xcrun simctl status_bar "$PHONE" override --time "9:41" --batteryState charged --batteryLevel 100 || true
           xcrun simctl install "$PHONE" "$APP"
           D=$(xcrun simctl get_app_container "$PHONE" vn.ent.subtitlestudio data); mkdir -p "$D/Documents"; cp /tmp/thu/test.mp4 /tmp/thu/giong.m4a "$D/Documents/"
-          shoot "$PHONE" iphone-7-xem-thu -tab 6 -demovideo -previewat 5.5
           shoot "$PHONE" iphone-10-xem-thu-toan-man-hinh -tab 6 -demovideo -previewat 5.5 -previewfull
           echo "== Nhật ký xem thử =="; cat "$D/Documents/xem-thu.log" || echo "không có"
+          rm -f "$D/Documents/xem-thu.log"
           shoot "$PHONE" iphone-8-sach-ve-cho-dang-doc -tab 5 -demobook -longbook -openbook -scrollaway
           echo "== Nhật ký sách =="; cat "$D/Documents/xem-thu.log" || echo "không có"
+          echo "== App còn chạy? =="; xcrun simctl spawn "$PHONE" launchctl list | grep -i subtitlestudio || echo "app đã tắt"
+          echo "== Báo lỗi =="; ls -t ~/Library/Logs/DiagnosticReports 2>/dev/null | head -5
+          F=$(ls -t ~/Library/Logs/DiagnosticReports/ENTSubtitleStudio* 2>/dev/null | head -1)
+          [ -n "$F" ] && head -c 6000 "$F" | grep -E '"exception"|"termination"|ENTSubtitleStudio|"symbol"|"type"|crashed|Thread' | head -60 || echo "không có báo lỗi"
           xcrun simctl shutdown "$PHONE"
 

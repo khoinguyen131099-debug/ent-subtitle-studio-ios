@@ -20,8 +20,20 @@ final class PlayerModel: ObservableObject {
     func open(item: AVPlayerItem, url: URL, at seconds: Double = 0) {
         close()
         attach(item, url: url)
-        if seconds > 0 { time = seconds; seek(seconds) }
+        guard seconds > 0 else { return }
+        time = seconds
+        // Chỉ nhảy tới được khi bản ghép đã sẵn sàng phát.
+        readyObserver = item.observe(\.status, options: [.initial, .new]) { [weak self] it, _ in
+            guard it.status == .readyToPlay else { return }
+            Task { @MainActor in
+                guard let self, self.player.currentItem === it, self.readyObserver != nil else { return }
+                self.readyObserver = nil
+                self.time = seconds
+                self.seek(seconds)
+            }
+        }
     }
+    private var readyObserver: NSKeyValueObservation?
 
     private func attach(_ item: AVPlayerItem, url: URL) {
         player.replaceCurrentItem(with: item)
@@ -48,6 +60,7 @@ final class PlayerModel: ObservableObject {
     }
 
     func close() {
+        readyObserver = nil
         player.pause()
         if let o = observer { player.removeTimeObserver(o) }
         observer = nil

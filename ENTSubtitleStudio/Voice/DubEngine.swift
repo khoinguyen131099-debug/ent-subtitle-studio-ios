@@ -175,6 +175,8 @@ final class DubEngine: ObservableObject {
         stage = "Đang chuẩn bị…"
         addLog("Tạo giọng đọc bằng \(s.kind.title): \(lines.filter { !$0.text.isEmpty }.count) câu có bản dịch.")
         var bg = UIBackgroundTaskIdentifier.invalid
+        // Giữ màn hình sáng khi đang chạy: iPad tự khóa màn hình thì app bị dừng sau khoảng 30 giây.
+        UIApplication.shared.isIdleTimerDisabled = true
         bg = UIApplication.shared.beginBackgroundTask(withName: "giong-doc") {
             UIApplication.shared.endBackgroundTask(bg)
         }
@@ -184,6 +186,7 @@ final class DubEngine: ObservableObject {
             defer {
                 self.running = false
                 if bg != .invalid { UIApplication.shared.endBackgroundTask(bg) }
+                UIApplication.shared.isIdleTimerDisabled = false
             }
             let report: (Double, String) -> Void = { v, text in
                 Task { @MainActor in

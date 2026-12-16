@@ -164,6 +164,26 @@ enum SelfTest {
         for l in engine.log { log("BUOC3 nhật ký: " + l.text) }
     }
 
+    /// So tốc độ đọc 30 câu: một bản mô hình 4 luồng (cũ) và nhiều bản đọc song song (mới).
+    private static func speedTest(_ voice: PiperVoice) async {
+        let texts = (1...30).map { "Câu thứ \($0): bệnh nhân viêm tai giữa ứ dịch được đặt ống thông khí, theo dõi sau mổ ba tháng." }
+        let info = ProcessInfo.processInfo
+        log(String(format: "TOC-DO máy ảo %d nhân, %.1f GB, tự chọn %d bản", info.activeProcessorCount,
+                   Double(info.physicalMemory) / 1_073_741_824, PiperSpeech.autoWorkers()))
+        for w in [1, 2, 3] {
+            PiperSpeech.unloadAll()
+            let e = PiperSpeech(voice: voice, speaker: 0, expressive: false, workers: w)
+            do {
+                _ = try await e.speakMany(["Khởi động."], rate: 1) { _ in }   // nạp mô hình, không tính giờ
+                let t0 = Date()
+                let got = try await e.speakMany(texts.map { $0 + " (\(w))" }, rate: 1) { _ in }
+                let secs = got.values.reduce(0.0) { $0 + AudioTools.seconds($1) }
+                log(String(format: "TOC-DO %d bản: 30 câu mất %.1f giây (giọng dài %.0f giây)", w, Date().timeIntervalSince(t0), secs))
+            } catch { log("TOC-DO \(w) bản lỗi: \(error.localizedDescription)") }
+        }
+        PiperSpeech.unloadAll()
+    }
+
     private static func run() async {
         log("bắt đầu; PiperSupport.available=\(PiperSupport.available)")
         guard let v = PiperCatalog.voices.first else { log("DONE lỗi: không có giọng"); return }
@@ -180,6 +200,7 @@ enum SelfTest {
             let peak = samples.reduce(Float(0)) { (m: Float, x: Float) -> Float in max(m, abs(x)) }
             log("đọc xong \(samples.count) mẫu, đỉnh \(peak), mất \(String(format: "%.1f", Date().timeIntervalSince(t1))) giây")
             log(samples.count > 10000 && peak > 0.01 ? "GIONG ok" : "GIONG lỗi: âm thanh rỗng")
+            await speedTest(voice)
             await stepThreeTest(voice: v.id)
             let docs = AppPaths.documents
             for (name, rate) in [("aac-96k", 96000), ("aac-64k", 64000)] {

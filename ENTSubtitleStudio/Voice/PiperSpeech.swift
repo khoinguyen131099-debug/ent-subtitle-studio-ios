@@ -251,26 +251,60 @@ final class PiperSpeech: SpeechEngine {
     let voice: PiperVoice
     let speaker: Int
     let expressive: Bool
+    /// Số bản mô hình đọc song song khi tạo cả rãnh (nil = tự chọn theo số nhân và bộ nhớ của máy).
+    let workers: Int?
     var title: String { "Piper · \(voice.name)" }
 
-    /// Giữ mô hình đã nạp để nghe thử từng câu không phải nạp lại (nạp mất vài giây).
-    private static var loaded: [String: PiperModel] = [:]
+    /// Giữ các bản mô hình đã nạp để lần sau không phải nạp lại (mỗi lần nạp mất vài giây).
+    private static var loaded: [String: [PiperModel]] = [:]
     private static let lock = NSLock()
 
-    init(voice: PiperVoice, speaker: Int, expressive: Bool) {
+    init(voice: PiperVoice, speaker: Int, expressive: Bool, workers: Int? = nil) {
         self.voice = voice
         self.speaker = speaker
         self.expressive = expressive
+        self.workers = workers
     }
 
-    private func model() throws -> PiperModel {
-        let key = voice.folder.path + "|" + (expressive ? "1" : "0")
+    /// Chọn số bản đọc song song: câu phụ đề ngắn nên 1 bản dùng 4 luồng không tận dụng hết máy;
+    /// 2–3 bản, mỗi bản 2 luồng, đọc nhanh hơn rõ trên iPad nhiều nhân. Máy ít bộ nhớ thì bớt bản.
+    static func autoWorkers() -> Int {
+        let cores = ProcessInfo.processInfo.activeProcessorCount
+        let gb = Double(ProcessInfo.processInfo.physicalMemory) / 1_073_741_824
+        var n = cores >= 8 ? 3 : (cores >= 4 ? 2 : 1)
+        if gb < 2.5 { n = 1 } else if gb < 3.5 { n = min(n, 2) }
+        return n
+    }
+
+    static func threads(for workers: Int) -> Int {
+        let cores = ProcessInfo.processInfo.activeProcessorCount
+        return workers <= 1 ? max(1, min(4, cores)) : max(1, min(3, cores / workers))
+    }
+
+    /// Lấy `count` bản mô hình; nạp thêm (song song) nếu còn thiếu. Bản đầu dùng cho nghe thử từng câu.
+    private func models(_ count: Int) throws -> [PiperModel] {
+        let key = voice.folder.path + "|" + (expressive ? "1" : "0") + "|" + String(count)
         PiperSpeech.lock.lock()
         defer { PiperSpeech.lock.unlock() }
         if let m = PiperSpeech.loaded[key] { return m }
-        let m = try PiperModel(voice: voice, expressive: expressive)
-        PiperSpeech.loaded = [key: m]     // chỉ giữ một mô hình để tiết kiệm bộ nhớ
-        return m
+        PiperSpeech.loaded = [:]    // chỉ giữ một bộ để tiết kiệm bộ nhớ
+        let t = PiperSpeech.threads(for: count)
+        var made = [PiperModel?](repeating: nil, count: count)
+        var failure: Error? = nil
+        let guardLock = NSLock()
+        let v = voice, ex = expressive
+        DispatchQueue.concurrentPerform(iterations: count) { i in
+            do {
+                let m = try PiperModel(voice: v, expressive: ex, threads: t)
+                guardLock.lock(); made[i] = m; guardLock.unlock()
+            } catch {
+                guardLock.lock(); failure = error; guardLock.unlock()
+            }
+        }
+        if let failure { throw failure }
+        let list = made.compactMap { $0 }
+        PiperSpeech.loaded[key] = list
+        return list
     }
 
     static func unloadAll() {
@@ -279,26 +313,79 @@ final class PiperSpeech: SpeechEngine {
         lock.unlock()
     }
 
-    func speak(_ text: String, rate: Double) async throws -> [Float] {
-        let sid = speaker
-        let m = try await withCheckedThrowingContinuation { (cont: CheckedContinuation<PiperModel, Error>) in
+    private func currentModels() -> [PiperModel]? {
+        PiperSpeech.lock.lock(); defer { PiperSpeech.lock.unlock() }
+        let prefix = voice.folder.path + "|" + (expressive ? "1" : "0") + "|"
+        return PiperSpeech.loaded.first(where: { $0.key.hasPrefix(prefix) })?.value
+    }
+
+    private func loadModels(_ count: Int) async throws -> [PiperModel] {
+        try await withCheckedThrowingContinuation { (cont: CheckedContinuation<[PiperModel], Error>) in
             DispatchQueue.global(qos: .userInitiated).async {
-                do { cont.resume(returning: try self.model()) } catch { cont.resume(throwing: error) }
+                do { cont.resume(returning: try self.models(count)) } catch { cont.resume(throwing: error) }
             }
         }
-        return try await m.generate(text, speaker: sid, speed: rate)
+    }
+
+    /// Đọc một câu (nghe thử, đọc lại câu dài): dùng bộ mô hình đang nạp, không nạp thêm.
+    func speak(_ text: String, rate: Double) async throws -> [Float] {
+        let current = currentModels()
+        let m: PiperModel
+        if let c = current, !c.isEmpty {
+            m = c.min(by: { $0.busy < $1.busy }) ?? c[0]
+        } else {
+            m = try await loadModels(1)[0]
+        }
+        return try await m.generate(text, speaker: speaker, speed: rate)
+    }
+
+    /// Tạo cả rãnh: chia các câu cho nhiều bản mô hình đọc cùng lúc.
+    func speakMany(_ texts: [String], rate: Double, progress: @escaping (Double) -> Void) async throws -> [String: [Float]] {
+        let want = texts.count < 6 ? 1 : min(texts.count, workers ?? PiperSpeech.autoWorkers())
+        let pool: [PiperModel]
+        if let c = currentModels(), c.count >= want { pool = c } else { pool = try await loadModels(max(1, want)) }
+        // Câu dài đọc trước để các bản xong gần cùng lúc.
+        let order = texts.sorted { $0.count > $1.count }
+        var out: [String: [Float]] = [:]
+        var next = 0
+        var done = 0
+        let sid = speaker
+        try await withThrowingTaskGroup(of: (Int, String, [Float]).self) { group in
+            func feed(_ w: Int) {
+                guard next < order.count else { return }
+                let t = order[next]
+                next += 1
+                let m = pool[w]
+                group.addTask {
+                    let a = try await m.generate(t, speaker: sid, speed: rate)
+                    return (w, t, a)
+                }
+            }
+            for w in pool.indices { feed(w) }
+            while let (w, t, a) = try await group.next() {
+                out[t] = a
+                done += 1
+                progress(Double(done) / Double(max(1, order.count)))
+                feed(w)
+            }
+        }
+        return out
     }
 }
 
-/// Một mô hình Piper đã nạp. Mỗi lần chỉ đọc một câu (an toàn), mỗi câu dùng 4 luồng xử lý.
+/// Một mô hình Piper đã nạp. Mỗi bản chỉ đọc một câu một lúc (an toàn); nhiều bản thì đọc song song.
 final class PiperModel {
     let sampleRate: Double
-    private let queue = DispatchQueue(label: "vn.ent.piper")
+    private let queue = DispatchQueue(label: "vn.ent.piper", qos: .userInitiated)
+    private let countLock = NSLock()
+    private var pending = 0
+    var busy: Int { countLock.lock(); defer { countLock.unlock() }; return pending }
+    private func track(_ d: Int) { countLock.lock(); pending += d; countLock.unlock() }
     #if canImport(SherpaOnnxC)
     private let tts: OpaquePointer
     #endif
 
-    init(voice: PiperVoice, expressive: Bool) throws {
+    init(voice: PiperVoice, expressive: Bool, threads: Int = 4) throws {
         #if canImport(SherpaOnnxC)
         guard let espeak = PiperVoiceStore.espeakData else {
             throw AudioError.message("Bản app này thiếu dữ liệu espeak-ng-data nên chưa đọc được giọng Piper. Hãy dựng lại app theo hướng dẫn.")
@@ -317,7 +404,7 @@ final class PiperModel {
 
         var modelConfig = SherpaOnnxOfflineTtsModelConfig()
         modelConfig.vits = vits
-        modelConfig.num_threads = Int32(max(1, min(4, ProcessInfo.processInfo.activeProcessorCount)))
+        modelConfig.num_threads = Int32(max(1, threads))
         modelConfig.debug = 0
         modelConfig.provider = strings.make("cpu")
 
@@ -350,6 +437,8 @@ final class PiperModel {
         try Task.checkCancellation()
         #if canImport(SherpaOnnxC)
         let rate = sampleRate
+        track(1)
+        defer { track(-1) }
         let samples: [Float] = try await withCheckedThrowingContinuation { (cont: CheckedContinuation<[Float], Error>) in
             queue.async {
                 let s = Float(min(3.0, max(0.3, speed)))

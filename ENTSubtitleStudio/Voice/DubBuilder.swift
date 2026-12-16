@@ -163,7 +163,10 @@ struct DubBuilder {
         let todo = Array(Set(spokenList.filter { !$0.isEmpty && cache.get($0, options.speed) == nil }))
         if !todo.isEmpty {
             progress(0, "Đang đọc \(todo.count) câu…")
-            let got = try await engine.speakMany(todo, rate: options.speed) { v in progress(v * 0.7, "Đang đọc câu…") }
+            let n = todo.count
+            let got = try await engine.speakMany(todo, rate: options.speed) { v in
+                progress(v * 0.7, "Đang đọc câu \(Int((v * Double(n)).rounded()))/\(n)…")
+            }
             for (t, a) in got { cache.set(t, options.speed, a) }
         }
         let sr = AudioTools.sampleRate

@@ -177,6 +177,8 @@ final class RenderEngine: ObservableObject {
         let folder = AudioTools.documentsFolder("Xuất video")
         let dest = folder.appendingPathComponent(name + "_vi.mp4")
         var bg = UIBackgroundTaskIdentifier.invalid
+        // Giữ màn hình sáng khi đang chạy: iPad tự khóa màn hình thì app bị dừng sau khoảng 30 giây.
+        UIApplication.shared.isIdleTimerDisabled = true
         bg = UIApplication.shared.beginBackgroundTask(withName: "xuat-video") {
             UIApplication.shared.endBackgroundTask(bg)
         }
@@ -185,6 +187,7 @@ final class RenderEngine: ObservableObject {
             defer {
                 self.running = false
                 if bg != .invalid { UIApplication.shared.endBackgroundTask(bg) }
+                UIApplication.shared.isIdleTimerDisabled = false
             }
             do {
                 let started = Date()

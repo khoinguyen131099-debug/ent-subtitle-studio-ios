@@ -60,28 +60,89 @@ struct DubTrack {
 }
 
 /// Nhớ âm thanh theo (câu, tốc độ): sửa vài câu rồi tạo lại thì chỉ đọc lại các câu đó.
+/// Lưu xuống ổ (thư mục Caches, 16 bit) chứ không giữ trong bộ nhớ: tệp hàng nghìn câu không làm app bị tắt,
+/// và app bị tắt giữa chừng hay bấm Dừng thì lần sau đọc tiếp từ chỗ dừng.
 final class SpeechCache {
-    private var store: [String: [Float]] = [:]
-    private let lock = NSLock()
     let engineKey: String
+    private let folder: URL
 
-    init(engineKey: String) { self.engineKey = engineKey }
+    static var root: URL {
+        FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0]
+            .appendingPathComponent("giong-doc", isDirectory: true)
+    }
 
-    private func key(_ text: String, _ rate: Double) -> String { String(format: "%.4f|", rate) + text }
+    init(engineKey: String) {
+        self.engineKey = engineKey
+        let fm = FileManager.default
+        folder = SpeechCache.root.appendingPathComponent(SpeechCache.hash(engineKey), isDirectory: true)
+        try? fm.createDirectory(at: folder, withIntermediateDirectories: true)
+        // Dọn bộ nhớ của giọng khác không dùng quá 7 ngày.
+        let old = Date().addingTimeInterval(-7 * 86400)
+        for d in (try? fm.contentsOfDirectory(at: SpeechCache.root, includingPropertiesForKeys: [.contentModificationDateKey])) ?? []
+        where d != folder {
+            let m = (try? d.resourceValues(forKeys: [.contentModificationDateKey]))?.contentModificationDate ?? .distantPast
+            if m < old { try? fm.removeItem(at: d) }
+        }
+        try? fm.setAttributes([.modificationDate: Date()], ofItemAtPath: folder.path)
+        // Câu đọc từ hơn 14 ngày trước thì bỏ, để thư mục không lớn mãi.
+        let stale = Date().addingTimeInterval(-14 * 86400)
+        for f in (try? fm.contentsOfDirectory(at: folder, includingPropertiesForKeys: [.contentModificationDateKey])) ?? [] {
+            let m = (try? f.resourceValues(forKeys: [.contentModificationDateKey]))?.contentModificationDate ?? .distantPast
+            if m < stale { try? fm.removeItem(at: f) }
+        }
+    }
+
+    func has(_ text: String, _ rate: Double) -> Bool {
+        FileManager.default.fileExists(atPath: url(text, rate).path)
+    }
+
+    /// FNV-1a 64 bit: đủ để đặt tên tệp, không cần mã hóa.
+    static func hash(_ s: String) -> String {
+        var h: UInt64 = 0xcbf29ce484222325
+        for b in s.utf8 { h = (h ^ UInt64(b)) &* 0x100000001b3 }
+        return String(h, radix: 16)
+    }
+
+    /// Tên tệp: phần đầu theo câu gốc (để xóa mọi bản của một câu), phần sau theo tốc độ và cách nén.
+    private func url(_ text: String, _ rate: Double) -> URL {
+        var base = text
+        var qual = ""
+        if text.hasPrefix("~"), let bar = text.firstIndex(of: "|") {
+            qual = String(text[..<bar])
+            base = String(text[text.index(after: bar)...])
+        }
+        let name = SpeechCache.hash(base) + "_" + String(base.utf8.count) + "_" + SpeechCache.hash(String(format: "%.4f", rate) + qual)
+        return folder.appendingPathComponent(name + ".pcm")
+    }
 
     func get(_ text: String, _ rate: Double) -> [Float]? {
-        lock.lock(); defer { lock.unlock() }
-        return store[key(text, rate)]
+        guard let data = try? Data(contentsOf: url(text, rate)) else { return nil }
+        let n = data.count / 2
+        var out = [Float](repeating: 0, count: n)
+        data.withUnsafeBytes { raw in
+            let p = raw.bindMemory(to: Int16.self)
+            for i in 0..<n { out[i] = Float(Int16(littleEndian: p[i])) / 32767 }
+        }
+        return out
     }
 
     func set(_ text: String, _ rate: Double, _ audio: [Float]) {
-        lock.lock(); defer { lock.unlock() }
-        store[key(text, rate)] = audio
+        var data = Data(count: audio.count * 2)
+        data.withUnsafeMutableBytes { raw in
+            let p = raw.bindMemory(to: Int16.self)
+            for (i, v) in audio.enumerated() {
+                p[i] = Int16(max(-1, min(1, v)) * 32767).littleEndian
+            }
+        }
+        try? data.write(to: url(text, rate), options: .atomic)
     }
 
     func forget(_ text: String) {
-        lock.lock(); defer { lock.unlock() }
-        store = store.filter { !$0.key.hasSuffix("|" + text) }
+        let prefix = SpeechCache.hash(text) + "_" + String(text.utf8.count) + "_"
+        let fm = FileManager.default
+        for f in (try? fm.contentsOfDirectory(atPath: folder.path)) ?? [] where f.hasPrefix(prefix) {
+            try? fm.removeItem(at: folder.appendingPathComponent(f))
+        }
     }
 }
 
@@ -160,17 +221,30 @@ struct DubBuilder {
         let ordered = source.sorted { ($0.start, $0.position) < ($1.start, $1.position) }
         let spokenList = ordered.map { VNText.normalize($0.text, rules) }
         // Đọc trước mọi câu cùng lúc (CapCut gửi nhiều câu một lượt, Google gửi song song).
-        let todo = Array(Set(spokenList.filter { !$0.isEmpty && cache.get($0, options.speed) == nil }))
+        var seen = Set<String>()
+        let unique = spokenList.filter { !$0.isEmpty && seen.insert($0).inserted }
+        let todo = unique.filter { !cache.has($0, options.speed) }
         if !todo.isEmpty {
-            progress(0, "Đang đọc \(todo.count) câu…")
+            let ready = unique.count - todo.count
+            progress(0, "Đang đọc \(todo.count) câu" + (ready > 0 ? " (đã có sẵn \(ready) câu)…" : "…"))
+            // Đọc theo từng đợt và lưu ngay: bộ nhớ không phình, bị ngắt thì giữ được phần đã đọc.
             let n = todo.count
-            let got = try await engine.speakMany(todo, rate: options.speed) { v in
-                progress(v * 0.7, "Đang đọc câu \(Int((v * Double(n)).rounded()))/\(n)…")
+            let batch = 48
+            var finished = 0
+            for first in stride(from: 0, to: n, by: batch) {
+                try Task.checkCancellation()
+                let part = Array(todo[first..<min(n, first + batch)])
+                let base = finished
+                let got = try await engine.speakMany(part, rate: options.speed) { v in
+                    let k = base + Int((v * Double(part.count)).rounded())
+                    progress(0.7 * Double(k) / Double(n), "Đang đọc câu \(k)/\(n)…")
+                }
+                for (t, a) in got { cache.set(t, options.speed, a) }
+                finished += part.count
             }
-            for (t, a) in got { cache.set(t, options.speed, a) }
         }
         let sr = AudioTools.sampleRate
-        var placed: [(Int, [Float])] = []
+        var mix: [Float] = []     // ghép dần từng câu, không giữ âm thanh từng câu trong bộ nhớ
         var results: [LineResult] = []
         var warps: [Warp] = []
         let slowMode = options.fit == .slowVideo
@@ -254,7 +328,14 @@ struct DubBuilder {
                 }
             }
             let endAt = at + dur
-            placed.append((Int((max(0, at) * sr).rounded()), audio))
+            let off = Int((max(0, at) * sr).rounded())
+            if off + audio.count > mix.count {
+                mix.append(contentsOf: repeatElement(Float(0), count: off + audio.count - mix.count))
+            }
+            // chế độ làm chậm video có thể chồng nhau một chút; các chế độ khác nối tiếp
+            mix.withUnsafeMutableBufferPointer { m in
+                for (k, v) in audio.enumerated() { m[off + k] += v }
+            }
             cursor = endAt + options.tailSilence
             let limit = TimeWarp.time(next.map { max(slotEnd, $0) } ?? slotEnd, warps) + lend
             results.append(LineResult(position: ln.position, slotStart: ln.start, slotEnd: ln.end, placedAt: r3(at),
@@ -263,13 +344,8 @@ struct DubBuilder {
                                       slow: r3(slow), lead: r3(lead), lend: r3(lend), pushed: r3(pushed)))
             progress(0.7 + 0.25 * Double(i + 1) / Double(max(1, ordered.count)), "Đang ghép câu \(i + 1)/\(ordered.count)…")
         }
-        var length = Int((TimeWarp.time(totalSeconds, warps) * sr).rounded())
-        for (off, a) in placed { length = max(length, off + a.count) }
-        var mix = [Float](repeating: 0, count: max(0, length))
-        for (off, a) in placed {
-            // chế độ làm chậm video có thể chồng nhau một chút; các chế độ khác nối tiếp
-            for (k, v) in a.enumerated() where off + k < mix.count { mix[off + k] += v }
-        }
+        let length = Int((TimeWarp.time(totalSeconds, warps) * sr).rounded())
+        if length > mix.count { mix.append(contentsOf: repeatElement(Float(0), count: length - mix.count)) }
         for k in mix.indices {
             if mix[k] > 1 { mix[k] = 1 } else if mix[k] < -1 { mix[k] = -1 }
         }

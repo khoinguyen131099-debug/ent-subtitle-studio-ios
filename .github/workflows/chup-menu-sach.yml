@@ -85,6 +85,9 @@ jobs:
           xcrun simctl io "$PHONE" screenshot /tmp/iphone-10b.png >/dev/null 2>&1
           sips -Z 1400 -s format jpeg -s formatOptions 72 /tmp/iphone-10b.png --out /tmp/iphone-10b.jpg >/dev/null
           echo "== ANH-BAT-DAU iphone-10-xem-thu-28-giay =="; base64 -i /tmp/iphone-10b.jpg | fold -w 1000; echo "== ANH-KET-THUC iphone-10-xem-thu-28-giay =="
+          if [ -f "$D/Documents/toan-man-hinh.jpg" ]; then
+            echo "== ANH-BAT-DAU app-tu-chup-toan-man-hinh =="; base64 -i "$D/Documents/toan-man-hinh.jpg" | fold -w 1000; echo "== ANH-KET-THUC app-tu-chup-toan-man-hinh =="
+          fi
           echo "== App xem thử còn chạy? =="; xcrun simctl spawn "$PHONE" launchctl list | grep -i subtitlestudio || echo "app đã tắt"
           P=$(pgrep -f "ENTSubtitleStudio.app/ENTSubtitleStudio" | head -1 || true)
           echo "== Luồng chính xem thử (pid $P) =="

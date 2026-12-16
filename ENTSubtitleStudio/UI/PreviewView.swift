@@ -604,6 +604,15 @@ private struct PreviewFullScreen: View {
             DispatchQueue.main.asyncAfter(deadline: .now() + 2) {
                 PlayerModel.debug("sau 2 giây: nằm ngang=\(scene.interfaceOrientation.isLandscape)")
             }
+            // Chụp đúng những gì app vẽ (ảnh chụp của máy ảo có thể lệch khi app xoay mà máy không xoay).
+            DispatchQueue.main.asyncAfter(deadline: .now() + 6) {
+                guard let w = scene.windows.first(where: { $0.isKeyWindow }) ?? scene.windows.first else { return }
+                PlayerModel.debug("cửa sổ: \(Int(w.bounds.width))x\(Int(w.bounds.height))")
+                let img = UIGraphicsImageRenderer(bounds: w.bounds).image { _ in
+                    w.drawHierarchy(in: w.bounds, afterScreenUpdates: true)
+                }
+                try? img.jpegData(compressionQuality: 0.7)?.write(to: AppPaths.documents.appendingPathComponent("toan-man-hinh.jpg"))
+            }
             #endif
         } else {
             AppDelegate.orientationLock = .portrait

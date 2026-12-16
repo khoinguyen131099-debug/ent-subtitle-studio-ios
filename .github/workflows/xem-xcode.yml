@@ -1,0 +1,10 @@
+name: Xem các bản Xcode trên máy dựng
+on: workflow_dispatch
+jobs:
+  xem:
+    runs-on: macos-15
+    steps:
+      - run: |
+          ls -d /Applications/Xcode*
+          xcodebuild -version
+          xcrun simctl list runtimes

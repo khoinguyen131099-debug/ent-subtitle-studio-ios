@@ -184,6 +184,7 @@ struct PreviewView: View {
     @State private var picking = false
     @State private var pickKind: PickKind = .video
     @State private var chosenDefaults = false
+    @State private var fullScreen = false
 
     enum PickKind {
         case video, srt, voice
@@ -283,6 +284,9 @@ struct PreviewView: View {
         } message: { Text(model.errorText ?? "") }
         #if DEBUG
         .onAppear { applyDebugArgs() }
+        .fullScreenCover(isPresented: $fullScreen) {
+            PreviewFullScreen(model: model, player: model.player, cues: cues)
+        }
         #endif
     }
 
@@ -292,7 +296,8 @@ struct PreviewView: View {
     private var stage: some View {
         if video != nil {
             VStack(spacing: 10) {
-                PreviewScreen(player: model.player, cues: cues, building: model.building)
+                PreviewScreen(player: model.player, cues: cues, building: model.building,
+                              onExpand: { fullScreen = true })
                 PreviewTransport(model: model, player: model.player)
             }
         } else {
@@ -430,6 +435,9 @@ struct PreviewView: View {
         if let i = args.firstIndex(of: "-previewat"), i + 1 < args.count, let s = Double(args[i + 1]) {
             model.pendingSeek = s
         }
+        if args.contains("-previewfull") {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 3) { fullScreen = true }
+        }
     }
     #endif
 }
@@ -439,6 +447,8 @@ private struct PreviewScreen: View {
     @ObservedObject var player: PlayerModel
     let cues: [Cue]
     let building: Bool
+    /// Có thì hiện nút phóng toàn màn hình ở góc; nil khi đang ở chế độ toàn màn hình.
+    var onExpand: (() -> Void)? = nil
     @ObservedObject private var settings = RenderSettings.shared
 
     var body: some View {
@@ -471,12 +481,106 @@ private struct PreviewScreen: View {
         }
         .aspectRatio(16 / 9, contentMode: .fit)
         .frame(maxWidth: .infinity)
-        .clipShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
-        .shadow(color: .black.opacity(0.12), radius: 10, y: 4)
+        .clipShape(RoundedRectangle(cornerRadius: onExpand == nil ? 0 : 18, style: .continuous))
+        .overlay(alignment: .topTrailing) {
+            if let onExpand {
+                Button(action: onExpand) {
+                    Image(systemName: "arrow.up.left.and.arrow.down.right")
+                        .font(.system(size: 15, weight: .bold)).foregroundColor(.white)
+                        .frame(width: 38, height: 38)
+                        .background(Circle().fill(Color.black.opacity(0.45)))
+                }
+                .buttonStyle(.plain)
+                .padding(10)
+                .accessibilityLabel("Xem toàn màn hình")
+            }
+        }
+        .shadow(color: .black.opacity(onExpand == nil ? 0 : 0.12), radius: 10, y: 4)
     }
 }
 
 /// Thanh điều khiển: lùi 5 giây, phát/dừng, tới 5 giây, kéo thời gian.
+/// Xem thử toàn màn hình: nền đen, iPhone tự xoay ngang; chạm vào hình để ẩn hoặc hiện các nút.
+private struct PreviewFullScreen: View {
+    @ObservedObject var model: PreviewModel
+    @ObservedObject var player: PlayerModel
+    let cues: [Cue]
+    @Environment(\.dismiss) private var dismiss
+    @State private var controls = true
+    @State private var wasPortrait = false
+    @State private var hideTask: DispatchWorkItem? = nil
+
+    var body: some View {
+        ZStack {
+            Color.black.ignoresSafeArea()
+            PreviewScreen(player: player, cues: cues, building: model.building)
+                .ignoresSafeArea()
+            // Lớp chạm trong suốt: bật tắt các nút (thay cho nút sẵn có của trình phát).
+            Color.clear.contentShape(Rectangle())
+                .ignoresSafeArea()
+                .onTapGesture { withAnimation(.easeInOut(duration: 0.2)) { controls.toggle() }; scheduleHide() }
+            if controls {
+                VStack {
+                    HStack {
+                        Button { close() } label: {
+                            Image(systemName: "arrow.down.right.and.arrow.up.left")
+                                .font(.system(size: 16, weight: .bold)).foregroundColor(.white)
+                                .frame(width: 44, height: 44)
+                                .background(Circle().fill(Color.black.opacity(0.5)))
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityLabel("Thoát toàn màn hình")
+                        Spacer()
+                    }
+                    Spacer()
+                    PreviewTransport(model: model, player: player)
+                        .frame(maxWidth: 620)
+                        .environment(\.colorScheme, .light)
+                }
+                .padding(.horizontal, 16).padding(.vertical, 10)
+                .transition(.opacity)
+            }
+        }
+        .statusBarHidden(true)
+        .persistentSystemOverlays(.hidden)
+        .onAppear {
+            rotate(toLandscape: true)
+            scheduleHide()
+        }
+        .onChange(of: player.player.rate) { _ in scheduleHide() }
+    }
+
+    /// Đang phát thì 3 giây sau tự ẩn các nút cho thoáng hình.
+    private func scheduleHide() {
+        hideTask?.cancel()
+        guard controls else { return }
+        let w = DispatchWorkItem {
+            if player.player.rate != 0 { withAnimation(.easeInOut(duration: 0.3)) { controls = false } }
+        }
+        hideTask = w
+        DispatchQueue.main.asyncAfter(deadline: .now() + 3, execute: w)
+    }
+
+    private func close() {
+        hideTask?.cancel()
+        if wasPortrait { rotate(toLandscape: false) }
+        dismiss()
+    }
+
+    /// Chỉ xoay trên iPhone; iPad dùng đúng chiều đang cầm.
+    private func rotate(toLandscape: Bool) {
+        guard UIDevice.current.userInterfaceIdiom == .phone,
+              let scene = UIApplication.shared.connectedScenes.compactMap({ $0 as? UIWindowScene }).first else { return }
+        if toLandscape {
+            guard scene.interfaceOrientation.isPortrait else { return }
+            wasPortrait = true
+            scene.requestGeometryUpdate(.iOS(interfaceOrientations: .landscapeRight)) { _ in }
+        } else {
+            scene.requestGeometryUpdate(.iOS(interfaceOrientations: .portrait)) { _ in }
+        }
+    }
+}
+
 private struct PreviewTransport: View {
     @ObservedObject var model: PreviewModel
     @ObservedObject var player: PlayerModel

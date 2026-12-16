@@ -80,10 +80,22 @@ jobs:
           shoot "$PHONE" iphone-10-xem-thu-toan-man-hinh -tab 6 -demovideo -previewat 5.5 -previewfull
           echo "== Nhật ký xem thử =="; cat "$D/Documents/xem-thu.log" || echo "không có"
           rm -f "$D/Documents/xem-thu.log"
-          shoot "$PHONE" iphone-8-sach-ve-cho-dang-doc -tab 5 -demobook -longbook -openbook -scrollaway
-          echo "== Nhật ký sách =="; cat "$D/Documents/xem-thu.log" || echo "không có"
+          xcrun simctl terminate "$PHONE" vn.ent.subtitlestudio 2>/dev/null || true
+          sleep 1
+          xcrun simctl launch "$PHONE" vn.ent.subtitlestudio -demo -tab 5 -demobook -longbook -openbook -scrollaway
+          for t in 6 14 30; do
+            sleep $([ $t = 6 ] && echo 6 || ([ $t = 14 ] && echo 8 || echo 16))
+            NAME=iphone-8-sach-$t-giay
+            xcrun simctl io "$PHONE" screenshot "/tmp/$NAME.png" >/dev/null 2>&1
+            sips -Z 1400 -s format jpeg -s formatOptions 72 "/tmp/$NAME.png" --out "/tmp/$NAME.jpg" >/dev/null
+            echo "== ANH-BAT-DAU $NAME =="; base64 -i "/tmp/$NAME.jpg" | fold -w 1000; echo "== ANH-KET-THUC $NAME =="
+          done
+          echo "== Nhật ký sách =="; cat "$D/Documents/xem-thu.log" 2>&1 || echo "không có"
           echo "== App còn chạy? =="; xcrun simctl spawn "$PHONE" launchctl list | grep -i subtitlestudio || echo "app đã tắt"
-          echo "== Báo lỗi =="; ls -t ~/Library/Logs/DiagnosticReports 2>/dev/null | head -5
+          P=$(pgrep -f "ENTSubtitleStudio.app/ENTSubtitleStudio" | head -1 || true)
+          echo "== Luồng chính (pid $P) =="
+          [ -n "$P" ] && sample "$P" 3 -mayDie 2>/dev/null | sed -n '/Call graph/,/Total number/p' | grep -E "Thread_|main-thread|ENTSubtitleStudio|SwiftUI|Book|reveal" | head -60 || true
+          echo "== Báo lỗi =="
           F=$(ls -t ~/Library/Logs/DiagnosticReports/ENTSubtitleStudio* 2>/dev/null | head -1)
           [ -n "$F" ] && head -c 6000 "$F" | grep -E '"exception"|"termination"|ENTSubtitleStudio|"symbol"|"type"|crashed|Thread' | head -60 || echo "không có báo lỗi"
           xcrun simctl shutdown "$PHONE"

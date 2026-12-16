@@ -1,8 +1,21 @@
 // Điểm vào của app.
 import SwiftUI
 
+/// Chiều màn hình app cho phép. Bình thường theo Info.plist; lúc xem video toàn màn hình
+/// trên iPhone thì chỉ cho nằm ngang để iOS chịu xoay.
+final class AppDelegate: NSObject, UIApplicationDelegate {
+    static var orientationLock: UIInterfaceOrientationMask? = nil
+
+    func application(_ application: UIApplication,
+                     supportedInterfaceOrientationsFor window: UIWindow?) -> UIInterfaceOrientationMask {
+        if let m = Self.orientationLock { return m }
+        return UIDevice.current.userInterfaceIdiom == .pad ? .all : .allButUpsideDown
+    }
+}
+
 @main
 struct ENTSubtitleStudioApp: App {
+    @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     @StateObject private var project = ProjectModel()
     @StateObject private var engine = TranslationEngine()
     @StateObject private var keys = KeyStore.shared
@@ -12,6 +25,7 @@ struct ENTSubtitleStudioApp: App {
         GlossaryStore.installBundled()
         ENTSubtitleStudioApp.clearTemporaryFiles()
         #if DEBUG
+        PlayerModel.debug("khởi động app")
         SelfTest.runIfRequested()
         #endif
     }

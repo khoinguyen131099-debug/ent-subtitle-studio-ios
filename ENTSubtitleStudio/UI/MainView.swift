@@ -241,6 +241,7 @@ struct MainView: View {
     #if DEBUG
     /// Chỉ dùng khi chụp ảnh màn hình trên máy ảo: -demo nạp phụ đề mẫu, -tab N mở bước N, -keys mở bảng khóa API.
     private func applyDebugLaunchArgs() {
+        PlayerModel.debug("tham số: \(ProcessInfo.processInfo.arguments.dropFirst().joined(separator: " "))")
         let args = ProcessInfo.processInfo.arguments
         if args.contains("-demo"), project.isEmpty {
             let srt = """
@@ -313,7 +314,9 @@ struct MainView: View {
             }
             if args.contains("-openbook"), let b = BookLibrary.shared.books.first {
                 Task {
+                    PlayerModel.debug("mở sách mẫu…")
                     await BookPlayer.shared.open(b)
+                    PlayerModel.debug("đã mở sách: \(BookPlayer.shared.sentences.count) câu")
                     BookPlayer.shared.jump(to: 2)
                 }
             }

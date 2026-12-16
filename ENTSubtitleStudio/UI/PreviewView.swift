@@ -549,6 +549,9 @@ private struct PreviewFullScreen: View {
             scheduleHide()
         }
         .onChange(of: player.player.rate) { _ in scheduleHide() }
+        .onDisappear {
+            if AppDelegate.orientationLock != nil { rotate(toLandscape: false) }
+        }
     }
 
     /// Đang phát thì 3 giây sau tự ẩn các nút cho thoáng hình.
@@ -572,16 +575,36 @@ private struct PreviewFullScreen: View {
     private func rotate(toLandscape: Bool) {
         guard UIDevice.current.userInterfaceIdiom == .phone,
               let scene = UIApplication.shared.connectedScenes.compactMap({ $0 as? UIWindowScene }).first else { return }
+        func refresh() {
+            var vc = scene.windows.first(where: { $0.isKeyWindow })?.rootViewController ?? scene.windows.first?.rootViewController
+            while let v = vc {
+                v.setNeedsUpdateOfSupportedInterfaceOrientations()
+                vc = v.presentedViewController
+            }
+        }
         if toLandscape {
             guard scene.interfaceOrientation.isPortrait else { return }
             wasPortrait = true
-            scene.windows.first?.rootViewController?.setNeedsUpdateOfSupportedInterfaceOrientations()
+            AppDelegate.orientationLock = .landscape
+            refresh()
             scene.requestGeometryUpdate(.iOS(interfaceOrientations: .landscapeRight)) { e in
                 PlayerModel.debug("xoay ngang lỗi: \(e.localizedDescription)")
             }
             PlayerModel.debug("xin xoay ngang")
+            #if DEBUG
+            DispatchQueue.main.asyncAfter(deadline: .now() + 2) {
+                PlayerModel.debug("sau 2 giây: nằm ngang=\(scene.interfaceOrientation.isLandscape)")
+            }
+            #endif
         } else {
+            AppDelegate.orientationLock = .portrait
+            refresh()
             scene.requestGeometryUpdate(.iOS(interfaceOrientations: .portrait)) { _ in }
+            // Trả lại cho xoay tự do sau khi đã về dọc.
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) {
+                AppDelegate.orientationLock = nil
+                refresh()
+            }
         }
     }
 }

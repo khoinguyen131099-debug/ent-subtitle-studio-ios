@@ -426,6 +426,7 @@ struct BookReaderView: View {
             .onAppear {
                 DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) { reveal(player.current, proxy, anchor: .center, duration: nil) }
                 #if DEBUG
+                BookReaderView.debugLog("mở trang đọc: \(player.sentences.count) câu, đang ở \(player.current)")
                 // Chụp ảnh: lướt xuống cuối chương để hiện nút "Về chỗ đang đọc".
                 if ProcessInfo.processInfo.arguments.contains("-scrollaway") {
                     DispatchQueue.main.asyncAfter(deadline: .now() + 3) {

@@ -3,9 +3,17 @@ name: Chụp menu và tab Sách (iPhone, iPad)
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+  actions: write
+
 jobs:
   screenshots:
-    runs-on: macos-15-intel
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-15-intel]
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -96,3 +104,8 @@ jobs:
           echo "== Nhật ký sách =="; cat "$D/Documents/xem-thu.log" 2>&1 || echo "không có"
           xcrun simctl shutdown "$PHONE"
 
+      - name: Dừng máy còn lại
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/cancel" || true

@@ -7,10 +7,17 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   build:
-    runs-on: macos-15-intel
+    # Chạy cùng lúc trên máy Mac M và máy Intel (đều miễn phí); máy nào xong trước thì đăng tệp cài
+    # rồi dừng máy còn lại.
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-15-intel]
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
@@ -54,7 +61,7 @@ jobs:
       - name: Tải IPA lên
         uses: actions/upload-artifact@v4
         with:
-          name: ENTSubtitleStudio-ipa
+          name: ENTSubtitleStudio-ipa-${{ matrix.os }}
           path: ENTSubtitleStudio.ipa
           retention-days: 30
 
@@ -76,5 +83,13 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: xcodebuild-log
+          name: xcodebuild-log-${{ matrix.os }}
           path: xcodebuild.log
+
+      - name: Dừng máy còn lại (đã có tệp cài)
+        if: success() && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "Máy xong trước: ${{ matrix.os }}"
+          gh api -X POST "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/cancel" || true

@@ -325,6 +325,8 @@ struct BookReaderView: View {
             }
         }
         .padding(.horizontal, 14).padding(.top, 2).padding(.bottom, 8)
+        .contentShape(Rectangle())
+        .onTapGesture {}
     }
 
     /// Các đoạn của chương đang đọc, mỗi đoạn là các câu (chạm câu để đọc từ đó).
@@ -603,6 +605,9 @@ struct BookReaderView: View {
         .padding(.horizontal, 8).padding(.bottom, 6).padding(.top, 4)
         .frame(maxWidth: .infinity)
         .background(EdgeFade(top: false))
+        // Chạm vào chỗ trống trên thanh nghe không được lọt xuống câu chữ phía sau.
+        .contentShape(Rectangle())
+        .onTapGesture {}
     }
 }
 

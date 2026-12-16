@@ -323,63 +323,70 @@ struct BookReaderView: View {
         return "Hẹn giờ"
     }
 
+    private func chip<L: View>(_ label: L) -> some View {
+        label.font(.system(size: 13, weight: .semibold))
+            .lineLimit(1).fixedSize()
+            .padding(.horizontal, 9).frame(minWidth: 34).frame(height: 32)
+    }
+
     private var playerBar: some View {
         VStack(spacing: 8) {
-            HStack {
+            HStack(spacing: 6) {
                 Text(player.message ?? status).font(.footnote).foregroundColor(Theme.muted).lineLimit(1)
                 Spacer(minLength: 0)
-                Text(player.voiceTitle.isEmpty ? "" : "Giọng \(player.voiceTitle)").font(.footnote).foregroundColor(Theme.muted).lineLimit(1)
-            }
-            ProgressView(value: min(1, player.bufferedSeconds / Double(max(1, settings.aheadMinutes * 60)))).tint(Theme.progress)
-            HStack(spacing: 6) {
                 Menu {
                     ForEach(BookSettings.rates, id: \.self) { r in
                         Button(BookSettingsSheet.rateText(r)) { player.setRate(r) }
                     }
                 } label: {
-                    Text(BookSettingsSheet.rateText(settings.rate)).font(.system(size: 14, weight: .semibold))
-                        .lineLimit(1).fixedSize()
-                        .padding(.horizontal, 10).frame(minWidth: 46).frame(height: 40)
+                    chip(Text(BookSettingsSheet.rateText(settings.rate)))
                         .glass(Capsule(), shadow: false)
                 }
                 .accessibilityLabel("Tốc độ đọc")
-                Spacer(minLength: 0)
-                Button { player.previous() } label: { Image(systemName: "backward.end.fill").font(.system(size: 19)).frame(width: 40, height: 44) }
-                    .accessibilityLabel("Câu trước")
-                Button { player.toggle() } label: {
-                    Image(systemName: player.playing ? "pause.fill" : "play.fill")
-                        .font(.system(size: 24, weight: .semibold)).foregroundColor(.white)
-                        .frame(width: 56, height: 56)
-                        .background(Circle().fill(Theme.primary))
-                        .shadow(color: Theme.primary.opacity(0.35), radius: 8, y: 3)
-                }
-                .accessibilityLabel(player.playing ? "Tạm dừng" : "Đọc")
-                Button { player.nextSentence() } label: { Image(systemName: "forward.end.fill").font(.system(size: 19)).frame(width: 40, height: 44) }
-                    .accessibilityLabel("Câu sau")
-                Spacer(minLength: 0)
                 Menu {
                     Button("Tắt hẹn giờ") { player.setSleep(minutes: 0) }
                     ForEach([15, 30, 45, 60], id: \.self) { m in Button("\(m) phút") { player.setSleep(minutes: m) } }
                     Button("Hết chương này") { player.setSleep(minutes: -1) }
                 } label: {
-                    Image(systemName: "moon.zzz").font(.system(size: 16, weight: .medium))
-                        .frame(width: 40, height: 40)
-                        .glass(Circle(), tint: player.sleepEnd != nil || player.sleepChapter ? Theme.selectedTab : nil, shadow: false)
+                    chip(Image(systemName: "moon.zzz"))
+                        .glass(Capsule(), tint: player.sleepEnd != nil || player.sleepChapter ? Theme.selectedTab : nil, shadow: false)
                 }
                 .accessibilityLabel(sleepLabel)
                 Button { showSettings = true } label: {
-                    Image(systemName: "slider.horizontal.3").font(.system(size: 16, weight: .medium))
-                        .frame(width: 40, height: 40)
-                        .glass(Circle(), shadow: false)
+                    chip(Image(systemName: "slider.horizontal.3"))
+                        .glass(Capsule(), shadow: false)
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel("Giọng đọc và cài đặt")
+            }
+            ProgressView(value: min(1, player.bufferedSeconds / Double(max(1, settings.aheadMinutes * 60)))).tint(Theme.progress)
+            HStack(spacing: 4) {
+                Spacer(minLength: 0)
+                Button { player.previous() } label: { Image(systemName: "backward.end.fill").font(.system(size: 18)).frame(width: 42, height: 44) }
+                    .accessibilityLabel("Câu trước")
+                Button { player.skip(seconds: -5) } label: { Image(systemName: "gobackward.5").font(.system(size: 23, weight: .medium)).frame(width: 50, height: 48) }
+                    .accessibilityLabel("Tua lùi 5 giây")
+                Button { player.toggle() } label: {
+                    Image(systemName: player.playing ? "pause.fill" : "play.fill")
+                        .font(.system(size: 24, weight: .semibold)).foregroundColor(.white)
+                        .frame(width: 58, height: 58)
+                        .background(Circle().fill(Theme.primary))
+                        .shadow(color: Theme.primary.opacity(0.35), radius: 8, y: 3)
+                }
+                .padding(.horizontal, 6)
+                .accessibilityLabel(player.playing ? "Tạm dừng" : "Đọc")
+                Button { player.skip(seconds: 5) } label: { Image(systemName: "goforward.5").font(.system(size: 23, weight: .medium)).frame(width: 50, height: 48) }
+                    .accessibilityLabel("Tua tới 5 giây")
+                Button { player.nextSentence() } label: { Image(systemName: "forward.end.fill").font(.system(size: 18)).frame(width: 42, height: 44) }
+                    .accessibilityLabel("Câu sau")
+                Spacer(minLength: 0)
             }
             .foregroundColor(Theme.text)
             if player.sleepEnd != nil || player.sleepChapter {
                 Text("Tự tạm dừng: \(sleepLabel)").font(.caption).foregroundColor(Theme.groupTitle)
             }
         }
+        .foregroundColor(Theme.text)
         .padding(.horizontal, 14).padding(.top, 12).padding(.bottom, 10)
         .glass(RoundedRectangle(cornerRadius: 28, style: .continuous))
         .frame(maxWidth: 700)

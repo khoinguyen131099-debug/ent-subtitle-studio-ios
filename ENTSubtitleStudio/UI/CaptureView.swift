@@ -200,6 +200,7 @@ struct CaptureView: View {
                     .padding(.bottom, 48).allowsHitTesting(false)
             }
         }
+        .overlay(alignment: .topLeading) { SkipButtons(player: player) }
         .clipShape(RoundedRectangle(cornerRadius: 8))
     }
 

@@ -24,6 +24,18 @@ final class PlayerModel: ObservableObject {
         player.seek(to: CMTime(seconds: seconds, preferredTimescale: 600), toleranceBefore: .zero, toleranceAfter: .zero)
     }
 
+    /// Tua lùi (âm) hoặc tua tới (dương) vài giây.
+    func skip(by d: Double) {
+        guard let item = player.currentItem else { return }
+        var t = player.currentTime().seconds
+        if !t.isFinite { t = time }
+        var target = max(0, t + d)
+        let dur = item.duration.seconds
+        if dur.isFinite && dur > 0 { target = min(target, max(0, dur - 0.05)) }
+        time = target
+        seek(target)
+    }
+
     func close() {
         player.pause()
         if let o = observer { player.removeTimeObserver(o) }
@@ -71,6 +83,33 @@ struct VideoPreview: View {
             }
             .pickerStyle(.segmented).frame(width: 190).padding(8)
         }
+        .overlay(alignment: .topLeading) { SkipButtons(player: player) }
         .clipShape(RoundedRectangle(cornerRadius: 8))
+    }
+}
+
+/// Hai nút tua lùi, tua tới 5 giây đặt trên góc video.
+struct SkipButtons: View {
+    @ObservedObject var player: PlayerModel
+    var body: some View {
+        HStack(spacing: 8) {
+            button("gobackward.5", "Tua lùi 5 giây", -5)
+            button("goforward.5", "Tua tới 5 giây", 5)
+        }
+        .padding(8)
+        .opacity(player.url == nil ? 0 : 1)
+    }
+
+    private func button(_ icon: String, _ label: String, _ d: Double) -> some View {
+        Button { player.skip(by: d) } label: {
+            Image(systemName: icon)
+                .font(.system(size: 18, weight: .semibold))
+                .foregroundColor(.white)
+                .frame(width: 40, height: 40)
+                .background(Circle().fill(Color.black.opacity(0.45)))
+                .overlay(Circle().strokeBorder(Color.white.opacity(0.35), lineWidth: 0.8))
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(label)
     }
 }

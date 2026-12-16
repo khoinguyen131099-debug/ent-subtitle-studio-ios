@@ -435,6 +435,7 @@ struct RenderView: View {
             }
         }
         .frame(height: compact ? 220 : 340)
+        .overlay(alignment: .topLeading) { SkipButtons(player: player) }
         .clipShape(RoundedRectangle(cornerRadius: 8))
     }
 

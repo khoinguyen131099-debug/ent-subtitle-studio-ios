@@ -86,7 +86,20 @@ final class BookPlayer: ObservableObject {
     private var rules = TTSRules()
     private var gen = 0
     private var next = 0
-    private var queue: [(index: Int, seconds: Double)] = []
+    /// Câu đã đọc ra âm thanh, đang chờ phát. offset: số mẫu bỏ qua ở đầu (sau khi tua).
+    private struct Clip { let index: Int; let pcm: [Float]; var offset: Int = 0
+        var frames: Int { pcm.count - offset }
+        var seconds: Double { Double(frames) / AudioTools.sampleRate }
+        var fullSeconds: Double { Double(pcm.count) / AudioTools.sampleRate }
+    }
+    private var queue: [Clip] = []
+    /// Vài câu vừa nghe xong (khoảng 40 giây) để tua lùi không phải đọc lại.
+    private var history: [Clip] = []
+    /// Lượt phát: đổi mỗi lần xếp lại hàng phát (tua), để bỏ qua báo "đã phát xong" cũ.
+    private var playGen = 0
+    /// Số mẫu đã phát xong kể từ khi xếp lại hàng phát.
+    private var segStart: Int64 = 0
+    private var pausedSample: Int64? = nil
     private var synthTask: Task<Void, Never>? = nil
     private var sleepLimit: Int? = nil
     private var lastSave = Date.distantPast
@@ -183,6 +196,7 @@ final class BookPlayer: ObservableObject {
             return
         }
         pitch.rate = Float(settings.rate)
+        pausedSample = nil
         playing = true
         message = nil
         node.play()
@@ -194,6 +208,7 @@ final class BookPlayer: ObservableObject {
 
     func pause() {
         guard playing || waiting else { return }
+        pausedSample = nodeSample()
         playing = false
         waiting = false
         node.pause()
@@ -236,8 +251,12 @@ final class BookPlayer: ObservableObject {
         gen += 1
         synthTask?.cancel()
         synthTask = nil
+        playGen += 1
         node.stop()
         queue = []
+        history = []
+        segStart = 0
+        pausedSample = nil
         bufferedSeconds = 0
         next = i
         sleepLimit = sleepChapter ? chapterEnd(after: i) : nil
@@ -363,25 +382,105 @@ final class BookPlayer: ObservableObject {
     }
 
     private func schedule(_ i: Int, _ pcm: [Float]) {
-        guard let buf = AVAudioPCMBuffer(pcmFormat: AudioTools.monoFormat, frameCapacity: AVAudioFrameCount(pcm.count)) else { return }
-        buf.frameLength = AVAudioFrameCount(pcm.count)
-        pcm.withUnsafeBufferPointer { src in
-            buf.floatChannelData![0].update(from: src.baseAddress!, count: pcm.count)
-        }
-        let secs = Double(pcm.count) / AudioTools.sampleRate
-        queue.append((i, secs))
-        bufferedSeconds += secs
+        let clip = Clip(index: i, pcm: pcm)
+        queue.append(clip)
+        bufferedSeconds += clip.seconds
         waiting = false
-        let g = gen
+        enqueue(clip)
+    }
+
+    /// Đưa một câu vào máy phát (từ vị trí offset của câu).
+    private func enqueue(_ clip: Clip) {
+        let n = clip.frames
+        guard n > 0, let buf = AVAudioPCMBuffer(pcmFormat: AudioTools.monoFormat, frameCapacity: AVAudioFrameCount(n)) else { return }
+        buf.frameLength = AVAudioFrameCount(n)
+        clip.pcm.withUnsafeBufferPointer { src in
+            buf.floatChannelData![0].update(from: src.baseAddress! + clip.offset, count: n)
+        }
+        let i = clip.index
+        let pg = playGen
         node.scheduleBuffer(buf, completionCallbackType: .dataPlayedBack) { [weak self] _ in
-            Task { @MainActor in self?.finished(i, gen: g) }
+            Task { @MainActor in self?.finished(i, playGen: pg) }
         }
     }
 
-    private func finished(_ i: Int, gen g: Int) {
-        guard g == gen, let k = queue.firstIndex(where: { $0.index == i }) else { return }
+    /// Vị trí phát hiện tại (mẫu) tính từ lúc xếp lại hàng phát.
+    private func nodeSample() -> Int64 {
+        if let p = pausedSample { return p }
+        guard let t = node.lastRenderTime, let pt = node.playerTime(forNodeTime: t) else { return segStart }
+        return max(segStart, pt.sampleTime)
+    }
+
+    /// Vị trí trong câu đang phát (giây), dùng cho phần tự kiểm tra.
+    func positionInSentence() -> Double {
+        guard let c = queue.first else { return 0 }
+        return Double(c.offset + max(0, Int(nodeSample() - segStart))) / AudioTools.sampleRate
+    }
+
+    /// Tua lùi (âm) hoặc tua tới (dương) theo giây của giọng đọc.
+    func skip(seconds d: Double) {
+        guard book != nil, !sentences.isEmpty else { return }
+        let sr = AudioTools.sampleRate
+        // Vị trí trong câu đang phát, tính từ đầu câu.
+        var clips = history + queue
+        var k = history.count
+        var pos: Int
+        if queue.isEmpty {
+            // Chưa có âm thanh của câu hiện tại: chỉ lùi được bằng cách về câu trước.
+            if d < 0 { jump(to: current - 1) } else { jump(to: current + 1) }
+            return
+        }
+        let inClip = Int(nodeSample() - segStart)
+        pos = min(queue[0].pcm.count, queue[0].offset + max(0, inClip))
+        var target = pos + Int(d * sr)
+        if target < 0 {
+            while target < 0 && k > 0 {
+                k -= 1
+                target += clips[k].pcm.count
+            }
+            if target < 0 {
+                // Hết phần đã nghe gần đây: về đầu câu trước (đọc lại).
+                if clips[k].index > 0 && clips[k].index == current && pos < Int(0.6 * sr) {
+                    jump(to: current - 1); return
+                }
+                target = 0
+            }
+        } else {
+            while k < clips.count && target >= clips[k].pcm.count {
+                target -= clips[k].pcm.count
+                k += 1
+            }
+            if k >= clips.count {
+                // Vượt quá phần đã chuẩn bị: sang câu kế tiếp chưa đọc.
+                jump(to: min(sentences.count - 1, next)); return
+            }
+        }
+        for j in clips.indices { clips[j].offset = 0 }
+        clips[k].offset = target
+        let was = playing
+        playGen += 1
+        node.stop()
+        segStart = 0
+        history = Array(clips[..<k])
+        queue = Array(clips[k...])
+        bufferedSeconds = queue.reduce(0) { $0 + $1.seconds }
+        for c in queue { enqueue(c) }
+        current = queue[0].index
+        if was { node.play(); pausedSample = nil } else { pausedSample = 0 }
+        savePosition(force: true)
+        updateNowPlaying()
+        pump()
+    }
+
+    private func finished(_ i: Int, playGen pg: Int) {
+        guard pg == playGen, let k = queue.firstIndex(where: { $0.index == i }) else { return }
         bufferedSeconds = max(0, bufferedSeconds - queue[k].seconds)
-        queue.remove(at: k)
+        segStart += Int64(queue[k].frames)
+        var done = queue.remove(at: k)
+        done.offset = 0
+        history.append(done)
+        var kept = history.reduce(0.0) { $0 + $1.fullSeconds }
+        while kept > 40, history.count > 1 { kept -= history.removeFirst().fullSeconds }
         current = min(sentences.count - 1, queue.first?.index ?? next)
         savePosition(force: false)
         if let limit = sleepLimit, i + 1 >= limit {
@@ -479,6 +578,16 @@ final class BookPlayer: ObservableObject {
         }
         c.togglePlayPauseCommand.addTarget { [weak self] _ in
             Task { @MainActor in self?.toggle() }
+            return .success
+        }
+        c.skipBackwardCommand.preferredIntervals = [5]
+        c.skipForwardCommand.preferredIntervals = [5]
+        c.skipBackwardCommand.addTarget { [weak self] _ in
+            Task { @MainActor in self?.skip(seconds: -5) }
+            return .success
+        }
+        c.skipForwardCommand.addTarget { [weak self] _ in
+            Task { @MainActor in self?.skip(seconds: 5) }
             return .success
         }
         c.nextTrackCommand.addTarget { [weak self] _ in

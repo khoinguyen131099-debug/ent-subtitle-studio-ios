@@ -118,6 +118,14 @@ struct VoiceView: View {
                         Label(engine.playing ? "Dừng nghe" : "Nghe cả rãnh", systemImage: engine.playing ? "stop.circle" : "play.circle")
                     }
                     .buttonStyle(SoftButtonStyle())
+                    if engine.playing {
+                        Button { engine.skip(by: -5) } label: { Image(systemName: "gobackward.5") }
+                            .buttonStyle(SoftButtonStyle())
+                            .accessibilityLabel("Tua lùi 5 giây")
+                        Button { engine.skip(by: 5) } label: { Image(systemName: "goforward.5") }
+                            .buttonStyle(SoftButtonStyle())
+                            .accessibilityLabel("Tua tới 5 giây")
+                    }
                     ShareLink(item: url) { Label("Lưu / chia sẻ tệp giọng", systemImage: "square.and.arrow.up") }
                         .buttonStyle(SoftButtonStyle())
                     Button { step = .video } label: { Label("Sang bước 4", systemImage: "arrow.right.circle") }

@@ -310,6 +310,20 @@ enum SelfTest {
                 break
             }
         }
+        // 6) tua lùi, tua tới 5 giây
+        func where_() async -> String {
+            await MainActor.run { String(format: "câu %d +%.1fs", BookPlayer.shared.current + 1, BookPlayer.shared.positionInSentence()) }
+        }
+        try? await Task.sleep(nanoseconds: 1_500_000_000)
+        let before = await where_()
+        await MainActor.run { BookPlayer.shared.skip(seconds: -5) }
+        try? await Task.sleep(nanoseconds: 400_000_000)
+        let back = await where_()
+        await MainActor.run { BookPlayer.shared.skip(seconds: 5) }
+        try? await Task.sleep(nanoseconds: 400_000_000)
+        let fwd = await where_()
+        let still: Bool = await MainActor.run { BookPlayer.shared.playing }
+        log("SACH-TUA trước: \(before) → lùi 5 giây: \(back) → tới 5 giây: \(fwd), vẫn đang đọc: \(still)")
         let fin: (Int, Int) = await MainActor.run {
             let p = BookPlayer.shared
             p.pause()

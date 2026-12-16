@@ -343,6 +343,13 @@ final class DubEngine: ObservableObject {
         }
     }
 
+    /// Tua lùi (âm) hoặc tua tới (dương) khi đang nghe cả rãnh.
+    func skip(by d: Double) {
+        guard let p = player else { return }
+        p.currentTime = min(max(0, p.currentTime + d), max(0, p.duration - 0.05))
+        if !p.isPlaying && playing { p.play() }
+    }
+
     func stopPlaying() {
         player?.stop()
         playing = false

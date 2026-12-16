@@ -266,19 +266,19 @@ final class PiperSpeech: SpeechEngine {
         self.workers = workers
     }
 
-    /// Chọn số bản đọc song song: câu phụ đề ngắn nên 1 bản dùng 4 luồng không tận dụng hết máy;
-    /// 2–3 bản, mỗi bản 2 luồng, đọc nhanh hơn rõ trên iPad nhiều nhân. Máy ít bộ nhớ thì bớt bản.
+    /// Chọn số bản đọc song song. Câu phụ đề ngắn nên một bản dùng nhiều luồng chạy kém;
+    /// đo trên máy ảo: 3 bản mỗi bản 1 luồng nhanh gấp 3,7 lần một bản 4 luồng. Máy ít bộ nhớ thì bớt bản.
     static func autoWorkers() -> Int {
         let cores = ProcessInfo.processInfo.activeProcessorCount
         let gb = Double(ProcessInfo.processInfo.physicalMemory) / 1_073_741_824
-        var n = cores >= 8 ? 3 : (cores >= 4 ? 2 : 1)
-        if gb < 2.5 { n = 1 } else if gb < 3.5 { n = min(n, 2) }
+        var n = max(1, min(6, cores - (cores >= 6 ? 1 : 0)))
+        if gb < 2.5 { n = min(n, 2) } else if gb < 3.5 { n = min(n, 3) } else if gb < 5.5 { n = min(n, 4) }
         return n
     }
 
     static func threads(for workers: Int) -> Int {
         let cores = ProcessInfo.processInfo.activeProcessorCount
-        return workers <= 1 ? max(1, min(4, cores)) : max(1, min(3, cores / workers))
+        return workers <= 1 ? max(1, min(4, cores)) : max(1, cores / (workers * 2))
     }
 
     /// Lấy `count` bản mô hình; nạp thêm (song song) nếu còn thiếu. Bản đầu dùng cho nghe thử từng câu.

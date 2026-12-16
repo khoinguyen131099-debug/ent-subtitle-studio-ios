@@ -170,11 +170,12 @@ enum SelfTest {
         let info = ProcessInfo.processInfo
         log(String(format: "TOC-DO máy ảo %d nhân, %.1f GB, tự chọn %d bản", info.activeProcessorCount,
                    Double(info.physicalMemory) / 1_073_741_824, PiperSpeech.autoWorkers()))
-        for w in [1, 2, 3] {
+        for w in [1, 3, 4, 5] {
             PiperSpeech.unloadAll()
             let e = PiperSpeech(voice: voice, speaker: 0, expressive: false, workers: w)
             do {
-                _ = try await e.speakMany(["Khởi động."], rate: 1) { _ in }   // nạp mô hình, không tính giờ
+                _ = try await e.speakMany((1...8).map { "Khởi động \($0)." }, rate: 1) { _ in }   // nạp mô hình, không tính giờ
+                log(String(format: "TOC-DO %d bản đã nạp, bộ nhớ app %.0f MB", w, residentMB()))
                 let t0 = Date()
                 let got = try await e.speakMany(texts.map { $0 + " (\(w))" }, rate: 1) { _ in }
                 let secs = got.values.reduce(0.0) { $0 + AudioTools.seconds($1) }
@@ -182,6 +183,15 @@ enum SelfTest {
             } catch { log("TOC-DO \(w) bản lỗi: \(error.localizedDescription)") }
         }
         PiperSpeech.unloadAll()
+    }
+
+    private static func residentMB() -> Double {
+        var info = mach_task_basic_info()
+        var count = mach_msg_type_number_t(MemoryLayout<mach_task_basic_info>.size / MemoryLayout<natural_t>.size)
+        let kr = withUnsafeMutablePointer(to: &info) {
+            $0.withMemoryRebound(to: integer_t.self, capacity: Int(count)) { task_info(mach_task_self_, task_flavor_t(MACH_TASK_BASIC_INFO), $0, &count) }
+        }
+        return kr == KERN_SUCCESS ? Double(info.resident_size) / 1_048_576 : -1
     }
 
     private static func run() async {

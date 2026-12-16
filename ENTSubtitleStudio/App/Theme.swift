@@ -105,12 +105,15 @@ extension View {
 /// Vùng mờ dần ở mép trên/dưới màn hình: nội dung cuộn chạy bên dưới, không còn dải màu đặc quanh tai thỏ.
 struct EdgeFade: View {
     var top = true
+    var dark = false
     var body: some View {
+        let bg = dark ? Color.black : Theme.background
         ZStack {
             Rectangle().fill(.ultraThinMaterial)
                 .mask(LinearGradient(colors: [.black, .black.opacity(0.85), .clear],
                                      startPoint: top ? .top : .bottom, endPoint: top ? .bottom : .top))
-            LinearGradient(colors: [Theme.background.opacity(0.92), Theme.background.opacity(0.55), Theme.background.opacity(0)],
+                .opacity(dark ? 0 : 1)
+            LinearGradient(colors: [bg.opacity(0.92), bg.opacity(0.55), bg.opacity(0)],
                            startPoint: top ? .top : .bottom, endPoint: top ? .bottom : .top)
         }
         .allowsHitTesting(false)

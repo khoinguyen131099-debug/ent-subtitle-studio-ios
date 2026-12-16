@@ -2,7 +2,7 @@
 import SwiftUI
 
 enum AppStep: Int, CaseIterable, Identifiable {
-    case capture = 1, translate, voice, video, books, preview
+    case capture = 1, translate, voice, video, books, preview, videos
     var id: Int { rawValue }
 
     var title: String {
@@ -13,6 +13,7 @@ enum AppStep: Int, CaseIterable, Identifiable {
         case .video: return "4. Xuất video"
         case .books: return "5. Sách"
         case .preview: return "6. Xem thử"
+        case .videos: return "7. Video"
         }
     }
 
@@ -24,6 +25,7 @@ enum AppStep: Int, CaseIterable, Identifiable {
         case .video: return "Ghép giọng và phụ đề vào video"
         case .books: return "Nghe sách .txt, .epub bằng giọng Piper"
         case .preview: return "Xem video kèm phụ đề và giọng đọc, chưa cần xuất"
+        case .videos: return "Thư viện video của bạn, xem kèm phụ đề SRT"
         }
     }
 
@@ -35,6 +37,7 @@ enum AppStep: Int, CaseIterable, Identifiable {
         case .video: return "film"
         case .books: return "books.vertical"
         case .preview: return "play.rectangle.on.rectangle"
+        case .videos: return "play.tv"
         }
     }
 
@@ -46,6 +49,7 @@ enum AppStep: Int, CaseIterable, Identifiable {
         case .video: return Color(hex: 0xC0702E)
         case .books: return Color(hex: 0x8A6A2E)
         case .preview: return Color(hex: 0x6A4FA0)
+        case .videos: return Color(hex: 0xD0262E)
         }
     }
 }
@@ -79,7 +83,7 @@ struct MainView: View {
                         .opacity(Double(0.4 + 0.6 * progress))
                     content(ins)
                         .frame(width: geo.size.width, height: geo.size.height)
-                        .background(Theme.background)
+                        .background(step == .videos ? Color.black : Theme.background)
                         .overlay(
                             Color.black.opacity(0.28 * Double(progress))
                                 .allowsHitTesting(menuOpen)
@@ -337,6 +341,22 @@ struct MainView: View {
                 }
             }
         }
+        if args.contains("-playvideo") {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 3) {
+                VideoLibrary.shared.rescan()
+                if let v = VideoLibrary.shared.alphabetical.first {
+                    PlayerModel.debug("mở video: \(v.title), phụ đề: \(v.subtitles)")
+                    VideoPlayerScreen.present(v)
+                } else {
+                    PlayerModel.debug("thư viện video trống")
+                }
+            }
+        }
+        if args.contains("-videodetail") {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 3) {
+                NotificationCenter.default.post(name: .init("video.debug.detail"), object: nil)
+            }
+        }
         if args.contains("-menu") {
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { setMenu(true) }
         }
@@ -355,6 +375,7 @@ struct MainView: View {
         case .video: RenderView(step: $step)
         case .books: BookView()
         case .preview: PreviewView(active: step == .preview)
+        case .videos: VideoView()
         }
     }
 
@@ -363,7 +384,7 @@ struct MainView: View {
             Button { setMenu(!menuOpen) } label: {
                 Image(systemName: "line.3.horizontal")
                     .font(.system(size: 19, weight: .medium))
-                    .foregroundColor(Theme.text)
+                    .foregroundColor(step == .videos ? .white : Theme.text)
                     .frame(width: 48, height: 48)
                     .contentShape(Circle())
             }
@@ -381,7 +402,7 @@ struct MainView: View {
             Button { showKeys = true } label: {
                 Image(systemName: "key")
                     .font(.system(size: 17, weight: .medium))
-                    .foregroundColor(Theme.text)
+                    .foregroundColor(step == .videos ? .white : Theme.text)
                     .frame(width: 48, height: 48)
                     .contentShape(Circle())
             }
@@ -392,6 +413,9 @@ struct MainView: View {
         .padding(.horizontal, 14)
         .padding(.top, ins.top + 4).padding(.bottom, 8)
         .padding(.leading, ins.leading).padding(.trailing, ins.trailing)
-        .background(EdgeFade(top: true))
+        .background(EdgeFade(top: true, dark: step == .videos))
+        // Mục Video nền tối như Netflix: các nút nổi đổi sang kính tối, chữ trắng.
+        .foregroundColor(step == .videos ? .white : Theme.text)
+        .environment(\.colorScheme, step == .videos ? .dark : .light)
     }
 }

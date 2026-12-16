@@ -43,7 +43,6 @@ final class PreviewModel: ObservableObject {
 
     func build(key: String, video: URL, voice: URL?, warps: [Warp], spans: [(Double, Double)], mix: PreviewMix) async {
         if key == lastBuiltKey, player.url == video, player.player.currentItem != nil { return }
-        let keep = player.url == video ? (player.targetTime ?? player.time) : 0
         let wasPlaying = player.player.rate != 0
         building = true
         defer { building = false }
@@ -99,6 +98,10 @@ final class PreviewModel: ObservableObject {
             let item = AVPlayerItem(asset: comp)
             item.audioTimePitchAlgorithm = .timeDomain
             item.audioMix = makeMix(mix)
+            // Đã có bộ tệp mới thay chỗ (lần ghép này bị hủy): bỏ, để lần mới dùng chỗ cần nhảy tới.
+            if Task.isCancelled { return }
+            // Lấy chỗ đang xem ngay lúc thay bản ghép, vì lần ghép trước có thể vừa mở xong.
+            let keep = player.url == video ? (player.targetTime ?? player.time) : 0
             var at = min(keep, max(0, total.seconds - 0.1))
             if let p = pendingSeek { at = p; pendingSeek = nil }
             player.open(item: item, url: video, at: at)

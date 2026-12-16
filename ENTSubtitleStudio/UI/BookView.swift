@@ -402,13 +402,13 @@ struct BookReaderView: View {
             .simultaneousGesture(DragGesture().onChanged { _ in following = false })
             .onChange(of: player.current) { i in
                 guard following else { return }
-                withAnimation(.easeInOut(duration: 0.25)) { proxy.scrollTo(i, anchor: .center) }
+                reveal(i, proxy, anchor: .center, duration: 0.25)
             }
             .overlay(alignment: .bottom) {
                 if awayFromCurrent && book != nil {
                     Button {
                         following = true
-                        withAnimation(.easeInOut(duration: 0.35)) { proxy.scrollTo(player.current, anchor: .center) }
+                        reveal(player.current, proxy, anchor: .center, duration: 0.35)
                     } label: {
                         Label("Về chỗ đang đọc", systemImage: currentAbove ? "arrow.up" : "arrow.down")
                             .font(.system(size: 15, weight: .semibold))
@@ -424,7 +424,7 @@ struct BookReaderView: View {
             }
             .animation(.easeInOut(duration: 0.2), value: awayFromCurrent)
             .onAppear {
-                DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) { proxy.scrollTo(player.current, anchor: .center) }
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) { reveal(player.current, proxy, anchor: .center, duration: nil) }
                 #if DEBUG
                 // Chụp ảnh: lướt xuống cuối chương để hiện nút "Về chỗ đang đọc".
                 if ProcessInfo.processInfo.arguments.contains("-scrollaway") {
@@ -433,12 +433,27 @@ struct BookReaderView: View {
                         guard let b = player.book else { return }
                         let r = b.chapterRange(b.chapterIndex(of: player.current))
                         BookReaderView.debugLog("lướt đi: câu đang đọc \(player.current), lướt tới \(r.upperBound - 1)")
-                        proxy.scrollTo(max(0, r.upperBound - 1), anchor: .bottom)
+                        reveal(max(0, r.upperBound - 1), proxy, anchor: .bottom, duration: nil)
                     }
                 }
                 #endif
             }
         }
+    }
+
+    /// Cuộn tới một câu. Danh sách chỉ vẽ các đoạn gần màn hình, nên câu ở xa chưa có chỗ để cuộn tới:
+    /// cuộn tới đoạn chứa câu trước (đoạn nào cũng biết được), rồi mới tới đúng câu.
+    private func reveal(_ i: Int, _ proxy: ScrollViewProxy, anchor: UnitPoint, duration: Double?) {
+        var p = i
+        let start = book.map { $0.chapterRange($0.chapterIndex(of: i)).lowerBound } ?? 0
+        while p > start, player.paragraphEnds.indices.contains(p - 1), !player.paragraphEnds[p - 1] { p -= 1 }
+        func go(_ id: Int) {
+            if let d = duration { withAnimation(.easeInOut(duration: d)) { proxy.scrollTo(id, anchor: anchor) } }
+            else { proxy.scrollTo(id, anchor: anchor) }
+        }
+        if p == i { go(i); return }
+        proxy.scrollTo(p, anchor: anchor)
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.05) { go(i) }
     }
 
     /// Câu đang đọc không còn nằm trong phần chữ nhìn thấy (giữa hàng nút trên và thanh nghe dưới).

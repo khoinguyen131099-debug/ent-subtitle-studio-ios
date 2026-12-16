@@ -1,0 +1,13 @@
+name: Thử máy chạy
+on: workflow_dispatch
+jobs:
+  mac15arm:
+    runs-on: macos-15
+    timeout-minutes: 5
+    steps:
+      - run: uname -m; sysctl -n machdep.cpu.brand_string
+  mac26arm:
+    runs-on: macos-26
+    timeout-minutes: 5
+    steps:
+      - run: uname -m; sysctl -n machdep.cpu.brand_string

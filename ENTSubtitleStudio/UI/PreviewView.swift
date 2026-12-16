@@ -44,6 +44,7 @@ final class PreviewModel: ObservableObject {
     func build(key: String, video: URL, voice: URL?, warps: [Warp], spans: [(Double, Double)], mix: PreviewMix) async {
         if key == lastBuiltKey, player.url == video, player.player.currentItem != nil { return }
         let wasPlaying = player.player.rate != 0
+        PlayerModel.debug("bắt đầu dựng xem thử")
         building = true
         defer { building = false }
         errorText = nil
@@ -436,7 +437,10 @@ struct PreviewView: View {
             model.pendingSeek = s
         }
         if args.contains("-previewfull") {
-            DispatchQueue.main.asyncAfter(deadline: .now() + 3) { fullScreen = true }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 3) {
+                PlayerModel.debug("mở toàn màn hình")
+                fullScreen = true
+            }
         }
     }
     #endif

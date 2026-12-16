@@ -447,6 +447,8 @@ struct BookReaderView: View {
     /// Cuộn tới một câu. Danh sách chỉ vẽ các đoạn gần màn hình, nên câu ở xa chưa có chỗ để cuộn tới:
     /// cuộn tới đoạn chứa câu trước (đoạn nào cũng biết được), rồi mới tới đúng câu.
     private func reveal(_ i: Int, _ proxy: ScrollViewProxy, anchor: UnitPoint, duration: Double?) {
+        // Câu đang đọc ở phía trên chỗ sắp cuộn tới thì nút Về chỗ đang đọc chỉ mũi tên lên.
+        if i != player.current { lastAbove = player.current < i }
         var p = i
         let start = book.map { $0.chapterRange($0.chapterIndex(of: i)).lowerBound } ?? 0
         while p > start, player.paragraphEnds.indices.contains(p - 1), !player.paragraphEnds[p - 1] { p -= 1 }

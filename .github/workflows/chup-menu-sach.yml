@@ -81,6 +81,14 @@ jobs:
           xcrun simctl launch "$PHONE" vn.ent.subtitlestudio -demo; sleep 25
           rm -f "$D/Documents/xem-thu.log"
           shoot "$PHONE" iphone-10-xem-thu-toan-man-hinh -tab 6 -demovideo -previewat 5.5 -previewfull
+          sleep 14
+          xcrun simctl io "$PHONE" screenshot /tmp/iphone-10b.png >/dev/null 2>&1
+          sips -Z 1400 -s format jpeg -s formatOptions 72 /tmp/iphone-10b.png --out /tmp/iphone-10b.jpg >/dev/null
+          echo "== ANH-BAT-DAU iphone-10-xem-thu-28-giay =="; base64 -i /tmp/iphone-10b.jpg | fold -w 1000; echo "== ANH-KET-THUC iphone-10-xem-thu-28-giay =="
+          echo "== App xem thử còn chạy? =="; xcrun simctl spawn "$PHONE" launchctl list | grep -i subtitlestudio || echo "app đã tắt"
+          P=$(pgrep -f "ENTSubtitleStudio.app/ENTSubtitleStudio" | head -1 || true)
+          echo "== Luồng chính xem thử (pid $P) =="
+          [ -n "$P" ] && sample "$P" 3 -mayDie 2>/dev/null | sed -n '/Call graph/,/Total number/p' | sed -n '1,/Thread_[0-9]*$/p' | grep -E "ENTSubtitleStudio|SwiftUI|UIKit|AVF|CoreMedia|Preview|rotate|Orientation" | head -50 || true
           echo "== Nhật ký xem thử =="; cat "$D/Documents/xem-thu.log" || echo "không có"
           rm -f "$D/Documents/xem-thu.log"
           xcrun simctl terminate "$PHONE" vn.ent.subtitlestudio 2>/dev/null || true

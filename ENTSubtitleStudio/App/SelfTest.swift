@@ -12,6 +12,14 @@ enum SelfTest {
             Task.detached { () -> Void in await renderTest() }
             return
         }
+        if ProcessInfo.processInfo.arguments.contains("-booklive") {
+            Task.detached { () -> Void in await bookLive() }
+            return
+        }
+        if ProcessInfo.processInfo.arguments.contains("-bookresume") {
+            Task.detached { () -> Void in await bookResume() }
+            return
+        }
         guard ProcessInfo.processInfo.arguments.contains("-selftest") else { return }
         Task.detached { () -> Void in
             await run()
@@ -333,6 +341,87 @@ enum SelfTest {
             return (p.errors, pos)
         }
         log("SACH-DOC kết thúc: lỗi đọc \(fin.0) câu, vị trí đã lưu \(fin.1)")
+    }
+
+    // MARK: - Tắt hẳn app rồi mở lại: mỗi cuốn sách giữ chỗ đang nghe
+
+    private static func bookState(_ title: String) async -> String {
+        await MainActor.run {
+            let p = BookPlayer.shared
+            let live = String(format: "đang nghe câu %d +%.1fs", p.current + 1, p.positionInSentence())
+            guard let m = BookLibrary.shared.books.first(where: { $0.title == title }) else { return "\(title): không thấy" }
+            return String(format: "%@: %@, đã lưu xuống máy câu %d +%.1fs", title, live, m.position + 1, m.offset ?? 0)
+        }
+    }
+
+    private static func listen(_ m: BookMeta, until sentence: Int) async -> Bool {
+        await MainActor.run {
+            Task { @MainActor in
+                await BookPlayer.shared.open(m)
+                BookPlayer.shared.play()
+            }
+        }
+        for _ in 0..<160 {
+            try? await Task.sleep(nanoseconds: 500_000_000)
+            let st: (Int, String?) = await MainActor.run { (BookPlayer.shared.current, BookPlayer.shared.errorText) }
+            if let e = st.1 { log("SACH-LUU lỗi: \(e)"); return false }
+            if st.0 >= sentence { break }
+        }
+        try? await Task.sleep(nanoseconds: 2_600_000_000)
+        return true
+    }
+
+    /// Lần chạy 1: nghe sách A tới câu 4, chuyển sang sách B nghe tới câu 2, rồi cứ để đọc cho tới khi bị tắt hẳn.
+    private static func bookLive() async {
+        log("SACH-LUU-1 bắt đầu")
+        let built = BookText.build([BookPart(title: nil, text: BookLibrary.demoText)])
+        let books: (BookMeta, BookMeta)? = await MainActor.run {
+            guard let a = try? BookLibrary.shared.add(title: "Sách A", built: built),
+                  let b = try? BookLibrary.shared.add(title: "Sách B", built: built) else { return nil }
+            return (a, b)
+        }
+        guard let pair = books else { log("SACH-LUU-1 lỗi: không thêm được sách"); return }
+        let (a, b) = pair
+        guard await listen(a, until: 3) else { return }
+        log("SACH-LUU-1 " + (await bookState("Sách A")))
+        guard await listen(b, until: 1) else { return }
+        log("SACH-LUU-1 " + (await bookState("Sách B")))
+        let a2 = await bookState("Sách A")
+        log("SACH-LUU-1 sau khi chuyển sách, " + a2)
+        log("SACH-LUU-1 xong, vẫn đang đọc sách B, chờ tắt hẳn app")
+    }
+
+    /// Lần chạy 2 (mở lại sau khi bị tắt hẳn): app phải tự mở lại sách B đúng chỗ, sách A giữ chỗ riêng.
+    private static func bookResume() async {
+        log("SACH-LUU-2 bắt đầu")
+        var opened = ""
+        for _ in 0..<30 {
+            try? await Task.sleep(nanoseconds: 500_000_000)
+            opened = await MainActor.run { BookPlayer.shared.book?.title ?? "" }
+            if !opened.isEmpty { break }
+        }
+        let saved: String = await MainActor.run {
+            BookLibrary.shared.books.filter { $0.title == "Sách A" || $0.title == "Sách B" }
+                .map { String(format: "%@ câu %d +%.1fs", $0.title, $0.position + 1, $0.offset ?? 0) }
+                .joined(separator: "; ")
+        }
+        log("SACH-LUU-2 đọc lại từ máy: \(saved)")
+        let cur: Int = await MainActor.run { BookPlayer.shared.current }
+        log("SACH-LUU-2 app tự mở lại sách: \(opened.isEmpty ? "không" : opened), ở câu \(cur + 1), chưa tự đọc")
+        await MainActor.run { BookPlayer.shared.play() }
+        var started = false
+        for _ in 0..<80 {
+            try? await Task.sleep(nanoseconds: 250_000_000)
+            started = await MainActor.run { BookPlayer.shared.playing && BookPlayer.shared.bufferedSeconds > 0 }
+            if started { break }
+        }
+        try? await Task.sleep(nanoseconds: 300_000_000)
+        let pos: String = await MainActor.run {
+            String(format: "câu %d +%.1fs", BookPlayer.shared.current + 1, BookPlayer.shared.positionInSentence())
+        }
+        log("SACH-LUU-2 bấm đọc: bắt đầu ở \(pos) (\(started ? "có tiếng" : "chưa có tiếng"))")
+        await MainActor.run { BookPlayer.shared.pause() }
+        log("SACH-LUU-2 xong")
     }
 
     private static func residentMB() -> Double {

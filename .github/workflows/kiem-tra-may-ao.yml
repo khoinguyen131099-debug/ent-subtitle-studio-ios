@@ -54,3 +54,28 @@ jobs:
           xcrun simctl io "$UDID" screenshot /tmp/shot.png
           sips -Z 900 -s format jpeg -s formatOptions 60 /tmp/shot.png --out /tmp/shot.jpg >/dev/null
           echo "== ANH-BAT-DAU =="; base64 -i /tmp/shot.jpg | fold -w 1000; echo "== ANH-KET-THUC =="
+
+      - name: Thử tắt hẳn app rồi mở lại (chỗ đang nghe sách)
+        run: |
+          UDID=$(xcrun simctl list devices booted -j | python3 -c '
+          import json,sys
+          d=json.load(sys.stdin)["devices"]
+          print([x["udid"] for v in d.values() for x in v][0])')
+          DATA=$(xcrun simctl get_app_container "$UDID" vn.ent.subtitlestudio data)
+          LOG="$DATA/Documents/selftest.log"
+          xcrun simctl terminate "$UDID" vn.ent.subtitlestudio || true
+          sleep 2
+          rm -f "$LOG"
+          xcrun simctl launch "$UDID" vn.ent.subtitlestudio -booklive -tab 5
+          for i in $(seq 1 80); do grep -qE "SACH-LUU-1 xong|lỗi" "$LOG" 2>/dev/null && break; sleep 3; done
+          sleep 3
+          echo "== Tắt hẳn app (như vuốt tắt), không báo trước =="
+          xcrun simctl terminate "$UDID" vn.ent.subtitlestudio
+          sleep 3
+          xcrun simctl launch "$UDID" vn.ent.subtitlestudio -bookresume
+          for i in $(seq 1 60); do grep -qE "SACH-LUU-2 xong" "$LOG" 2>/dev/null && break; sleep 2; done
+          sleep 2
+          echo "== Nhật ký =="; cat "$LOG" || echo "không có nhật ký"
+          xcrun simctl io "$UDID" screenshot /tmp/resume.png
+          sips -Z 1400 -s format jpeg -s formatOptions 72 /tmp/resume.png --out /tmp/resume.jpg >/dev/null
+          echo "== ANH-BAT-DAU sach-mo-lai =="; base64 -i /tmp/resume.jpg | fold -w 1000; echo "== ANH-KET-THUC sach-mo-lai =="

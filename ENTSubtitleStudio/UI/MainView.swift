@@ -2,7 +2,7 @@
 import SwiftUI
 
 enum AppStep: Int, CaseIterable, Identifiable {
-    case capture = 1, translate, voice, video, books
+    case capture = 1, translate, voice, video, books, preview
     var id: Int { rawValue }
 
     var title: String {
@@ -12,6 +12,7 @@ enum AppStep: Int, CaseIterable, Identifiable {
         case .voice: return "3. Giọng đọc"
         case .video: return "4. Xuất video"
         case .books: return "5. Sách"
+        case .preview: return "6. Xem thử"
         }
     }
 
@@ -22,6 +23,7 @@ enum AppStep: Int, CaseIterable, Identifiable {
         case .voice: return "Đọc phụ đề bằng giọng Piper, tạo rãnh giọng"
         case .video: return "Ghép giọng và phụ đề vào video"
         case .books: return "Nghe sách .txt, .epub bằng giọng Piper"
+        case .preview: return "Xem video kèm phụ đề và giọng đọc, chưa cần xuất"
         }
     }
 
@@ -32,6 +34,7 @@ enum AppStep: Int, CaseIterable, Identifiable {
         case .voice: return "waveform"
         case .video: return "film"
         case .books: return "books.vertical"
+        case .preview: return "play.rectangle.on.rectangle"
         }
     }
 
@@ -42,6 +45,7 @@ enum AppStep: Int, CaseIterable, Identifiable {
         case .voice: return Color(hex: 0x5E9483)
         case .video: return Color(hex: 0xC0702E)
         case .books: return Color(hex: 0x8A6A2E)
+        case .preview: return Color(hex: 0x6A4FA0)
         }
     }
 }
@@ -99,8 +103,12 @@ struct MainView: View {
         }
         .background(Color(hex: 0xEDEAE4).ignoresSafeArea())
         .foregroundColor(Theme.text)
-        .onChange(of: step) { s in visited.insert(s) }
+        .onChange(of: step) { s in
+            visited.insert(s)
+            UserDefaults.standard.set(s.rawValue, forKey: "app.step")
+        }
         .onAppear {
+            restoreLastSession()
             #if DEBUG
             applyDebugLaunchArgs()
             #endif
@@ -219,6 +227,17 @@ struct MainView: View {
         .buttonStyle(.plain)
     }
 
+    /// Tắt hẳn app rồi mở lại: về đúng mục đang dùng, và mở lại sách đang nghe dở (không tự đọc).
+    private func restoreLastSession() {
+        let args = ProcessInfo.processInfo.arguments
+        if args.contains("-demo") || args.contains("-tab") { return }
+        if let s = AppStep(rawValue: UserDefaults.standard.integer(forKey: "app.step")), s != step {
+            visited.insert(s)
+            step = s
+        }
+        Task { await BookPlayer.shared.restoreLastBook() }
+    }
+
     #if DEBUG
     /// Chỉ dùng khi chụp ảnh màn hình trên máy ảo: -demo nạp phụ đề mẫu, -tab N mở bước N, -keys mở bảng khóa API.
     private func applyDebugLaunchArgs() {
@@ -310,6 +329,7 @@ struct MainView: View {
         case .voice: VoiceView(step: $step)
         case .video: RenderView(step: $step)
         case .books: BookView()
+        case .preview: PreviewView(active: step == .preview)
         }
     }
 

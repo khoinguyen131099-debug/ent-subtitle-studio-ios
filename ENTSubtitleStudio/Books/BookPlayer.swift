@@ -105,6 +105,11 @@ final class BookPlayer: ObservableObject {
     private var lastSave = Date.distantPast
     private var sleepTimer: Timer? = nil
     private var samplePlayer: AVAudioPlayer? = nil
+    private var saveTimer: Timer? = nil
+    /// Giây cần bỏ qua ở đầu câu đang đọc khi mở lại sách (nghe tiếp đúng chỗ đã dừng).
+    private var resumeOffset = 0.0
+    /// Sách đang mở lần trước (để tắt hẳn app rồi mở lại vẫn vào đúng sách).
+    static let lastOpenKey = "book.lastOpen"
     private(set) var errors = 0
 
     private init() {
@@ -129,21 +134,33 @@ final class BookPlayer: ObservableObject {
         nc.addObserver(forName: .AVAudioEngineConfigurationChange, object: engine, queue: .main) { [weak self] _ in
             Task { @MainActor in self?.engineChanged() }
         }
+        // App vào nền, bị tắt: ghi chỗ đang nghe xuống máy ngay.
+        for name in [UIApplication.willResignActiveNotification, UIApplication.didEnterBackgroundNotification,
+                     UIApplication.willTerminateNotification] {
+            nc.addObserver(forName: name, object: nil, queue: .main) { [weak self] _ in
+                MainActor.assumeIsolated { self?.savePosition(force: true) }
+            }
+        }
         setupRemote()
     }
 
     // MARK: - Mở, đóng sách
 
     func open(_ meta: BookMeta) async {
+        // Đang mở sách khác: ghi chỗ đang nghe của sách đó trước.
+        if book != nil { savePosition(force: true) }
         stopAll()
         do {
             let c = try await BookLibrary.shared.content(meta.id)
+            let saved = BookLibrary.shared.meta(meta.id) ?? meta
             sentences = c.sentences
             paragraphEnds = c.paragraphFlags()
-            book = meta
-            let pos = min(max(0, meta.position), max(0, c.sentences.count - 1))
+            book = saved
+            let pos = min(max(0, saved.position), max(0, c.sentences.count - 1))
             current = pos
             next = pos
+            resumeOffset = pos == saved.position ? (saved.offset ?? 0) : 0
+            UserDefaults.standard.set(saved.id, forKey: Self.lastOpenKey)
             updateNowPlaying()
         } catch {
             errorText = "Không mở được sách: \(error.localizedDescription)"
@@ -151,7 +168,8 @@ final class BookPlayer: ObservableObject {
     }
 
     func close() {
-        if let b = book { BookLibrary.shared.savePosition(b.id, current) }
+        savePosition(force: true)
+        UserDefaults.standard.removeObject(forKey: Self.lastOpenKey)
         stopAll()
         book = nil
         sentences = []
@@ -159,7 +177,16 @@ final class BookPlayer: ObservableObject {
         MPNowPlayingInfoCenter.default().nowPlayingInfo = nil
     }
 
+    /// Mở lại sách đang nghe dở lần trước (khi app vừa mở lại sau khi bị tắt hẳn). Không tự đọc.
+    func restoreLastBook() async {
+        guard book == nil, let id = UserDefaults.standard.string(forKey: Self.lastOpenKey),
+              let m = BookLibrary.shared.meta(id) else { return }
+        await open(m)
+    }
+
     private func stopAll() {
+        saveTimer?.invalidate()
+        saveTimer = nil
         playing = false
         waiting = false
         resetQueue(at: current)
@@ -204,6 +231,14 @@ final class BookPlayer: ObservableObject {
         pump()
         updateNowPlaying()
         startSleepTimer()
+        // Đang nghe: ghi chỗ đang nghe mỗi 2 giây (kể cả khi khóa màn hình).
+        saveTimer?.invalidate()
+        saveTimer = Timer.scheduledTimer(withTimeInterval: 2, repeats: true) { [weak self] _ in
+            MainActor.assumeIsolated {
+                guard let self, self.playing else { return }
+                self.savePosition(force: true)
+            }
+        }
     }
 
     func pause() {
@@ -212,6 +247,8 @@ final class BookPlayer: ObservableObject {
         playing = false
         waiting = false
         node.pause()
+        saveTimer?.invalidate()
+        saveTimer = nil
         savePosition(force: true)
         updateNowPlaying()
     }
@@ -258,6 +295,7 @@ final class BookPlayer: ObservableObject {
         segStart = 0
         pausedSample = nil
         bufferedSeconds = 0
+        resumeOffset = 0
         next = i
         sleepLimit = sleepChapter ? chapterEnd(after: i) : nil
     }
@@ -382,7 +420,13 @@ final class BookPlayer: ObservableObject {
     }
 
     private func schedule(_ i: Int, _ pcm: [Float]) {
-        let clip = Clip(index: i, pcm: pcm)
+        var clip = Clip(index: i, pcm: pcm)
+        if resumeOffset > 0, queue.isEmpty, history.isEmpty, i == current {
+            // Mở lại sách: nghe tiếp từ chỗ đã dừng trong câu (lùi 1 giây cho dễ theo).
+            let skip = Int(max(0, resumeOffset - 1) * AudioTools.sampleRate)
+            clip.offset = min(skip, max(0, pcm.count - 1))
+        }
+        resumeOffset = 0
         queue.append(clip)
         bufferedSeconds += clip.seconds
         waiting = false
@@ -542,9 +586,11 @@ final class BookPlayer: ObservableObject {
 
     private func savePosition(force: Bool) {
         guard let b = book else { return }
-        if force || Date().timeIntervalSince(lastSave) > 4 {
+        if force || Date().timeIntervalSince(lastSave) > 2 {
             lastSave = Date()
-            BookLibrary.shared.savePosition(b.id, current)
+            // Chỗ trong câu: phần đã nghe của câu đang phát; chưa có âm thanh thì giữ chỗ đang chờ mở lại.
+            let off = queue.first?.index == current ? positionInSentence() : resumeOffset
+            BookLibrary.shared.savePosition(b.id, current, offset: off)
             if let m = BookLibrary.shared.meta(b.id) { book = m }
         }
     }

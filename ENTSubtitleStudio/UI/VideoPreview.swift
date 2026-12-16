@@ -13,7 +13,18 @@ final class PlayerModel: ObservableObject {
     func open(_ url: URL) {
         close()
         if url.startAccessingSecurityScopedResource() { scopedURL = url }
-        player.replaceCurrentItem(with: AVPlayerItem(url: url))
+        attach(AVPlayerItem(url: url), url: url)
+    }
+
+    /// Phát một bản ghép sẵn (video + giọng đọc) thay cho tệp video; url chỉ để biết đang mở video nào.
+    func open(item: AVPlayerItem, url: URL, at seconds: Double = 0) {
+        close()
+        attach(item, url: url)
+        if seconds > 0 { time = seconds; seek(seconds) }
+    }
+
+    private func attach(_ item: AVPlayerItem, url: URL) {
+        player.replaceCurrentItem(with: item)
         self.url = url
         observer = player.addPeriodicTimeObserver(forInterval: CMTime(seconds: 0.2, preferredTimescale: 600), queue: .main) { [weak self] t in
             Task { @MainActor in self?.time = t.seconds }

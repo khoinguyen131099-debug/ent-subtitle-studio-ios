@@ -15,6 +15,8 @@ struct BookMeta: Codable, Identifiable, Hashable {
     var count: Int
     var chapters: [BookChapter]
     var position: Int
+    /// Giây đã nghe trong câu đang đọc dở (để mở lại nghe tiếp đúng chỗ, không đọc lại từ đầu câu).
+    var offset: Double? = nil
 
     var progress: Double { count > 0 ? Double(min(count, position + 1)) / Double(count) : 0 }
 
@@ -114,10 +116,11 @@ final class BookLibrary: ObservableObject {
 
     func meta(_ id: String) -> BookMeta? { books.first { $0.id == id } }
 
-    /// Ghi nhớ câu đang đọc.
-    func savePosition(_ id: String, _ position: Int) {
+    /// Ghi nhớ câu đang đọc (và chỗ trong câu) xuống máy ngay, để tắt hẳn app vẫn không mất dấu.
+    func savePosition(_ id: String, _ position: Int, offset: Double = 0) {
         guard let i = books.firstIndex(where: { $0.id == id }) else { return }
         books[i].position = position
+        books[i].offset = offset > 0.3 ? (offset * 10).rounded() / 10 : nil
         books[i].lastRead = Date()
         saveIndex()
     }

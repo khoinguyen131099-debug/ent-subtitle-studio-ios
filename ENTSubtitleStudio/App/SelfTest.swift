@@ -191,13 +191,15 @@ enum SelfTest {
         let phrases = ["Âm thanh của thầy vẫn tốt", "chúng ta đang được ghi hình lại rồi ạ", "Vì vậy, mời thầy bắt đầu",
                        "lớp chuyên đề về chóng mặt", "Trước hết,", "xin kính chào bác sĩ và các đồng nghiệp",
                        "chúng tôi xin cảm ơn thầy đã nhận lời", "bệnh nhân bị viêm tai giữa ứ dịch kéo dài"]
-        let lines = (0..<300).map { i in
-            DubLine(position: i + 1, start: Double(i) * 2.2, end: Double(i) * 2.2 + 2.0, text: phrases[i % phrases.count] + " số \(i + 1)")
+        var lines: [DubLine] = []
+        for i in 0..<300 {
+            let start: Double = Double(i) * 2.2
+            let text: String = phrases[i % phrases.count] + " số " + String(i + 1)
+            lines.append(DubLine(position: i + 1, start: start, end: start + 2.0, text: text))
         }
+        let dir = SpeechCache.root.appendingPathComponent(SpeechCache.hash("selftest-long"))
+        try? FileManager.default.removeItem(at: dir)
         let cache = SpeechCache(engineKey: "selftest-long")
-        for f in (try? FileManager.default.contentsOfDirectory(atPath: SpeechCache.root.appendingPathComponent(SpeechCache.hash("selftest-long")).path)) ?? [] {
-            try? FileManager.default.removeItem(at: SpeechCache.root.appendingPathComponent(SpeechCache.hash("selftest-long")).appendingPathComponent(f))
-        }
         var o = DubOptions()
         o.fit = .speedUp
         for round in 1...2 {

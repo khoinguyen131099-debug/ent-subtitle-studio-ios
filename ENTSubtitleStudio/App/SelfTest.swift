@@ -156,6 +156,11 @@ enum SelfTest {
         engine.sample(lines: lines, from: 2, settings: settings)
         for _ in 0..<480 where engine.sampling { try? await Task.sleep(nanoseconds: 250_000_000) }
         engine.stopPlaying()
+        var made: URL? = nil
+        engine.start(lines: lines, total: 52, settings: settings, outputName: "thu-ca-ranh") { url, _, _ in made = url }
+        try? await Task.sleep(nanoseconds: 300_000_000)
+        for _ in 0..<480 where engine.running { try? await Task.sleep(nanoseconds: 250_000_000) }
+        log("BUOC3 tạo cả rãnh: " + (made.map { $0.lastPathComponent } ?? "không có tệp"))
         for l in engine.log { log("BUOC3 nhật ký: " + l.text) }
     }
 
@@ -176,6 +181,21 @@ enum SelfTest {
             log("đọc xong \(samples.count) mẫu, đỉnh \(peak), mất \(String(format: "%.1f", Date().timeIntervalSince(t1))) giây")
             log(samples.count > 10000 && peak > 0.01 ? "GIONG ok" : "GIONG lỗi: âm thanh rỗng")
             await stepThreeTest(voice: v.id)
+            let docs = AppPaths.documents
+            for (name, rate) in [("aac-96k", 96000), ("aac-64k", 64000)] {
+                let url = docs.appendingPathComponent(name + ".m4a")
+                do {
+                    try AudioTools.write(samples, to: url, settings: [AVFormatIDKey: kAudioFormatMPEG4AAC,
+                        AVSampleRateKey: AudioTools.sampleRate, AVNumberOfChannelsKey: 1, AVEncoderBitRateKey: rate])
+                    log("GHI \(name) ok")
+                } catch { log("GHI \(name) lỗi: \(error.localizedDescription)") }
+            }
+            do {
+                let url = docs.appendingPathComponent("rank.m4a")
+                try AudioTools.write(samples, to: url)
+                let back = try AudioTools.decodeFile(url)
+                log(String(format: "GHI m4a ok, đọc lại %.2f giây (gốc %.2f)", AudioTools.seconds(back), AudioTools.seconds(samples)))
+            } catch { log("GHI m4a lỗi: \(error.localizedDescription)") }
             log(samples.count > 10000 && peak > 0.01 ? "DONE ok" : "DONE lỗi: âm thanh rỗng")
         } catch {
             log("DONE lỗi: \(error.localizedDescription)")

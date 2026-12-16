@@ -173,29 +173,45 @@ enum AudioTools {
     }
 
     /// Ghi Float đơn kênh 24 kHz thành .m4a (AAC) hoặc .wav theo đuôi tệp.
+    /// Bộ nén AAC của iPhone/iPad không nhận 96 kbps cho tiếng đơn kênh 24 kHz (lỗi 560226676, "!dat"),
+    /// nên thử 64 kbps trước, rồi để máy tự chọn mức nén.
     static func write(_ samples: [Float], to url: URL) throws {
-        try? FileManager.default.removeItem(at: url)
-        let settings: [String: Any]
         if url.pathExtension.lowercased() == "wav" {
-            settings = [AVFormatIDKey: kAudioFormatLinearPCM, AVSampleRateKey: sampleRate, AVNumberOfChannelsKey: 1,
-                        AVLinearPCMBitDepthKey: 16, AVLinearPCMIsFloatKey: false, AVLinearPCMIsBigEndianKey: false]
-        } else {
-            settings = [AVFormatIDKey: kAudioFormatMPEG4AAC, AVSampleRateKey: sampleRate, AVNumberOfChannelsKey: 1,
-                        AVEncoderBitRateKey: 96000]
+            try write(samples, to: url, settings: [AVFormatIDKey: kAudioFormatLinearPCM, AVSampleRateKey: sampleRate,
+                                                   AVNumberOfChannelsKey: 1, AVLinearPCMBitDepthKey: 16,
+                                                   AVLinearPCMIsFloatKey: false, AVLinearPCMIsBigEndianKey: false])
+            return
         }
-        let file = try AVAudioFile(forWriting: url, settings: settings, commonFormat: .pcmFormatFloat32, interleaved: false)
-        let chunk = 65536
-        var start = 0
-        while start < samples.count {
-            let n = min(chunk, samples.count - start)
-            guard let buf = AVAudioPCMBuffer(pcmFormat: monoFormat, frameCapacity: AVAudioFrameCount(n)),
-                  let ch = buf.floatChannelData else { break }
-            samples.withUnsafeBufferPointer { src in
-                if let base = src.baseAddress { ch[0].update(from: base + start, count: n) }
+        let aac: [String: Any] = [AVFormatIDKey: kAudioFormatMPEG4AAC, AVSampleRateKey: sampleRate, AVNumberOfChannelsKey: 1]
+        var withRate = aac
+        withRate[AVEncoderBitRateKey] = 64000
+        do {
+            try write(samples, to: url, settings: withRate)
+        } catch {
+            try write(samples, to: url, settings: aac)
+        }
+    }
+
+    static func write(_ samples: [Float], to url: URL, settings: [String: Any]) throws {
+        try? FileManager.default.removeItem(at: url)
+        do {
+            let file = try AVAudioFile(forWriting: url, settings: settings, commonFormat: .pcmFormatFloat32, interleaved: false)
+            let chunk = 65536
+            var start = 0
+            while start < samples.count {
+                let n = min(chunk, samples.count - start)
+                guard let buf = AVAudioPCMBuffer(pcmFormat: monoFormat, frameCapacity: AVAudioFrameCount(n)),
+                      let ch = buf.floatChannelData else { break }
+                samples.withUnsafeBufferPointer { src in
+                    if let base = src.baseAddress { ch[0].update(from: base + start, count: n) }
+                }
+                buf.frameLength = AVAudioFrameCount(n)
+                try file.write(from: buf)
+                start += n
             }
-            buf.frameLength = AVAudioFrameCount(n)
-            try file.write(from: buf)
-            start += n
+        } catch {
+            try? FileManager.default.removeItem(at: url)
+            throw error
         }
     }
 

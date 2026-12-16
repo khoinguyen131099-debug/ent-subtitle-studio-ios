@@ -17,7 +17,7 @@ jobs:
 
       - name: Chuẩn bị
         run: |
-          brew install xcodegen
+          brew install xcodegen ffmpeg
           bash scripts/fetch-sherpa.sh
           xcodegen generate
 

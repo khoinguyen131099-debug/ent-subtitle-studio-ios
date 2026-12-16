@@ -80,37 +80,19 @@ jobs:
           # Lần mở đầu trên máy Intel rất chậm, iOS có thể tắt app: mở trước một lần cho ấm máy.
           xcrun simctl launch "$PHONE" vn.ent.subtitlestudio -demo; sleep 25
           rm -f "$D/Documents/xem-thu.log"
-          shoot "$PHONE" iphone-10-xem-thu-toan-man-hinh -tab 6 -demovideo -previewat 5.5 -previewfull
-          sleep 14
-          xcrun simctl io "$PHONE" screenshot /tmp/iphone-10b.png >/dev/null 2>&1
-          sips -Z 1400 -s format jpeg -s formatOptions 72 /tmp/iphone-10b.png --out /tmp/iphone-10b.jpg >/dev/null
-          echo "== ANH-BAT-DAU iphone-10-xem-thu-28-giay =="; base64 -i /tmp/iphone-10b.jpg | fold -w 1000; echo "== ANH-KET-THUC iphone-10-xem-thu-28-giay =="
-          if [ -f "$D/Documents/toan-man-hinh.jpg" ]; then
-            echo "== ANH-BAT-DAU app-tu-chup-toan-man-hinh =="; base64 -i "$D/Documents/toan-man-hinh.jpg" | fold -w 1000; echo "== ANH-KET-THUC app-tu-chup-toan-man-hinh =="
-          fi
-          echo "== App xem thử còn chạy? =="; xcrun simctl spawn "$PHONE" launchctl list | grep -i subtitlestudio || echo "app đã tắt"
-          P=$(pgrep -f "ENTSubtitleStudio.app/ENTSubtitleStudio" | head -1 || true)
-          echo "== Luồng chính xem thử (pid $P) =="
-          [ -n "$P" ] && sample "$P" 3 -mayDie 2>/dev/null | sed -n '/Call graph/,/Total number/p' | sed -n '1,/Thread_[0-9]*$/p' | grep -E "ENTSubtitleStudio|SwiftUI|UIKit|AVF|CoreMedia|Preview|rotate|Orientation" | head -50 || true
-          echo "== Nhật ký xem thử =="; cat "$D/Documents/xem-thu.log" || echo "không có"
           rm -f "$D/Documents/xem-thu.log"
           xcrun simctl terminate "$PHONE" vn.ent.subtitlestudio 2>/dev/null || true
           sleep 1
-          xcrun simctl launch "$PHONE" vn.ent.subtitlestudio -demo -tab 5 -demobook -longbook -openbook -scrollaway
-          for t in 8 16; do
-            sleep 8
-            NAME=iphone-8-sach-$t-giay
-            xcrun simctl io "$PHONE" screenshot "/tmp/$NAME.png" >/dev/null 2>&1
-            sips -Z 1400 -s format jpeg -s formatOptions 72 "/tmp/$NAME.png" --out "/tmp/$NAME.jpg" >/dev/null
-            echo "== ANH-BAT-DAU $NAME =="; base64 -i "/tmp/$NAME.jpg" | fold -w 1000; echo "== ANH-KET-THUC $NAME =="
-          done
+          xcrun simctl launch "$PHONE" vn.ent.subtitlestudio -demo -tab 5 -demobook -longbook -openbook -autoadvance
+          sleep 6
+          xcrun simctl io "$PHONE" recordVideo --codec=h264 --force /tmp/chuyen-cau.mp4 &
+          REC=$!
+          sleep 20
+          kill -INT $REC; wait $REC || true
+          ls -l /tmp/chuyen-cau.mp4
+          ffmpeg -loglevel error -y -i /tmp/chuyen-cau.mp4 -vf "fps=15,scale=360:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=96[p];[b][p]paletteuse=dither=bayer" /tmp/chuyen-cau.gif
+          ls -l /tmp/chuyen-cau.gif
+          echo "== ANH-BAT-DAU chuyen-cau-gif =="; base64 -i /tmp/chuyen-cau.gif | fold -w 1000; echo "== ANH-KET-THUC chuyen-cau-gif =="
           echo "== Nhật ký sách =="; cat "$D/Documents/xem-thu.log" 2>&1 || echo "không có"
-          echo "== App còn chạy? =="; xcrun simctl spawn "$PHONE" launchctl list | grep -i subtitlestudio || echo "app đã tắt"
-          P=$(pgrep -f "ENTSubtitleStudio.app/ENTSubtitleStudio" | head -1 || true)
-          echo "== Luồng chính (pid $P) =="
-          [ -n "$P" ] && sample "$P" 3 -mayDie 2>/dev/null | sed -n '/Call graph/,/Total number/p' | grep -E "Thread_|main-thread|ENTSubtitleStudio|SwiftUI|Book|reveal" | head -60 || true
-          echo "== Báo lỗi =="
-          F=$(ls -t ~/Library/Logs/DiagnosticReports/ENTSubtitleStudio* 2>/dev/null | head -1)
-          [ -n "$F" ] && head -c 6000 "$F" | grep -E '"exception"|"termination"|ENTSubtitleStudio|"symbol"|"type"|crashed|Thread' | head -60 || echo "không có báo lỗi"
           xcrun simctl shutdown "$PHONE"
 

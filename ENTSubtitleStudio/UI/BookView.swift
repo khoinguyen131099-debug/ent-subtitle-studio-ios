@@ -206,6 +206,10 @@ struct BookReaderView: View {
     /// Phần chữ nhìn thấy được (từ dưới hàng nút trên tới trên thanh nghe), theo tọa độ của khung cuộn.
     @State private var visible: ClosedRange<CGFloat> = 0...0
     @State private var lastAbove = false
+    /// Câu đang đọc lần trước, để biết câu mới có nằm ngay cạnh hay nhảy xa.
+    @State private var lastIndex = -1
+    /// Dải tô sáng dùng chung để trượt từ câu này sang câu kế.
+    @Namespace private var highlight
     /// Thanh nghe thu nhỏ thành bong bóng nổi để lướt cả trang; bấm bong bóng để mở lại.
     @AppStorage("book.miniBar") private var miniBar = false
     @AppStorage("book.bubbleLeft") private var bubbleLeft = false
@@ -357,7 +361,13 @@ struct BookReaderView: View {
                                     .foregroundColor(Theme.text)
                                     .padding(.horizontal, 6).padding(.vertical, 3)
                                     .frame(maxWidth: .infinity, alignment: .leading)
-                                    .background(RoundedRectangle(cornerRadius: 6).fill(i == player.current ? Theme.promptButton.opacity(0.55) : Color.clear))
+                                    .background {
+                                        if i == player.current {
+                                            RoundedRectangle(cornerRadius: 6, style: .continuous)
+                                                .fill(Theme.promptButton.opacity(0.55))
+                                                .matchedGeometryEffect(id: "toSang", in: highlight)
+                                        }
+                                    }
                                     .contentShape(Rectangle())
                                     .onTapGesture { player.jump(to: i, play: true) }
                                     .background {
@@ -385,6 +395,8 @@ struct BookReaderView: View {
                     }
                 }
                 .padding(.horizontal, 16).padding(.vertical, 14)
+                // Đổi câu: dải tô sáng trượt êm sang câu mới.
+                .animation(.spring(response: 0.45, dampingFraction: 0.9), value: player.current)
                 .frame(maxWidth: 820)
                 .frame(maxWidth: .infinity)
             }
@@ -403,8 +415,9 @@ struct BookReaderView: View {
             }
             .simultaneousGesture(DragGesture().onChanged { _ in following = false })
             .onChange(of: player.current) { i in
+                defer { lastIndex = i }
                 guard following else { return }
-                reveal(i, proxy, anchor: .center, duration: 0.25)
+                follow(i, from: lastIndex, proxy)
             }
             .overlay(alignment: .bottom) {
                 if awayFromCurrent && book != nil {
@@ -459,6 +472,23 @@ struct BookReaderView: View {
         // Cuộn tới đoạn trước (đoạn nào danh sách cũng biết), chờ vẽ xong rồi mới tới đúng câu.
         proxy.scrollTo(p.paragraphID, anchor: anchor)
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.08) { go(i) }
+    }
+
+    /// Đọc tới câu kế: chữ đứng yên khi câu mới còn nằm thoải mái trong tầm mắt; câu xuống gần đáy
+    /// thì trang cuộn chậm, đưa câu lên khoảng một phần ba màn hình. Nhảy xa thì cuộn thẳng tới.
+    private func follow(_ i: Int, from last: Int, _ proxy: ScrollViewProxy) {
+        let h = visible.upperBound - visible.lowerBound
+        let nearby = last >= 0 && abs(i - last) <= 2
+        guard nearby, let r = currentRect, h > 0 else {
+            reveal(i, proxy, anchor: .center, duration: 0.35)
+            return
+        }
+        let top = visible.lowerBound, bottom = visible.lowerBound + h * 0.62
+        if i > last, r.minY > top + 8, r.maxY < bottom { return }
+        if i < last, r.minY > top + h * 0.12, r.maxY < visible.upperBound - 8 { return }
+        withAnimation(.easeInOut(duration: 0.7)) {
+            proxy.scrollTo(i, anchor: UnitPoint(x: 0.5, y: 0.3))
+        }
     }
 
     /// Câu đang đọc không còn nằm trong phần chữ nhìn thấy (giữa hàng nút trên và thanh nghe dưới).

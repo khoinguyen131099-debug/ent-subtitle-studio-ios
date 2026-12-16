@@ -326,6 +326,14 @@ struct MainView: View {
                     await BookPlayer.shared.open(b)
                     PlayerModel.debug("đã mở sách: \(BookPlayer.shared.sentences.count) câu")
                     BookPlayer.shared.jump(to: 2)
+                    // Quay video thử: tự chuyển câu mỗi 1,4 giây như đang nghe.
+                    if args.contains("-autoadvance") {
+                        try? await Task.sleep(nanoseconds: 2_000_000_000)
+                        for _ in 0..<14 {
+                            BookPlayer.shared.jump(to: BookPlayer.shared.current + 1, play: false)
+                            try? await Task.sleep(nanoseconds: 1_400_000_000)
+                        }
+                    }
                 }
             }
         }

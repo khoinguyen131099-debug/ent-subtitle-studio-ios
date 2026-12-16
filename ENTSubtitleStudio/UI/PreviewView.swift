@@ -185,7 +185,6 @@ struct PreviewView: View {
     @State private var picking = false
     @State private var pickKind: PickKind = .video
     @State private var chosenDefaults = false
-    @State private var fullScreen = false
 
     enum PickKind {
         case video, srt, voice
@@ -285,9 +284,6 @@ struct PreviewView: View {
         } message: { Text(model.errorText ?? "") }
         #if DEBUG
         .onAppear { applyDebugArgs() }
-        .fullScreenCover(isPresented: $fullScreen) {
-            PreviewFullScreen(model: model, player: model.player, cues: cues)
-        }
         #endif
     }
 
@@ -298,7 +294,7 @@ struct PreviewView: View {
         if video != nil {
             VStack(spacing: 10) {
                 PreviewScreen(player: model.player, cues: cues, building: model.building,
-                              onExpand: { fullScreen = true })
+                              onExpand: { openFullScreen() })
                 PreviewTransport(model: model, player: model.player)
             }
         } else {
@@ -423,6 +419,15 @@ struct PreviewView: View {
         }
     }
 
+    /// Vẽ Xem thử phủ lên cả app (không dùng màn hình phủ riêng của iOS, vì màn hình đó
+    /// trên iPhone chỉ chịu cầm dọc nên không xoay ngang được).
+    private func openFullScreen() {
+        FullScreenPresenter.shared.content = AnyView(
+            PreviewFullScreen(model: model, player: model.player, cues: cues,
+                              onClose: { FullScreenPresenter.shared.content = nil })
+        )
+    }
+
     #if DEBUG
     /// Chụp ảnh trên máy ảo: -demovideo nạp Tài liệu/test.mp4 và giong.m4a, -previewat N nhảy tới giây N.
     private func applyDebugArgs() {
@@ -439,7 +444,7 @@ struct PreviewView: View {
         if args.contains("-previewfull") {
             DispatchQueue.main.asyncAfter(deadline: .now() + 3) {
                 PlayerModel.debug("mở toàn màn hình")
-                fullScreen = true
+                openFullScreen()
             }
         }
     }
@@ -509,7 +514,7 @@ private struct PreviewFullScreen: View {
     @ObservedObject var model: PreviewModel
     @ObservedObject var player: PlayerModel
     let cues: [Cue]
-    @Environment(\.dismiss) private var dismiss
+    var onClose: () -> Void
     @State private var controls = true
     @State private var wasPortrait = false
     @State private var hideTask: DispatchWorkItem? = nil
@@ -572,7 +577,7 @@ private struct PreviewFullScreen: View {
     private func close() {
         hideTask?.cancel()
         if wasPortrait { rotate(toLandscape: false) }
-        dismiss()
+        withAnimation(.easeInOut(duration: 0.2)) { onClose() }
     }
 
     /// Chỉ xoay trên iPhone; iPad dùng đúng chiều đang cầm.
@@ -594,7 +599,7 @@ private struct PreviewFullScreen: View {
             scene.requestGeometryUpdate(.iOS(interfaceOrientations: .landscapeRight)) { e in
                 PlayerModel.debug("xoay ngang lỗi: \(e.localizedDescription)")
             }
-            PlayerModel.debug("xin xoay ngang")
+            PlayerModel.debug("xin xoay ngang (app cho phép \(UIApplication.shared.supportedInterfaceOrientations(for: scene.windows.first).rawValue), màn gốc cho phép \(scene.windows.first?.rootViewController?.supportedInterfaceOrientations.rawValue ?? 0))")
             #if DEBUG
             DispatchQueue.main.asyncAfter(deadline: .now() + 2) {
                 PlayerModel.debug("sau 2 giây: nằm ngang=\(scene.interfaceOrientation.isLandscape)")
@@ -673,4 +678,10 @@ private struct PreviewTransport: View {
         .buttonStyle(.plain)
         .accessibilityLabel(label)
     }
+}
+
+/// Giữ màn hình Xem thử toàn màn hình để app vẽ phủ lên trên cùng.
+final class FullScreenPresenter: ObservableObject {
+    static let shared = FullScreenPresenter()
+    @Published var content: AnyView? = nil
 }

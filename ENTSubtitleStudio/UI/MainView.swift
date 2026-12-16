@@ -53,6 +53,7 @@ enum AppStep: Int, CaseIterable, Identifiable {
 struct MainView: View {
     @EnvironmentObject var project: ProjectModel
     @EnvironmentObject var engine: TranslationEngine
+    @ObservedObject private var fullScreen = FullScreenPresenter.shared
     @State private var step: AppStep = .translate
     @State private var showKeys = false
     @State private var showAbout = false
@@ -101,6 +102,13 @@ struct MainView: View {
             }
             .ignoresSafeArea(.container)
         }
+        // Xem thử toàn màn hình phủ lên mọi thứ, kể cả các nút nổi.
+        .overlay {
+            if let full = fullScreen.content {
+                full.transition(.opacity)
+            }
+        }
+        .statusBarHidden(fullScreen.content != nil)
         .background(Color(hex: 0xEDEAE4).ignoresSafeArea())
         .foregroundColor(Theme.text)
         .onChange(of: step) { s in

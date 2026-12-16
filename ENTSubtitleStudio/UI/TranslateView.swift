@@ -185,7 +185,7 @@ struct TranslateView: View {
         VStack(spacing: 14) {
             Image(systemName: "doc.text").font(.system(size: 44)).foregroundColor(Theme.progress)
             Text("Chưa có phụ đề").font(.title3.weight(.semibold))
-            Text("Nhập file .srt tiếng Anh từ Tệp, iCloud Drive hoặc USB. App giữ nguyên ID, thời gian và bảng mã của file gốc.")
+            Text("Nhập file .srt (tiếng Anh, Trung, Nhật, Hàn…) từ Tệp, iCloud Drive hoặc USB. App giữ nguyên ID, thời gian và bảng mã của file gốc.")
                 .multilineTextAlignment(.center).foregroundColor(Theme.muted).frame(maxWidth: 420)
             Button { pick(.srt) } label: { Label("Nhập phụ đề", systemImage: "square.and.arrow.down") }
                 .buttonStyle(PrimaryButtonStyle())

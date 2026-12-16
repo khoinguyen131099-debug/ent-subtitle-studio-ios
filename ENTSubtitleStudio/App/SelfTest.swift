@@ -449,6 +449,7 @@ enum SelfTest {
             let peak = samples.reduce(Float(0)) { (m: Float, x: Float) -> Float in max(m, abs(x)) }
             log("đọc xong \(samples.count) mẫu, đỉnh \(peak), mất \(String(format: "%.1f", Date().timeIntervalSince(t1))) giây")
             log(samples.count > 10000 && peak > 0.01 ? "GIONG ok" : "GIONG lỗi: âm thanh rỗng")
+            log("NHAN-DANG " + LocalASR.languages.map { "\($0.0)=\(LocalASR.exists($0.0) ? "có" : "không")" }.joined(separator: " "))
             await bookTest(voiceName: voice.name)
             await speedTest(voice)
             await stepThreeTest(voice: v.id)

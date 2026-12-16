@@ -6,13 +6,18 @@ import Speech
 enum LocalASR {
     static let languages: [(String, String)] = [("en-US", "Tiếng Anh (Mỹ)"), ("en-GB", "Tiếng Anh (Anh)"),
                                                 ("vi-VN", "Tiếng Việt"), ("fr-FR", "Tiếng Pháp"),
-                                                ("zh-CN", "Tiếng Trung"), ("ja-JP", "Tiếng Nhật")]
+                                                ("zh-CN", "Tiếng Trung"), ("ja-JP", "Tiếng Nhật"),
+                                                ("ko-KR", "Tiếng Hàn")]
 
     static func authorize() async -> Bool {
         let status: SFSpeechRecognizerAuthorizationStatus = await withCheckedContinuation { cont in
             SFSpeechRecognizer.requestAuthorization { cont.resume(returning: $0) }
         }
         return status == .authorized
+    }
+
+    static func exists(_ locale: String) -> Bool {
+        SFSpeechRecognizer(locale: Locale(identifier: locale)) != nil
     }
 
     static func onDeviceSupported(_ locale: String) -> Bool {

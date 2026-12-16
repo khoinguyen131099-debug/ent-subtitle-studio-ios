@@ -39,14 +39,9 @@ struct BookLibraryView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 12) {
                 GroupBoxView(title: "Thêm sách") {
-                    HStack(spacing: 8) {
-                        Button { importing = true } label: { Label("Thêm tệp", systemImage: "doc.badge.plus") }
-                            .buttonStyle(PrimaryButtonStyle())
-                        Button { pasting = true } label: { Label("Dán chữ", systemImage: "doc.on.clipboard") }
-                            .buttonStyle(SoftButtonStyle())
-                        Spacer(minLength: 0)
-                        Button { showSettings = true } label: { Label("Giọng đọc", systemImage: "slider.horizontal.3") }
-                            .buttonStyle(SoftButtonStyle())
+                    ViewThatFits(in: .horizontal) {
+                        addButtons(voiceLabel: true)
+                        addButtons(voiceLabel: false)
                     }
                     if let busy { HStack { ProgressView(); Text(busy).font(.footnote).foregroundColor(Theme.muted) } }
                     Text("Nhận tệp .txt, .epub, .html. Sách được chia chương và chia câu tự động, đọc bằng giọng Piper ngay trên máy, không cần mạng. Nghe tiếp được khi khóa màn hình; app nhớ chỗ bạn đang đọc.")
@@ -113,6 +108,25 @@ struct BookLibraryView: View {
         }
         .padding(10)
         .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Theme.background))
+    }
+
+    private func addButtons(voiceLabel: Bool) -> some View {
+        HStack(spacing: 8) {
+            Button { importing = true } label: { Label("Thêm tệp", systemImage: "doc.badge.plus").lineLimit(1).fixedSize() }
+                .buttonStyle(PrimaryButtonStyle())
+            Button { pasting = true } label: { Label("Dán chữ", systemImage: "doc.on.clipboard").lineLimit(1).fixedSize() }
+                .buttonStyle(SoftButtonStyle())
+            Spacer(minLength: 0)
+            Button { showSettings = true } label: {
+                if voiceLabel {
+                    Label("Giọng đọc", systemImage: "slider.horizontal.3").lineLimit(1).fixedSize()
+                } else {
+                    Image(systemName: "slider.horizontal.3")
+                }
+            }
+            .buttonStyle(SoftButtonStyle())
+            .accessibilityLabel("Giọng đọc")
+        }
     }
 
     private func addDemo() {
@@ -317,45 +331,59 @@ struct BookReaderView: View {
                 Text(player.voiceTitle.isEmpty ? "" : "Giọng \(player.voiceTitle)").font(.footnote).foregroundColor(Theme.muted).lineLimit(1)
             }
             ProgressView(value: min(1, player.bufferedSeconds / Double(max(1, settings.aheadMinutes * 60)))).tint(Theme.progress)
-            HStack(spacing: 10) {
+            HStack(spacing: 6) {
                 Menu {
                     ForEach(BookSettings.rates, id: \.self) { r in
                         Button(BookSettingsSheet.rateText(r)) { player.setRate(r) }
                     }
-                } label: { Text(BookSettingsSheet.rateText(settings.rate)).frame(minWidth: 44) }
-                    .buttonStyle(SoftButtonStyle())
+                } label: {
+                    Text(BookSettingsSheet.rateText(settings.rate)).font(.system(size: 14, weight: .semibold))
+                        .lineLimit(1).fixedSize()
+                        .padding(.horizontal, 10).frame(minWidth: 46).frame(height: 40)
+                        .glass(Capsule(), shadow: false)
+                }
+                .accessibilityLabel("Tốc độ đọc")
                 Spacer(minLength: 0)
-                Button { player.previous() } label: { Image(systemName: "backward.end.fill").font(.system(size: 20)).frame(width: 44, height: 44) }
+                Button { player.previous() } label: { Image(systemName: "backward.end.fill").font(.system(size: 19)).frame(width: 40, height: 44) }
                     .accessibilityLabel("Câu trước")
                 Button { player.toggle() } label: {
                     Image(systemName: player.playing ? "pause.fill" : "play.fill")
-                        .font(.system(size: 26, weight: .semibold)).foregroundColor(.white)
-                        .frame(width: 60, height: 60)
+                        .font(.system(size: 24, weight: .semibold)).foregroundColor(.white)
+                        .frame(width: 56, height: 56)
                         .background(Circle().fill(Theme.primary))
+                        .shadow(color: Theme.primary.opacity(0.35), radius: 8, y: 3)
                 }
                 .accessibilityLabel(player.playing ? "Tạm dừng" : "Đọc")
-                Button { player.nextSentence() } label: { Image(systemName: "forward.end.fill").font(.system(size: 20)).frame(width: 44, height: 44) }
+                Button { player.nextSentence() } label: { Image(systemName: "forward.end.fill").font(.system(size: 19)).frame(width: 40, height: 44) }
                     .accessibilityLabel("Câu sau")
                 Spacer(minLength: 0)
                 Menu {
                     Button("Tắt hẹn giờ") { player.setSleep(minutes: 0) }
                     ForEach([15, 30, 45, 60], id: \.self) { m in Button("\(m) phút") { player.setSleep(minutes: m) } }
                     Button("Hết chương này") { player.setSleep(minutes: -1) }
-                } label: { Label(sleepLabel, systemImage: "moon.zzz") .labelStyle(.iconOnly).frame(minWidth: 30) }
-                    .buttonStyle(SoftButtonStyle(fill: player.sleepEnd != nil || player.sleepChapter ? Theme.selectedTab : Theme.panel))
-                Button { showSettings = true } label: { Image(systemName: "slider.horizontal.3") }
-                    .buttonStyle(SoftButtonStyle())
-                    .accessibilityLabel("Giọng đọc và cài đặt")
+                } label: {
+                    Image(systemName: "moon.zzz").font(.system(size: 16, weight: .medium))
+                        .frame(width: 40, height: 40)
+                        .glass(Circle(), tint: player.sleepEnd != nil || player.sleepChapter ? Theme.selectedTab : nil, shadow: false)
+                }
+                .accessibilityLabel(sleepLabel)
+                Button { showSettings = true } label: {
+                    Image(systemName: "slider.horizontal.3").font(.system(size: 16, weight: .medium))
+                        .frame(width: 40, height: 40)
+                        .glass(Circle(), shadow: false)
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel("Giọng đọc và cài đặt")
             }
             .foregroundColor(Theme.text)
             if player.sleepEnd != nil || player.sleepChapter {
                 Text("Tự tạm dừng: \(sleepLabel)").font(.caption).foregroundColor(Theme.groupTitle)
             }
         }
-        .padding(.horizontal, 16).padding(.top, 12).padding(.bottom, 10)
+        .padding(.horizontal, 14).padding(.top, 12).padding(.bottom, 10)
         .glass(RoundedRectangle(cornerRadius: 28, style: .continuous))
         .frame(maxWidth: 700)
-        .padding(.horizontal, 10).padding(.bottom, 6).padding(.top, 4)
+        .padding(.horizontal, 8).padding(.bottom, 6).padding(.top, 4)
         .frame(maxWidth: .infinity)
         .background(EdgeFade(top: false))
     }

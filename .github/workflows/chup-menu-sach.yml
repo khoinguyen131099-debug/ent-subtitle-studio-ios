@@ -10,6 +10,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Chọn Xcode 26 (giao diện Liquid Glass của iOS 26)
+        run: |
+          sudo xcode-select -s /Applications/Xcode_26.2.app
+          xcodebuild -version
+
       - name: Chuẩn bị
         run: |
           brew install xcodegen
@@ -32,9 +37,10 @@ jobs:
           import json,sys
           kind=sys.argv[1]
           d=json.load(sys.stdin)["devices"]
-          c=[(x["name"],x["udid"]) for k,v in d.items() if "iOS" in k for x in v if kind in x["name"]]
+          ks=sorted([k for k in d if "iOS-26" in k]) or sorted([k for k in d if "iOS" in k])
+          c=[(x["name"],x["udid"]) for x in d[ks[-1]] if kind in x["name"]]
           if kind=="iPhone":
-              pick=[u for n,u in c if "mini" in n] or [u for n,u in c if n.strip().endswith(("iPhone 16","iPhone 15"))] or [u for n,u in c]
+              pick=[u for n,u in c if n.strip()=="iPhone 16e"] or [u for n,u in c if n.strip()=="iPhone 17"] or [u for n,u in c]
           else:
               pick=[u for n,u in c if "Air" in n] or [u for n,u in c]
           print(pick[-1])' "$1"
@@ -59,6 +65,7 @@ jobs:
           shoot "$PHONE" iphone-2-sach-thu-vien -tab 5 -demobook
           shoot "$PHONE" iphone-3-sach-dang-doc -tab 5 -demobook -openbook
           shoot "$PHONE" iphone-4-buoc-3-menu-dong -tab 3
+          shoot "$PHONE" iphone-6-buoc-2 -tab 2
           shoot "$PHONE" iphone-5-buoc-3-menu-mo -tab 3 -menu
           xcrun simctl shutdown "$PHONE"
 

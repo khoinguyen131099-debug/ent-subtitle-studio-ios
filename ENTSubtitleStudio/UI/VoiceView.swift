@@ -136,7 +136,6 @@ struct VoiceView: View {
             }
             .padding(.horizontal, 10).padding(.vertical, 8)
         }
-        .background(Theme.panel)
     }
 
     // MARK: danh sách câu

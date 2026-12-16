@@ -112,7 +112,7 @@ struct BookLibraryView: View {
             }
         }
         .padding(10)
-        .background(RoundedRectangle(cornerRadius: 10).fill(Theme.background))
+        .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Theme.background))
     }
 
     private func addDemo() {
@@ -190,13 +190,11 @@ struct BookReaderView: View {
     private var book: BookMeta? { player.book }
 
     var body: some View {
-        VStack(spacing: 0) {
-            topBar
-            Divider().background(Theme.border)
-            text
-            playerBar
-        }
-        .sheet(isPresented: $showSettings, onDismiss: { player.settingsChanged() }) { BookSettingsSheet() }
+        // Chữ cuộn chạy bên dưới hàng nút trên và thanh nghe nổi ở dưới.
+        text
+            .safeAreaInset(edge: .top, spacing: 0) { topBar }
+            .safeAreaInset(edge: .bottom, spacing: 0) { playerBar }
+            .sheet(isPresented: $showSettings, onDismiss: { player.settingsChanged() }) { BookSettingsSheet() }
     }
 
     private var topBar: some View {
@@ -205,7 +203,10 @@ struct BookReaderView: View {
                 player.close()
             } label: { Label("Thư viện", systemImage: "chevron.left") }
                 .buttonStyle(SoftButtonStyle())
-            Text(book?.title ?? "").font(.system(size: 16, weight: .semibold)).lineLimit(1)
+            Text(book?.title ?? "").font(.system(size: 15, weight: .semibold)).lineLimit(1)
+                .padding(.horizontal, 14).frame(height: 38)
+                .glass(Capsule(), shadow: false)
+                .layoutPriority(-1)
             Spacer(minLength: 4)
             if let b = book, b.chapters.count > 1 {
                 Menu {
@@ -218,8 +219,7 @@ struct BookReaderView: View {
                 .buttonStyle(SoftButtonStyle())
             }
         }
-        .padding(.horizontal, 12).padding(.vertical, 8)
-        .background(Theme.panel)
+        .padding(.horizontal, 14).padding(.top, 2).padding(.bottom, 8)
     }
 
     /// Các đoạn của chương đang đọc, mỗi đoạn là các câu (chạm câu để đọc từ đó).
@@ -285,7 +285,6 @@ struct BookReaderView: View {
             }
             .onAppear { DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) { proxy.scrollTo(player.current, anchor: .center) } }
         }
-        .background(Theme.background)
     }
 
     private var status: String {
@@ -353,8 +352,12 @@ struct BookReaderView: View {
                 Text("Tự tạm dừng: \(sleepLabel)").font(.caption).foregroundColor(Theme.groupTitle)
             }
         }
-        .padding(.horizontal, 14).padding(.top, 10).padding(.bottom, 8)
-        .background(Theme.panel.shadow(color: .black.opacity(0.06), radius: 6, y: -2))
+        .padding(.horizontal, 16).padding(.top, 12).padding(.bottom, 10)
+        .glass(RoundedRectangle(cornerRadius: 28, style: .continuous))
+        .frame(maxWidth: 700)
+        .padding(.horizontal, 10).padding(.bottom, 6).padding(.top, 4)
+        .frame(maxWidth: .infinity)
+        .background(EdgeFade(top: false))
     }
 }
 

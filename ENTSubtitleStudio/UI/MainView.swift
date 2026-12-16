@@ -58,37 +58,44 @@ struct MainView: View {
     @State private var drag: CGFloat = 0
 
     var body: some View {
-        GeometryReader { geo in
-            let w = min(geo.size.width * 0.84, 360)
-            let base: CGFloat = menuOpen ? w : 0
-            let offset = min(w, max(0, base + drag))
-            let progress = w > 0 ? offset / w : 0
-            ZStack(alignment: .topLeading) {
-                sideMenu(width: w)
-                    .frame(width: w)
-                    .opacity(Double(0.4 + 0.6 * progress))
-                content
-                    .frame(width: geo.size.width, height: geo.size.height)
-                    .background(Theme.background)
-                    .overlay(
-                        Color.black.opacity(0.28 * Double(progress))
-                            .allowsHitTesting(menuOpen)
-                            .onTapGesture { setMenu(false) }
-                    )
-                    .clipShape(RoundedRectangle(cornerRadius: 26 * progress, style: .continuous))
-                    .shadow(color: .black.opacity(0.18 * Double(progress)), radius: 14, x: -4)
-                    .scaleEffect(1 - 0.04 * progress, anchor: .leading)
-                    .offset(x: offset)
-                    .gesture(closeDrag(w), including: menuOpen ? .all : .subviews)
-                // Vuốt từ mép trái để mở menu.
-                if !menuOpen {
-                    Color.clear
-                        .frame(width: 12)
-                        .frame(maxHeight: .infinity)
-                        .contentShape(Rectangle())
-                        .gesture(openDrag(w))
+        // Đọc vùng an toàn (tai thỏ, thanh Home) rồi vẽ toàn màn hình: nội dung chạy dưới tai thỏ,
+        // các nút nổi và trong suốt nằm trên.
+        GeometryReader { outer in
+            let ins = outer.safeAreaInsets
+            GeometryReader { geo in
+                let w = min(geo.size.width * 0.84, 360 + ins.leading)
+                let base: CGFloat = menuOpen ? w : 0
+                let offset = min(w, max(0, base + drag))
+                let progress = w > 0 ? offset / w : 0
+                ZStack(alignment: .topLeading) {
+                    sideMenu(width: w - ins.leading)
+                        .padding(.top, ins.top).padding(.bottom, ins.bottom).padding(.leading, ins.leading)
+                        .frame(width: w, height: geo.size.height, alignment: .top)
+                        .opacity(Double(0.4 + 0.6 * progress))
+                    content(ins)
+                        .frame(width: geo.size.width, height: geo.size.height)
+                        .background(Theme.background)
+                        .overlay(
+                            Color.black.opacity(0.28 * Double(progress))
+                                .allowsHitTesting(menuOpen)
+                                .onTapGesture { setMenu(false) }
+                        )
+                        .clipShape(RoundedRectangle(cornerRadius: progress > 0 ? max(26 * progress, 12) : 0, style: .continuous))
+                        .shadow(color: .black.opacity(0.18 * Double(progress)), radius: 14, x: -4)
+                        .scaleEffect(1 - 0.06 * progress, anchor: .leading)
+                        .offset(x: offset)
+                        .gesture(closeDrag(w), including: menuOpen ? .all : .subviews)
+                    // Vuốt từ mép trái để mở menu.
+                    if !menuOpen {
+                        Color.clear
+                            .frame(width: 12 + ins.leading)
+                            .frame(maxHeight: .infinity)
+                            .contentShape(Rectangle())
+                            .gesture(openDrag(w))
+                    }
                 }
             }
+            .ignoresSafeArea(.container)
         }
         .background(Color(hex: 0xEDEAE4).ignoresSafeArea())
         .foregroundColor(Theme.text)
@@ -125,23 +132,23 @@ struct MainView: View {
             .onEnded { v in setMenu(!(v.translation.width < -w * 0.25 || v.predictedEndTranslation.width < -w * 0.5)) }
     }
 
-    private var content: some View {
-        VStack(spacing: 0) {
-            header
-            Divider().background(Theme.border)
-            // Giữ các bước đã mở (như các tab của bản Windows): đổi bước không mất việc đang chạy.
-            ZStack {
-                ForEach(AppStep.allCases) { s in
-                    if visited.contains(s) {
-                        stepView(s)
-                            .opacity(step == s ? 1 : 0)
-                            .allowsHitTesting(step == s)
-                            .accessibilityHidden(step != s)
-                    }
+    private func content(_ ins: EdgeInsets) -> some View {
+        // Giữ các bước đã mở (như các tab của bản Windows): đổi bước không mất việc đang chạy.
+        ZStack {
+            ForEach(AppStep.allCases) { s in
+                if visited.contains(s) {
+                    stepView(s)
+                        .opacity(step == s ? 1 : 0)
+                        .allowsHitTesting(step == s)
+                        .accessibilityHidden(step != s)
                 }
             }
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .padding(.leading, ins.leading).padding(.trailing, ins.trailing)
+        // Thanh nút nổi ở trên: nội dung cuộn chạy bên dưới nó và dưới tai thỏ.
+        .safeAreaInset(edge: .top, spacing: 0) { header(ins) }
+        .safeAreaInset(edge: .bottom, spacing: 0) { Color.clear.frame(height: ins.bottom) }
     }
 
     private func sideMenu(width: CGFloat) -> some View {
@@ -306,22 +313,40 @@ struct MainView: View {
         }
     }
 
-    private var header: some View {
-        HStack(spacing: 12) {
+    private func header(_ ins: EdgeInsets) -> some View {
+        HStack(spacing: 10) {
             Button { setMenu(!menuOpen) } label: {
                 Image(systemName: "line.3.horizontal")
                     .font(.system(size: 19, weight: .medium))
                     .foregroundColor(Theme.text)
-                    .frame(width: 44, height: 44)
-                    .background(Circle().fill(Theme.background))
-                    .overlay(Circle().stroke(Theme.borderStrong, lineWidth: 1))
+                    .frame(width: 48, height: 48)
+                    .contentShape(Circle())
             }
+            .buttonStyle(.plain)
+            .glass(Circle(), interactive: true)
             .accessibilityLabel("Mở menu các bước")
-            Image(systemName: step.icon).font(.system(size: 18, weight: .medium)).foregroundColor(step.tint)
-            Text(step.title).font(.system(size: 19, weight: .bold)).lineLimit(1)
+            HStack(spacing: 8) {
+                Image(systemName: step.icon).font(.system(size: 17, weight: .medium)).foregroundColor(step.tint)
+                Text(step.title).font(.system(size: 17, weight: .semibold)).lineLimit(1)
+            }
+            .padding(.horizontal, 16)
+            .frame(height: 48)
+            .glass(Capsule())
             Spacer(minLength: 0)
+            Button { showKeys = true } label: {
+                Image(systemName: "key")
+                    .font(.system(size: 17, weight: .medium))
+                    .foregroundColor(Theme.text)
+                    .frame(width: 48, height: 48)
+                    .contentShape(Circle())
+            }
+            .buttonStyle(.plain)
+            .glass(Circle(), interactive: true)
+            .accessibilityLabel("Khóa API")
         }
-        .padding(.horizontal, 12).padding(.top, 6).padding(.bottom, 8)
-        .background(Theme.panel)
+        .padding(.horizontal, 14)
+        .padding(.top, ins.top + 4).padding(.bottom, 8)
+        .padding(.leading, ins.leading).padding(.trailing, ins.trailing)
+        .background(EdgeFade(top: true))
     }
 }

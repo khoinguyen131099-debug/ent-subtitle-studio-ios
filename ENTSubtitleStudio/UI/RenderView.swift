@@ -402,7 +402,6 @@ struct RenderView: View {
             }
             .padding(.horizontal, 10).padding(.vertical, 8)
         }
-        .background(Theme.panel)
     }
 
     // MARK: xem trước (phụ đề vẽ gần đúng như khi xuất)

@@ -183,7 +183,6 @@ struct CaptureView: View {
             }
             .padding(.horizontal, 10).padding(.vertical, 8)
         }
-        .background(Theme.panel)
     }
 
     // MARK: xem video kèm phụ đề vừa lấy

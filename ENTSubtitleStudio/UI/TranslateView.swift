@@ -169,9 +169,8 @@ struct TranslateView: View {
                             .onSubmit { findNext() }
                         Button { findNext() } label: { Image(systemName: "chevron.down") }.disabled(findText.isEmpty)
                     }
-                    .padding(.horizontal, 10).frame(height: 36)
-                    .background(RoundedRectangle(cornerRadius: 8).fill(Theme.panel))
-                    .overlay(RoundedRectangle(cornerRadius: 8).stroke(Theme.borderStrong))
+                    .padding(.horizontal, 12).frame(height: 38)
+                    .glass(Capsule(), shadow: false)
                 }
                 if compact {
                     Button { showSettingsSheet = true } label: { Label("Cài đặt dịch", systemImage: "slider.horizontal.3") }
@@ -180,7 +179,6 @@ struct TranslateView: View {
             }
             .padding(.horizontal, 10).padding(.vertical, 8)
         }
-        .background(Theme.panel)
     }
 
     private var emptyState: some View {

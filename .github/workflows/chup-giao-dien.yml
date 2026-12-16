@@ -67,3 +67,4 @@ jobs:
           shoot ngang-2-dich-srt -tab 2
           shoot ngang-3-giong-doc -tab 3
           shoot ngang-4-xuat-video -tab 4
+          shoot ngang-5-srt-tieng-viet -tab 3 -demovi

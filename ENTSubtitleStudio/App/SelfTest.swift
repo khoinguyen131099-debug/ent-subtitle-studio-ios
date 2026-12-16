@@ -134,6 +134,31 @@ enum SelfTest {
         }
     }
 
+    /// Bước 3: SRT đã là tiếng Việt thì đọc thẳng; Nghe thử một câu; Đọc thử 20 câu từ dòng 2.
+    @MainActor private static func stepThreeTest(voice: String) async {
+        var srt = ""
+        for i in 1...25 {
+            srt += "\(i)\n00:00:\(String(format: "%02d", i * 2)),000 --> 00:00:\(String(format: "%02d", i * 2 + 1)),800\nCâu tiếng Việt số \(i) về viêm tai giữa.\n\n"
+        }
+        let project = ProjectModel()
+        do { try project.openSRT(data: Data(srt.utf8), name: "thu-tieng-viet.srt") } catch {
+            log("BUOC3 lỗi mở SRT: \(error.localizedDescription)"); return
+        }
+        let asSource = project.sourceIsVietnamese
+        let lines = DubBuilder.lines(from: project.doc.entries, text: { ProjectModel.spoken($0, asSource: asSource) })
+        log("BUOC3 tự bật tiếng Việt=\(asSource), câu có chữ đọc=\(lines.filter { !$0.text.isEmpty }.count)/\(lines.count)")
+        let settings = VoiceSettings.shared
+        settings.kind = .piper
+        settings.piperVoice = voice
+        let engine = DubEngine()
+        engine.preview(text: "Xin chào, đây là giọng đọc thử của Piper.", position: 0, settings: settings)
+        for _ in 0..<120 where engine.previewing != nil { try? await Task.sleep(nanoseconds: 250_000_000) }
+        engine.sample(lines: lines, from: 2, settings: settings)
+        for _ in 0..<480 where engine.sampling { try? await Task.sleep(nanoseconds: 250_000_000) }
+        engine.stopPlaying()
+        for l in engine.log { log("BUOC3 nhật ký: " + l.text) }
+    }
+
     private static func run() async {
         log("bắt đầu; PiperSupport.available=\(PiperSupport.available)")
         guard let v = PiperCatalog.voices.first else { log("DONE lỗi: không có giọng"); return }
@@ -149,6 +174,8 @@ enum SelfTest {
             let samples = try await engine.speak("Xin chào, đây là giọng Ban Mai đọc thử trên iPad.", rate: 1.0)
             let peak = samples.reduce(Float(0)) { (m: Float, x: Float) -> Float in max(m, abs(x)) }
             log("đọc xong \(samples.count) mẫu, đỉnh \(peak), mất \(String(format: "%.1f", Date().timeIntervalSince(t1))) giây")
+            log(samples.count > 10000 && peak > 0.01 ? "GIONG ok" : "GIONG lỗi: âm thanh rỗng")
+            await stepThreeTest(voice: v.id)
             log(samples.count > 10000 && peak > 0.01 ? "DONE ok" : "DONE lỗi: âm thanh rỗng")
         } catch {
             log("DONE lỗi: \(error.localizedDescription)")

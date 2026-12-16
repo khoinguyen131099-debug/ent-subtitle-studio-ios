@@ -101,6 +101,28 @@ struct MainView: View {
             project.edit(position: 2, text: "Màng nhĩ ngăn cách tai ngoài và tai giữa.")
             project.edit(position: 3, text: "Phía sau là ba xương con: xương búa, xương đe và xương bàn đạp.")
         }
+        if args.contains("-demovi") {
+            // SRT đã là tiếng Việt, chưa dịch: app phải tự bật "File SRT này đã là tiếng Việt".
+            let srt = """
+            1
+            00:00:01,000 --> 00:00:04,200
+            Hôm nay chúng ta sẽ tìm hiểu giải phẫu tai giữa.
+
+            2
+            00:00:04,400 --> 00:00:08,100
+            Màng nhĩ ngăn cách tai ngoài và tai giữa.
+
+            3
+            00:00:08,300 --> 00:00:12,000
+            Phía sau là ba xương con: xương búa, xương đe và xương bàn đạp.
+
+            4
+            00:00:12,200 --> 00:00:16,500
+            Viêm tai giữa ứ dịch thường gặp ở trẻ nhỏ.
+
+            """
+            try? project.openSRT(data: Data(srt.utf8), name: "tai-giua-tieng-viet.srt")
+        }
         if let i = args.firstIndex(of: "-tab"), i + 1 < args.count,
            let n = Int(args[i + 1]), let s = AppStep(rawValue: n) {
             visited.insert(s)

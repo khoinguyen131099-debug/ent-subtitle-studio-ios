@@ -4,6 +4,7 @@
 import Foundation
 import AVFoundation
 import UIKit
+import Compression
 
 enum SelfTest {
     static func runIfRequested() {
@@ -214,6 +215,112 @@ enum SelfTest {
         }
     }
 
+    // MARK: - Tab Sách
+
+    /// Tệp ZIP nhỏ (mục đầu lưu thẳng, các mục sau nén deflate) để thử đọc EPUB.
+    private static func makeZip(_ files: [(String, String)]) -> Data {
+        var out = Data(), central = Data()
+        func le16(_ v: Int) -> [UInt8] { [UInt8(v & 0xFF), UInt8((v >> 8) & 0xFF)] }
+        func le32(_ v: Int) -> [UInt8] { le16(v & 0xFFFF) + le16((v >> 16) & 0xFFFF) }
+        for (k, (name, text)) in files.enumerated() {
+            let raw = [UInt8](text.utf8)
+            var data = raw
+            var method = 0
+            if k > 0 {
+                let cap = raw.count + 1024
+                var dst = [UInt8](repeating: 0, count: cap)
+                let n = compression_encode_buffer(&dst, cap, raw, raw.count, nil, COMPRESSION_ZLIB)
+                if n > 0 { data = Array(dst.prefix(n)); method = 8 }
+            }
+            let nameB = [UInt8](name.utf8)
+            let offset = out.count
+            out.append(contentsOf: le32(0x04034b50) + le16(20) + le16(0) + le16(method) + le16(0) + le16(0) + le32(0)
+                       + le32(data.count) + le32(raw.count) + le16(nameB.count) + le16(0))
+            out.append(contentsOf: nameB); out.append(contentsOf: data)
+            central.append(contentsOf: le32(0x02014b50) + le16(20) + le16(20) + le16(0) + le16(method) + le16(0) + le16(0)
+                           + le32(0) + le32(data.count) + le32(raw.count) + le16(nameB.count) + le16(0) + le16(0)
+                           + le16(0) + le16(0) + le32(0) + le32(offset))
+            central.append(contentsOf: nameB)
+        }
+        let cdStart = out.count
+        out.append(central)
+        out.append(contentsOf: le32(0x06054b50) + le16(0) + le16(0) + le16(files.count) + le16(files.count)
+                   + le32(central.count) + le32(cdStart) + le16(0))
+        return out
+    }
+
+    private static func bookTest(voiceName: String) async {
+        // 1) chia câu, chia chương từ tệp chữ
+        let built = BookText.build([BookPart(title: nil, text: BookLibrary.demoText)])
+        log("SACH-TXT \(built.sentences.count) câu, \(built.chapters.count) chương: \(built.chapters.map(\.title).joined(separator: " | "))")
+        let long = String(repeating: "Đây là một vế câu khá dài, ", count: 20) + "hết."
+        let parts = BookText.splitSentences(long)
+        log("SACH-CAU-DAI \(parts.count) đoạn, dài nhất \(parts.map { $0.text.count }.max() ?? 0) ký tự")
+        // 2) EPUB
+        let chapter1 = "<html><head><title>x</title></head><body><h1>Chương một: Đi học</h1><p>Sáng nay em đi học. Trời rất đẹp!</p><p>Mẹ dặn em đi cẩn thận &amp; về sớm.</p></body></html>"
+        let chapter2 = "<html><body><h2>Chương hai</h2><p>Buổi chiều em về nhà&#8230; Em làm bài tập.</p></body></html>"
+        let zip = makeZip([
+            ("mimetype", "application/epub+zip"),
+            ("META-INF/container.xml", "<container><rootfiles><rootfile full-path=\"OEBPS/content.opf\" media-type=\"application/oebps-package+xml\"/></rootfiles></container>"),
+            ("OEBPS/content.opf", "<package><metadata><dc:title>Sách thử EPUB</dc:title></metadata><manifest><item id=\"c1\" href=\"Text/c1.xhtml\" media-type=\"application/xhtml+xml\"/><item href=\"Text/c%202.xhtml\" id=\"c2\"/></manifest><spine><itemref idref=\"c1\"/><itemref idref=\"c2\"/></spine></package>"),
+            ("OEBPS/Text/c1.xhtml", chapter1),
+            ("OEBPS/Text/c 2.xhtml", chapter2),
+        ])
+        let url = AppPaths.documents.appendingPathComponent("thu.epub")
+        do {
+            try zip.write(to: url)
+            let r = try BookText.read(url)
+            let b = BookText.build(r.parts)
+            log("SACH-EPUB '\(r.title)' \(b.chapters.count) chương [\(b.chapters.map(\.title).joined(separator: " | "))], \(b.sentences.count) câu: \(b.sentences.map(\.text).joined(separator: " / "))")
+        } catch { log("SACH-EPUB lỗi: \(error.localizedDescription)") }
+        // 3) cp1258
+        let cp = String.Encoding(rawValue: CFStringConvertEncodingToNSStringEncoding(CFStringEncoding(CFStringEncodings.windowsVietnamese.rawValue)))
+        if let d = "Người em hiền lành".data(using: cp) {
+            log("SACH-1258 đọc lại: \(BookText.decodeText(d))")
+        }
+        // 4) từ lạ
+        let words = BookPlayer.unknownWords(["Bệnh nhân chụp MRI và CT, dùng Amoxicillin; người già khỏe."], rules: TTSRules())
+        log("SACH-TU-LA \(words.map { "\($0.word)×\($0.count)" }.joined(separator: ", "))")
+        // 5) đọc thật: thêm sách mẫu, mở, bấm đọc, chờ sang câu sau
+        let ok: Bool = await MainActor.run { () -> Bool in
+            BookSettings.shared.voice = voiceName
+            do {
+                let m = try BookLibrary.shared.add(title: "Sách thử", built: built)
+                Task { @MainActor in
+                    await BookPlayer.shared.open(m)
+                    BookPlayer.shared.play()
+                }
+                return true
+            } catch { return false }
+        }
+        guard ok else { log("SACH-DOC lỗi: không thêm được sách"); return }
+        let t0 = Date()
+        var firstAudio = -1.0
+        for _ in 0..<120 {
+            try? await Task.sleep(nanoseconds: 500_000_000)
+            let st: (Int, Bool, Double, String?) = await MainActor.run {
+                let p = BookPlayer.shared
+                return (p.current, p.playing, p.bufferedSeconds, p.errorText)
+            }
+            if let e = st.3 { log("SACH-DOC lỗi: \(e)"); break }
+            if firstAudio < 0 && st.2 > 0 { firstAudio = Date().timeIntervalSince(t0) }
+            if st.0 >= 2 {
+                log(String(format: "SACH-DOC ok: câu đầu sẵn sau %.1f giây, đã sang câu %d sau %.1f giây, đọc trước %.0f giây, bộ nhớ %.0f MB",
+                           firstAudio, st.0 + 1, Date().timeIntervalSince(t0), st.2, residentMB()))
+                break
+            }
+        }
+        let fin: (Int, Int) = await MainActor.run {
+            let p = BookPlayer.shared
+            p.pause()
+            let pos = BookLibrary.shared.books.first?.position ?? -1
+            p.close()
+            p.releaseVoice()
+            return (p.errors, pos)
+        }
+        log("SACH-DOC kết thúc: lỗi đọc \(fin.0) câu, vị trí đã lưu \(fin.1)")
+    }
+
     private static func residentMB() -> Double {
         var info = mach_task_basic_info()
         var count = mach_msg_type_number_t(MemoryLayout<mach_task_basic_info>.size / MemoryLayout<natural_t>.size)
@@ -239,6 +346,7 @@ enum SelfTest {
             let peak = samples.reduce(Float(0)) { (m: Float, x: Float) -> Float in max(m, abs(x)) }
             log("đọc xong \(samples.count) mẫu, đỉnh \(peak), mất \(String(format: "%.1f", Date().timeIntervalSince(t1))) giây")
             log(samples.count > 10000 && peak > 0.01 ? "GIONG ok" : "GIONG lỗi: âm thanh rỗng")
+            await bookTest(voiceName: voice.name)
             await speedTest(voice)
             await stepThreeTest(voice: v.id)
             await longTrackTest(voice)

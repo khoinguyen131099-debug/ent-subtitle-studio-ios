@@ -45,6 +45,9 @@ targets:
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         UILaunchScreen: {}
         UIFileSharingEnabled: true
+        # Tab Sách đọc tiếp khi khóa màn hình hoặc sang app khác.
+        UIBackgroundModes:
+          - audio
         LSSupportsOpeningDocumentsInPlace: true
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait

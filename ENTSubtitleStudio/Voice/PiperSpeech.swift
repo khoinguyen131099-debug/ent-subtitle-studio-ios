@@ -385,7 +385,8 @@ final class PiperModel {
     private let tts: OpaquePointer
     #endif
 
-    init(voice: PiperVoice, expressive: Bool, threads: Int = 4) throws {
+    /// noise: (noise_scale, noise_w) riêng (tab Sách chọn cách đọc); nil thì theo `expressive`.
+    init(voice: PiperVoice, expressive: Bool, threads: Int = 4, noise: (Float, Float)? = nil) throws {
         #if canImport(SherpaOnnxC)
         guard let espeak = PiperVoiceStore.espeakData else {
             throw AudioError.message("Bản app này thiếu dữ liệu espeak-ng-data nên chưa đọc được giọng Piper. Hãy dựng lại app theo hướng dẫn.")
@@ -398,8 +399,8 @@ final class PiperModel {
         vits.data_dir = strings.make(espeak.path)
         vits.dict_dir = strings.make("")
         // Giống bản Windows: chế độ "diễn cảm" dùng noise 0.9 / 1.0, thường dùng 0.667 / 0.8.
-        vits.noise_scale = expressive ? 0.9 : 0.667
-        vits.noise_scale_w = expressive ? 1.0 : 0.8
+        vits.noise_scale = noise?.0 ?? (expressive ? 0.9 : 0.667)
+        vits.noise_scale_w = noise?.1 ?? (expressive ? 1.0 : 0.8)
         vits.length_scale = 1.0
 
         var modelConfig = SherpaOnnxOfflineTtsModelConfig()

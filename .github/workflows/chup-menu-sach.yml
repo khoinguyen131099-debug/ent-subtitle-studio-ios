@@ -1,0 +1,80 @@
+name: Chụp menu và tab Sách (iPhone, iPad)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  screenshots:
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Chuẩn bị
+        run: |
+          brew install xcodegen
+          bash scripts/fetch-sherpa.sh
+          xcodegen generate
+
+      - name: Dựng cho máy ảo
+        run: |
+          xcodebuild -project ENTSubtitleStudio.xcodeproj -scheme ENTSubtitleStudio \
+            -configuration Debug -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO build > sim-build.log 2>&1 || true
+          grep -E "error:|BUILD (SUCCEEDED|FAILED)" sim-build.log | sort -u | head -100 || true
+          grep -q "BUILD SUCCEEDED" sim-build.log
+
+      - name: Chụp
+        run: |
+          pick() {
+            xcrun simctl list devices available -j | python3 -c '
+          import json,sys
+          kind=sys.argv[1]
+          d=json.load(sys.stdin)["devices"]
+          c=[(x["name"],x["udid"]) for k,v in d.items() if "iOS" in k for x in v if kind in x["name"]]
+          if kind=="iPhone":
+              pick=[u for n,u in c if "mini" in n] or [u for n,u in c if n.strip().endswith(("iPhone 16","iPhone 15"))] or [u for n,u in c]
+          else:
+              pick=[u for n,u in c if "Air" in n] or [u for n,u in c]
+          print(pick[-1])' "$1"
+          }
+          APP=build/Build/Products/Debug-iphonesimulator/ENTSubtitleStudio.app
+          shoot() {
+            DEV=$1; NAME=$2; shift 2
+            xcrun simctl terminate "$DEV" vn.ent.subtitlestudio 2>/dev/null || true
+            sleep 1
+            xcrun simctl launch "$DEV" vn.ent.subtitlestudio -demo "$@"
+            sleep 8
+            xcrun simctl io "$DEV" screenshot "/tmp/$NAME.png"
+            sips -Z 1400 -s format jpeg -s formatOptions 72 "/tmp/$NAME.png" --out "/tmp/$NAME.jpg" >/dev/null
+            echo "== ANH-BAT-DAU $NAME =="; base64 -i "/tmp/$NAME.jpg" | fold -w 1000; echo "== ANH-KET-THUC $NAME =="
+          }
+          PHONE=$(pick iPhone)
+          xcrun simctl list devices | grep "$PHONE"
+          xcrun simctl boot "$PHONE"; xcrun simctl bootstatus "$PHONE" -b
+          xcrun simctl status_bar "$PHONE" override --time "9:41" --batteryState charged --batteryLevel 100 || true
+          xcrun simctl install "$PHONE" "$APP"
+          shoot "$PHONE" iphone-1-menu-mo -tab 5 -demobook -menu
+          shoot "$PHONE" iphone-2-sach-thu-vien -tab 5 -demobook
+          shoot "$PHONE" iphone-3-sach-dang-doc -tab 5 -demobook -openbook
+          shoot "$PHONE" iphone-4-buoc-3-menu-dong -tab 3
+          shoot "$PHONE" iphone-5-buoc-3-menu-mo -tab 3 -menu
+          xcrun simctl shutdown "$PHONE"
+
+          PAD=$(pick iPad)
+          xcrun simctl list devices | grep "$PAD"
+          xcrun simctl boot "$PAD"; xcrun simctl bootstatus "$PAD" -b
+          xcrun simctl status_bar "$PAD" override --time "9:41" --batteryState charged --batteryLevel 100 || true
+          xcrun simctl install "$PAD" "$APP"
+          shoot "$PAD" ipad-doc-menu-mo -tab 5 -demobook -menu
+          open -a Simulator --args -CurrentDeviceUDID "$PAD" || true
+          sleep 8
+          osascript -e 'tell application "Simulator" to activate' \
+            -e 'delay 1' \
+            -e 'tell application "System Events" to key code 124 using command down' || echo "KHÔNG XOAY ĐƯỢC"
+          sleep 3
+          shoot "$PAD" ipad-ngang-1-menu-mo -tab 2 -menu
+          shoot "$PAD" ipad-ngang-2-menu-dong -tab 2
+          shoot "$PAD" ipad-ngang-3-sach-dang-doc -tab 5 -demobook -openbook
+          shoot "$PAD" ipad-ngang-4-sach-menu-mo -tab 5 -demobook -openbook -menu

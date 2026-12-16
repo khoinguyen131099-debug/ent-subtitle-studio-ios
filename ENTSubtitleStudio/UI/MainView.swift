@@ -1,8 +1,8 @@
-// Khung chính: thanh tiêu đề + thanh 4 bước như bản Windows.
+// Khung chính: thanh tiêu đề có nút ☰; các bước nằm trong menu trượt từ trái (giống menu kênh của Claude Duet).
 import SwiftUI
 
 enum AppStep: Int, CaseIterable, Identifiable {
-    case capture = 1, translate, voice, video
+    case capture = 1, translate, voice, video, books
     var id: Int { rawValue }
 
     var title: String {
@@ -11,6 +11,17 @@ enum AppStep: Int, CaseIterable, Identifiable {
         case .translate: return "2. Dịch SRT"
         case .voice: return "3. Giọng đọc"
         case .video: return "4. Xuất video"
+        case .books: return "5. Sách"
+        }
+    }
+
+    var subtitle: String {
+        switch self {
+        case .capture: return "Lấy phụ đề từ video bằng CapCut hoặc ngay trên máy"
+        case .translate: return "Dịch phụ đề sang tiếng Việt bằng AI"
+        case .voice: return "Đọc phụ đề bằng giọng Piper, tạo rãnh giọng"
+        case .video: return "Ghép giọng và phụ đề vào video"
+        case .books: return "Nghe sách .txt, .epub bằng giọng Piper"
         }
     }
 
@@ -20,6 +31,17 @@ enum AppStep: Int, CaseIterable, Identifiable {
         case .translate: return "character.bubble"
         case .voice: return "waveform"
         case .video: return "film"
+        case .books: return "books.vertical"
+        }
+    }
+
+    var tint: Color {
+        switch self {
+        case .capture: return Color(hex: 0xA0456B)
+        case .translate: return Color(hex: 0x3D6F95)
+        case .voice: return Color(hex: 0x5E9483)
+        case .video: return Color(hex: 0xC0702E)
+        case .books: return Color(hex: 0x8A6A2E)
         }
     }
 }
@@ -32,24 +54,43 @@ struct MainView: View {
     @State private var showAbout = false
     @State private var visited: Set<AppStep> = [.translate]
 
+    @State private var menuOpen = false
+    @State private var drag: CGFloat = 0
+
     var body: some View {
-        VStack(spacing: 0) {
-            header
-            Divider().background(Theme.border)
-            // Giữ các bước đã mở (như các tab của bản Windows): đổi tab không mất việc đang chạy.
-            ZStack {
-                ForEach(AppStep.allCases) { s in
-                    if visited.contains(s) {
-                        stepView(s)
-                            .opacity(step == s ? 1 : 0)
-                            .allowsHitTesting(step == s)
-                            .accessibilityHidden(step != s)
-                    }
+        GeometryReader { geo in
+            let w = min(geo.size.width * 0.84, 360)
+            let base: CGFloat = menuOpen ? w : 0
+            let offset = min(w, max(0, base + drag))
+            let progress = w > 0 ? offset / w : 0
+            ZStack(alignment: .topLeading) {
+                sideMenu(width: w)
+                    .frame(width: w)
+                    .opacity(Double(0.4 + 0.6 * progress))
+                content
+                    .frame(width: geo.size.width, height: geo.size.height)
+                    .background(Theme.background)
+                    .overlay(
+                        Color.black.opacity(0.28 * Double(progress))
+                            .allowsHitTesting(menuOpen)
+                            .onTapGesture { setMenu(false) }
+                    )
+                    .clipShape(RoundedRectangle(cornerRadius: 26 * progress, style: .continuous))
+                    .shadow(color: .black.opacity(0.18 * Double(progress)), radius: 14, x: -4)
+                    .scaleEffect(1 - 0.04 * progress, anchor: .leading)
+                    .offset(x: offset)
+                    .gesture(closeDrag(w), including: menuOpen ? .all : .subviews)
+                // Vuốt từ mép trái để mở menu.
+                if !menuOpen {
+                    Color.clear
+                        .frame(width: 12)
+                        .frame(maxHeight: .infinity)
+                        .contentShape(Rectangle())
+                        .gesture(openDrag(w))
                 }
             }
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
-        .background(Theme.background.ignoresSafeArea())
+        .background(Color(hex: 0xEDEAE4).ignoresSafeArea())
         .foregroundColor(Theme.text)
         .onChange(of: step) { s in visited.insert(s) }
         .onAppear {
@@ -63,6 +104,112 @@ struct MainView: View {
         } message: {
             Text("Phiên bản 5.0 cho iPad và iPhone.\nBản dịch y khoa cần người có chuyên môn rà soát.")
         }
+    }
+
+    private func setMenu(_ open: Bool) {
+        withAnimation(.spring(response: 0.32, dampingFraction: 0.86)) {
+            menuOpen = open
+            drag = 0
+        }
+    }
+
+    private func openDrag(_ w: CGFloat) -> some Gesture {
+        DragGesture(minimumDistance: 8)
+            .onChanged { v in drag = max(0, v.translation.width) }
+            .onEnded { v in setMenu(v.translation.width > w * 0.3 || v.predictedEndTranslation.width > w * 0.5) }
+    }
+
+    private func closeDrag(_ w: CGFloat) -> some Gesture {
+        DragGesture(minimumDistance: 8)
+            .onChanged { v in drag = min(0, v.translation.width) }
+            .onEnded { v in setMenu(!(v.translation.width < -w * 0.25 || v.predictedEndTranslation.width < -w * 0.5)) }
+    }
+
+    private var content: some View {
+        VStack(spacing: 0) {
+            header
+            Divider().background(Theme.border)
+            // Giữ các bước đã mở (như các tab của bản Windows): đổi bước không mất việc đang chạy.
+            ZStack {
+                ForEach(AppStep.allCases) { s in
+                    if visited.contains(s) {
+                        stepView(s)
+                            .opacity(step == s ? 1 : 0)
+                            .allowsHitTesting(step == s)
+                            .accessibilityHidden(step != s)
+                    }
+                }
+            }
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+        }
+    }
+
+    private func sideMenu(width: CGFloat) -> some View {
+        VStack(alignment: .leading, spacing: 0) {
+            HStack(spacing: 12) {
+                Image(systemName: "ear")
+                    .font(.system(size: 20, weight: .semibold)).foregroundColor(.white)
+                    .frame(width: 42, height: 42)
+                    .background(Circle().fill(Theme.primary))
+                Text("ENT Subtitle Studio").font(.system(size: 22, weight: .semibold))
+                    .lineLimit(1).minimumScaleFactor(0.7)
+            }
+            .padding(.horizontal, 22).padding(.top, 22).padding(.bottom, 18)
+            Rectangle().fill(Theme.borderStrong).frame(height: 1).padding(.horizontal, 18)
+            ScrollView {
+                VStack(alignment: .leading, spacing: 4) {
+                    ForEach(AppStep.allCases) { s in menuRow(s) }
+                    Rectangle().fill(Theme.border).frame(height: 1).padding(.horizontal, 8).padding(.vertical, 10)
+                    menuAction("Khóa API", subtitle: "Khóa cho dịch AI và đọc giọng online", icon: "key") { showKeys = true }
+                    menuAction("Giới thiệu", subtitle: "Phiên bản 5.0 cho iPad và iPhone", icon: "info.circle") { showAbout = true }
+                }
+                .padding(.horizontal, 12).padding(.top, 14)
+            }
+        }
+        .foregroundColor(Color(hex: 0x2B2A28))
+    }
+
+    private func menuRow(_ s: AppStep) -> some View {
+        Button {
+            step = s
+            setMenu(false)
+        } label: {
+            HStack(alignment: .center, spacing: 14) {
+                Image(systemName: s.icon)
+                    .font(.system(size: 21, weight: .medium)).foregroundColor(s.tint)
+                    .frame(width: 34)
+                VStack(alignment: .leading, spacing: 3) {
+                    Text(s.title).font(.system(size: 18, weight: .semibold)).foregroundColor(Color(hex: 0x2B2A28))
+                    Text(s.subtitle).font(.system(size: 13.5)).foregroundColor(Color(hex: 0x6E6A63)).lineLimit(1)
+                }
+                Spacer(minLength: 0)
+            }
+            .padding(.horizontal, 14).padding(.vertical, 12)
+            .background(RoundedRectangle(cornerRadius: 22, style: .continuous)
+                .fill(step == s ? Color(hex: 0xD8D4CC) : Color.clear))
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityAddTraits(step == s ? .isSelected : [])
+    }
+
+    private func menuAction(_ title: String, subtitle: String, icon: String, _ action: @escaping () -> Void) -> some View {
+        Button {
+            setMenu(false)
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) { action() }
+        } label: {
+            HStack(spacing: 14) {
+                Image(systemName: icon).font(.system(size: 19)).foregroundColor(Color(hex: 0x6E6A63)).frame(width: 34)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(title).font(.system(size: 16, weight: .medium))
+                    Text(subtitle).font(.system(size: 13)).foregroundColor(Color(hex: 0x6E6A63)).lineLimit(1)
+                }
+                Spacer(minLength: 0)
+            }
+            .padding(.horizontal, 14).padding(.vertical, 9)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
     }
 
     #if DEBUG
@@ -128,6 +275,20 @@ struct MainView: View {
             visited.insert(s)
             step = s
         }
+        if args.contains("-demobook") {
+            if BookLibrary.shared.books.isEmpty {
+                _ = try? BookLibrary.shared.add(title: "Truyện mẫu: Cây khế", parts: [BookPart(title: nil, text: BookLibrary.demoText)])
+            }
+            if args.contains("-openbook"), let b = BookLibrary.shared.books.first {
+                Task {
+                    await BookPlayer.shared.open(b)
+                    BookPlayer.shared.jump(to: 2)
+                }
+            }
+        }
+        if args.contains("-menu") {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { setMenu(true) }
+        }
         if args.contains("-keys") {
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { showKeys = true }
         }
@@ -141,39 +302,26 @@ struct MainView: View {
         case .translate: TranslateView()
         case .voice: VoiceView(step: $step)
         case .video: RenderView(step: $step)
+        case .books: BookView()
         }
     }
 
     private var header: some View {
-        VStack(spacing: 8) {
-            HStack(spacing: 10) {
-                Image(systemName: "ear").font(.system(size: 20, weight: .semibold)).foregroundColor(Theme.primary)
-                Text("ENT Subtitle Studio").font(.system(size: 18, weight: .bold))
-                Spacer()
-                Menu {
-                    Button { showKeys = true } label: { Label("Khóa API…", systemImage: "key") }
-                    Button { showAbout = true } label: { Label("Giới thiệu", systemImage: "info.circle") }
-                } label: {
-                    Label("Cài đặt", systemImage: "gearshape").labelStyle(.titleAndIcon)
-                }
-                .buttonStyle(SoftButtonStyle())
+        HStack(spacing: 12) {
+            Button { setMenu(!menuOpen) } label: {
+                Image(systemName: "line.3.horizontal")
+                    .font(.system(size: 19, weight: .medium))
+                    .foregroundColor(Theme.text)
+                    .frame(width: 44, height: 44)
+                    .background(Circle().fill(Theme.background))
+                    .overlay(Circle().stroke(Theme.borderStrong, lineWidth: 1))
             }
-            ScrollView(.horizontal, showsIndicators: false) {
-                HStack(spacing: 6) {
-                    ForEach(AppStep.allCases) { s in
-                        Button { step = s } label: {
-                            Label(s.title, systemImage: s.icon)
-                                .font(.system(size: 15, weight: step == s ? .semibold : .regular))
-                                .foregroundColor(step == s ? Theme.selectedTabText : Theme.muted)
-                                .padding(.horizontal, 14).padding(.vertical, 8)
-                                .background(RoundedRectangle(cornerRadius: 8).fill(step == s ? Theme.selectedTab : Color.clear))
-                        }
-                        .buttonStyle(.plain)
-                    }
-                }
-            }
+            .accessibilityLabel("Mở menu các bước")
+            Image(systemName: step.icon).font(.system(size: 18, weight: .medium)).foregroundColor(step.tint)
+            Text(step.title).font(.system(size: 19, weight: .bold)).lineLimit(1)
+            Spacer(minLength: 0)
         }
-        .padding(.horizontal, 14).padding(.top, 8).padding(.bottom, 6)
+        .padding(.horizontal, 12).padding(.top, 6).padding(.bottom, 8)
         .background(Theme.panel)
     }
 }

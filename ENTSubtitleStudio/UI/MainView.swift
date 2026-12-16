@@ -303,7 +303,13 @@ struct MainView: View {
         }
         if args.contains("-demobook") {
             if BookLibrary.shared.books.isEmpty {
-                _ = try? BookLibrary.shared.add(title: "Truyện mẫu: Cây khế", parts: [BookPart(title: nil, text: BookLibrary.demoText)])
+                var text = BookLibrary.demoText
+                if args.contains("-longbook") {
+                    let body = BookLibrary.demoText.components(separatedBy: "Chương 2.")[0]
+                        .replacingOccurrences(of: "Chương 1. Cây khế", with: "")
+                    text = "Chương 1. Cây khế\n" + Array(repeating: body, count: 6).joined(separator: "\n")
+                }
+                _ = try? BookLibrary.shared.add(title: "Truyện mẫu: Cây khế", parts: [BookPart(title: nil, text: text)])
             }
             if args.contains("-openbook"), let b = BookLibrary.shared.books.first {
                 Task {

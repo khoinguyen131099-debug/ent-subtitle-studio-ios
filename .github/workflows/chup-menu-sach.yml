@@ -77,6 +77,9 @@ jobs:
           shoot "$PHONE" iphone-1-menu-mo -tab 5 -demobook -menu
           shoot "$PHONE" iphone-2-sach-thu-vien -tab 5 -demobook
           shoot "$PHONE" iphone-3-sach-dang-doc -tab 5 -demobook -openbook
+          xcrun simctl uninstall "$PHONE" vn.ent.subtitlestudio; xcrun simctl install "$PHONE" "$APP"
+          D=$(xcrun simctl get_app_container "$PHONE" vn.ent.subtitlestudio data); mkdir -p "$D/Documents"; cp /tmp/thu/test.mp4 /tmp/thu/giong.m4a "$D/Documents/"
+          shoot "$PHONE" iphone-8-sach-ve-cho-dang-doc -tab 5 -demobook -longbook -openbook -scrollaway
           shoot "$PHONE" iphone-4-buoc-3-menu-dong -tab 3
           shoot "$PHONE" iphone-6-buoc-2 -tab 2
           shoot "$PHONE" iphone-5-buoc-3-menu-mo -tab 3 -menu

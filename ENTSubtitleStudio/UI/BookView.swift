@@ -199,7 +199,13 @@ struct BookReaderView: View {
     @ObservedObject private var player = BookPlayer.shared
     @ObservedObject private var settings = BookSettings.shared
     @State private var showSettings = false
-    @State private var followAfter = Date.distantPast
+    /// Chữ tự cuộn theo câu đang đọc; tắt khi bạn tự lướt đi chỗ khác.
+    @State private var following = true
+    /// Vị trí câu đang đọc trên màn hình (nil: đã lướt ra xa, câu đó chưa được vẽ).
+    @State private var currentRect: CGRect? = nil
+    /// Phần chữ nhìn thấy được (từ dưới hàng nút trên tới trên thanh nghe), theo tọa độ của khung cuộn.
+    @State private var visible: ClosedRange<CGFloat> = 0...0
+    @State private var lastAbove = false
 
     private var book: BookMeta? { player.book }
 
@@ -271,6 +277,13 @@ struct BookReaderView: View {
                                     .background(RoundedRectangle(cornerRadius: 6).fill(i == player.current ? Theme.promptButton.opacity(0.55) : Color.clear))
                                     .contentShape(Rectangle())
                                     .onTapGesture { player.jump(to: i, play: true) }
+                                    .background {
+                                        if i == player.current {
+                                            GeometryReader { g in
+                                                Color.clear.preference(key: CurrentSentenceFrame.self, value: g.frame(in: .named("reader")))
+                                            }
+                                        }
+                                    }
                                     .id(i)
                             }
                         }
@@ -292,14 +305,66 @@ struct BookReaderView: View {
                 .frame(maxWidth: 820)
                 .frame(maxWidth: .infinity)
             }
-            .simultaneousGesture(DragGesture().onChanged { _ in followAfter = Date().addingTimeInterval(8) })
+            .coordinateSpace(name: "reader")
+            .background(GeometryReader { g in
+                let top = g.safeAreaInsets.top, bottom = max(top + 1, g.size.height - g.safeAreaInsets.bottom)
+                Color.clear
+                    .onAppear { visible = top...bottom }
+                    .onChange(of: g.size) { _ in visible = top...bottom }
+                    .onChange(of: g.safeAreaInsets) { _ in visible = top...bottom }
+            })
+            .onPreferenceChange(CurrentSentenceFrame.self) { r in
+                currentRect = r
+                if let r { lastAbove = r.maxY < visible.lowerBound }
+                if !awayFromCurrent { following = true }
+            }
+            .simultaneousGesture(DragGesture().onChanged { _ in following = false })
             .onChange(of: player.current) { i in
-                guard Date() >= followAfter else { return }
+                guard following else { return }
                 withAnimation(.easeInOut(duration: 0.25)) { proxy.scrollTo(i, anchor: .center) }
             }
-            .onAppear { DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) { proxy.scrollTo(player.current, anchor: .center) } }
+            .overlay(alignment: .bottom) {
+                if awayFromCurrent && book != nil {
+                    Button {
+                        following = true
+                        withAnimation(.easeInOut(duration: 0.35)) { proxy.scrollTo(player.current, anchor: .center) }
+                    } label: {
+                        Label("Về chỗ đang đọc", systemImage: currentAbove ? "arrow.up" : "arrow.down")
+                            .font(.system(size: 15, weight: .semibold))
+                            .foregroundColor(.white)
+                            .padding(.horizontal, 18).padding(.vertical, 11)
+                            .background(Capsule().fill(Theme.primary))
+                            .shadow(color: .black.opacity(0.18), radius: 10, y: 4)
+                    }
+                    .buttonStyle(.plain)
+                    .padding(.bottom, 12)
+                    .transition(.move(edge: .bottom).combined(with: .opacity))
+                }
+            }
+            .animation(.easeInOut(duration: 0.2), value: awayFromCurrent)
+            .onAppear {
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) { proxy.scrollTo(player.current, anchor: .center) }
+                #if DEBUG
+                // Chụp ảnh: lướt xuống cuối chương để hiện nút "Về chỗ đang đọc".
+                if ProcessInfo.processInfo.arguments.contains("-scrollaway") {
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) {
+                        following = false
+                        proxy.scrollTo(max(0, range.upperBound - 1), anchor: .bottom)
+                    }
+                }
+                #endif
+            }
         }
     }
+
+    /// Câu đang đọc không còn nằm trong phần chữ nhìn thấy (giữa hàng nút trên và thanh nghe dưới).
+    private var awayFromCurrent: Bool {
+        guard visible.upperBound > 0 else { return false }
+        guard let r = currentRect else { return true }
+        return r.maxY < visible.lowerBound + 16 || r.minY > visible.upperBound - 16
+    }
+
+    private var currentAbove: Bool { lastAbove }
 
     private var status: String {
         guard let b = book else { return "" }
@@ -561,4 +626,10 @@ struct UnknownWordsSheet: View {
         try? VNText.saveRules(r)
         saved.insert(w)
     }
+}
+
+/// Khung của câu đang đọc trong trình đọc sách (để biết bạn đã lướt đi chỗ khác chưa).
+private struct CurrentSentenceFrame: PreferenceKey {
+    static var defaultValue: CGRect? = nil
+    static func reduce(value: inout CGRect?, nextValue: () -> CGRect?) { value = value ?? nextValue() }
 }

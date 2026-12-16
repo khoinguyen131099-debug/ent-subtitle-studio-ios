@@ -114,12 +114,7 @@ final class PreviewModel: ObservableObject {
     }
 
     #if DEBUG
-    func debugLog(_ line: String) {
-        let url = AppPaths.documents.appendingPathComponent("xem-thu.log")
-        let data = Data((line + "\n").utf8)
-        if let h = try? FileHandle(forWritingTo: url) { h.seekToEndOfFile(); h.write(data); try? h.close() }
-        else { try? data.write(to: url) }
-    }
+    func debugLog(_ line: String) { PlayerModel.debug(line) }
     #endif
 
     /// Đổi âm lượng ngay khi đang phát, không ghép lại.

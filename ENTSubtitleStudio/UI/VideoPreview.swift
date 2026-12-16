@@ -19,22 +19,38 @@ final class PlayerModel: ObservableObject {
     /// Phát một bản ghép sẵn (video + giọng đọc) thay cho tệp video; url chỉ để biết đang mở video nào.
     func open(item: AVPlayerItem, url: URL, at seconds: Double = 0) {
         close()
+        let target = CMTime(seconds: max(0, seconds), preferredTimescale: 600)
+        if seconds > 0 {
+            // Đặt chỗ bắt đầu ngay trên bản ghép (được nhận cả khi chưa sẵn sàng phát).
+            item.seek(to: target, toleranceBefore: .zero, toleranceAfter: .zero) { done in
+                PlayerModel.debug("seek sớm xong=\(done)")
+            }
+        }
         attach(item, url: url)
         guard seconds > 0 else { return }
         time = seconds
-        // Chỉ nhảy tới được khi bản ghép đã sẵn sàng phát.
-        readyObserver = item.observe(\.status, options: [.initial, .new]) { [weak self] it, _ in
+        // Dự phòng: khi bản ghép sẵn sàng mà vẫn đứng ở đầu thì nhảy lại.
+        readyObserver = item.observe(\.status, options: [.new]) { [weak self] it, _ in
+            PlayerModel.debug("trạng thái=\(it.status.rawValue)")
             guard it.status == .readyToPlay else { return }
             Task { @MainActor in
                 guard let self, self.player.currentItem === it, self.readyObserver != nil else { return }
                 self.readyObserver = nil
+                let now = it.currentTime().seconds
+                PlayerModel.debug("sẵn sàng, đang ở \(now)")
+                if abs(now - seconds) > 0.3 { self.seek(seconds) }
                 self.time = seconds
-                self.seek(seconds)
-                #if DEBUG
-                NSLog("XEMTHU nhảy tới %.2f", seconds)
-                #endif
             }
         }
+    }
+
+    nonisolated static func debug(_ line: String) {
+        #if DEBUG
+        let url = AppPaths.documents.appendingPathComponent("xem-thu.log")
+        let data = Data((line + "\n").utf8)
+        if let h = try? FileHandle(forWritingTo: url) { h.seekToEndOfFile(); h.write(data); try? h.close() }
+        else { try? data.write(to: url) }
+        #endif
     }
     private var readyObserver: NSKeyValueObservation?
 

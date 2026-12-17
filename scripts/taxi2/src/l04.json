@@ -1,0 +1,1162 @@
+{
+ "lesson": {
+  "id": "a2.lesson.4",
+  "tag": "Leçon 4 (Taxi 2!)",
+  "title_vi": "Leçon 4 (Taxi 2!): Một gia đình vàng, Savoir-faire Unité 1",
+  "title_fr": "Leçon 4 : Une famille en or + Savoir-faire",
+  "minutes": 70,
+  "summary": "Bài đọc và viết của Unité 1: trang tuyển thí sinh cho trò chơi truyền hình *Une famille en or* và e-mail đăng ký của gia đình **Isabelle**. Ôn mọi thứ của Leçon 1 đến 3 (giới thiệu, gia đình, sở thích, tần suất), rồi làm **Savoir-faire**: viết chân dung nhân vật, phỏng vấn, nghe điền phiếu sinh viên, trả lời một tin tìm bạn.",
+  "goals": [
+   "Đọc hiểu một trang tuyển thí sinh và một e-mail đăng ký",
+   "Viết e-mail giới thiệu bản thân và gia đình theo mẫu",
+   "Trả lời câu hỏi về mình ở ngôi **je**: tuổi, nghề, nơi ở, sở thích, hoạt động",
+   "Nghe và điền phiếu thông tin: họ, tên, ngày sinh, địa chỉ, quốc tịch, mã số sinh viên",
+   "Viết thư trả lời một tin tìm bạn (**petite annonce**)"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen với bài học",
+    "say": [
+     "**Leçon 4** là bài *Lire et connaître* (đọc và tìm hiểu) cuối Unité 1, không có ngữ pháp mới. *Une famille en or* (Một gia đình vàng) là trò chơi truyền hình có thật trên kênh TF1: hai gia đình, mỗi đội sáu người, thi đoán câu trả lời phổ biến nhất.",
+     "Phần sau là **Savoir-faire** của Unité 1: bạn tự kiểm tra xem đã làm được những gì của Leçon 1 đến 3. Việc nhỏ đầu tiên: nói to một câu giới thiệu gia đình bạn, ví dụ **Nous sommes cinq dans ma famille.**"
+    ],
+    "checklist": [
+     "Mình biết đây là bài ôn và tổng kết Unité 1"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: trò chơi truyền hình và đăng ký",
+    "say": [
+     "Chú ý **à la retraite** = đã nghỉ hưu; **un retraité / une retraitée** = người về hưu. **Une émission** = chương trình truyền hình, **une chaîne** = kênh, **une série** = phim bộ.",
+     "**S'inscrire à** = đăng ký vào; **envoyer sa candidature** = gửi hồ sơ dự tuyển."
+    ],
+    "words": [
+     {
+      "fr": "une émission (de télévision)",
+      "vi": "chương trình truyền hình"
+     },
+     {
+      "fr": "un jeu télévisé",
+      "vi": "trò chơi truyền hình"
+     },
+     {
+      "fr": "une chaîne",
+      "vi": "kênh (truyền hình)"
+     },
+     {
+      "fr": "une série",
+      "vi": "phim bộ"
+     },
+     {
+      "fr": "un candidat / une candidate",
+      "vi": "thí sinh, ứng viên"
+     },
+     {
+      "fr": "une candidature",
+      "vi": "hồ sơ dự tuyển, đơn đăng ký"
+     },
+     {
+      "fr": "une équipe",
+      "vi": "đội, nhóm"
+     },
+     {
+      "fr": "envoyer",
+      "vi": "gửi"
+     },
+     {
+      "fr": "s'inscrire à",
+      "vi": "đăng ký vào"
+     },
+     {
+      "fr": "être sélectionné(e)",
+      "vi": "được chọn"
+     },
+     {
+      "fr": "participer à",
+      "vi": "tham gia"
+     },
+     {
+      "fr": "être à la retraite",
+      "vi": "đã nghỉ hưu"
+     },
+     {
+      "fr": "la salsa",
+      "vi": "điệu salsa"
+     },
+     {
+      "fr": "la danse",
+      "vi": "múa, khiêu vũ"
+     },
+     {
+      "fr": "la lecture",
+      "vi": "việc đọc sách"
+     },
+     {
+      "fr": "un club de jeunes",
+      "vi": "câu lạc bộ thanh thiếu niên"
+     },
+     {
+      "fr": "un ami / une amie d'enfance",
+      "vi": "bạn thời thơ ấu"
+     },
+     {
+      "fr": "une petite annonce",
+      "vi": "tin rao vặt"
+     },
+     {
+      "fr": "un écrivain",
+      "vi": "nhà văn"
+     },
+     {
+      "fr": "un personnage",
+      "vi": "nhân vật"
+     },
+     {
+      "fr": "une fiche",
+      "vi": "phiếu (thông tin)"
+     },
+     {
+      "fr": "la nationalité",
+      "vi": "quốc tịch"
+     },
+     {
+      "fr": "À bientôt peut-être !",
+      "vi": "Có lẽ sớm gặp lại!"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Đọc: Document 1, tuyển thí sinh",
+    "say": [
+     "Bài 1 của sách: tìm **1** tên chương trình, **2** số người mỗi đội, **3** cách đăng ký, **4** ba thứ cần gửi.",
+     "Đáp án: **1** *Une famille en or*; **2** sáu người; **3** gửi e-mail hoặc gọi điện thoại; **4** một ảnh của đội, phần giới thiệu từng người trong đội, số điện thoại."
+    ],
+    "lines": [
+     {
+      "who": "Document 1",
+      "fr": "Vous êtes une équipe de six personnes ? De la même famille ?",
+      "vi": "Các bạn là một đội sáu người? Cùng một gia đình?"
+     },
+     {
+      "who": "Document 1",
+      "fr": "Venez jouer avec Christophe Dechavanne !",
+      "vi": "Hãy đến chơi cùng Christophe Dechavanne!"
+     },
+     {
+      "who": "Document 1",
+      "fr": "Pour être candidat, envoyez-nous votre candidature par e-mail avec : une photo de votre équipe ; une présentation de toutes les personnes de votre équipe ; votre numéro de téléphone.",
+      "vi": "Để làm thí sinh, hãy gửi chúng tôi hồ sơ qua e-mail gồm: một ảnh của đội; phần giới thiệu tất cả các thành viên; số điện thoại của bạn."
+     },
+     {
+      "who": "Document 1",
+      "fr": "Ou appelez-nous par téléphone.",
+      "vi": "Hoặc gọi điện cho chúng tôi."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Đọc: Document 2, e-mail của Isabelle",
+    "say": [
+     "Bài 2 của sách: đây là **e-mail đăng ký** làm thí sinh. Sách cho các đoạn bị xáo trộn; thứ tự đúng là **b, d, f, a, c, e** (hoặc b, d, a, f, c, e, cả hai đều được). Dưới đây là e-mail đã xếp đúng.",
+     "Để ý cách Isabelle giới thiệu: tên, tuổi, nghề, nơi ở, sở thích, rồi từng người trong nhà. Chú ý **tous les mardis, deux fois par semaine, souvent** (Leçon 3), **ils viennent de visiter** (Leçon 2), **lui aussi** (đại từ nhấn mạnh)."
+    ],
+    "lines": [
+     {
+      "who": "b",
+      "fr": "Bonjour, J'aime beaucoup Christophe Dechavanne, je regarde souvent Une famille en or à la télévision et je voudrais jouer avec ma famille : mon mari, mes parents, mon fils et ma fille.",
+      "vi": "Xin chào, Tôi rất thích Christophe Dechavanne, tôi hay xem Une famille en or trên ti vi và tôi muốn chơi cùng gia đình: chồng tôi, bố mẹ tôi, con trai và con gái tôi."
+     },
+     {
+      "who": "d",
+      "fr": "Je m'appelle Isabelle, j'ai 38 ans et je suis professeur d'espagnol. Avec ma famille, nous habitons à Nîmes. J'adore la salsa (je prends des cours tous les mardis), les films de Pedro Almodovar et je vais souvent au cinéma avec mon mari.",
+      "vi": "Tôi tên Isabelle, 38 tuổi, là giáo viên tiếng Tây Ban Nha. Gia đình tôi sống ở Nîmes. Tôi mê salsa (thứ Ba nào tôi cũng đi học), phim của Pedro Almodovar và tôi hay đi xem phim với chồng."
+     },
+     {
+      "who": "f",
+      "fr": "Ma mère, Marguerite (tout le monde l'appelle Maguy), a 66 ans et mon père, Jacques, a 68 ans. Ils sont tous les deux à la retraite. Ils voyagent souvent : ils viennent de visiter le Pérou avec des amis. Ils aiment aussi beaucoup lire.",
+      "vi": "Mẹ tôi, Marguerite (ai cũng gọi bà là Maguy), 66 tuổi và bố tôi, Jacques, 68 tuổi. Cả hai đã nghỉ hưu. Họ hay đi du lịch: họ vừa thăm Peru cùng bạn bè. Họ cũng rất thích đọc sách."
+     },
+     {
+      "who": "f",
+      "fr": "Mon fils, Mickaël, a 12 ans. Il n'aime pas beaucoup l'école et préfère jouer au foot avec ses copains. Il adore Internet et passe beaucoup de temps sur son blog.",
+      "vi": "Con trai tôi, Mickaël, 12 tuổi. Cháu không thích đi học lắm và thích đá bóng với bạn hơn. Cháu mê Internet và dành nhiều thời gian cho blog của mình."
+     },
+     {
+      "who": "f",
+      "fr": "Ma fille, Mélanie, préfère écouter de la musique avec ses copines. Elle fait de la danse toutes les semaines dans un club de jeunes. Elle a 10 ans.",
+      "vi": "Con gái tôi, Mélanie, thích nghe nhạc với bạn gái hơn. Tuần nào cháu cũng học múa ở câu lạc bộ thanh thiếu niên. Cháu 10 tuổi."
+     },
+     {
+      "who": "a",
+      "fr": "Mon mari s'appelle Juan. Il est né au Mexique et il a 42 ans. Il est professeur d'espagnol, lui aussi. Il adore faire la cuisine et il fait beaucoup de sport : tous les week-ends, il fait du vélo et de la natation et il joue aussi au foot deux fois par semaine.",
+      "vi": "Chồng tôi tên Juan. Anh ấy sinh ở Mexico, 42 tuổi. Anh ấy cũng là giáo viên tiếng Tây Ban Nha. Anh ấy mê nấu ăn và chơi thể thao nhiều: cuối tuần nào cũng đạp xe và bơi, và đá bóng hai lần một tuần."
+     },
+     {
+      "who": "c",
+      "fr": "Mon numéro de téléphone est le : 04 66 38 18 65.",
+      "vi": "Số điện thoại của tôi là: 04 66 38 18 65."
+     },
+     {
+      "who": "e",
+      "fr": "À bientôt peut-être dans « Une famille en or ». Isabelle",
+      "vi": "Có lẽ sớm gặp lại trong « Une famille en or ». Isabelle"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "title": "Bài 3a của sách: ai làm gì?",
+    "say": [
+     "Gia đình Isabelle được chọn. Đọc lại e-mail vài lần, rồi **che đi** và nhớ lại hai người làm mỗi việc. Gõ hai tên nối bằng **et**."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.4",
+     "set": "b3a"
+    }
+   },
+   {
+    "id": "s6",
+    "title": "Bài 3b của sách: trả lời Christophe Dechavanne",
+    "say": [
+     "Không nhìn bài, trả lời câu hỏi của người dẫn chương trình ở ngôi **je**, như thể bạn là người được hỏi. Ví dụ: *Isabelle, quel âge avez-vous ?* → **J'ai 38 ans.** App chấp nhận nhiều cách trả lời đúng."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.4",
+     "set": "b3b"
+    }
+   },
+   {
+    "id": "s7",
+    "title": "Nói và viết: Rencontre, Jeu télévisé, À vous !",
+    "say": [
+     "**Bài 3 (Rencontre)**: đi du lịch Peru, Maguy gặp lại một người bạn thời thơ ấu. Bà kể về cuộc sống, gia đình, và hỏi về gia đình người bạn. Đóng vai hai người.",
+     "**Bài 4 (Jeu télévisé)**: một người là người dẫn chương trình, một người là thí sinh. Người dẫn hỏi tên, tuổi, nơi ở, nghề, sở thích; thí sinh trả lời.",
+     "**Bài 5 (À vous !)**: bạn cũng muốn tham gia. Chọn năm người trong gia đình và viết e-mail theo mẫu của Isabelle. Dưới đây là bài mẫu của sách giáo viên."
+    ],
+    "lines": [
+     {
+      "who": "Người dẫn",
+      "fr": "Quel est votre nom ? Où habitez-vous ? Quel âge avez-vous ?",
+      "vi": "Bạn tên là gì? Bạn sống ở đâu? Bạn bao nhiêu tuổi?"
+     },
+     {
+      "who": "Người dẫn",
+      "fr": "Qu'est-ce que vous faites dans la vie ? Vous voyagez beaucoup ? Qu'est-ce que vous aimez faire pendant vos loisirs ?",
+      "vi": "Bạn làm nghề gì? Bạn có hay đi du lịch không? Lúc rảnh bạn thích làm gì?"
+     },
+     {
+      "who": "Thí sinh",
+      "fr": "Je m'appelle Paul, j'ai 45 ans, j'habite à Lyon. Je suis professeur d'italien. Je viens de visiter le Canada, je voyage souvent.",
+      "vi": "Tôi tên Paul, 45 tuổi, sống ở Lyon. Tôi là giáo viên tiếng Ý. Tôi vừa thăm Canada, tôi hay đi du lịch."
+     },
+     {
+      "who": "E-mail mẫu",
+      "fr": "Bonjour, J'aime beaucoup votre émission. Je la regarde très souvent et j'adorerais jouer avec ma famille : mon mari, ma mère, mon beau-père, mes deux fils et ma fille.",
+      "vi": "Xin chào, Tôi rất thích chương trình của các anh chị. Tôi xem rất thường xuyên và rất muốn chơi cùng gia đình: chồng tôi, mẹ tôi, bố dượng, hai con trai và con gái tôi."
+     },
+     {
+      "who": "E-mail mẫu",
+      "fr": "Je m'appelle Anne, j'ai 35 ans et je suis architecte. J'habite à Saumur avec mon mari et mes enfants. J'adore l'architecture, les expositions d'art, le cinéma. Je parle anglais et italien couramment.",
+      "vi": "Tôi tên Anne, 35 tuổi, là kiến trúc sư. Tôi sống ở Saumur với chồng và các con. Tôi mê kiến trúc, triển lãm nghệ thuật, điện ảnh. Tôi nói thạo tiếng Anh và tiếng Ý."
+     },
+     {
+      "who": "E-mail mẫu",
+      "fr": "Mon mari Jo est aussi architecte, il adore le vélo et fait des randonnées tous les week-ends. Ma mère, Jeanne, a 59 ans. Elle lit et voyage beaucoup.",
+      "vi": "Chồng tôi, Jo, cũng là kiến trúc sư, anh ấy mê xe đạp và cuối tuần nào cũng đi bộ đường dài. Mẹ tôi, Jeanne, 59 tuổi. Bà đọc sách và đi du lịch nhiều."
+     },
+     {
+      "who": "E-mail mẫu",
+      "fr": "Ma fille, Manon, a 8 ans. Elle adore l'école et le ballet. Mon numéro de téléphone est le 02 42 37 95 28. À bientôt peut-être dans « Une famille en or » ! Anne",
+      "vi": "Con gái tôi, Manon, 8 tuổi. Cháu mê đi học và múa ba lê. Số điện thoại của tôi là 02 42 37 95 28. Có lẽ sớm gặp lại trong « Une famille en or »! Anne"
+     }
+    ]
+   },
+   {
+    "id": "s8",
+    "title": "Savoir-faire 1 và 2: Écrivain, Journaliste",
+    "say": [
+     "**Écrivain**: bạn viết kịch bản cho kênh *France 8*, phim bộ *Soleil noir*. Theo mẫu chân dung của **Medhi**, viết chân dung 2 hoặc 3 nhân vật: tuổi, nghề, tình trạng gia đình, nơi sống, sở thích, hoạt động hay thói quen.",
+     "**Journaliste**: một người là nhà báo, phỏng vấn diễn viên **Karim Nassri** (đóng vai Medhi) về nhân vật và về cuộc sống riêng của anh. Dùng ba kiểu câu hỏi của Leçon 1."
+    ],
+    "lines": [
+     {
+      "who": "Medhi",
+      "fr": "Medhi a 35 ans. Il est célibataire et habite chez sa sœur Aïcha, à Marseille.",
+      "vi": "Medhi 35 tuổi. Anh độc thân và sống ở nhà chị gái Aïcha, tại Marseille."
+     },
+     {
+      "who": "Medhi",
+      "fr": "Il travaille dans une banque mais n'aime pas son travail. Il veut faire du cinéma et va tous les mardis dans une école de théâtre.",
+      "vi": "Anh làm ở ngân hàng nhưng không thích công việc. Anh muốn làm điện ảnh và thứ Ba nào cũng đến một trường kịch."
+     },
+     {
+      "who": "Medhi",
+      "fr": "Il déteste Marc, son directeur, mais Marc est aussi le père d'Alizée, la femme qu'il aime.",
+      "vi": "Anh ghét Marc, giám đốc của mình, nhưng Marc cũng là bố của Alizée, người phụ nữ anh yêu."
+     },
+     {
+      "who": "Medhi",
+      "fr": "Le soir, Medhi rencontre Alizée au Café de la Mer, le café de sa sœur Aïcha. Là, Alizée et lui parlent souvent de voyages.",
+      "vi": "Buổi tối, Medhi gặp Alizée ở Café de la Mer, quán của chị gái Aïcha. Ở đó, Alizée và anh hay nói chuyện về du lịch."
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Karim Nassri, comment est votre personnage ? Et vous, est-ce que vous lui ressemblez ?",
+      "vi": "Karim Nassri, nhân vật của anh thế nào? Còn anh, anh có giống nhân vật không?"
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Savoir-faire 3: Renseignements, nghe và điền phiếu",
+    "say": [
+     "Nghe đoạn hội thoại ở văn phòng trường và điền phiếu của chàng trai: **Numéro d'étudiant, Nom, Prénom, Date de naissance, Adresse, Ville, Nationalité**.",
+     "Đáp án: **Depardieu**, **Thomas**, sinh ngày **29 janvier 1990**, **15 rue d'Italie**, **37000 Tours**, quốc tịch **suisse**, mã số sinh viên **10-750**. Chú ý cô nhân viên hỏi rất ngắn, chỉ bằng danh từ và lên giọng: **Nom ? Prénom ? Date de naissance ? Adresse ?**"
+    ],
+    "audios": [
+     {
+      "label": "Renseignements",
+      "audio": "a2/l04/c1-14.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Thomas",
+      "fr": "Euh… pardon Madame. Je… C'est pour le document… euh… pour l'Université.",
+      "vi": "Ờ… xin lỗi cô. Em… Em đến vì giấy tờ… ờ… cho trường đại học."
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "Hum, hum… Mais qu'est-ce que c'est que ça ! Oh là là ! C'est pas vrai !",
+      "vi": "Hừm… Cái gì thế này! Trời ơi! Không thể tin được!"
+     },
+     {
+      "who": "Thomas",
+      "fr": "Ça ne va pas ?",
+      "vi": "Có chuyện gì không ổn ạ?"
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "Non, Monsieur. Ça ne va pas ! Bon alors : nom ? prénom ?",
+      "vi": "Không, anh à. Không ổn! Thôi được: họ? tên?"
+     },
+     {
+      "who": "Thomas",
+      "fr": "Je m'appelle Thomas Depardieu.",
+      "vi": "Em tên là Thomas Depardieu."
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "Depardieu ? Comme l'acteur ?",
+      "vi": "Depardieu? Như ông diễn viên à?"
+     },
+     {
+      "who": "Thomas",
+      "fr": "Oui… comme l'acteur.",
+      "vi": "Vâng… như ông diễn viên."
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "Date de naissance ?",
+      "vi": "Ngày sinh?"
+     },
+     {
+      "who": "Thomas",
+      "fr": "Je suis né le 29 janvier 1990.",
+      "vi": "Em sinh ngày 29 tháng Một năm 1990."
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "Adresse ?",
+      "vi": "Địa chỉ?"
+     },
+     {
+      "who": "Thomas",
+      "fr": "15 rue d'Italie, 37000 Tours.",
+      "vi": "15 phố Italie, 37000 Tours."
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "Vous êtes français.",
+      "vi": "Anh là người Pháp."
+     },
+     {
+      "who": "Thomas",
+      "fr": "Non, je suis suisse.",
+      "vi": "Không ạ, em là người Thụy Sĩ."
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "Suisse. Hum, hum. Vous avez un numéro d'étudiant ?",
+      "vi": "Thụy Sĩ. Hừm. Anh có mã số sinh viên không?"
+     },
+     {
+      "who": "Thomas",
+      "fr": "Oui… euh… c'est le 10-750.",
+      "vi": "Có ạ… ờ… là 10-750."
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "10… 750. Voilà. Ça, c'est pour vous et ça, c'est pour nous.",
+      "vi": "10… 750. Xong. Cái này của anh, cái này của chúng tôi."
+     },
+     {
+      "who": "Thomas",
+      "fr": "D'accord. Merci, Madame. Et… euh… bonne journée.",
+      "vi": "Vâng. Cảm ơn cô. Và… ờ… chúc cô một ngày tốt lành."
+     }
+    ]
+   },
+   {
+    "id": "s9",
+    "title": "Kiểm tra phiếu của Thomas",
+    "say": [
+     "Điền từng ô của phiếu từ trí nhớ. Viết ngày sinh bằng chữ tiếng Pháp."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.4",
+     "set": "sf"
+    }
+   },
+   {
+    "id": "s10",
+    "title": "Savoir-faire 4: Petite annonce",
+    "say": [
+     "Đọc tin của **Xavier** và viết thư trả lời, bắt đầu bằng *Cher Xavier, Je viens de lire la petite annonce et je voudrais me présenter. Je m'appelle…* Giới thiệu tuổi, nghề, nơi ở, sở thích, hoạt động, và đặt hai câu hỏi cho Xavier.",
+     "Thư mẫu bên dưới là gợi ý của app."
+    ],
+    "lines": [
+     {
+      "who": "Xavier",
+      "fr": "Je suis un jeune homme de 22 ans et je viens d'arriver à Toulouse pour travailler. Je cherche des ami(e)s de mon âge.",
+      "vi": "Mình là một chàng trai 22 tuổi và vừa đến Toulouse làm việc. Mình tìm bạn cùng tuổi."
+     },
+     {
+      "who": "Xavier",
+      "fr": "Je fais un peu de sport et j'aime aller au restaurant ou au cinéma. J'aime aussi beaucoup voyager en Asie.",
+      "vi": "Mình chơi thể thao một chút và thích đi nhà hàng hoặc xem phim. Mình cũng rất thích du lịch châu Á."
+     },
+     {
+      "who": "Thư mẫu",
+      "fr": "Cher Xavier, Je viens de lire ta petite annonce et je voudrais me présenter. Je m'appelle Minh, j'ai 23 ans et je suis vietnamien. J'habite à Toulouse depuis un an : je suis étudiant en informatique.",
+      "vi": "Xavier thân mến, Mình vừa đọc tin của bạn và muốn giới thiệu bản thân. Mình tên Minh, 23 tuổi, người Việt Nam. Mình sống ở Toulouse được một năm: mình là sinh viên tin học."
+     },
+     {
+      "who": "Thư mẫu",
+      "fr": "Moi aussi, j'adore le cinéma. Je vais au cinéma deux fois par semaine. Je joue souvent au tennis le week-end. Et toi, tu fais quel sport ? Tu es déjà allé au Vietnam ?",
+      "vi": "Mình cũng mê điện ảnh. Mình đi xem phim hai lần một tuần. Cuối tuần mình hay chơi quần vợt. Còn bạn, bạn chơi môn gì? Bạn đã đến Việt Nam chưa?"
+     },
+     {
+      "who": "Thư mẫu",
+      "fr": "À bientôt peut-être ! Minh",
+      "vi": "Có lẽ sớm gặp lại! Minh"
+     }
+    ]
+   },
+   {
+    "id": "s11",
+    "title": "Tổng kết Unité 1",
+    "say": [
+     "Xong **Unité 1, Un air de famille**. Bạn đã ôn và nâng cao: hỏi theo ba văn phong, quel, venir de / aller + nguyên mẫu, tout, đại từ nhấn mạnh, à / en / au / aux, tần suất và mức độ, cách viết e-mail giới thiệu.",
+     "Bấm **Bắt đầu tự luyện** ở trang tổng quan của bài để kiểm tra lại cả Unité."
+    ],
+    "checklist": [
+     "Mình đọc hiểu được một e-mail giới thiệu gia đình",
+     "Mình viết được e-mail đăng ký theo mẫu",
+     "Mình nghe và điền được phiếu thông tin",
+     "Mình viết được thư trả lời một tin tìm bạn"
+    ]
+   }
+  ]
+ },
+ "grammar": [],
+ "exercises": [
+  {
+   "id": "a2.ex.l4.b3a.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "b3a",
+   "demo": true,
+   "prompt_vi": "Hai người nào học múa (font de la danse)?",
+   "answers": [
+    "Isabelle et Mélanie",
+    "Mélanie et Isabelle"
+   ],
+   "explain": "Đáp án của sách: Isabelle (học salsa mỗi thứ Ba) và Mélanie (múa ở câu lạc bộ)."
+  },
+  {
+   "id": "a2.ex.l4.b3a.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "b3a",
+   "prompt_vi": "Hai người nào thích đọc sách (aiment la lecture)?",
+   "answers": [
+    "Maguy et Jacques",
+    "Jacques et Maguy",
+    "Marguerite et Jacques",
+    "Jacques et Marguerite"
+   ],
+   "explain": "Ils aiment aussi beaucoup lire: bố mẹ của Isabelle."
+  },
+  {
+   "id": "a2.ex.l4.b3a.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "b3a",
+   "prompt_vi": "Hai người nào nói tiếng Tây Ban Nha?",
+   "answers": [
+    "Isabelle et Juan",
+    "Juan et Isabelle"
+   ],
+   "explain": "Cả hai là giáo viên tiếng Tây Ban Nha; Juan sinh ở Mexico."
+  },
+  {
+   "id": "a2.ex.l4.b3a.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "b3a",
+   "prompt_vi": "Hai người nào hay đi du lịch (voyagent souvent)?",
+   "answers": [
+    "Maguy et Jacques",
+    "Jacques et Maguy",
+    "Marguerite et Jacques",
+    "Jacques et Marguerite"
+   ],
+   "explain": "Ils voyagent souvent: ils viennent de visiter le Pérou."
+  },
+  {
+   "id": "a2.ex.l4.b3a.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "b3a",
+   "prompt_vi": "Hai người nào dành nhiều thời gian với bạn bè?",
+   "answers": [
+    "Mickaël et Mélanie",
+    "Mélanie et Mickaël"
+   ],
+   "explain": "Mickaël đá bóng với bạn; Mélanie nghe nhạc với bạn gái."
+  },
+  {
+   "id": "a2.ex.l4.b3a.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "b3a",
+   "prompt_vi": "Hai người nào đá bóng (jouent au foot)?",
+   "answers": [
+    "Juan et Mickaël",
+    "Mickaël et Juan"
+   ],
+   "explain": "Juan đá bóng hai lần một tuần; Mickaël đá với bạn."
+  },
+  {
+   "id": "a2.ex.l4.b3b.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "b3b",
+   "demo": true,
+   "prompt_vi": "Trả lời ở ngôi je (bạn là Isabelle): Isabelle, quel âge avez-vous ?",
+   "answers": [
+    "J'ai 38 ans.",
+    "J'ai trente-huit ans."
+   ],
+   "explain": "Ví dụ của sách."
+  },
+  {
+   "id": "a2.ex.l4.b3b.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "b3b",
+   "prompt_vi": "Bạn là Juan: Vous aimez le sport, Juan ? (trả lời một câu ngắn bắt đầu bằng Oui)",
+   "answers": [
+    "Oui, j'aime beaucoup le sport.",
+    "Oui, j'adore le sport.",
+    "Oui, j'aime le sport.",
+    "Oui, je fais beaucoup de sport."
+   ],
+   "explain": "Gợi ý đủ của sách: Oui, j'aime beaucoup le sport. Je fais du vélo et de la natation tous les week-ends et je joue au foot deux fois par semaine."
+  },
+  {
+   "id": "a2.ex.l4.b3b.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "b3b",
+   "prompt_vi": "Bạn là Mélanie: Mélanie, quelle est ton activité préférée ?",
+   "answers": [
+    "J'adore écouter de la musique avec mes copines.",
+    "J'aime écouter de la musique avec mes copines.",
+    "J'adore la danse.",
+    "Je fais de la danse.",
+    "J'adore écouter de la musique."
+   ],
+   "explain": "Mélanie thích nghe nhạc với bạn gái và học múa."
+  },
+  {
+   "id": "a2.ex.l4.b3b.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "b3b",
+   "prompt_vi": "Bạn là Isabelle: Et vous Isabelle, qu'est-ce que vous aimez faire ? (nói một sở thích với J'adore)",
+   "answers": [
+    "J'adore la salsa.",
+    "J'adore le cinéma.",
+    "J'adore les films de Pedro Almodovar.",
+    "J'adore la salsa et le cinéma."
+   ],
+   "explain": "Isabelle mê salsa, phim Almodovar, đi xem phim."
+  },
+  {
+   "id": "a2.ex.l4.b3b.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "b3b",
+   "prompt_vi": "Bạn là Maguy: Maguy, vous voyagez beaucoup ? (dùng venir de + visiter le Pérou)",
+   "answers": [
+    "Oui, je viens de visiter le Pérou.",
+    "Oui, je voyage souvent. Je viens de visiter le Pérou.",
+    "Oui, je voyage beaucoup. Je viens de visiter le Pérou."
+   ],
+   "explain": "Đổi ils viennent de visiter → je viens de visiter."
+  },
+  {
+   "id": "a2.ex.l4.b3b.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "b3b",
+   "prompt_vi": "Bạn là Jacques: Qu'est-ce que vous faites dans la vie, Jacques ?",
+   "answers": [
+    "Je suis à la retraite.",
+    "Je suis retraité."
+   ],
+   "explain": "Jacques đã nghỉ hưu: à la retraite / retraité."
+  },
+  {
+   "id": "a2.ex.l4.b3b.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "b3b",
+   "prompt_vi": "Bạn là Mickaël: Tu as quel âge Mickaël ?",
+   "answers": [
+    "J'ai 12 ans.",
+    "J'ai douze ans."
+   ],
+   "explain": "Theo e-mail, Mickaël 12 tuổi. (Bản đáp án của sách giáo viên ghi 14, nhưng bài đọc ghi 12.)"
+  },
+  {
+   "id": "a2.ex.l4.b3b.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "b3b",
+   "prompt_vi": "Bạn là Juan: Où habitez-vous Juan ?",
+   "answers": [
+    "J'habite à Nîmes.",
+    "J'habite à Nimes."
+   ],
+   "wrong": {
+    "J'habite en Nîmes.": {
+     "kind": "grammar",
+     "why": "Nîmes là thành phố: à Nîmes."
+    }
+   },
+   "explain": "à + thành phố."
+  },
+  {
+   "id": "a2.ex.l4.b3b.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "b3b",
+   "prompt_vi": "Bạn là Mickaël: Mickaël, qu'est-ce que tu n'aimes pas beaucoup en général ?",
+   "answers": [
+    "Je n'aime pas beaucoup l'école.",
+    "L'école."
+   ],
+   "explain": "Il n'aime pas beaucoup l'école → Je n'aime pas beaucoup l'école."
+  },
+  {
+   "id": "a2.ex.l4.sf.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "sf",
+   "demo": true,
+   "prompt_vi": "Phiếu của chàng trai, ô Nom (họ):",
+   "answers": [
+    "Depardieu"
+   ],
+   "explain": "Je m'appelle Thomas Depardieu. – Comme l'acteur ?"
+  },
+  {
+   "id": "a2.ex.l4.sf.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "sf",
+   "prompt_vi": "Ô Prénom (tên):",
+   "answers": [
+    "Thomas"
+   ],
+   "explain": "Prénom = tên gọi: Thomas."
+  },
+  {
+   "id": "a2.ex.l4.sf.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "sf",
+   "prompt_vi": "Ô Date de naissance (viết như: 29 janvier 1990):",
+   "answers": [
+    "29 janvier 1990",
+    "le 29 janvier 1990",
+    "29/01/1990"
+   ],
+   "explain": "Je suis né le 29 janvier 1990. Tháng viết thường: janvier."
+  },
+  {
+   "id": "a2.ex.l4.sf.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "sf",
+   "prompt_vi": "Ô Adresse (số nhà và tên phố):",
+   "answers": [
+    "15 rue d'Italie"
+   ],
+   "explain": "15 rue d'Italie."
+  },
+  {
+   "id": "a2.ex.l4.sf.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "sf",
+   "prompt_vi": "Ô Ville (mã bưu chính và thành phố):",
+   "answers": [
+    "37000 Tours",
+    "Tours"
+   ],
+   "explain": "37000 Tours."
+  },
+  {
+   "id": "a2.ex.l4.sf.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "sf",
+   "prompt_vi": "Ô Nationalité:",
+   "answers": [
+    "suisse",
+    "Suisse"
+   ],
+   "wrong": {
+    "français": {
+     "kind": "grammar",
+     "why": "Thomas sửa lại: Non, je suis suisse."
+    }
+   },
+   "explain": "Vous êtes français. – Non, je suis suisse."
+  },
+  {
+   "id": "a2.ex.l4.sf.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "sf",
+   "prompt_vi": "Ô Numéro d'étudiant:",
+   "answers": [
+    "10-750",
+    "10750",
+    "10 750"
+   ],
+   "explain": "c'est le 10-750."
+  },
+  {
+   "id": "a2.ex.l4.sf.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.4",
+   "set": "sf",
+   "prompt_vi": "Hỏi ngày sinh một cách trang trọng, đủ câu (đảo chủ ngữ với être + quel):",
+   "answers": [
+    "Quelle est votre date de naissance ?"
+   ],
+   "wrong": {
+    "Quel est votre date de naissance ?": {
+     "kind": "grammar",
+     "why": "date là giống cái: quelle."
+    }
+   },
+   "explain": "la date (cái) → quelle; Quelle est votre date de naissance ?"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.emission",
+   "fr": "émission",
+   "article": "l'",
+   "gender": "f",
+   "elision": true,
+   "pos": "n",
+   "vi": "chương trình (truyền hình, phát thanh)",
+   "example": {
+    "fr": "Je regarde souvent cette émission.",
+    "vi": "Tôi hay xem chương trình này."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L4"
+  },
+  {
+   "id": "a2.vocab.jeutelevise",
+   "fr": "jeu télévisé",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "trò chơi truyền hình",
+   "example": {
+    "fr": "Une famille en or est un jeu télévisé.",
+    "vi": "Une famille en or là một trò chơi truyền hình."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L4"
+  },
+  {
+   "id": "a2.vocab.candidature",
+   "fr": "candidature",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "hồ sơ dự tuyển, đơn đăng ký",
+   "example": {
+    "fr": "Envoyez-nous votre candidature par e-mail.",
+    "vi": "Hãy gửi hồ sơ cho chúng tôi qua e-mail."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L4"
+  },
+  {
+   "id": "a2.vocab.candidat",
+   "fr": "candidat",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "thí sinh, ứng viên (nữ: candidate)",
+   "example": {
+    "fr": "Pour être candidat, envoyez une photo.",
+    "vi": "Để làm thí sinh, hãy gửi một tấm ảnh."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L4"
+  },
+  {
+   "id": "a2.vocab.equipe",
+   "fr": "équipe",
+   "article": "l'",
+   "gender": "f",
+   "elision": true,
+   "pos": "n",
+   "vi": "đội, nhóm",
+   "example": {
+    "fr": "Vous êtes une équipe de six personnes ?",
+    "vi": "Các bạn là đội sáu người?"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L4"
+  },
+  {
+   "id": "a2.vocab.retraite",
+   "fr": "retraite",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "sự nghỉ hưu; être à la retraite = đã nghỉ hưu",
+   "example": {
+    "fr": "Ils sont tous les deux à la retraite.",
+    "vi": "Cả hai đã nghỉ hưu."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L4"
+  },
+  {
+   "id": "a2.vocab.chaine",
+   "fr": "chaîne",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "kênh (truyền hình)",
+   "example": {
+    "fr": "La chaîne France 8 prépare une nouvelle série.",
+    "vi": "Kênh France 8 đang chuẩn bị một phim bộ mới."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L4"
+  },
+  {
+   "id": "a2.vocab.serie",
+   "fr": "série",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "phim bộ",
+   "example": {
+    "fr": "Medhi est un personnage de la série Soleil noir.",
+    "vi": "Medhi là nhân vật trong phim bộ Soleil noir."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L4"
+  },
+  {
+   "id": "a2.vocab.fiche",
+   "fr": "fiche",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "phiếu (thông tin)",
+   "example": {
+    "fr": "Complétez la fiche du jeune homme.",
+    "vi": "Hãy điền phiếu của chàng trai."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L4"
+  },
+  {
+   "id": "a2.vocab.nationalite",
+   "fr": "nationalité",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "quốc tịch",
+   "example": {
+    "fr": "Quelle est votre nationalité ?",
+    "vi": "Bạn quốc tịch gì?"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L4"
+  },
+  {
+   "id": "a2.vocab.amidenfance",
+   "fr": "ami d'enfance",
+   "article": "l'",
+   "gender": "m",
+   "elision": true,
+   "pos": "n",
+   "vi": "bạn thời thơ ấu (nữ: amie d'enfance)",
+   "example": {
+    "fr": "Maguy rencontre une amie d'enfance au Pérou.",
+    "vi": "Maguy gặp một người bạn thời thơ ấu ở Peru."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L4"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.participer",
+   "inf": "participer",
+   "vi": "tham gia",
+   "examples": {
+    "present": {
+     "fr": "La famille d'Isabelle participe à l'émission.",
+     "vi": "Gia đình Isabelle tham gia chương trình."
+    },
+    "futur_proche": {
+     "fr": "Nous allons participer à un jeu télévisé.",
+     "vi": "Chúng tôi sắp tham gia một trò chơi truyền hình."
+    },
+    "passe_compose": {
+     "fr": "Ils ont participé à Une famille en or.",
+     "vi": "Họ đã tham gia Une famille en or."
+    },
+    "imparfait": {
+     "fr": "Elle participait à tous les concours.",
+     "vi": "Cô ấy (khi ấy) tham gia mọi cuộc thi."
+    },
+    "futur_simple": {
+     "fr": "Tu participeras au club de théâtre ?",
+     "vi": "Bạn sẽ tham gia câu lạc bộ kịch chứ?"
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "participe",
+     "tu": "participes",
+     "il": "participe",
+     "nous": "participons",
+     "vous": "participez",
+     "ils": "participent"
+    },
+    "passe_compose": {
+     "je": "ai participé",
+     "tu": "as participé",
+     "il": "a participé",
+     "nous": "avons participé",
+     "vous": "avez participé",
+     "ils": "ont participé"
+    },
+    "imparfait": {
+     "je": "participais",
+     "tu": "participais",
+     "il": "participait",
+     "nous": "participions",
+     "vous": "participiez",
+     "ils": "participaient"
+    },
+    "futur_simple": {
+     "je": "participerai",
+     "tu": "participeras",
+     "il": "participera",
+     "nous": "participerons",
+     "vous": "participerez",
+     "ils": "participeront"
+    },
+    "futur_proche": {
+     "je": "vais participer",
+     "tu": "vas participer",
+     "il": "va participer",
+     "nous": "allons participer",
+     "vous": "allez participer",
+     "ils": "vont participer"
+    }
+   },
+   "pp": "participé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.sinscrire",
+   "inf": "s'inscrire",
+   "vi": "đăng ký",
+   "examples": {
+    "present": {
+     "fr": "Comment est-ce qu'on s'inscrit à l'émission ?",
+     "vi": "Đăng ký tham gia chương trình bằng cách nào?"
+    },
+    "futur_proche": {
+     "fr": "Je vais m'inscrire au club de sport.",
+     "vi": "Tôi sẽ đăng ký vào câu lạc bộ thể thao."
+    },
+    "passe_compose": {
+     "fr": "Elle s'est inscrite à la fac de médecine.",
+     "vi": "Cô ấy đã đăng ký vào trường y."
+    },
+    "imparfait": {
+     "fr": "Nous nous inscrivions chaque année.",
+     "vi": "Năm nào chúng tôi cũng đăng ký."
+    },
+    "futur_simple": {
+     "fr": "Vous vous inscrirez en ligne.",
+     "vi": "Bạn sẽ đăng ký trực tuyến."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "m'inscris",
+     "tu": "t'inscris",
+     "il": "s'inscrit",
+     "nous": "nous inscrivons",
+     "vous": "vous inscrivez",
+     "ils": "s'inscrivent"
+    },
+    "passe_compose": {
+     "je": "me suis inscrit",
+     "tu": "t'es inscrit",
+     "il": "s'est inscrit",
+     "nous": "nous sommes inscrits",
+     "vous": "vous êtes inscrits",
+     "ils": "se sont inscrits"
+    },
+    "imparfait": {
+     "je": "m'inscrivais",
+     "tu": "t'inscrivais",
+     "il": "s'inscrivait",
+     "nous": "nous inscrivions",
+     "vous": "vous inscriviez",
+     "ils": "s'inscrivaient"
+    },
+    "futur_simple": {
+     "je": "m'inscrirai",
+     "tu": "t'inscriras",
+     "il": "s'inscrira",
+     "nous": "nous inscrirons",
+     "vous": "vous inscrirez",
+     "ils": "s'inscriront"
+    },
+    "futur_proche": {
+     "je": "vais m'inscrire",
+     "tu": "vas t'inscrire",
+     "il": "va s'inscrire",
+     "nous": "allons nous inscrire",
+     "vous": "allez vous inscrire",
+     "ils": "vont s'inscrire"
+    }
+   },
+   "pp": "inscrit",
+   "aux": "etre",
+   "reflexive": true,
+   "sort": "inscrire"
+  },
+  {
+   "id": "a2.verb.selectionner",
+   "inf": "sélectionner",
+   "vi": "chọn, tuyển chọn",
+   "examples": {
+    "present": {
+     "fr": "L'émission sélectionne six familles par mois.",
+     "vi": "Chương trình chọn sáu gia đình mỗi tháng."
+    },
+    "futur_proche": {
+     "fr": "Ils vont sélectionner notre équipe !",
+     "vi": "Họ sẽ chọn đội chúng ta!"
+    },
+    "passe_compose": {
+     "fr": "La famille d'Isabelle a été sélectionnée.",
+     "vi": "Gia đình Isabelle đã được chọn."
+    },
+    "imparfait": {
+     "fr": "Le jury sélectionnait les meilleurs candidats.",
+     "vi": "Ban giám khảo (khi ấy) chọn những thí sinh giỏi nhất."
+    },
+    "futur_simple": {
+     "fr": "Nous sélectionnerons les photos demain.",
+     "vi": "Mai chúng tôi sẽ chọn ảnh."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "sélectionne",
+     "tu": "sélectionnes",
+     "il": "sélectionne",
+     "nous": "sélectionnons",
+     "vous": "sélectionnez",
+     "ils": "sélectionnent"
+    },
+    "passe_compose": {
+     "je": "ai sélectionné",
+     "tu": "as sélectionné",
+     "il": "a sélectionné",
+     "nous": "avons sélectionné",
+     "vous": "avez sélectionné",
+     "ils": "ont sélectionné"
+    },
+    "imparfait": {
+     "je": "sélectionnais",
+     "tu": "sélectionnais",
+     "il": "sélectionnait",
+     "nous": "sélectionnions",
+     "vous": "sélectionniez",
+     "ils": "sélectionnaient"
+    },
+    "futur_simple": {
+     "je": "sélectionnerai",
+     "tu": "sélectionneras",
+     "il": "sélectionnera",
+     "nous": "sélectionnerons",
+     "vous": "sélectionnerez",
+     "ils": "sélectionneront"
+    },
+    "futur_proche": {
+     "je": "vais sélectionner",
+     "tu": "vas sélectionner",
+     "il": "va sélectionner",
+     "nous": "allons sélectionner",
+     "vous": "allez sélectionner",
+     "ils": "vont sélectionner"
+    }
+   },
+   "pp": "sélectionné",
+   "aux": "avoir"
+  }
+ ]
+}

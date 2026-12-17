@@ -491,7 +491,7 @@ enum SelfTest {
         log("PHAP tu-luyen: \(tl.count) Leçon, \(TuLuyen.total) câu, thiếu: \(missing.isEmpty ? "không" : missing.joined(separator: ","))")
         let cases: [(String, [String], String)] = [
             ("je m’appelle nguyên.", ["Je m'appelle Nguyên"], "1"),
-            ("Je m'appelle Nguyen", ["Je m'appelle Nguyên"], "1"),
+            ("Je m'appelle Nguyen", ["Je m'appelle Nguyên"], "0.5"),
             ("allemande", ["allemande"], "1"),
             ("ecrivons", ["écrivons"], "0.5"),
             ("Qui est ce ? C'est Pierre il est professeur", ["Qui est-ce ? C'est Pierre, il est professeur"], "0.5"),
@@ -510,6 +510,38 @@ enum SelfTest {
         try? await Task.sleep(nanoseconds: 3_000_000_000)
         let btn = (await web.evaluate("(document.getElementById('ent-tl')||{}).innerText||'không có'") as? String) ?? "?"
         log("PHAP nút tự luyện trong Leçon 1: " + btn.replacingOccurrences(of: "\n", with: " | "))
+        // Taxi 2!: gói a2 riêng (thư mục Taxi2), danh sách Leçon chia hai quyển, trang Leçon, audio sách.
+        let js2 = """
+        (async () => {
+          const out = [];
+          try { const m = await (await fetch('content/manifest.json')).json(); out.push('manifest=' + m.contentVersion + ' ' + m.packs.length + ' gói'); } catch (e) { out.push('manifest=LỖI ' + e.message); }
+          for (const f of ['vocab','verbs','grammar','exercises','lessons']) {
+            try { const j = await (await fetch('content/a2/' + f + '.json')).json();
+              out.push('a2.' + f + '=' + (Array.isArray(j) ? j.length : (j.items || j.lessons || []).length)); } catch (e) { out.push('a2.' + f + '=LỖI ' + e.message); }
+          }
+          try { const t = await (await fetch('content/a2/lessons.json')).text(); const a = t.match(/a2\\/[\\w\\/-]+\\.mp3/g) || [];
+            const r = await fetch('audio/' + a[0], { headers: { Range: 'bytes=0-99' } });
+            out.push('a2.audio=' + a.length + ' tệp, thử ' + a[0] + ' ' + r.status); } catch (e) { out.push('a2.audio=LỖI ' + e.message); }
+          return out.join('; ');
+        })()
+        """
+        _ = await web.evaluate("window.__frTest = 'đang chạy'; (\(js2)).then(r => window.__frTest = r, e => window.__frTest = 'LỖI ' + e); 0")
+        for _ in 0..<40 {
+            try? await Task.sleep(nanoseconds: 500_000_000)
+            result = (await web.evaluate("window.__frTest") as? String) ?? ""
+            if result != "đang chạy" { break }
+        }
+        log("PHAP taxi2: " + result)
+        web.go("#/lessons")
+        try? await Task.sleep(nanoseconds: 4_000_000_000)
+        let books = (await web.evaluate("Array.from(document.querySelectorAll('.ent-book')).map(b => b.innerText.replace(/\\s+/g, ' ')).join(' / ') || 'không có'") as? String) ?? "?"
+        log("PHAP danh sách Leçon: " + books)
+        web.go("#/lessons/a2.lesson.1")
+        try? await Task.sleep(nanoseconds: 4_000_000_000)
+        let a2 = (await web.evaluate("(document.getElementById('view')?.innerText || '').slice(0, 160).replace(/\\s+/g, ' ')") as? String) ?? "?"
+        log("PHAP trang a2.lesson.1: " + a2)
+        let shelf = FrenchCatalog.lessons.reduce(into: [Int: Int]()) { $0[$1.book, default: 0] += 1 }
+        log("PHAP trang đầu: Taxi 1! \(shelf[1] ?? 0) Leçon, Taxi 2! \(shelf[2] ?? 0) Leçon; tự luyện Taxi 2!: \(FrenchCatalog.lessons.filter { $0.book == 2 && tl[$0.id] != nil }.count)")
         log("PHAP DONE")
     }
 

@@ -574,7 +574,8 @@ struct FrenchPracticeView: View {
                 check(it)
             }
         case "viet":
-            if let j = queue.firstIndex(where: { items[$0].kind == .viet && TuLuyen.fold(items[$0].answers[0]) != items[$0].answers[0] }) {
+            if let j = queue.firstIndex(where: { items[$0].kind == .viet && TuLuyen.fold(items[$0].answers[0]) != items[$0].answers[0] })
+                ?? queue.firstIndex(where: { items[$0].kind == .viet }) {
                 pos = j
                 let it = items[queue[j]]
                 typed = TuLuyen.fold(it.answers[0])

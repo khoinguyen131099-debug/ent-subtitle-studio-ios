@@ -1,0 +1,2154 @@
+{
+ "lesson": {
+  "id": "a2.lesson.2",
+  "tag": "Leçon 2 (Taxi 2!)",
+  "title_vi": "Leçon 2 (Taxi 2!): Mẹ nào con nấy",
+  "title_fr": "Leçon 2 : De mère en fille",
+  "minutes": 75,
+  "summary": "Một gia đình nghệ sĩ: trang web về **Charlotte Gainsbourg** và cuộc trò chuyện của ba thế hệ người hâm mộ. Học từ chỉ **gia đình**, **quá khứ gần** (**venir de** + nguyên mẫu), **tương lai gần** (**aller** + nguyên mẫu) và tính từ **tout, toute, tous, toutes**.",
+  "goals": [
+   "Giới thiệu gia đình: **ma grand-mère, mon oncle, ma tante, mes enfants, mon fils, ma fille**",
+   "Nói việc **vừa mới làm**: **Elle vient de sortir un album.**",
+   "Nói việc **sắp làm**: **Elle va bientôt jouer dans un nouveau film.**",
+   "Chia đúng **tout / toute / tous / toutes** theo danh từ",
+   "Nói thích, không thích: **J'adore tous ses films ! Je ne suis pas fan.**",
+   "Phân biệt cách đọc [tu] (**tout, tous**) và [tut] (**toute, toutes**)"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen với bài học",
+    "say": [
+     "**Leçon 2** có tên *De mère en fille*, nghĩa đen là *từ mẹ sang con gái*, gần với câu *mẹ nào con nấy*. Bài nói về một **gia đình nghệ sĩ** Pháp: nữ diễn viên, ca sĩ **Charlotte Gainsbourg**, con gái của Jane Birkin và Serge Gainsbourg.",
+     "Bạn sẽ đọc một trang web giới thiệu cô ấy (ba mục *En famille, En musique, Au cinéma, En photos*), rồi nghe ba người hâm mộ cùng nhà (bà, mẹ, cháu) nói về phim và album của cô.",
+     "Hai điểm ngữ pháp chính: **vừa mới** (*venir de*) và **sắp** (*aller*), cộng với **tout**. Việc nhỏ đầu tiên: đọc to **Elle vient de sortir un album. Elle va bientôt jouer dans un film.**"
+    ],
+    "checklist": [
+     "Mình biết bài này nói về gia đình",
+     "Mình biết sẽ học venir de, aller + nguyên mẫu và tout"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: gia đình và nghệ sĩ",
+    "say": [
+     "Cây gia phả: **les grands-parents** (ông bà), **les parents** (bố mẹ), **les enfants** (con), **les petits-enfants** (cháu). Bên cạnh: **l'oncle** (chú, bác, cậu), **la tante** (cô, dì, bác gái), **le cousin / la cousine** (anh chị em họ).",
+     "Chú ý **fils** đọc [fis], chữ l câm và s đọc. **Mamie** là cách gọi bà thân mật (như *bà ơi*), **papi** là ông. **D'origine anglaise** = gốc Anh."
+    ],
+    "words": [
+     {
+      "fr": "la famille",
+      "vi": "gia đình"
+     },
+     {
+      "fr": "la femme / le mari",
+      "vi": "vợ / chồng",
+      "note": "la femme còn nghĩa là người phụ nữ"
+     },
+     {
+      "fr": "le père / la mère",
+      "vi": "bố / mẹ"
+     },
+     {
+      "fr": "le fils / la fille",
+      "vi": "con trai / con gái",
+      "note": "fils đọc [fis]"
+     },
+     {
+      "fr": "le frère / la sœur",
+      "vi": "anh, em trai / chị, em gái"
+     },
+     {
+      "fr": "le grand-père / la grand-mère",
+      "vi": "ông / bà"
+     },
+     {
+      "fr": "papi / mamie",
+      "vi": "ông / bà (thân mật)"
+     },
+     {
+      "fr": "l'oncle / la tante",
+      "vi": "chú, bác, cậu / cô, dì, bác gái"
+     },
+     {
+      "fr": "le cousin / la cousine",
+      "vi": "anh chị em họ"
+     },
+     {
+      "fr": "le neveu / la nièce",
+      "vi": "cháu (con của anh chị em)"
+     },
+     {
+      "fr": "les petits-enfants",
+      "vi": "các cháu (con của con)"
+     },
+     {
+      "fr": "un arbre généalogique",
+      "vi": "cây gia phả"
+     },
+     {
+      "fr": "un acteur / une actrice",
+      "vi": "diễn viên nam / nữ"
+     },
+     {
+      "fr": "un chanteur / une chanteuse",
+      "vi": "ca sĩ nam / nữ"
+     },
+     {
+      "fr": "un musicien / une musicienne",
+      "vi": "nhạc sĩ, nhạc công"
+     },
+     {
+      "fr": "un, une photographe",
+      "vi": "nhiếp ảnh gia"
+     },
+     {
+      "fr": "un, une mannequin",
+      "vi": "người mẫu"
+     },
+     {
+      "fr": "un album",
+      "vi": "album (đĩa nhạc)"
+     },
+     {
+      "fr": "un personnage",
+      "vi": "nhân vật"
+     },
+     {
+      "fr": "d'origine anglaise",
+      "vi": "gốc Anh"
+     },
+     {
+      "fr": "un défilé de mode",
+      "vi": "buổi trình diễn thời trang"
+     },
+     {
+      "fr": "un, une fan de",
+      "vi": "người hâm mộ ai/cái gì"
+     },
+     {
+      "fr": "être amoureux / amoureuse de",
+      "vi": "yêu, phải lòng ai"
+     },
+     {
+      "fr": "bientôt",
+      "vi": "sắp, sớm thôi"
+     },
+     {
+      "fr": "le prochain film",
+      "vi": "bộ phim sắp tới"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Đọc: trang web về Charlotte Gainsbourg",
+    "say": [
+     "Đọc từng mục và làm bài 1, 2 của sách: cô ấy tên gì, hai nghề chính là gì, mỗi ảnh ứng với mục nào? Đáp án của sách: **Charlotte Gainsbourg**, **diễn viên** và **ca sĩ** (cô còn làm **người mẫu**). Ảnh 1 thuộc mục *En photos*, ảnh 2 thuộc *En musique*, ảnh 3 thuộc *Au cinéma*.",
+     "Gạch dưới hai câu: **elle vient de sortir un album** (việc vừa làm) và **elle va bientôt jouer dans Les Sabines** (việc sắp làm)."
+    ],
+    "lines": [
+     {
+      "who": "En famille",
+      "fr": "Charlotte Gainsbourg est la femme de l'acteur Yvan Attal, la fille de Jane Birkin (actrice et chanteuse d'origine anglaise) et de Serge Gainsbourg (musicien et chanteur français).",
+      "vi": "Charlotte Gainsbourg là vợ của diễn viên Yvan Attal, con gái của Jane Birkin (diễn viên kiêm ca sĩ gốc Anh) và Serge Gainsbourg (nhạc sĩ, ca sĩ người Pháp)."
+     },
+     {
+      "who": "En famille",
+      "fr": "Elle a deux sœurs : Kate (photographe) et Lou (actrice). Sa grand-mère, Judy Campbell, et son oncle, Andrew Birkin, font aussi du cinéma.",
+      "vi": "Cô có hai chị em gái: Kate (nhiếp ảnh gia) và Lou (diễn viên). Bà của cô, Judy Campbell, và cậu của cô, Andrew Birkin, cũng làm điện ảnh."
+     },
+     {
+      "who": "En famille",
+      "fr": "Elle et son mari ont deux enfants : un fils, Ben, né en 1997, et une fille, Alice, née en 2002.",
+      "vi": "Cô và chồng có hai con: một con trai, Ben, sinh năm 1997, và một con gái, Alice, sinh năm 2002."
+     },
+     {
+      "who": "En musique",
+      "fr": "Vingt ans après son premier album Charlotte Forever, elle vient de sortir un album en anglais, 5:55, avec le groupe Air.",
+      "vi": "Hai mươi năm sau album đầu tay Charlotte Forever, cô vừa ra một album tiếng Anh, 5:55, cùng nhóm Air."
+     },
+     {
+      "who": "Au cinéma",
+      "fr": "Lola, Judith, Lucy, Jane Eyre, Camille ou Mila, Charlotte Gainsbourg a déjà joué 30 personnages différents au cinéma, en français ou en anglais.",
+      "vi": "Lola, Judith, Lucy, Jane Eyre, Camille hay Mila, Charlotte Gainsbourg đã đóng 30 nhân vật khác nhau trên màn ảnh, bằng tiếng Pháp hoặc tiếng Anh."
+     },
+     {
+      "who": "Au cinéma",
+      "fr": "Elle a joué avec son mari dans Ma femme est une actrice (2001). Elle va bientôt jouer dans Les Sabines, le prochain film d'Yvan Attal.",
+      "vi": "Cô đã đóng cùng chồng trong phim Vợ tôi là diễn viên (2001). Cô sắp đóng Les Sabines, bộ phim tới của Yvan Attal."
+     },
+     {
+      "who": "En photos",
+      "fr": "Passionnée de mode, Charlotte a fait en 2003 la publicité pour les vêtements du créateur Gérard Darel et va souvent aux défilés de Haute Couture.",
+      "vi": "Mê thời trang, năm 2003 Charlotte đã quảng cáo cho quần áo của nhà thiết kế Gérard Darel và thường đến các buổi trình diễn thời trang cao cấp."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Mẫu: cây gia phả và ai đang nói",
+    "say": [
+     "Bài 3 của sách: dựng cây gia phả. Đáp án: thế hệ đầu **Judy Campbell** và **David Birkin**; con của họ **Andrew Birkin** và **Jane Birkin**; Jane và **Serge Gainsbourg** có ba con gái **Kate, Charlotte, Lou**; Charlotte và **Yvan Attal** có **Ben** và **Alice**.",
+     "Bài 4: ai đang nói? Đọc câu và tự trả lời trước khi xem đáp án bên phải."
+    ],
+    "examples": [
+     {
+      "fr": "a. Je suis la tante de Ben et Alice et je suis actrice. → Lou",
+      "vi": "Tôi là dì của Ben và Alice, tôi là diễn viên."
+     },
+     {
+      "fr": "b. Je suis une fille et ma grand-mère s'appelle Jane. → Alice",
+      "vi": "Tôi là con gái, bà tôi tên Jane."
+     },
+     {
+      "fr": "c. Ma sœur a trois filles. → Andrew Birkin",
+      "vi": "Chị (em) gái tôi có ba con gái."
+     },
+     {
+      "fr": "d. Mon fils et ma fille font du cinéma. → Judy Campbell et David Birkin",
+      "vi": "Con trai và con gái tôi làm điện ảnh."
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: Fan de… ba thế hệ nói về Charlotte",
+    "say": [
+     "Nghe phần mở đầu: hai điểm chung của **Morgane** (16 tuổi), mẹ **Isabelle** và bà **Catherine** là gì? Đáp án của sách: cả ba đều **hâm mộ Charlotte Gainsbourg** và **cùng một gia đình**.",
+     "Nghe cả bài: mỗi người nghĩ gì về Charlotte, phim của cô và album của cô? Chú ý: Isabelle thích diễn viên hơn ca sĩ; Catherine thấy album **vraiment bien**; Morgane gọi bà là **mamie**."
+    ],
+    "audios": [
+     {
+      "label": "Interview",
+      "audio": "a2/l02/c1-05.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Người dẫn",
+      "fr": "Morgane, 16 ans, sa mère, Isabelle, et sa grand-mère, Catherine, sont toutes les trois fans de Charlotte Gainsbourg. Ensemble, elles nous parlent de Charlotte, l'actrice, et de Charlotte, la chanteuse.",
+      "vi": "Morgane, 16 tuổi, mẹ cô, Isabelle, và bà cô, Catherine, cả ba đều hâm mộ Charlotte Gainsbourg. Cùng nhau, họ nói về Charlotte diễn viên và Charlotte ca sĩ."
+     },
+     {
+      "who": "Isabelle",
+      "fr": "J'adore tous ses films ! Elle peut jouer des personnages très différents et elle est toujours parfaite.",
+      "vi": "Tôi mê tất cả phim của cô ấy! Cô ấy đóng được những nhân vật rất khác nhau và lúc nào cũng hoàn hảo."
+     },
+     {
+      "who": "Catherine",
+      "fr": "Ah oui ! Je viens de revoir le film Ma femme est une actrice à la télé. Elle est magnifique cette fille ! Je comprends pourquoi tout le monde est amoureux d'elle dans ce film.",
+      "vi": "Ồ đúng! Tôi vừa xem lại phim Vợ tôi là diễn viên trên ti vi. Cô gái ấy tuyệt đẹp! Tôi hiểu vì sao ai cũng phải lòng cô ấy trong phim đó."
+     },
+     {
+      "who": "Morgane",
+      "fr": "Moi, mon film préféré avec Charlotte Gainsbourg, c'est Golden Door, un film franco-italien de 2006.",
+      "vi": "Còn cháu, phim cháu thích nhất có Charlotte Gainsbourg là Golden Door, một phim Pháp - Ý năm 2006."
+     },
+     {
+      "who": "Isabelle",
+      "fr": "Oui ! Je me souviens. J'aime beaucoup ce film !",
+      "vi": "Đúng! Mẹ nhớ rồi. Mẹ rất thích phim đó!"
+     },
+     {
+      "who": "Catherine",
+      "fr": "Hum… Je ne suis pas d'accord. Le film n'est pas très bon mais elle, elle est fantastique.",
+      "vi": "Hừm… Bà không đồng ý. Phim không hay lắm nhưng cô ấy thì tuyệt vời."
+     },
+     {
+      "who": "Morgane",
+      "fr": "Elle va bientôt sortir un nouveau film, non ?",
+      "vi": "Cô ấy sắp ra phim mới, phải không ạ?"
+     },
+     {
+      "who": "Isabelle",
+      "fr": "Oui, oui. Un film d'Yvan Attal, son mari. Le film va s'appeler… Les Sabines. Oui, c'est ça, Les Sabines.",
+      "vi": "Ừ. Phim của Yvan Attal, chồng cô ấy. Phim sẽ tên là… Les Sabines. Đúng rồi, Les Sabines."
+     },
+     {
+      "who": "Morgane",
+      "fr": "Ah oui ! C'est super !",
+      "vi": "Ồ! Hay quá!"
+     },
+     {
+      "who": "Người dẫn",
+      "fr": "Et son album, qu'est-ce que vous en pensez ?",
+      "vi": "Còn album của cô ấy, các chị nghĩ sao?"
+     },
+     {
+      "who": "Isabelle",
+      "fr": "Bah… J'ai écouté toutes les chansons deux ou trois fois et je ne suis pas fan. Je préfère l'actrice.",
+      "vi": "Ờ… Tôi đã nghe hết các bài hai ba lần và tôi không mê lắm. Tôi thích cô ấy làm diễn viên hơn."
+     },
+     {
+      "who": "Catherine",
+      "fr": "Ah bon ! Tu n'aimes pas ! Alors moi, je viens d'écouter l'album toute la journée à la maison et il est vraiment bien !",
+      "vi": "Thế à! Con không thích à! Còn mẹ, mẹ vừa nghe album cả ngày ở nhà và nó thật sự hay!"
+     },
+     {
+      "who": "Morgane",
+      "fr": "Tu as raison, mamie, il est vraiment super cet album !",
+      "vi": "Bà nói đúng đấy, album này thật sự tuyệt!"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "title": "Mẫu: khen và chê",
+    "say": [
+     "Bài 4a của sách: câu nào khen, câu nào chê? Đáp án: khen là 1, 2, 4; chê là 3.",
+     "Học các cách nói ý kiến: khen **J'adore… / J'aime beaucoup… / C'est super ! / Il est vraiment bien !**; chê **Je ne suis pas fan. / Le film n'est pas très bon. / Je ne suis pas d'accord.**"
+    ],
+    "examples": [
+     {
+      "fr": "1. J'adore tous ses films ! (khen)",
+      "vi": "Tôi mê tất cả phim của cô ấy!"
+     },
+     {
+      "fr": "2. Je comprends pourquoi tout le monde est amoureux d'elle dans le film. (khen)",
+      "vi": "Tôi hiểu vì sao ai cũng phải lòng cô ấy trong phim."
+     },
+     {
+      "fr": "3. J'ai écouté toutes les chansons deux ou trois fois et je ne suis pas fan. (chê)",
+      "vi": "Tôi đã nghe hết các bài hai ba lần và không mê."
+     },
+     {
+      "fr": "4. Je viens d'écouter l'album toute la journée à la maison et il est vraiment bien ! (khen)",
+      "vi": "Tôi vừa nghe album cả ngày ở nhà và nó thật hay!"
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "title": "Ngữ pháp: quá khứ gần và tương lai gần",
+    "say": [
+     "**venir de** + nguyên mẫu = **vừa mới** (việc vừa xảy ra). **aller** + nguyên mẫu = **sắp, sẽ** (việc sắp xảy ra). Chỉ chia **venir** hoặc **aller**, động từ thứ hai luôn để nguyên mẫu.",
+     "Mở chủ đề để xem đủ: bảng chia venir và aller, **de → d'** trước nguyên âm, vị trí của **ne… pas** và đại từ, câu hỏi, và chỗ hay nhầm với **venir de** *đến từ*."
+    ],
+    "table": {
+     "head": [
+      "",
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Quá khứ gần",
+       "**venir de** + nguyên mẫu",
+       "Elle **vient de sortir** un album. Je **viens de revoir** ce film."
+      ],
+      [
+       "Hiện tại",
+       "động từ chia",
+       "Elle **sort** un album."
+      ],
+      [
+       "Tương lai gần",
+       "**aller** + nguyên mẫu",
+       "Elle **va bientôt jouer** dans un film. Elles **vont parler** de Charlotte."
+      ]
+     ]
+    },
+    "grammar": "a2.grammar.passerecent"
+   },
+   {
+    "id": "s7",
+    "title": "Luyện tập: venir de, aller + nguyên mẫu",
+    "say": [
+     "Xem hai ví dụ mẫu rồi làm. Nhớ chia **venir / aller** theo chủ ngữ và đổi **de → d'** trước nguyên âm."
+    ],
+    "practice": {
+     "grammar": "a2.grammar.passerecent"
+    }
+   },
+   {
+    "id": "s8",
+    "title": "Ngữ pháp: tout, toute, tous, toutes",
+    "say": [
+     "**Tout** (tất cả, cả, mọi) hợp giống và số với danh từ đi sau, và thường đứng trước mạo từ hoặc tính từ sở hữu: **tout le film, toute la journée, tous ses films, toutes les chansons**.",
+     "Cách đọc: **tout, tous** đọc [tu]; **toute, toutes** đọc [tut]. **Tout le monde** (mọi người) đi với động từ số ít: **Tout le monde l'aime.**"
+    ],
+    "table": {
+     "head": [
+      "",
+      "Số ít",
+      "Số nhiều"
+     ],
+     "rows": [
+      [
+       "Giống đực",
+       "**tout** le film [tu]",
+       "**tous** ses films [tu]"
+      ],
+      [
+       "Giống cái",
+       "**toute** la journée [tut]",
+       "**toutes** ses chansons [tut]"
+      ]
+     ]
+    },
+    "grammar": "a2.grammar.tout"
+   },
+   {
+    "id": "s9",
+    "title": "Luyện tập: tout",
+    "practice": {
+     "grammar": "a2.grammar.tout"
+    },
+    "say": [
+     "Xem hai ví dụ mẫu rồi làm. Tìm danh từ đi kèm, xem giống và số của nó trước rồi chọn tout, toute, tous hoặc toutes."
+    ]
+   },
+   {
+    "id": "s10",
+    "title": "Bài 3 của sách: Ciné, cinéma",
+    "say": [
+     "Câu nào ở **présent**, **passé récent** hay **futur proche**? Mẹo: **venir de** + nguyên mẫu là quá khứ gần; **aller** + nguyên mẫu là tương lai gần; **aller à / venir à** + nơi chốn là hiện tại (đi, đến). Đáp án của sách: hiện tại 1, 4; quá khứ gần 2, 6; tương lai gần 3, 5."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.2",
+     "set": "b3"
+    }
+   },
+   {
+    "id": "s11",
+    "title": "Bài 4 của sách: Histoires de famille",
+    "say": [
+     "Chuyển mỗi câu sang **quá khứ gần**, rồi sang **tương lai gần**. Chỉ chia venir / aller, giữ nguyên động từ chính ở nguyên mẫu."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.2",
+     "set": "b4"
+    }
+   },
+   {
+    "id": "s12",
+    "title": "Bài 5 của sách: Une vie de star",
+    "say": [
+     "Điền **tout, toute, tous, toutes**. Nhìn danh từ đi sau mạo từ hoặc tính từ sở hữu. Đáp án của sách: 1 toute, 2 tous, 3 toutes, 4 tout, 5 tous."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.2",
+     "set": "b5"
+    }
+   },
+   {
+    "id": "s13",
+    "title": "Luyện nói: Interview và Et vous ?",
+    "say": [
+     "**Bài 6**: một người làm nhà báo, một người làm Charlotte Gainsbourg. Nhà báo hỏi về cuộc sống, sở thích, gia đình, công việc và **dự định** (dùng **aller** + nguyên mẫu). Đọc to đoạn mẫu.",
+     "**Bài 7**: giới thiệu gia đình bạn với người bên cạnh: *Je viens d'une grande famille. J'ai trois frères et deux sœurs.*"
+    ],
+    "lines": [
+     {
+      "who": "Nhà báo",
+      "fr": "Quel est votre rôle préféré ?",
+      "vi": "Vai diễn chị thích nhất là vai nào?"
+     },
+     {
+      "who": "Charlotte",
+      "fr": "J'aime beaucoup jouer des rôles différents, je n'ai pas vraiment de rôle préféré.",
+      "vi": "Tôi rất thích đóng những vai khác nhau, tôi không thật sự có vai yêu thích."
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Qu'aimez-vous faire pendant vos loisirs ?",
+      "vi": "Lúc rảnh chị thích làm gì?"
+     },
+     {
+      "who": "Charlotte",
+      "fr": "J'aime jouer et sortir avec mes enfants. J'adore faire la cuisine, lire, rester à la maison.",
+      "vi": "Tôi thích chơi và đi chơi với các con. Tôi mê nấu ăn, đọc sách, ở nhà."
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Quels sont vos projets ?",
+      "vi": "Dự định của chị là gì?"
+     },
+     {
+      "who": "Charlotte",
+      "fr": "Je vais tourner un nouveau film avec mon mari et peut-être enregistrer un nouvel album.",
+      "vi": "Tôi sẽ quay một phim mới với chồng và có thể thu một album mới."
+     },
+     {
+      "who": "Bạn A",
+      "fr": "Je viens d'une grande famille. J'ai trois frères et deux sœurs.",
+      "vi": "Mình ở trong một gia đình đông người. Mình có ba anh em trai và hai chị em gái."
+     },
+     {
+      "who": "Bạn B",
+      "fr": "Ah bon ! Tu as de la chance ! Moi, je suis fille unique, mais j'ai quatre cousins.",
+      "vi": "Thế à! Bạn may thật! Mình là con một, nhưng mình có bốn anh chị em họ."
+     }
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Nghe: Prononcez, [tu] hay [tut]",
+    "say": [
+     "Nghe 8 câu và nói bạn nghe [tu] hay [tut]. Đáp án của sách: [tu] ở a, c, f, h; [tut] ở b, d, e, g.",
+     "Quy tắc: **tout, tous** (giống đực) đọc [tu]; **toute, toutes** (giống cái) đọc [tut]. Chữ (e) trong ngoặc là âm e câm, bỏ đi khi nói nhanh: **r(e)gardé, d(e) faire**."
+    ],
+    "audios": [
+     {
+      "label": "Prononcez",
+      "audio": "a2/l02/c1-06.mp3"
+     }
+    ],
+    "examples": [
+     {
+      "fr": "a. J'ai r(e)gardé tout l(e) film en anglais. [tu]",
+      "vi": "Tôi đã xem cả bộ phim bằng tiếng Anh."
+     },
+     {
+      "fr": "b. Toute ma vie j'ai rêvé d(e) faire du cinéma. [tut]",
+      "vi": "Cả đời tôi đã mơ được làm điện ảnh."
+     },
+     {
+      "fr": "c. Tous mes projets s(e) réalisent, c'est merveilleux ! [tu]",
+      "vi": "Mọi dự định của tôi đều thành hiện thực, thật tuyệt!"
+     },
+     {
+      "fr": "d. Toutes les chansons de ce chanteur m(e) font pleurer ! [tut]",
+      "vi": "Mọi bài hát của ca sĩ này đều làm tôi khóc!"
+     },
+     {
+      "fr": "e. Ne m(e) raconte pas toute l'histoire ! [tut]",
+      "vi": "Đừng kể hết câu chuyện cho tôi!"
+     },
+     {
+      "fr": "f. Tous ses films sont des succès. [tu]",
+      "vi": "Mọi phim của anh ấy đều thành công."
+     },
+     {
+      "fr": "g. Il a fait toutes les photos du journal. [tut]",
+      "vi": "Anh ấy đã chụp tất cả ảnh của tờ báo."
+     },
+     {
+      "fr": "h. Tout l(e) monde l'aime, cet acteur, non ? [tu]",
+      "vi": "Ai cũng thích diễn viên này, đúng không?"
+     }
+    ]
+   },
+   {
+    "id": "s14",
+    "title": "Tổng kết",
+    "say": [
+     "Bạn đã học: từ chỉ gia đình, **venir de** + nguyên mẫu (vừa mới), **aller** + nguyên mẫu (sắp), **tout/toute/tous/toutes**, khen và chê, cách đọc [tu] và [tut].",
+     "Bấm **Bắt đầu tự luyện** ở trang tổng quan của bài để kiểm tra lại."
+    ],
+    "checklist": [
+     "Mình kể được gia đình mình: bố mẹ, anh chị em, ông bà, cô chú",
+     "Mình nói được việc vừa làm với venir de",
+     "Mình nói được việc sắp làm với aller",
+     "Mình chọn đúng tout, toute, tous, toutes",
+     "Mình đọc phân biệt [tu] và [tut]"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.passerecent",
+   "title_vi": "Quá khứ gần (venir de + nguyên mẫu) và tương lai gần (aller + nguyên mẫu)",
+   "title_fr": "Le passé récent et le futur proche",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Ý nghĩa",
+     "p": [
+      "**Passé récent** (quá khứ gần) nói việc **vừa mới** xảy ra, rất gần lúc nói: **Je viens de manger.** = Tôi vừa ăn xong.",
+      "**Futur proche** (tương lai gần) nói việc **sắp** xảy ra, hoặc một dự định chắc chắn: **Je vais manger.** = Tôi sắp ăn / Tôi sẽ ăn.",
+      ":idea: Hai cấu trúc này giống tiếng Việt: thêm *vừa* hoặc *sắp* trước động từ. Tiếng Pháp thêm **venir de** hoặc **aller** đã chia."
+     ]
+    },
+    {
+     "h": "2. Cách chia",
+     "p": [
+      "Chia **venir** hoặc **aller** ở hiện tại theo chủ ngữ, rồi thêm động từ chính ở **nguyên mẫu**. ==Động từ thứ hai không bao giờ chia.==",
+      "**de** thành **d'** trước nguyên âm hoặc h câm: **Elle vient d'acheter son album. Il vient d'avoir un fils.**"
+     ],
+     "table": {
+      "head": [
+       "Chủ ngữ",
+       "Quá khứ gần (venir de)",
+       "Tương lai gần (aller)"
+      ],
+      "rows": [
+       [
+        "je",
+        "**viens de** sortir",
+        "**vais** sortir"
+       ],
+       [
+        "tu",
+        "**viens de** sortir",
+        "**vas** sortir"
+       ],
+       [
+        "il, elle, on",
+        "**vient de** sortir",
+        "**va** sortir"
+       ],
+       [
+        "nous",
+        "**venons de** sortir",
+        "**allons** sortir"
+       ],
+       [
+        "vous",
+        "**venez de** sortir",
+        "**allez** sortir"
+       ],
+       [
+        "ils, elles",
+        "**viennent de** sortir",
+        "**vont** sortir"
+       ]
+      ]
+     },
+     "examples": [
+      {
+       "fr": "Nous venons de prendre un café.",
+       "vi": "Chúng tôi vừa uống cà phê."
+      },
+      {
+       "fr": "Demain, je vais aller au cinéma.",
+       "vi": "Ngày mai tôi sẽ đi xem phim."
+      },
+      {
+       "fr": "Mon frère vient d'avoir une fille.",
+       "vi": "Anh tôi vừa có con gái."
+      }
+     ]
+    },
+    {
+     "h": "3. Phủ định",
+     "p": [
+      "**ne… pas** bao quanh **venir / aller** (động từ đã chia), không bao quanh nguyên mẫu: **Je ne vais pas sortir ce soir.** · **Elle ne vient pas de partir**, elle est là depuis une heure.",
+      "{đỏ:Sai}: *Je vais ne pas sortir* (trong câu thường). Quá khứ gần ở dạng phủ định rất ít dùng; thường người ta nói **Elle n'est pas encore partie.**"
+     ],
+     "examples": [
+      {
+       "fr": "Nous n'allons pas acheter cette maison.",
+       "vi": "Chúng tôi sẽ không mua ngôi nhà này."
+      },
+      {
+       "fr": "Il ne va pas pleuvoir aujourd'hui.",
+       "vi": "Hôm nay trời sẽ không mưa."
+      }
+     ]
+    },
+    {
+     "h": "4. Câu hỏi",
+     "p": [
+      "Ba kiểu câu hỏi như Leçon 1: **Tu vas sortir ?** · **Est-ce que tu vas sortir ?** · **Vas-tu sortir ?** Với il/elle: **Va-t-elle jouer… ?** · **Vient-il d'arriver ?**"
+     ],
+     "examples": [
+      {
+       "fr": "Elle va bientôt sortir un nouveau film, non ?",
+       "vi": "Cô ấy sắp ra phim mới, phải không?"
+      },
+      {
+       "fr": "Est-ce que vous venez de finir ?",
+       "vi": "Các bạn vừa làm xong à?"
+      }
+     ]
+    },
+    {
+     "h": "5. Vị trí của đại từ và trạng từ",
+     "p": [
+      "Đại từ tân ngữ và đại từ phản thân đứng **trước nguyên mẫu**: **Je vais le voir.** · **Le film va s'appeler Les Sabines.** · **Je viens de me lever.**",
+      "Trạng từ ngắn như **bientôt, déjà, souvent, tout** thường đứng **giữa** aller và nguyên mẫu: **Elle va bientôt jouer.** · **Nous allons tout vous expliquer.**"
+     ],
+     "examples": [
+      {
+       "fr": "Je viens de me souvenir de son nom.",
+       "vi": "Tôi vừa nhớ ra tên anh ấy."
+      },
+      {
+       "fr": "Ils vont bientôt se marier.",
+       "vi": "Họ sắp cưới."
+      }
+     ]
+    },
+    {
+     "h": "6. Đừng nhầm",
+     "p": [
+      "**venir de + nơi chốn** = đến từ: **Je viens de Hanoï.** (hiện tại, không phải quá khứ gần). **aller à + nơi chốn** = đi đến: **Je vais à Paris.** (hiện tại).",
+      "Chỉ khi theo sau là **động từ nguyên mẫu** thì mới là quá khứ gần hay tương lai gần: **Je viens de partir** / **Je vais partir**.",
+      ":warn: Taxi 1! có thì **futur simple** (je partirai). Futur proche dùng nhiều hơn khi nói, cho việc gần và chắc chắn; futur simple trang trọng hơn hoặc cho việc xa hơn."
+     ],
+     "table": {
+      "head": [
+       "Câu",
+       "Thì",
+       "Nghĩa"
+      ],
+      "rows": [
+       [
+        "Je **viens de** Lyon.",
+        "hiện tại",
+        "Tôi đến từ Lyon."
+       ],
+       [
+        "Je **viens de** voir Lyon.",
+        "quá khứ gần",
+        "Tôi vừa xem Lyon."
+       ],
+       [
+        "Je **vais à** Cannes.",
+        "hiện tại",
+        "Tôi đi Cannes."
+       ],
+       [
+        "Je **vais** aller à Cannes.",
+        "tương lai gần",
+        "Tôi sẽ đi Cannes."
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "a2.grammar.tout",
+   "title_vi": "Tính từ không xác định tout, toute, tous, toutes",
+   "title_fr": "L'adjectif indéfini tout",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Nghĩa và vị trí",
+     "p": [
+      "**tout** + mạo từ / tính từ sở hữu / tính từ chỉ định + danh từ: **tout le film** (cả bộ phim), **toute ma vie** (cả đời tôi), **tous ses films** (mọi phim của cô ấy), **toutes ces chansons** (mọi bài hát này).",
+      "Ở số ít, tout nghĩa là **cả, toàn bộ**; ở số nhiều nghĩa là **tất cả, mọi**."
+     ]
+    },
+    {
+     "h": "2. Hợp giống và số",
+     "p": [
+      "Tout hợp giống và số với danh từ đi kèm. Tìm danh từ, xem nó đực hay cái, ít hay nhiều."
+     ],
+     "table": {
+      "head": [
+       "",
+       "Số ít",
+       "Số nhiều"
+      ],
+      "rows": [
+       [
+        "Giống đực",
+        "**tout** le film · **tout** son appartement",
+        "**tous** ses films · **tous** leurs amis"
+       ],
+       [
+        "Giống cái",
+        "**toute** la journée · **toute** sa famille",
+        "**toutes** les chansons · **toutes** ses sœurs"
+       ]
+      ]
+     },
+     "examples": [
+      {
+       "fr": "J'adore tous ses films !",
+       "vi": "Tôi mê tất cả phim của cô ấy!"
+      },
+      {
+       "fr": "J'ai écouté toutes les chansons.",
+       "vi": "Tôi đã nghe hết các bài hát."
+      },
+      {
+       "fr": "Il vient de partir avec toute sa famille.",
+       "vi": "Anh ấy vừa đi cùng cả gia đình."
+      }
+     ]
+    },
+    {
+     "h": "3. Cách đọc",
+     "p": [
+      "**tout** và **tous** (tính từ) đọc giống nhau [tu]. **toute** và **toutes** đọc [tut].",
+      "Trước nguyên âm có nối âm: **tout un film** [tutɛ̃], **toutes ses amies** [tut se zami]."
+     ]
+    },
+    {
+     "h": "4. Thành ngữ hay dùng",
+     "p": [
+      "**tout le monde** = mọi người (động từ chia số ít): **Tout le monde est amoureux d'elle.**",
+      "**tous les jours, toutes les semaines** = mỗi ngày, mỗi tuần · **tous les deux / toutes les trois** = cả hai, cả ba: **Elles sont toutes les trois fans.**",
+      "**tout** đứng một mình = mọi thứ: **Nous allons tout vous expliquer.** (đây là đại từ, luôn viết tout)."
+     ],
+     "examples": [
+      {
+       "fr": "Je vais à la piscine tous les lundis.",
+       "vi": "Thứ Hai nào tôi cũng đi bơi."
+      },
+      {
+       "fr": "Ils vont tous les deux dans une école de cinéma.",
+       "vi": "Cả hai đều học trường điện ảnh."
+      }
+     ]
+    },
+    {
+     "h": "5. Lỗi hay gặp",
+     "p": [
+      ":no: *tout les films*. :ok: **tous les films** (đực, nhiều).",
+      ":no: *tous la journée*. :ok: **toute la journée** (cái, ít).",
+      ":no: *Tout le monde sont là*. :ok: **Tout le monde est là.**"
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.passerecent.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.passerecent",
+   "demo": true,
+   "prompt_vi": "Chuyển sang quá khứ gần: Elle sort un album.",
+   "answers": [
+    "Elle vient de sortir un album."
+   ],
+   "explain": "venir chia theo elle: vient + de + nguyên mẫu sortir."
+  },
+  {
+   "id": "a2.ex.passerecent.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.passerecent",
+   "demo": true,
+   "prompt_vi": "Chuyển sang tương lai gần: Nous parlons de Charlotte.",
+   "answers": [
+    "Nous allons parler de Charlotte."
+   ],
+   "explain": "aller chia theo nous: allons + nguyên mẫu parler."
+  },
+  {
+   "id": "a2.ex.passerecent.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.passerecent",
+   "prompt_vi": "Chuyển sang quá khứ gần: J'achète son album.",
+   "answers": [
+    "Je viens d'acheter son album."
+   ],
+   "wrong": {
+    "Je viens de acheter son album.": {
+     "kind": "spelling",
+     "why": "de thành d' trước nguyên âm: d'acheter."
+    },
+    "Je viens d'achète son album.": {
+     "kind": "conjugation",
+     "why": "Động từ sau venir de để nguyên mẫu: acheter."
+    }
+   },
+   "explain": "de + acheter → d'acheter."
+  },
+  {
+   "id": "a2.ex.passerecent.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.passerecent",
+   "prompt_vi": "Điền dạng đúng của venir: Ils … de partir en vacances.",
+   "answers": [
+    "viennent"
+   ],
+   "wrong": {
+    "vienent": {
+     "kind": "spelling",
+     "why": "ils viennent viết hai chữ n."
+    },
+    "venent": {
+     "kind": "conjugation",
+     "why": "venir bất quy tắc: ils viennent."
+    }
+   },
+   "explain": "venir: je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
+  },
+  {
+   "id": "a2.ex.passerecent.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.passerecent",
+   "prompt_vi": "Điền dạng đúng của aller: Tu … voir le nouveau film ?",
+   "answers": [
+    "vas"
+   ],
+   "wrong": {
+    "va": {
+     "kind": "conjugation",
+     "why": "tu vas (có s)."
+    }
+   },
+   "explain": "aller: je vais, tu vas, il va, nous allons, vous allez, ils vont."
+  },
+  {
+   "id": "a2.ex.passerecent.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.passerecent",
+   "prompt_vi": "Dịch: Chúng tôi vừa xem lại bộ phim này.",
+   "answers": [
+    "Nous venons de revoir ce film.",
+    "On vient de revoir ce film."
+   ],
+   "explain": "nous venons de + revoir."
+  },
+  {
+   "id": "a2.ex.passerecent.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.passerecent",
+   "prompt_vi": "Phủ định ở tương lai gần: Je vais sortir ce soir.",
+   "answers": [
+    "Je ne vais pas sortir ce soir."
+   ],
+   "wrong": {
+    "Je vais ne pas sortir ce soir.": {
+     "kind": "grammar",
+     "why": "ne… pas bao quanh aller đã chia: je ne vais pas sortir."
+    }
+   },
+   "explain": "ne + vais + pas + nguyên mẫu."
+  },
+  {
+   "id": "a2.ex.passerecent.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.passerecent",
+   "prompt_vi": "Chuyển sang tương lai gần, giữ đại từ đúng chỗ: Le film s'appelle Les Sabines.",
+   "answers": [
+    "Le film va s'appeler Les Sabines."
+   ],
+   "wrong": {
+    "Le film se va appeler Les Sabines.": {
+     "kind": "grammar",
+     "why": "Đại từ phản thân đứng trước nguyên mẫu: va s'appeler."
+    }
+   },
+   "explain": "se đi cùng nguyên mẫu: va s'appeler."
+  },
+  {
+   "id": "a2.ex.passerecent.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.passerecent",
+   "prompt_vi": "Câu này ở thì nào? Gõ présent, passé récent hoặc futur proche: Je viens de Lyon.",
+   "answers": [
+    "présent",
+    "present"
+   ],
+   "wrong": {
+    "passé récent": {
+     "kind": "grammar",
+     "why": "venir de + nơi chốn = đến từ, là thì hiện tại. Quá khứ gần cần venir de + nguyên mẫu."
+    }
+   },
+   "explain": "Sau de là tên thành phố, không phải động từ."
+  },
+  {
+   "id": "a2.ex.passerecent.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.passerecent",
+   "prompt_vi": "Dịch, dùng bientôt: Cô ấy sắp đóng một bộ phim mới.",
+   "answers": [
+    "Elle va bientôt jouer dans un nouveau film.",
+    "Elle va bientôt jouer un nouveau film."
+   ],
+   "explain": "bientôt đứng giữa va và nguyên mẫu."
+  },
+  {
+   "id": "a2.ex.passerecent.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.passerecent",
+   "prompt_vi": "Đặt câu hỏi đảo chủ ngữ ở quá khứ gần: Il arrive. → ?",
+   "answers": [
+    "Vient-il d'arriver ?"
+   ],
+   "explain": "il vient → vient-il, + d'arriver."
+  },
+  {
+   "id": "a2.ex.passerecent.10",
+   "topic": "verbs",
+   "grammar": "a2.grammar.passerecent",
+   "prompt_vi": "Dịch: Tôi vừa mới ngủ dậy.",
+   "answers": [
+    "Je viens de me lever.",
+    "Je viens de me réveiller."
+   ],
+   "wrong": {
+    "Je me viens de lever.": {
+     "kind": "grammar",
+     "why": "me đi cùng nguyên mẫu: je viens de me lever."
+    }
+   },
+   "explain": "Đại từ phản thân me đứng trước nguyên mẫu."
+  },
+  {
+   "id": "a2.ex.tout.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tout",
+   "demo": true,
+   "prompt_vi": "Điền tout, toute, tous, toutes: J'adore … ses films.",
+   "answers": [
+    "tous"
+   ],
+   "explain": "films: đực, nhiều → tous."
+  },
+  {
+   "id": "a2.ex.tout.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tout",
+   "demo": true,
+   "prompt_vi": "Điền: J'ai écouté l'album … la journée.",
+   "answers": [
+    "toute"
+   ],
+   "explain": "la journée: cái, ít → toute."
+  },
+  {
+   "id": "a2.ex.tout.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tout",
+   "prompt_vi": "Điền: J'ai écouté … les chansons.",
+   "answers": [
+    "toutes"
+   ],
+   "wrong": {
+    "tous": {
+     "kind": "grammar",
+     "why": "chanson là giống cái: toutes."
+    }
+   },
+   "explain": "les chansons (cái, nhiều) → toutes."
+  },
+  {
+   "id": "a2.ex.tout.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tout",
+   "prompt_vi": "Điền: J'ai regardé … le film en anglais.",
+   "answers": [
+    "tout"
+   ],
+   "wrong": {
+    "tous": {
+     "kind": "grammar",
+     "why": "le film là số ít: tout."
+    }
+   },
+   "explain": "le film (đực, ít) → tout."
+  },
+  {
+   "id": "a2.ex.tout.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tout",
+   "prompt_vi": "Điền: … le monde l'aime.",
+   "answers": [
+    "Tout"
+   ],
+   "explain": "Thành ngữ tout le monde (mọi người), động từ số ít."
+  },
+  {
+   "id": "a2.ex.tout.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tout",
+   "prompt_vi": "Điền: … ma vie, j'ai rêvé de faire du cinéma.",
+   "answers": [
+    "Toute"
+   ],
+   "wrong": {
+    "Tout": {
+     "kind": "grammar",
+     "why": "ma vie là giống cái: toute."
+    }
+   },
+   "explain": "la vie (cái) → toute ma vie."
+  },
+  {
+   "id": "a2.ex.tout.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tout",
+   "prompt_vi": "Điền: Je vais à la piscine … les lundis.",
+   "answers": [
+    "tous"
+   ],
+   "explain": "les lundis (đực, nhiều) → tous les lundis = thứ Hai nào cũng."
+  },
+  {
+   "id": "a2.ex.tout.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tout",
+   "prompt_vi": "Điền: Elles sont … les trois fans de Charlotte.",
+   "answers": [
+    "toutes"
+   ],
+   "explain": "elles (cái, nhiều) → toutes les trois = cả ba."
+  },
+  {
+   "id": "a2.ex.tout.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tout",
+   "prompt_vi": "Sửa lỗi: Tout le monde sont amoureux d'elle.",
+   "answers": [
+    "Tout le monde est amoureux d'elle."
+   ],
+   "explain": "tout le monde đi với động từ số ít: est."
+  },
+  {
+   "id": "a2.ex.tout.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tout",
+   "prompt_vi": "Toutes đọc là [tu] hay [tut]? Gõ tu hoặc tut.",
+   "answers": [
+    "tut",
+    "[tut]"
+   ],
+   "wrong": {
+    "tu": {
+     "kind": "grammar",
+     "why": "Dạng giống cái toute, toutes đọc [tut]."
+    }
+   },
+   "explain": "tout, tous [tu]; toute, toutes [tut]."
+  },
+  {
+   "id": "a2.ex.l2.b3.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b3",
+   "demo": true,
+   "prompt_vi": "Gõ présent, passé récent hoặc futur proche: Ils vont tous les deux dans une école de cinéma ?",
+   "answers": [
+    "présent",
+    "present"
+   ],
+   "explain": "Câu 1 của sách: aller dans + nơi chốn là hiện tại (đi học)."
+  },
+  {
+   "id": "a2.ex.l2.b3.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b3",
+   "prompt_vi": "Gõ présent, passé récent hoặc futur proche: Désolé mais le film vient de commencer.",
+   "answers": [
+    "passé récent",
+    "passe recent"
+   ],
+   "explain": "Câu 2: vient de + commencer → quá khứ gần."
+  },
+  {
+   "id": "a2.ex.l2.b3.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b3",
+   "prompt_vi": "Gõ présent, passé récent hoặc futur proche: Oui, nous allons jouer dans le prochain film de Luc Besson.",
+   "answers": [
+    "futur proche"
+   ],
+   "explain": "Câu 3: allons + jouer → tương lai gần."
+  },
+  {
+   "id": "a2.ex.l2.b3.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b3",
+   "prompt_vi": "Gõ présent, passé récent hoặc futur proche: Vous venez à Cannes cette année ?",
+   "answers": [
+    "présent",
+    "present"
+   ],
+   "wrong": {
+    "passé récent": {
+     "kind": "grammar",
+     "why": "venir à + nơi chốn là hiện tại, không có de + nguyên mẫu."
+    }
+   },
+   "explain": "Câu 4: venir à Cannes = đến Cannes, hiện tại."
+  },
+  {
+   "id": "a2.ex.l2.b3.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b3",
+   "prompt_vi": "Gõ présent, passé récent hoặc futur proche: Elle va avoir un Oscar à Hollywood, c'est sûr.",
+   "answers": [
+    "futur proche"
+   ],
+   "explain": "Câu 5: va + avoir → tương lai gần."
+  },
+  {
+   "id": "a2.ex.l2.b3.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b3",
+   "prompt_vi": "Gõ présent, passé récent hoặc futur proche: Je viens de voir le film. Il est vraiment bien !",
+   "answers": [
+    "passé récent",
+    "passe recent"
+   ],
+   "explain": "Câu 6: viens de + voir → quá khứ gần."
+  },
+  {
+   "id": "a2.ex.l2.b4.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b4",
+   "demo": true,
+   "prompt_vi": "Chuyển sang quá khứ gần: Je termine un film.",
+   "answers": [
+    "Je viens de terminer un film."
+   ],
+   "explain": "Câu 1. Tương lai gần: Je vais terminer un film."
+  },
+  {
+   "id": "a2.ex.l2.b4.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b4",
+   "prompt_vi": "Chuyển sang tương lai gần: Je termine un film.",
+   "answers": [
+    "Je vais terminer un film."
+   ],
+   "explain": "je vais + terminer."
+  },
+  {
+   "id": "a2.ex.l2.b4.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b4",
+   "prompt_vi": "Chuyển sang quá khứ gần: Ma mère et ma sœur font des photos au Kenya.",
+   "answers": [
+    "Ma mère et ma sœur viennent de faire des photos au Kenya."
+   ],
+   "wrong": {
+    "Ma mère et ma sœur vient de faire des photos au Kenya.": {
+     "kind": "conjugation",
+     "why": "Hai người → ils: viennent."
+    }
+   },
+   "explain": "Chủ ngữ số nhiều: viennent de faire."
+  },
+  {
+   "id": "a2.ex.l2.b4.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b4",
+   "prompt_vi": "Chuyển sang tương lai gần: Ma mère et ma sœur font des photos au Kenya.",
+   "answers": [
+    "Ma mère et ma sœur vont faire des photos au Kenya."
+   ],
+   "explain": "vont + faire."
+  },
+  {
+   "id": "a2.ex.l2.b4.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b4",
+   "prompt_vi": "Chuyển sang quá khứ gần: Mon frère a une fille.",
+   "answers": [
+    "Mon frère vient d'avoir une fille."
+   ],
+   "wrong": {
+    "Mon frère vient de avoir une fille.": {
+     "kind": "spelling",
+     "why": "de + avoir → d'avoir."
+    }
+   },
+   "explain": "Câu 3: vient d'avoir."
+  },
+  {
+   "id": "a2.ex.l2.b4.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b4",
+   "prompt_vi": "Chuyển sang tương lai gần: Mon frère a une fille.",
+   "answers": [
+    "Mon frère va avoir une fille."
+   ],
+   "explain": "va + avoir."
+  },
+  {
+   "id": "a2.ex.l2.b4.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b4",
+   "prompt_vi": "Chuyển sang quá khứ gần: Mon mari et moi, nous achetons une maison à Los Angeles.",
+   "answers": [
+    "Mon mari et moi, nous venons d'acheter une maison à Los Angeles."
+   ],
+   "explain": "Câu 4: nous venons d'acheter."
+  },
+  {
+   "id": "a2.ex.l2.b4.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b4",
+   "prompt_vi": "Chuyển sang tương lai gần: Mon mari et moi, nous achetons une maison à Los Angeles.",
+   "answers": [
+    "Mon mari et moi, nous allons acheter une maison à Los Angeles."
+   ],
+   "explain": "nous allons acheter."
+  },
+  {
+   "id": "a2.ex.l2.b4.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b4",
+   "prompt_vi": "Chuyển sang quá khứ gần: Mes deux fils écrivent un album.",
+   "answers": [
+    "Mes deux fils viennent d'écrire un album."
+   ],
+   "explain": "Câu 5: viennent d'écrire."
+  },
+  {
+   "id": "a2.ex.l2.b4.09",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b4",
+   "prompt_vi": "Chuyển sang tương lai gần: Mes deux fils écrivent un album.",
+   "answers": [
+    "Mes deux fils vont écrire un album."
+   ],
+   "explain": "vont écrire."
+  },
+  {
+   "id": "a2.ex.l2.b5.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b5",
+   "demo": true,
+   "prompt_vi": "Điền tout, toute, tous, toutes: Il vient de partir avec … sa famille à Ibiza.",
+   "answers": [
+    "toute"
+   ],
+   "explain": "Câu 1: sa famille (cái, ít) → toute."
+  },
+  {
+   "id": "a2.ex.l2.b5.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b5",
+   "prompt_vi": "Điền: Les photos de sa fille sont dans … les magazines.",
+   "answers": [
+    "tous"
+   ],
+   "wrong": {
+    "toutes": {
+     "kind": "grammar",
+     "why": "magazine là giống đực: tous."
+    }
+   },
+   "explain": "Câu 2: les magazines (đực, nhiều) → tous."
+  },
+  {
+   "id": "a2.ex.l2.b5.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b5",
+   "prompt_vi": "Điền: … ses sœurs sont actrices ou chanteuses.",
+   "answers": [
+    "Toutes"
+   ],
+   "explain": "Câu 3: ses sœurs (cái, nhiều) → toutes."
+  },
+  {
+   "id": "a2.ex.l2.b5.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b5",
+   "prompt_vi": "Điền: Elle a peint … son appartement de Beverly Hills en rose.",
+   "answers": [
+    "tout"
+   ],
+   "wrong": {
+    "toute": {
+     "kind": "grammar",
+     "why": "appartement là giống đực (son appartement): tout."
+    }
+   },
+   "explain": "Câu 4: son appartement (đực, ít) → tout."
+  },
+  {
+   "id": "a2.ex.l2.b5.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.2",
+   "set": "b5",
+   "prompt_vi": "Điền: Ils vont inviter … leurs amis sur leur bateau, à Saint-Tropez.",
+   "answers": [
+    "tous"
+   ],
+   "explain": "Câu 5: leurs amis (đực, nhiều) → tous."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.fils",
+   "fr": "fils",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "con trai (đọc [fis])",
+   "example": {
+    "fr": "Ils ont un fils, Ben, né en 1997.",
+    "vi": "Họ có một con trai, Ben, sinh năm 1997."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L2"
+  },
+  {
+   "id": "a2.vocab.oncle",
+   "fr": "oncle",
+   "article": "l'",
+   "gender": "m",
+   "elision": true,
+   "pos": "n",
+   "vi": "chú, bác, cậu",
+   "example": {
+    "fr": "Son oncle, Andrew Birkin, fait aussi du cinéma.",
+    "vi": "Cậu của cô, Andrew Birkin, cũng làm điện ảnh."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L2"
+  },
+  {
+   "id": "a2.vocab.tante",
+   "fr": "tante",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "cô, dì, bác gái",
+   "example": {
+    "fr": "Je suis la tante de Ben et Alice.",
+    "vi": "Tôi là dì của Ben và Alice."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L2"
+  },
+  {
+   "id": "a2.vocab.mamie",
+   "fr": "mamie",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "bà (cách gọi thân mật)",
+   "example": {
+    "fr": "Tu as raison, mamie !",
+    "vi": "Bà nói đúng đấy!"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L2"
+  },
+  {
+   "id": "a2.vocab.album",
+   "fr": "album",
+   "article": "l'",
+   "gender": "m",
+   "elision": true,
+   "pos": "n",
+   "vi": "album (đĩa nhạc, tập ảnh)",
+   "example": {
+    "fr": "Elle vient de sortir un album en anglais.",
+    "vi": "Cô ấy vừa ra một album tiếng Anh."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L2"
+  },
+  {
+   "id": "a2.vocab.chanteur",
+   "fr": "chanteur",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "ca sĩ (nữ: la chanteuse)",
+   "example": {
+    "fr": "Serge Gainsbourg est un chanteur français.",
+    "vi": "Serge Gainsbourg là một ca sĩ Pháp."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L2"
+  },
+  {
+   "id": "a2.vocab.personnage",
+   "fr": "personnage",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "nhân vật",
+   "example": {
+    "fr": "Elle a joué 30 personnages différents.",
+    "vi": "Cô ấy đã đóng 30 nhân vật khác nhau."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L2"
+  },
+  {
+   "id": "a2.vocab.origine",
+   "fr": "origine",
+   "article": "l'",
+   "gender": "f",
+   "elision": true,
+   "pos": "n",
+   "vi": "nguồn gốc; d'origine anglaise = gốc Anh",
+   "example": {
+    "fr": "Jane Birkin est d'origine anglaise.",
+    "vi": "Jane Birkin gốc Anh."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L2"
+  },
+  {
+   "id": "a2.vocab.mannequin",
+   "fr": "mannequin",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "người mẫu (dùng cho cả nam và nữ)",
+   "example": {
+    "fr": "Elle est aussi mannequin.",
+    "vi": "Cô ấy còn là người mẫu."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L2"
+  },
+  {
+   "id": "a2.vocab.defile",
+   "fr": "défilé",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "buổi diễu hành; défilé de mode = trình diễn thời trang",
+   "example": {
+    "fr": "Elle va souvent aux défilés de Haute Couture.",
+    "vi": "Cô ấy hay đến các buổi trình diễn thời trang cao cấp."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L2"
+  },
+  {
+   "id": "a2.vocab.amoureux",
+   "fr": "amoureux",
+   "pos": "adj",
+   "vi": "đang yêu (giống cái: amoureuse); être amoureux de = yêu ai",
+   "example": {
+    "fr": "Tout le monde est amoureux d'elle.",
+    "vi": "Ai cũng phải lòng cô ấy."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L2"
+  },
+  {
+   "id": "a2.vocab.bientot",
+   "fr": "bientôt",
+   "pos": "adv",
+   "vi": "sắp, sớm thôi",
+   "example": {
+    "fr": "Elle va bientôt jouer dans un nouveau film.",
+    "vi": "Cô ấy sắp đóng một phim mới."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L2"
+  },
+  {
+   "id": "a2.vocab.prochain",
+   "fr": "prochain",
+   "pos": "adj",
+   "vi": "tới, kế tiếp (giống cái: prochaine)",
+   "example": {
+    "fr": "Les Sabines, le prochain film d'Yvan Attal.",
+    "vi": "Les Sabines, bộ phim tới của Yvan Attal."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L2"
+  },
+  {
+   "id": "a2.vocab.toutlemonde",
+   "fr": "tout le monde",
+   "pos": "expr",
+   "vi": "mọi người (động từ số ít)",
+   "example": {
+    "fr": "Tout le monde l'aime, cet acteur.",
+    "vi": "Ai cũng thích diễn viên này."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L2"
+  },
+  {
+   "id": "a2.vocab.fan",
+   "fr": "fan",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "người hâm mộ; être fan de = mê ai/cái gì",
+   "example": {
+    "fr": "J'ai écouté l'album et je ne suis pas fan.",
+    "vi": "Tôi đã nghe album và tôi không mê."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L2"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.revoir",
+   "inf": "revoir",
+   "vi": "xem lại, gặp lại",
+   "examples": {
+    "present": {
+     "fr": "Je revois ce film chaque année.",
+     "vi": "Năm nào tôi cũng xem lại phim này."
+    },
+    "futur_proche": {
+     "fr": "Nous allons revoir nos amis à Noël.",
+     "vi": "Chúng tôi sẽ gặp lại bạn bè vào Giáng sinh."
+    },
+    "passe_compose": {
+     "fr": "J'ai revu Ma femme est une actrice à la télé.",
+     "vi": "Tôi đã xem lại phim Vợ tôi là diễn viên trên ti vi."
+    },
+    "imparfait": {
+     "fr": "Il revoyait souvent ses parents.",
+     "vi": "Anh ấy (khi ấy) hay gặp lại bố mẹ."
+    },
+    "futur_simple": {
+     "fr": "Tu reverras ta famille cet été.",
+     "vi": "Hè này bạn sẽ gặp lại gia đình."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "revois",
+     "tu": "revois",
+     "il": "revoit",
+     "nous": "revoyons",
+     "vous": "revoyez",
+     "ils": "revoient"
+    },
+    "passe_compose": {
+     "je": "ai revu",
+     "tu": "as revu",
+     "il": "a revu",
+     "nous": "avons revu",
+     "vous": "avez revu",
+     "ils": "ont revu"
+    },
+    "imparfait": {
+     "je": "revoyais",
+     "tu": "revoyais",
+     "il": "revoyait",
+     "nous": "revoyions",
+     "vous": "revoyiez",
+     "ils": "revoyaient"
+    },
+    "futur_simple": {
+     "je": "reverrai",
+     "tu": "reverras",
+     "il": "reverra",
+     "nous": "reverrons",
+     "vous": "reverrez",
+     "ils": "reverront"
+    },
+    "futur_proche": {
+     "je": "vais revoir",
+     "tu": "vas revoir",
+     "il": "va revoir",
+     "nous": "allons revoir",
+     "vous": "allez revoir",
+     "ils": "vont revoir"
+    }
+   },
+   "pp": "revu",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.sesouvenir",
+   "inf": "se souvenir",
+   "vi": "nhớ (lại)",
+   "examples": {
+    "present": {
+     "fr": "Oui ! Je me souviens de ce film.",
+     "vi": "Đúng! Tôi nhớ phim này."
+    },
+    "futur_proche": {
+     "fr": "Tu vas te souvenir de cette journée.",
+     "vi": "Bạn sẽ nhớ mãi ngày hôm nay."
+    },
+    "passe_compose": {
+     "fr": "Elle s'est souvenue de son nom.",
+     "vi": "Cô ấy đã nhớ ra tên anh ấy."
+    },
+    "imparfait": {
+     "fr": "Ma grand-mère se souvenait de tous ses films.",
+     "vi": "Bà tôi (khi ấy) nhớ hết phim của cô ấy."
+    },
+    "futur_simple": {
+     "fr": "Vous vous souviendrez de nous ?",
+     "vi": "Các bạn sẽ nhớ chúng tôi chứ?"
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "me souviens",
+     "tu": "te souviens",
+     "il": "se souvient",
+     "nous": "nous souvenons",
+     "vous": "vous souvenez",
+     "ils": "se souviennent"
+    },
+    "passe_compose": {
+     "je": "me suis souvenu",
+     "tu": "t'es souvenu",
+     "il": "s'est souvenu",
+     "nous": "nous sommes souvenus",
+     "vous": "vous êtes souvenus",
+     "ils": "se sont souvenus"
+    },
+    "imparfait": {
+     "je": "me souvenais",
+     "tu": "te souvenais",
+     "il": "se souvenait",
+     "nous": "nous souvenions",
+     "vous": "vous souveniez",
+     "ils": "se souvenaient"
+    },
+    "futur_simple": {
+     "je": "me souviendrai",
+     "tu": "te souviendras",
+     "il": "se souviendra",
+     "nous": "nous souviendrons",
+     "vous": "vous souviendrez",
+     "ils": "se souviendront"
+    },
+    "futur_proche": {
+     "je": "vais me souvenir",
+     "tu": "vas te souvenir",
+     "il": "va se souvenir",
+     "nous": "allons nous souvenir",
+     "vous": "allez vous souvenir",
+     "ils": "vont se souvenir"
+    }
+   },
+   "pp": "souvenu",
+   "aux": "etre",
+   "reflexive": true,
+   "sort": "souvenir"
+  },
+  {
+   "id": "a2.verb.terminer",
+   "inf": "terminer",
+   "vi": "kết thúc, làm xong",
+   "examples": {
+    "present": {
+     "fr": "Le cours termine à midi.",
+     "vi": "Giờ học kết thúc lúc trưa."
+    },
+    "futur_proche": {
+     "fr": "Je vais terminer un film.",
+     "vi": "Tôi sắp làm xong một bộ phim."
+    },
+    "passe_compose": {
+     "fr": "Nous avons terminé nos devoirs.",
+     "vi": "Chúng tôi đã làm xong bài tập."
+    },
+    "imparfait": {
+     "fr": "Il terminait toujours tard.",
+     "vi": "Anh ấy (khi ấy) lúc nào cũng xong muộn."
+    },
+    "futur_simple": {
+     "fr": "Elles termineront l'album en mai.",
+     "vi": "Họ sẽ làm xong album vào tháng Năm."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "termine",
+     "tu": "termines",
+     "il": "termine",
+     "nous": "terminons",
+     "vous": "terminez",
+     "ils": "terminent"
+    },
+    "passe_compose": {
+     "je": "ai terminé",
+     "tu": "as terminé",
+     "il": "a terminé",
+     "nous": "avons terminé",
+     "vous": "avez terminé",
+     "ils": "ont terminé"
+    },
+    "imparfait": {
+     "je": "terminais",
+     "tu": "terminais",
+     "il": "terminait",
+     "nous": "terminions",
+     "vous": "terminiez",
+     "ils": "terminaient"
+    },
+    "futur_simple": {
+     "je": "terminerai",
+     "tu": "termineras",
+     "il": "terminera",
+     "nous": "terminerons",
+     "vous": "terminerez",
+     "ils": "termineront"
+    },
+    "futur_proche": {
+     "je": "vais terminer",
+     "tu": "vas terminer",
+     "il": "va terminer",
+     "nous": "allons terminer",
+     "vous": "allez terminer",
+     "ils": "vont terminer"
+    }
+   },
+   "pp": "terminé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.peindre",
+   "inf": "peindre",
+   "vi": "sơn, vẽ (tranh)",
+   "examples": {
+    "present": {
+     "fr": "Mon oncle peint des paysages.",
+     "vi": "Chú tôi vẽ tranh phong cảnh."
+    },
+    "futur_proche": {
+     "fr": "Nous allons peindre la cuisine en jaune.",
+     "vi": "Chúng tôi sẽ sơn bếp màu vàng."
+    },
+    "passe_compose": {
+     "fr": "Elle a peint tout son appartement en rose.",
+     "vi": "Cô ấy đã sơn cả căn hộ màu hồng."
+    },
+    "imparfait": {
+     "fr": "Il peignait le dimanche.",
+     "vi": "Anh ấy (khi ấy) vẽ vào Chủ nhật."
+    },
+    "futur_simple": {
+     "fr": "Je peindrai ta chambre demain.",
+     "vi": "Mai tôi sẽ sơn phòng bạn."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "peins",
+     "tu": "peins",
+     "il": "peint",
+     "nous": "peignons",
+     "vous": "peignez",
+     "ils": "peignent"
+    },
+    "passe_compose": {
+     "je": "ai peint",
+     "tu": "as peint",
+     "il": "a peint",
+     "nous": "avons peint",
+     "vous": "avez peint",
+     "ils": "ont peint"
+    },
+    "imparfait": {
+     "je": "peignais",
+     "tu": "peignais",
+     "il": "peignait",
+     "nous": "peignions",
+     "vous": "peigniez",
+     "ils": "peignaient"
+    },
+    "futur_simple": {
+     "je": "peindrai",
+     "tu": "peindras",
+     "il": "peindra",
+     "nous": "peindrons",
+     "vous": "peindrez",
+     "ils": "peindront"
+    },
+    "futur_proche": {
+     "je": "vais peindre",
+     "tu": "vas peindre",
+     "il": "va peindre",
+     "nous": "allons peindre",
+     "vous": "allez peindre",
+     "ils": "vont peindre"
+    }
+   },
+   "pp": "peint",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.rever",
+   "inf": "rêver",
+   "vi": "mơ, mơ ước",
+   "examples": {
+    "present": {
+     "fr": "Je rêve de faire du cinéma.",
+     "vi": "Tôi mơ được làm điện ảnh."
+    },
+    "futur_proche": {
+     "fr": "Tu vas rêver de ce voyage.",
+     "vi": "Bạn sẽ mơ về chuyến đi này."
+    },
+    "passe_compose": {
+     "fr": "Toute ma vie j'ai rêvé de faire du cinéma.",
+     "vi": "Cả đời tôi đã mơ được làm điện ảnh."
+    },
+    "imparfait": {
+     "fr": "Enfant, elle rêvait d'être chanteuse.",
+     "vi": "Hồi nhỏ, cô ấy mơ làm ca sĩ."
+    },
+    "futur_simple": {
+     "fr": "Vous rêverez en français !",
+     "vi": "Bạn sẽ mơ bằng tiếng Pháp!"
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "rêve",
+     "tu": "rêves",
+     "il": "rêve",
+     "nous": "rêvons",
+     "vous": "rêvez",
+     "ils": "rêvent"
+    },
+    "passe_compose": {
+     "je": "ai rêvé",
+     "tu": "as rêvé",
+     "il": "a rêvé",
+     "nous": "avons rêvé",
+     "vous": "avez rêvé",
+     "ils": "ont rêvé"
+    },
+    "imparfait": {
+     "je": "rêvais",
+     "tu": "rêvais",
+     "il": "rêvait",
+     "nous": "rêvions",
+     "vous": "rêviez",
+     "ils": "rêvaient"
+    },
+    "futur_simple": {
+     "je": "rêverai",
+     "tu": "rêveras",
+     "il": "rêvera",
+     "nous": "rêverons",
+     "vous": "rêverez",
+     "ils": "rêveront"
+    },
+    "futur_proche": {
+     "je": "vais rêver",
+     "tu": "vas rêver",
+     "il": "va rêver",
+     "nous": "allons rêver",
+     "vous": "allez rêver",
+     "ils": "vont rêver"
+    }
+   },
+   "pp": "rêvé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.raconter",
+   "inf": "raconter",
+   "vi": "kể",
+   "examples": {
+    "present": {
+     "fr": "Il raconte des histoires à ses enfants.",
+     "vi": "Anh ấy kể chuyện cho các con."
+    },
+    "futur_proche": {
+     "fr": "Je vais te raconter ma journée.",
+     "vi": "Mình sẽ kể cho bạn nghe về ngày của mình."
+    },
+    "passe_compose": {
+     "fr": "Elle m'a raconté toute l'histoire.",
+     "vi": "Cô ấy đã kể cho tôi cả câu chuyện."
+    },
+    "imparfait": {
+     "fr": "Mon grand-père racontait sa jeunesse.",
+     "vi": "Ông tôi (khi ấy) hay kể về thời trẻ."
+    },
+    "futur_simple": {
+     "fr": "Nous vous raconterons nos vacances.",
+     "vi": "Chúng tôi sẽ kể các bạn nghe về kỳ nghỉ."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "raconte",
+     "tu": "racontes",
+     "il": "raconte",
+     "nous": "racontons",
+     "vous": "racontez",
+     "ils": "racontent"
+    },
+    "passe_compose": {
+     "je": "ai raconté",
+     "tu": "as raconté",
+     "il": "a raconté",
+     "nous": "avons raconté",
+     "vous": "avez raconté",
+     "ils": "ont raconté"
+    },
+    "imparfait": {
+     "je": "racontais",
+     "tu": "racontais",
+     "il": "racontait",
+     "nous": "racontions",
+     "vous": "racontiez",
+     "ils": "racontaient"
+    },
+    "futur_simple": {
+     "je": "raconterai",
+     "tu": "raconteras",
+     "il": "racontera",
+     "nous": "raconterons",
+     "vous": "raconterez",
+     "ils": "raconteront"
+    },
+    "futur_proche": {
+     "je": "vais raconter",
+     "tu": "vas raconter",
+     "il": "va raconter",
+     "nous": "allons raconter",
+     "vous": "allez raconter",
+     "ils": "vont raconter"
+    }
+   },
+   "pp": "raconté",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.pleurer",
+   "inf": "pleurer",
+   "vi": "khóc",
+   "examples": {
+    "present": {
+     "fr": "Ces chansons me font pleurer.",
+     "vi": "Những bài hát này làm tôi khóc."
+    },
+    "futur_proche": {
+     "fr": "Le bébé va pleurer.",
+     "vi": "Em bé sắp khóc."
+    },
+    "passe_compose": {
+     "fr": "Nous avons pleuré à la fin du film.",
+     "vi": "Chúng tôi đã khóc ở cuối phim."
+    },
+    "imparfait": {
+     "fr": "Elle pleurait de joie.",
+     "vi": "Cô ấy (khi ấy) khóc vì vui."
+    },
+    "futur_simple": {
+     "fr": "Tu ne pleureras pas, promis ?",
+     "vi": "Bạn sẽ không khóc, hứa nhé?"
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "pleure",
+     "tu": "pleures",
+     "il": "pleure",
+     "nous": "pleurons",
+     "vous": "pleurez",
+     "ils": "pleurent"
+    },
+    "passe_compose": {
+     "je": "ai pleuré",
+     "tu": "as pleuré",
+     "il": "a pleuré",
+     "nous": "avons pleuré",
+     "vous": "avez pleuré",
+     "ils": "ont pleuré"
+    },
+    "imparfait": {
+     "je": "pleurais",
+     "tu": "pleurais",
+     "il": "pleurait",
+     "nous": "pleurions",
+     "vous": "pleuriez",
+     "ils": "pleuraient"
+    },
+    "futur_simple": {
+     "je": "pleurerai",
+     "tu": "pleureras",
+     "il": "pleurera",
+     "nous": "pleurerons",
+     "vous": "pleurerez",
+     "ils": "pleureront"
+    },
+    "futur_proche": {
+     "je": "vais pleurer",
+     "tu": "vas pleurer",
+     "il": "va pleurer",
+     "nous": "allons pleurer",
+     "vous": "allez pleurer",
+     "ils": "vont pleurer"
+    }
+   },
+   "pp": "pleuré",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.realiser",
+   "inf": "réaliser",
+   "vi": "thực hiện; se réaliser = thành hiện thực",
+   "examples": {
+    "present": {
+     "fr": "Tous mes projets se réalisent.",
+     "vi": "Mọi dự định của tôi đều thành hiện thực."
+    },
+    "futur_proche": {
+     "fr": "Il va réaliser son premier film.",
+     "vi": "Anh ấy sắp thực hiện bộ phim đầu tay."
+    },
+    "passe_compose": {
+     "fr": "Elle a réalisé son rêve.",
+     "vi": "Cô ấy đã thực hiện được ước mơ."
+    },
+    "imparfait": {
+     "fr": "Ils réalisaient des documentaires.",
+     "vi": "Họ (khi ấy) làm phim tài liệu."
+    },
+    "futur_simple": {
+     "fr": "Nous réaliserons ce projet ensemble.",
+     "vi": "Chúng ta sẽ cùng thực hiện dự án này."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "réalise",
+     "tu": "réalises",
+     "il": "réalise",
+     "nous": "réalisons",
+     "vous": "réalisez",
+     "ils": "réalisent"
+    },
+    "passe_compose": {
+     "je": "ai réalisé",
+     "tu": "as réalisé",
+     "il": "a réalisé",
+     "nous": "avons réalisé",
+     "vous": "avez réalisé",
+     "ils": "ont réalisé"
+    },
+    "imparfait": {
+     "je": "réalisais",
+     "tu": "réalisais",
+     "il": "réalisait",
+     "nous": "réalisions",
+     "vous": "réalisiez",
+     "ils": "réalisaient"
+    },
+    "futur_simple": {
+     "je": "réaliserai",
+     "tu": "réaliseras",
+     "il": "réalisera",
+     "nous": "réaliserons",
+     "vous": "réaliserez",
+     "ils": "réaliseront"
+    },
+    "futur_proche": {
+     "je": "vais réaliser",
+     "tu": "vas réaliser",
+     "il": "va réaliser",
+     "nous": "allons réaliser",
+     "vous": "allez réaliser",
+     "ils": "vont réaliser"
+    }
+   },
+   "pp": "réalisé",
+   "aux": "avoir"
+  }
+ ]
+}

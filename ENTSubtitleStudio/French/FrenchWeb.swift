@@ -14,10 +14,22 @@ final class FrenchSchemeHandler: NSObject, WKURLSchemeHandler {
     static let home = URL(string: "francais://app/index.html")!
 
     let root: URL?
+    /// Taxi 2! soạn riêng (thư mục Taxi2 đi kèm app): tệp có ở đây thì dùng thay tệp cùng đường dẫn của
+    /// FrenchA1. Nhờ vậy content/manifest.json thêm các gói a2 mà không sửa nội dung của french-a1.
+    let overlay: URL?
 
     override init() {
         root = Bundle.main.url(forResource: "FrenchA1", withExtension: nil)?.standardizedFileURL
+        overlay = Bundle.main.url(forResource: "Taxi2", withExtension: nil)?.standardizedFileURL
         super.init()
+    }
+
+    /// Tệp trong thư mục dir ứng với đường dẫn rel, chỉ khi nằm trong dir và có thật.
+    private static func file(_ rel: String, in dir: URL?) -> URL? {
+        guard let dir else { return nil }
+        let f = dir.appendingPathComponent(rel).standardizedFileURL
+        guard f.path.hasPrefix(dir.path + "/"), FileManager.default.fileExists(atPath: f.path) else { return nil }
+        return f
     }
 
     func webView(_ webView: WKWebView, start task: WKURLSchemeTask) {
@@ -31,9 +43,9 @@ final class FrenchSchemeHandler: NSObject, WKURLSchemeHandler {
         }
         var path = url.path
         if path.isEmpty || path.hasSuffix("/") { path += "index.html" }
-        let file = root.appendingPathComponent(String(path.drop(while: { $0 == "/" }))).standardizedFileURL
-        // Chỉ cho đọc tệp nằm trong thư mục FrenchA1.
-        guard file.path.hasPrefix(root.path + "/"),
+        let rel = String(path.drop(while: { $0 == "/" }))
+        // Chỉ cho đọc tệp nằm trong thư mục Taxi2 (ưu tiên) hoặc FrenchA1.
+        guard let file = Self.file(rel, in: overlay) ?? Self.file(rel, in: root),
               let data = try? Data(contentsOf: file, options: .mappedIfSafe) else {
             respond(task, url: url, status: 404, type: "text/plain", body: Data("Không có tệp".utf8))
             return
@@ -198,6 +210,8 @@ final class FrenchWeb: NSObject, ObservableObject, WKScriptMessageHandler, WKNav
         uc.addUserScript(WKUserScript(source: FrenchTheme.late, injectionTime: .atDocumentEnd, forMainFrameOnly: true))
         // Nút "Bắt đầu tự luyện" trong trang tổng quan và bước cuối của mỗi Leçon.
         uc.addUserScript(WKUserScript(source: TuLuyen.webScript, injectionTime: .atDocumentEnd, forMainFrameOnly: true))
+        // Danh sách Leçon chia theo quyển: Taxi 1! và Taxi 2!.
+        uc.addUserScript(WKUserScript(source: TaxiBooks.webScript, injectionTime: .atDocumentEnd, forMainFrameOnly: true))
     }
 
     /// Thay speechSynthesis của trang: thêm giọng "Piper · Siwis" vào danh sách giọng; chọn giọng này

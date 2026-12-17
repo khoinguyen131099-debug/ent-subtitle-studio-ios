@@ -12,6 +12,8 @@ struct FrenchLesson: Identifiable {
     let titleFr: String
     let minutes: Int
     let steps: [String]
+    /// 1 là Taxi 1! (gói a1 của french-a1), 2 là Taxi 2! (gói a2 đi kèm app trong thư mục Taxi2).
+    var book: Int { id.hasPrefix("a2.") ? 2 : 1 }
 
     /// "Leçon 10: Đi lối nào?" → "Đi lối nào?"
     var shortVi: String { Self.afterColon(titleVi) }
@@ -39,21 +41,23 @@ struct FrenchVerb: Identifiable {
 }
 
 enum FrenchCatalog {
-    static let lessons: [FrenchLesson] = load("lessons").map { o in
+    static let lessons: [FrenchLesson] = (load("lessons") + load("lessons", book: 2)).map { o in
         let id = o["id"] as? String ?? ""
         let steps = (o["steps"] as? [[String: Any]] ?? []).compactMap { $0["id"] as? String }
         return FrenchLesson(id: id, number: Int(id.components(separatedBy: ".").last ?? ""),
                             titleVi: o["title_vi"] as? String ?? id, titleFr: o["title_fr"] as? String ?? "",
                             minutes: o["minutes"] as? Int ?? 0, steps: steps)
     }
-    .sorted { ($0.number ?? 10_000, $0.id) < ($1.number ?? 10_000, $1.id) }
+    .sorted { ($0.book, $0.number ?? 10_000, $0.id) < ($1.book, $1.number ?? 10_000, $1.id) }
 
-    static let grammar: [FrenchTopic] = load("grammar").map {
+    static func lessons(book: Int) -> [FrenchLesson] { lessons.filter { $0.book == book } }
+
+    static let grammar: [FrenchTopic] = (load("grammar") + load("grammar", book: 2)).map {
         FrenchTopic(id: $0["id"] as? String ?? "", titleVi: $0["title_vi"] as? String ?? "",
                     titleFr: $0["title_fr"] as? String ?? "")
     }
 
-    static let verbs: [FrenchVerb] = load("verbs").map {
+    static let verbs: [FrenchVerb] = (load("verbs") + load("verbs", book: 2)).map {
         FrenchVerb(id: $0["id"] as? String ?? "", inf: $0["inf"] as? String ?? "", vi: $0["vi"] as? String ?? "")
     }
 
@@ -65,12 +69,13 @@ enum FrenchCatalog {
         return top + verbs.filter { v in !first.contains(v.inf) }
     }()
 
-    static let vocabCount = load("vocab").count
-    static let exerciseCount = load("exercises").count
+    static let vocabCount = load("vocab").count + load("vocab", book: 2).count
+    static let exerciseCount = load("exercises").count + load("exercises", book: 2).count
 
-    private static func load(_ name: String) -> [[String: Any]] {
-        guard let root = Bundle.main.url(forResource: "FrenchA1", withExtension: nil),
-              let data = try? Data(contentsOf: root.appendingPathComponent("content/a1/\(name).json")),
+    /// book 1: FrenchA1/content/a1 (kho french-a1, chỉ đọc). book 2: Taxi2/content/a2 (Taxi 2! soạn riêng).
+    private static func load(_ name: String, book: Int = 1) -> [[String: Any]] {
+        guard let root = Bundle.main.url(forResource: book == 2 ? "Taxi2" : "FrenchA1", withExtension: nil),
+              let data = try? Data(contentsOf: root.appendingPathComponent("content/\(book == 2 ? "a2" : "a1")/\(name).json")),
               let obj = try? JSONSerialization.jsonObject(with: data) else { return [] }
         if let arr = obj as? [[String: Any]] { return arr }
         if let dict = obj as? [String: Any], let arr = dict["items"] as? [[String: Any]] { return arr }
@@ -175,7 +180,7 @@ enum FrenchStyle {
         let p = pairs[abs(seed) % pairs.count]
         return LinearGradient(colors: [Color(hex: p.0), Color(hex: p.1)], startPoint: .topLeading, endPoint: .bottomTrailing)
     }
-    static func seed(_ l: FrenchLesson) -> Int { l.number ?? 7 }
+    static func seed(_ l: FrenchLesson) -> Int { (l.number ?? 7) + (l.book == 2 ? 5 : 0) }
 }
 
 /// Lá cờ Pháp nhỏ làm dấu hiệu trên thẻ.
@@ -212,8 +217,13 @@ struct FrenchHome: View {
                             ForEach(nav.inProgress) { continueCard($0) }
                         }
                     }
-                    section("Tất cả Leçon", more: "#/lessons") {
-                        ForEach(lessons) { poster($0) }
+                    section("Taxi 1!", more: "#/lessons") {
+                        ForEach(FrenchCatalog.lessons(book: 1)) { poster($0) }
+                    }
+                    if !FrenchCatalog.lessons(book: 2).isEmpty {
+                        section("Taxi 2!", more: "#/lessons") {
+                            ForEach(FrenchCatalog.lessons(book: 2)) { poster($0) }
+                        }
                     }
                     FrenchPracticeRow(wide: wide)
                     section("Ngữ pháp", more: "#/grammar") {
@@ -240,7 +250,7 @@ struct FrenchHome: View {
         VStack(alignment: .leading, spacing: 14) {
             HStack(spacing: 8) {
                 FrenchFlag(height: 20)
-                (Text("FRANÇAIS").foregroundColor(NetflixStyle.red) + Text(" A1"))
+                (Text("FRANÇAIS").foregroundColor(NetflixStyle.red) + Text(FrenchCatalog.lessons(book: 2).isEmpty ? " A1" : " A1·A2"))
                     .font(.system(size: 24, weight: .black))
                 Spacer()
                 Button { nav.open("#/"); FrenchWeb.shared.openSearch() } label: {

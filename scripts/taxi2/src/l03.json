@@ -1,0 +1,1414 @@
+{
+ "lesson": {
+  "id": "a2.lesson.3",
+  "tag": "Leçon 3 (Taxi 2!)",
+  "title_vi": "Leçon 3 (Taxi 2!): Blog của Quentin",
+  "title_fr": "Leçon 3 : Blog",
+  "minutes": 75,
+  "summary": "**Quentin**, 18 tuổi, người Pháp sống ở Toronto, giới thiệu mình trên blog: chân dung, sở thích, hoạt động. Học cách nói **thích nhiều hay ít** (un peu, beaucoup, vraiment), **bao lâu một lần** (souvent, parfois, deux fois par semaine), **đại từ nhấn mạnh** (moi, lui, eux…) và **giới từ trước tên nước, thành phố** (à, en, au, aux).",
+  "goals": [
+   "Tự giới thiệu kiểu blog: tuổi, quốc tịch, nơi ở, gia đình, sở thích, hoạt động",
+   "Nói mức độ thích: **je déteste / je n'aime pas / j'aime / j'aime beaucoup / j'adore**",
+   "Nói tần suất: **toujours, souvent, parfois, rarement, jamais, deux fois par semaine**",
+   "Nhấn mạnh người nói: **Moi, j'habite à Toronto. Ma mère, elle, habite en France.**",
+   "Chọn đúng **à** (thành phố), **en** (nước giống cái), **au** (nước giống đực), **aux** (nước số nhiều)",
+   "Nối âm (liaison) và đọc liền (enchaînement): **une école, des écoles, mes amis**"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen với bài học",
+    "say": [
+     "**Leçon 3** là trang blog của **Quentin**. Blog có các mục *Mon portrait, Mes goûts, Mes activités, Mes photos, M'écrire*. Bạn sẽ nghe Quentin tự nói về mình trong ba đoạn ngắn rồi ba đoạn dài.",
+     "Cuối bài, bạn tự viết được một đoạn giới thiệu như blog của Quentin. Việc nhỏ đầu tiên: đọc to **Moi, j'habite à Hanoï, au Vietnam.**"
+    ],
+    "checklist": [
+     "Mình biết bài này về tự giới thiệu, sở thích và hoạt động"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: blog, sở thích, hoạt động",
+    "say": [
+     "Từ của blog và ba bài nói. **Célibataire** = độc thân. **Le bac** (baccalauréat) = bằng tú tài, thi tốt nghiệp phổ thông ở Pháp. **Prendre un verre** = đi uống chút gì đó (cà phê, nước).",
+     "Chú ý **un informaticien** (kỹ sư tin học), giống cái **une informaticienne**."
+    ],
+    "words": [
+     {
+      "fr": "un blog",
+      "vi": "blog"
+     },
+     {
+      "fr": "cliquer sur",
+      "vi": "bấm vào (chuột)"
+     },
+     {
+      "fr": "célibataire",
+      "vi": "độc thân"
+     },
+     {
+      "fr": "le portrait",
+      "vi": "chân dung, phần giới thiệu bản thân"
+     },
+     {
+      "fr": "les goûts",
+      "vi": "sở thích, khẩu vị"
+     },
+     {
+      "fr": "les activités",
+      "vi": "các hoạt động"
+     },
+     {
+      "fr": "le bac",
+      "vi": "bằng tú tài (thi tốt nghiệp phổ thông)"
+     },
+     {
+      "fr": "la fac de médecine",
+      "vi": "trường đại học y"
+     },
+     {
+      "fr": "un informaticien",
+      "vi": "kỹ sư tin học",
+      "note": "nữ: une informaticienne"
+     },
+     {
+      "fr": "une entreprise",
+      "vi": "công ty, doanh nghiệp"
+     },
+     {
+      "fr": "faire la fête",
+      "vi": "tiệc tùng, đi chơi vui"
+     },
+     {
+      "fr": "la musique soul, le R'n'B, le rap",
+      "vi": "nhạc soul, R&B, rap"
+     },
+     {
+      "fr": "la pluie",
+      "vi": "mưa"
+     },
+     {
+      "fr": "la pollution",
+      "vi": "ô nhiễm"
+     },
+     {
+      "fr": "le stress",
+      "vi": "căng thẳng"
+     },
+     {
+      "fr": "le poisson",
+      "vi": "cá (món ăn)"
+     },
+     {
+      "fr": "se lever tôt",
+      "vi": "dậy sớm"
+     },
+     {
+      "fr": "la natation",
+      "vi": "bơi lội"
+     },
+     {
+      "fr": "le vélo",
+      "vi": "xe đạp, đạp xe"
+     },
+     {
+      "fr": "la piscine",
+      "vi": "bể bơi"
+     },
+     {
+      "fr": "prendre un verre",
+      "vi": "đi uống chút gì"
+     },
+     {
+      "fr": "se reposer",
+      "vi": "nghỉ ngơi"
+     },
+     {
+      "fr": "les copains",
+      "vi": "bạn bè (thân mật)"
+     },
+     {
+      "fr": "deux fois par semaine",
+      "vi": "hai lần một tuần"
+     },
+     {
+      "fr": "en général",
+      "vi": "thường thì, nói chung"
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: ba đoạn ngắn A, B, C",
+    "say": [
+     "Bài 2 của sách: nghe từng đoạn và ghép với mục của blog. Đáp án: **a** là *mes activités*, **b** là *mon portrait*, **c** là *mes goûts*.",
+     "Bài 1 của sách: nhìn blog và tả Quentin. Gợi ý đáp án: Quentin 18 tuổi, **độc thân**, sống ở **Toronto, Canada**, nói tiếng Pháp, Anh, Tây Ban Nha. Trên blog bạn có thể xem chân dung, sở thích, hoạt động, ảnh, và viết thư cho cậu ấy."
+    ],
+    "audios": [
+     {
+      "label": "Document A",
+      "audio": "a2/l03/c1-07.mp3"
+     },
+     {
+      "label": "Document B",
+      "audio": "a2/l03/c1-08.mp3"
+     },
+     {
+      "label": "Document C",
+      "audio": "a2/l03/c1-09.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "A",
+      "fr": "Après l'école, je fais beaucoup de sport : de la natation, du tennis et du vélo. Je vais deux fois par semaine à la piscine, en général le lundi et le jeudi.",
+      "vi": "Sau giờ học, mình chơi thể thao nhiều: bơi, quần vợt và đạp xe. Mình đi bể bơi hai lần một tuần, thường là thứ Hai và thứ Năm."
+     },
+     {
+      "who": "B",
+      "fr": "Salut ! Je m'appelle Quentin et j'ai 18 ans. Je suis français mais j'habite chez mon père à Toronto, au Canada.",
+      "vi": "Chào! Mình tên Quentin, 18 tuổi. Mình là người Pháp nhưng sống với bố ở Toronto, Canada."
+     },
+     {
+      "who": "C",
+      "fr": "J'aime le cinéma américain, la musique soul, le R'n'B, le rap. Et j'adore faire la fête.",
+      "vi": "Mình thích phim Mỹ, nhạc soul, R&B, rap. Và mình mê tiệc tùng."
+     }
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Nghe: Document 1, chân dung",
+    "say": [
+     "Bài 3 của sách: đúng, sai hay không nói? **a** Quentin là người Canada. **b** Cậu ấy sống với bố và mẹ ở Toronto. **c** Cậu ấy sắp vào đại học. **d** Cậu ấy có một anh trai và một chị gái. **e** Anh trai cậu làm việc ở Mỹ.",
+     "Đáp án của sách: **đúng c, e**; **sai a, b, d** (Quentin là người Pháp; mẹ sống ở Pháp; cậu chỉ có một anh trai, Jérémie)."
+    ],
+    "audios": [
+     {
+      "label": "Document 1",
+      "audio": "a2/l03/c1-10.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Quentin",
+      "fr": "Salut ! Je m'appelle Quentin et j'ai 18 ans. Je suis français mais j'habite chez mon père à Toronto, au Canada. Ma mère, elle, habite en France à Aix-en-Provence.",
+      "vi": "Chào! Mình tên Quentin, 18 tuổi. Mình là người Pháp nhưng sống với bố ở Toronto, Canada. Còn mẹ mình thì sống ở Pháp, tại Aix-en-Provence."
+     },
+     {
+      "who": "Quentin",
+      "fr": "Je viens d'avoir mon bac dans une école française, ici à Toronto, et je vais bientôt entrer à la fac de médecine de Montréal.",
+      "vi": "Mình vừa đỗ tú tài ở một trường Pháp tại Toronto, và mình sắp vào trường y ở Montréal."
+     },
+     {
+      "who": "Quentin",
+      "fr": "J'ai un frère, Jérémie. Il a 27 ans. Lui, il est informaticien dans une grande entreprise à San Francisco.",
+      "vi": "Mình có một anh trai, Jérémie. Anh ấy 27 tuổi. Anh ấy thì làm kỹ sư tin học ở một công ty lớn tại San Francisco."
+     }
+    ]
+   },
+   {
+    "id": "au3",
+    "title": "Nghe: Document 2 và 3, sở thích và hoạt động",
+    "say": [
+     "Bài 4 của sách. Quentin **thích**: phim Mỹ, nhạc soul, R&B, rap, tiệc tùng, du lịch. **Không thích**: mưa, ô nhiễm, căng thẳng, cá, dậy sớm. **Hoạt động giải trí**: thể thao (bơi, quần vợt, đạp xe), xem phim, đi chơi, xem ti vi.",
+     "Để ý từ chỉ mức độ (**beaucoup, vraiment**) và tần suất (**souvent, parfois, deux fois par semaine**)."
+    ],
+    "audios": [
+     {
+      "label": "Document 2",
+      "audio": "a2/l03/c1-11.mp3"
+     },
+     {
+      "label": "Document 3",
+      "audio": "a2/l03/c1-12.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Doc 2",
+      "fr": "J'aime le cinéma américain, la musique soul, le R'n'B, le rap. Et j'adore faire la fête. J'aime aussi beaucoup les voyages.",
+      "vi": "Mình thích phim Mỹ, nhạc soul, R&B, rap. Và mình mê tiệc tùng. Mình cũng rất thích du lịch."
+     },
+     {
+      "who": "Doc 2",
+      "fr": "Cette année, je suis allé aux États-Unis chez mon frère : c'est vraiment un pays magnifique.",
+      "vi": "Năm nay mình đã sang Mỹ ở nhà anh trai: đó thật là một đất nước tuyệt đẹp."
+     },
+     {
+      "who": "Doc 2",
+      "fr": "Je n'aime pas la pluie, la pollution et le stress. Je n'aime vraiment pas le poisson. Et je déteste me lever tôt le matin.",
+      "vi": "Mình không thích mưa, ô nhiễm và căng thẳng. Mình thật sự không thích cá. Và mình ghét dậy sớm buổi sáng."
+     },
+     {
+      "who": "Doc 3",
+      "fr": "Après l'école, je fais beaucoup de sport : de la natation, du tennis et du vélo. Je vais deux fois par semaine à la piscine, en général le lundi et le jeudi.",
+      "vi": "Sau giờ học, mình chơi thể thao nhiều: bơi, quần vợt và đạp xe. Mình đi bể bơi hai lần một tuần, thường là thứ Hai và thứ Năm."
+     },
+     {
+      "who": "Doc 3",
+      "fr": "Avec mes amis, on va souvent au cinéma le week-end ou alors on prend un verre ensemble.",
+      "vi": "Cuối tuần mình hay đi xem phim với bạn, hoặc cùng nhau đi uống gì đó."
+     },
+     {
+      "who": "Doc 3",
+      "fr": "Parfois, j'aime bien rester à la maison pour regarder la télé ou pour me reposer un peu. Mais, en général, je préfère sortir avec mes copains.",
+      "vi": "Thỉnh thoảng mình cũng thích ở nhà xem ti vi hoặc nghỉ một chút. Nhưng nói chung mình thích đi chơi với bạn hơn."
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Mẫu: Un peu, beaucoup… thang sở thích của Quentin",
+    "say": [
+     "Bài 1 và 2 phần *Un peu, beaucoup* của sách: xếp câu theo mức độ, từ ghét đến mê, rồi tìm từ chỉ tần suất. Đáp án: tần suất là **deux fois par semaine, souvent, parfois**.",
+     "Thang mức độ thích, từ thấp đến cao: **je déteste** ←← **je n'aime vraiment pas** ← **je n'aime pas** · **j'aime (bien)** → **j'aime beaucoup** → **j'adore**."
+    ],
+    "table": {
+     "head": [
+      "Mức",
+      "Câu của Quentin"
+     ],
+     "rows": [
+      [
+       "– –",
+       "Je n'aime vraiment pas le poisson. Je déteste me lever tôt le matin."
+      ],
+      [
+       "–",
+       "Je n'aime pas la pluie, la pollution et le stress."
+      ],
+      [
+       "+",
+       "J'aime le cinéma américain, la musique soul, le R'n'B, le rap."
+      ],
+      [
+       "+ +",
+       "J'adore faire la fête. J'aime aussi beaucoup les voyages."
+      ]
+     ]
+    }
+   },
+   {
+    "id": "s4",
+    "title": "Ngữ pháp: tần suất và mức độ",
+    "say": [
+     "Trạng từ **tần suất** trả lời câu hỏi *bao lâu một lần?*: **toujours > souvent > parfois > rarement > ne… jamais**. Trạng từ **mức độ** trả lời *nhiều hay ít?*: **un peu < assez < beaucoup < vraiment / très**.",
+     "Mở chủ đề để xem vị trí của trạng từ, **beaucoup** khác **beaucoup de**, và **jamais** trong câu phủ định."
+    ],
+    "grammar": "a2.grammar.frequence"
+   },
+   {
+    "id": "s5",
+    "title": "Luyện tập: tần suất và mức độ",
+    "practice": {
+     "grammar": "a2.grammar.frequence"
+    },
+    "say": [
+     "Xem hai ví dụ mẫu rồi làm. Chú ý vị trí của trạng từ và beaucoup khác beaucoup de."
+    ]
+   },
+   {
+    "id": "s6",
+    "title": "Ôn: đại từ nhấn mạnh và giới từ trước tên nước",
+    "say": [
+     "**Đại từ nhấn mạnh** (moi, toi, lui, elle, nous, vous, eux, elles) dùng để làm nổi bật, đối chiếu người này với người kia: **Ma mère, elle, habite en France. Lui, il est informaticien.** Taxi 1! đã có chủ đề đầy đủ, bấm để ôn.",
+     "**Giới từ + nơi chốn**: **à** + thành phố (à Toronto), **en** + nước giống cái hoặc bắt đầu bằng nguyên âm (en France, en Iran), **au** + nước giống đực (au Canada), **aux** + nước số nhiều (aux États-Unis, aux Pays-Bas)."
+    ],
+    "table": {
+     "head": [
+      "Giới từ",
+      "Dùng với",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "**à**",
+       "thành phố",
+       "J'habite **à** Toronto. Je vais **à** Berlin."
+      ],
+      [
+       "**en**",
+       "nước giống cái (thường tận cùng -e), nước bắt đầu bằng nguyên âm",
+       "Je vais souvent **en** France. **en** Autriche, **en** Iran"
+      ],
+      [
+       "**au**",
+       "nước giống đực",
+       "J'étudie **au** Canada. **au** Japon, **au** Portugal"
+      ],
+      [
+       "**aux**",
+       "nước số nhiều",
+       "Je suis allé **aux** États-Unis. **aux** Pays-Bas"
+      ]
+     ]
+    },
+    "grammar": "a1.grammar.toniques"
+   },
+   {
+    "id": "s7",
+    "title": "Bài 3 của sách: Le goût des voyages",
+    "say": [
+     "Điền **à, au, en** hoặc **aux** vào đoạn giới thiệu của Ingrid, nhà báo sống ở Vienne. Nhìn tên: thành phố, nước giống đực, giống cái hay số nhiều?"
+    ],
+    "practice": {
+     "lesson": "a2.lesson.3",
+     "set": "b3"
+    }
+   },
+   {
+    "id": "s8",
+    "title": "Bài 4 của sách: Eux oui mais moi, non !",
+    "say": [
+     "Trả lời như ví dụ, dùng đại từ nhấn mạnh: *Tes parents habitent aussi en France ? (la Suisse)* → **Non, eux, ils habitent en Suisse.** Nhớ đổi cả giới từ theo nước mới."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.3",
+     "set": "b4"
+    }
+   },
+   {
+    "id": "s9",
+    "title": "Bài 5 của sách: Interview",
+    "say": [
+     "Chọn từ đúng trong ngoặc. Đáp án của sách: **souvent, beaucoup de, souvent, un peu de, parfois**. Mẹo: **beaucoup de / un peu de** đứng trước danh từ (du travail, de la natation); **souvent / parfois** nói bao lâu một lần."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.3",
+     "set": "b5"
+    }
+   },
+   {
+    "id": "s10",
+    "title": "Viết và nói: À vous ! blog của bạn",
+    "say": [
+     "**Bài 6**: như Quentin, bạn tạo blog để giới thiệu mình, sở thích và hoạt động. Viết 6 đến 8 câu rồi đọc to cho người bên cạnh. Dùng ít nhất một đại từ nhấn mạnh, hai từ chỉ tần suất và hai mức độ thích.",
+     "Đoạn mẫu bên dưới là gợi ý của app, bạn thay bằng thông tin của mình."
+    ],
+    "lines": [
+     {
+      "who": "Mẫu",
+      "fr": "Salut ! Je m'appelle Lan, j'ai 25 ans et je suis vietnamienne. J'habite à Hanoï, au Vietnam.",
+      "vi": "Chào! Mình tên Lan, 25 tuổi, người Việt Nam. Mình sống ở Hà Nội, Việt Nam."
+     },
+     {
+      "who": "Mẫu",
+      "fr": "Mes parents, eux, habitent à Huế. Mon frère, lui, travaille au Japon.",
+      "vi": "Bố mẹ mình thì sống ở Huế. Anh trai mình thì làm việc ở Nhật."
+     },
+     {
+      "who": "Mẫu",
+      "fr": "J'adore la cuisine française et j'aime beaucoup les voyages. Je n'aime vraiment pas le stress.",
+      "vi": "Mình mê món ăn Pháp và rất thích du lịch. Mình thật sự không thích căng thẳng."
+     },
+     {
+      "who": "Mẫu",
+      "fr": "Je vais à la piscine trois fois par semaine. Le week-end, je vais souvent au café avec mes amis et parfois je reste à la maison.",
+      "vi": "Mình đi bể bơi ba lần một tuần. Cuối tuần mình hay đi cà phê với bạn và thỉnh thoảng ở nhà."
+     }
+    ]
+   },
+   {
+    "id": "au4",
+    "title": "Nghe: Prononcez, nối âm với école",
+    "say": [
+     "**Bài 1**: nghe chữ **école** được đọc thế nào: [nekɔl], [tekɔl], [dekɔl], [zekɔl], [kekɔl], [lekɔl], [mekɔl], [trekɔl]. Đáp án của sách: **a** [dekɔl] (gran**de é**cole), **b** [nekɔl] (u**ne é**cole), **c** [tekɔl] (cet**te é**cole), **d** [lekɔl] (**l'é**cole), **e** [kekɔl] (magnifi**que é**cole), **f** [zekɔl] (le**s é**coles), **g** [mekɔl] (mê**me é**cole), **h** [trekɔl] (no**tre é**cole).",
+     "**Bài 2**: các chỗ nối âm (liaison): dan**s_u**ne, au**x_É**tats-Unis, o**n_a**, nou**s_a**vons, e**n_E**urope, le**s_é**coles, me**s_a**mis, es**t_i**nternationale. Chữ s, x nối thành [z]; chữ t nối thành [t]; chữ n nối thành [n]."
+    ],
+    "audios": [
+     {
+      "label": "Prononcez",
+      "audio": "a2/l03/c1-13.mp3"
+     }
+    ],
+    "examples": [
+     {
+      "fr": "a. Il travaille dans‿une grande école à San Francisco.",
+      "vi": "Anh ấy làm ở một trường lớn tại San Francisco."
+     },
+     {
+      "fr": "b. Je passe mon bac dans‿une école française, aux‿États-Unis.",
+      "vi": "Tôi thi tú tài ở một trường Pháp, tại Mỹ."
+     },
+     {
+      "fr": "c. Dans cette école, on‿a la possibilité de faire du cinéma.",
+      "vi": "Ở trường này, người ta có thể học điện ảnh."
+     },
+     {
+      "fr": "d. Après l'école, nous‿avons des activités sportives.",
+      "vi": "Sau giờ học, chúng tôi có các hoạt động thể thao."
+     },
+     {
+      "fr": "e. J'aime voyager en‿Europe, je trouve que c'est une magnifique école de la vie.",
+      "vi": "Tôi thích đi châu Âu, tôi thấy đó là một trường đời tuyệt vời."
+     },
+     {
+      "fr": "f. Toutes les‿écoles ne proposent pas les mêmes programmes.",
+      "vi": "Không phải trường nào cũng có chương trình giống nhau."
+     },
+     {
+      "fr": "g. Mes‿amis vont dans la même école que moi.",
+      "vi": "Bạn tôi học cùng trường với tôi."
+     },
+     {
+      "fr": "h. Notre école est‿internationale.",
+      "vi": "Trường chúng tôi là trường quốc tế."
+     }
+    ]
+   },
+   {
+    "id": "s11",
+    "title": "Tổng kết",
+    "say": [
+     "Bạn đã học: tự giới thiệu kiểu blog, thang mức độ thích, trạng từ tần suất và mức độ, đại từ nhấn mạnh, **à / en / au / aux** trước nơi chốn, nối âm.",
+     "Bấm **Bắt đầu tự luyện** ở trang tổng quan của bài để kiểm tra lại."
+    ],
+    "checklist": [
+     "Mình viết được 6 câu giới thiệu kiểu blog",
+     "Mình nói được mức độ thích từ je déteste đến j'adore",
+     "Mình dùng được souvent, parfois, deux fois par semaine",
+     "Mình chọn đúng à, en, au, aux",
+     "Mình dùng đại từ nhấn mạnh để đối chiếu: Moi…, lui…"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.frequence",
+   "title_vi": "Trạng từ chỉ tần suất (souvent, parfois…) và mức độ (un peu, beaucoup, vraiment)",
+   "title_fr": "Les adverbes de fréquence et d'intensité",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Tần suất: bao lâu một lần?",
+     "p": [
+      "Từ nhiều nhất đến ít nhất: **toujours** (luôn luôn) > **souvent** (thường, hay) > **parfois / quelquefois** (thỉnh thoảng) > **rarement** (hiếm khi) > **ne… jamais** (không bao giờ).",
+      "Nói số lần: **une fois / deux fois par jour, par semaine, par mois, par an** (một lần, hai lần mỗi ngày, mỗi tuần…). Nói thói quen theo ngày: **le lundi** = thứ Hai nào cũng, **le week-end** = cuối tuần nào cũng."
+     ],
+     "table": {
+      "head": [
+       "Từ",
+       "Nghĩa",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "**toujours**",
+        "luôn luôn",
+        "Elle est **toujours** parfaite."
+       ],
+       [
+        "**souvent**",
+        "thường, hay",
+        "On va **souvent** au cinéma le week-end."
+       ],
+       [
+        "**parfois**",
+        "thỉnh thoảng",
+        "**Parfois**, j'aime bien rester à la maison."
+       ],
+       [
+        "**rarement**",
+        "hiếm khi",
+        "Je mange **rarement** du poisson."
+       ],
+       [
+        "**ne… jamais**",
+        "không bao giờ",
+        "Je **ne** me lève **jamais** tôt."
+       ],
+       [
+        "**deux fois par semaine**",
+        "hai lần một tuần",
+        "Je vais **deux fois par semaine** à la piscine."
+       ]
+      ]
+     },
+     "examples": [
+      {
+       "fr": "Je vais deux fois par semaine à la piscine.",
+       "vi": "Tôi đi bể bơi hai lần một tuần."
+      },
+      {
+       "fr": "En général, je préfère sortir avec mes copains.",
+       "vi": "Nói chung tôi thích đi chơi với bạn hơn."
+      }
+     ]
+    },
+    {
+     "h": "2. Mức độ: nhiều hay ít?",
+     "p": [
+      "Với động từ: **un peu** (một chút) < **assez** (khá) < **beaucoup** (nhiều, rất) < **vraiment** (thật sự). Với tính từ: **très** (rất), **vraiment** (thật sự), **trop** (quá).",
+      "**beaucoup** đứng sau động từ: **J'aime beaucoup les voyages.** {đỏ:Không nói} *très beaucoup* hay *j'aime très les voyages*."
+     ],
+     "examples": [
+      {
+       "fr": "Je me repose un peu le week-end.",
+       "vi": "Cuối tuần tôi nghỉ ngơi một chút."
+      },
+      {
+       "fr": "C'est vraiment un pays magnifique.",
+       "vi": "Đó thật sự là một đất nước tuyệt đẹp."
+      },
+      {
+       "fr": "Il est très grand.",
+       "vi": "Anh ấy rất cao."
+      }
+     ]
+    },
+    {
+     "h": "3. beaucoup và beaucoup de",
+     "p": [
+      "**beaucoup** (một mình) đi sau động từ: **Il travaille beaucoup.** **beaucoup de / un peu de / assez de** + danh từ (không mạo từ): **J'ai beaucoup de travail. Je fais un peu de natation.**",
+      ":warn: Sau **beaucoup de** không có le, la, les, du: *beaucoup du travail* là {đỏ:sai}. Trước nguyên âm: **beaucoup d'amis**."
+     ],
+     "examples": [
+      {
+       "fr": "J'ai beaucoup de travail.",
+       "vi": "Tôi có nhiều việc."
+      },
+      {
+       "fr": "Elle a beaucoup d'amis à Toronto.",
+       "vi": "Cô ấy có nhiều bạn ở Toronto."
+      }
+     ]
+    },
+    {
+     "h": "4. Vị trí của trạng từ",
+     "p": [
+      "Ở thì đơn (présent), trạng từ đứng **ngay sau động từ**: **On va souvent au cinéma.** **Je n'aime vraiment pas le poisson.**",
+      "Ở passé composé, trạng từ ngắn đứng **giữa trợ động từ và quá khứ phân từ**: **J'ai souvent voyagé. Il a beaucoup travaillé.**",
+      "**parfois, en général, le week-end** cũng hay đứng đầu câu: **Parfois, je reste à la maison.**"
+     ]
+    },
+    {
+     "h": "5. ne… jamais",
+     "p": [
+      "**jamais** thay chỗ của **pas**: **Je ne fume jamais.** · **Il n'est jamais allé au Canada.** Câu trả lời ngắn: **Jamais !**",
+      "Sau **ne… jamais**, **un, une, des, du, de la** thành **de**: **Je ne mange jamais de poisson.**"
+     ],
+     "examples": [
+      {
+       "fr": "Je ne me lève jamais avant 9 heures.",
+       "vi": "Tôi không bao giờ dậy trước 9 giờ."
+      },
+      {
+       "fr": "Tu fais du sport ? – Non, jamais.",
+       "vi": "Bạn có chơi thể thao không? – Không, không bao giờ."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.frequence.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.frequence",
+   "demo": true,
+   "prompt_vi": "Dịch: Cuối tuần chúng tôi hay đi xem phim.",
+   "answers": [
+    "On va souvent au cinéma le week-end.",
+    "Nous allons souvent au cinéma le week-end.",
+    "Le week-end, on va souvent au cinéma.",
+    "Le week-end, nous allons souvent au cinéma."
+   ],
+   "explain": "souvent đứng ngay sau động từ chia."
+  },
+  {
+   "id": "a2.ex.frequence.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.frequence",
+   "demo": true,
+   "prompt_vi": "Điền beaucoup hoặc beaucoup de: J'ai … travail.",
+   "answers": [
+    "beaucoup de"
+   ],
+   "explain": "Trước danh từ: beaucoup de, không có mạo từ."
+  },
+  {
+   "id": "a2.ex.frequence.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.frequence",
+   "prompt_vi": "Điền beaucoup hoặc beaucoup de: J'aime … les voyages.",
+   "answers": [
+    "beaucoup"
+   ],
+   "wrong": {
+    "beaucoup de": {
+     "kind": "grammar",
+     "why": "Ở đây beaucoup bổ nghĩa cho động từ aimer; les voyages là tân ngữ của aimer."
+    }
+   },
+   "explain": "aimer beaucoup + danh từ có mạo từ."
+  },
+  {
+   "id": "a2.ex.frequence.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.frequence",
+   "prompt_vi": "Dịch: Tôi đi bể bơi hai lần một tuần.",
+   "answers": [
+    "Je vais à la piscine deux fois par semaine.",
+    "Je vais deux fois par semaine à la piscine."
+   ],
+   "explain": "deux fois par semaine = hai lần mỗi tuần."
+  },
+  {
+   "id": "a2.ex.frequence.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.frequence",
+   "prompt_vi": "Phủ định với jamais: Je mange du poisson.",
+   "answers": [
+    "Je ne mange jamais de poisson."
+   ],
+   "wrong": {
+    "Je ne mange jamais du poisson.": {
+     "kind": "grammar",
+     "why": "Sau ne… jamais, du thành de."
+    },
+    "Je mange jamais de poisson.": {
+     "kind": "grammar",
+     "why": "Khi viết cần ne: je ne mange jamais."
+    }
+   },
+   "explain": "ne + động từ + jamais; du → de."
+  },
+  {
+   "id": "a2.ex.frequence.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.frequence",
+   "prompt_vi": "Đặt trạng từ đúng chỗ (passé composé): J'ai voyagé. (souvent)",
+   "answers": [
+    "J'ai souvent voyagé."
+   ],
+   "wrong": {
+    "J'ai voyagé souvent.": {
+     "kind": "grammar",
+     "why": "Trạng từ ngắn đứng giữa trợ động từ và quá khứ phân từ: j'ai souvent voyagé."
+    }
+   },
+   "explain": "avoir + souvent + voyagé."
+  },
+  {
+   "id": "a2.ex.frequence.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.frequence",
+   "prompt_vi": "Sắp xếp từ nhiều đến ít (cách nhau dấu phẩy): parfois, toujours, jamais, souvent",
+   "answers": [
+    "toujours, souvent, parfois, jamais"
+   ],
+   "explain": "toujours > souvent > parfois > jamais."
+  },
+  {
+   "id": "a2.ex.frequence.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.frequence",
+   "prompt_vi": "Dịch: Tôi thật sự không thích cá.",
+   "answers": [
+    "Je n'aime vraiment pas le poisson."
+   ],
+   "wrong": {
+    "Je n'aime pas vraiment le poisson.": {
+     "kind": "grammar",
+     "why": "pas vraiment nghĩa là không hẳn thích (nhẹ hơn). Thật sự không thích: vraiment pas."
+    }
+   },
+   "explain": "vraiment pas = thật sự không; pas vraiment = không hẳn."
+  },
+  {
+   "id": "a2.ex.frequence.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.frequence",
+   "prompt_vi": "Điền: Elle a beaucoup … amis à Toronto.",
+   "answers": [
+    "d'"
+   ],
+   "wrong": {
+    "de": {
+     "kind": "spelling",
+     "why": "Trước nguyên âm: d'amis."
+    },
+    "des": {
+     "kind": "grammar",
+     "why": "Sau beaucoup không dùng des: beaucoup d'amis."
+    }
+   },
+   "explain": "beaucoup de + amis → beaucoup d'amis."
+  },
+  {
+   "id": "a2.ex.frequence.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.frequence",
+   "prompt_vi": "Dịch: Thỉnh thoảng tôi ở nhà để nghỉ một chút.",
+   "answers": [
+    "Parfois, je reste à la maison pour me reposer un peu.",
+    "Parfois je reste à la maison pour me reposer un peu.",
+    "Je reste parfois à la maison pour me reposer un peu."
+   ],
+   "explain": "parfois đầu câu hoặc sau động từ; un peu sau động từ se reposer."
+  },
+  {
+   "id": "a2.ex.frequence.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.frequence",
+   "prompt_vi": "Chọn từ đúng: Elle est (très / beaucoup) grande.",
+   "answers": [
+    "très"
+   ],
+   "wrong": {
+    "beaucoup": {
+     "kind": "grammar",
+     "why": "Trước tính từ dùng très; beaucoup đi với động từ."
+    }
+   },
+   "explain": "très + tính từ; động từ + beaucoup."
+  },
+  {
+   "id": "a2.ex.frequence.10",
+   "topic": "verbs",
+   "grammar": "a2.grammar.frequence",
+   "prompt_vi": "Dịch: Thứ Hai nào tôi cũng đi bơi.",
+   "answers": [
+    "Le lundi, je vais à la piscine.",
+    "Je vais à la piscine le lundi.",
+    "Le lundi, je fais de la natation.",
+    "Je fais de la natation le lundi.",
+    "Je nage le lundi.",
+    "Le lundi, je nage."
+   ],
+   "explain": "le lundi (có le) = mọi thứ Hai; lundi (không le) = thứ Hai này."
+  },
+  {
+   "id": "a2.ex.l3.b3.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b3",
+   "demo": true,
+   "prompt_vi": "Điền à, au, en, aux: J'habite … Vienne.",
+   "answers": [
+    "à"
+   ],
+   "explain": "Vienne là thành phố → à."
+  },
+  {
+   "id": "a2.ex.l3.b3.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b3",
+   "prompt_vi": "Điền à, au, en, aux: J'habite à Vienne, … Autriche.",
+   "answers": [
+    "en"
+   ],
+   "wrong": {
+    "au": {
+     "kind": "grammar",
+     "why": "l'Autriche là giống cái và bắt đầu bằng nguyên âm: en."
+    }
+   },
+   "explain": "l'Autriche (cái) → en Autriche."
+  },
+  {
+   "id": "a2.ex.l3.b3.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b3",
+   "prompt_vi": "Điền: Cette année, je suis allée … Italie.",
+   "answers": [
+    "en"
+   ],
+   "explain": "l'Italie (cái) → en."
+  },
+  {
+   "id": "a2.ex.l3.b3.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b3",
+   "prompt_vi": "Điền: Je suis allée … Portugal.",
+   "answers": [
+    "au"
+   ],
+   "wrong": {
+    "en": {
+     "kind": "grammar",
+     "why": "le Portugal là giống đực: au."
+    }
+   },
+   "explain": "le Portugal (đực) → au."
+  },
+  {
+   "id": "a2.ex.l3.b3.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b3",
+   "prompt_vi": "Điền: Je suis allée … Chine.",
+   "answers": [
+    "en"
+   ],
+   "explain": "la Chine (cái) → en."
+  },
+  {
+   "id": "a2.ex.l3.b3.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b3",
+   "prompt_vi": "Điền: Je suis allée … Japon.",
+   "answers": [
+    "au"
+   ],
+   "explain": "le Japon (đực) → au."
+  },
+  {
+   "id": "a2.ex.l3.b3.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b3",
+   "prompt_vi": "Điền: Je suis allée … États-Unis.",
+   "answers": [
+    "aux"
+   ],
+   "wrong": {
+    "au": {
+     "kind": "grammar",
+     "why": "les États-Unis là số nhiều: aux."
+    }
+   },
+   "explain": "les États-Unis (số nhiều) → aux."
+  },
+  {
+   "id": "a2.ex.l3.b3.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b3",
+   "prompt_vi": "Điền: Je suis allée … Chili.",
+   "answers": [
+    "au"
+   ],
+   "explain": "le Chili (đực, tận cùng -i) → au."
+  },
+  {
+   "id": "a2.ex.l3.b3.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b3",
+   "prompt_vi": "Điền: Je vais aussi souvent … Berlin pour mon travail.",
+   "answers": [
+    "à"
+   ],
+   "explain": "Berlin là thành phố → à."
+  },
+  {
+   "id": "a2.ex.l3.b3.09",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b3",
+   "prompt_vi": "Điền: Je pars bientôt en vacances à Amsterdam, … Pays-Bas.",
+   "answers": [
+    "aux"
+   ],
+   "explain": "les Pays-Bas (số nhiều) → aux."
+  },
+  {
+   "id": "a2.ex.l3.b4.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b4",
+   "demo": true,
+   "prompt_vi": "Trả lời với đại từ nhấn mạnh: Tes parents habitent aussi en France ? (la Suisse)",
+   "answers": [
+    "Non, eux, ils habitent en Suisse."
+   ],
+   "explain": "Ví dụ của sách: tes parents → eux, ils; la Suisse → en Suisse."
+  },
+  {
+   "id": "a2.ex.l3.b4.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b4",
+   "prompt_vi": "Trả lời: Son frère ne travaille pas en Espagne ? (le Portugal)",
+   "answers": [
+    "Non, lui, il travaille au Portugal."
+   ],
+   "wrong": {
+    "Non, lui, il travaille en Portugal.": {
+     "kind": "grammar",
+     "why": "le Portugal là giống đực: au Portugal."
+    }
+   },
+   "explain": "Câu 1: son frère → lui, il; au Portugal."
+  },
+  {
+   "id": "a2.ex.l3.b4.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b4",
+   "prompt_vi": "Trả lời: Léa et Pauline partent avec vous en Inde ? (la Thaïlande)",
+   "answers": [
+    "Non, elles, elles vont en Thaïlande.",
+    "Non, elles, elles partent en Thaïlande."
+   ],
+   "wrong": {
+    "Non, eux, elles vont en Thaïlande.": {
+     "kind": "grammar",
+     "why": "Hai người nữ → elles (đại từ nhấn mạnh giống cái số nhiều)."
+    }
+   },
+   "explain": "Câu 2: Léa et Pauline → elles, elles."
+  },
+  {
+   "id": "a2.ex.l3.b4.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b4",
+   "prompt_vi": "Trả lời: Tu vas aussi au Maroc cet été ? (la Grèce)",
+   "answers": [
+    "Non, moi, je vais en Grèce."
+   ],
+   "explain": "Câu 3: tu → moi, je; en Grèce."
+  },
+  {
+   "id": "a2.ex.l3.b4.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b4",
+   "prompt_vi": "Trả lời: Mike et toi, vous êtes nés en Angleterre ? (les États-Unis)",
+   "answers": [
+    "Non, nous, nous sommes nés aux États-Unis."
+   ],
+   "explain": "Câu 4: Mike et toi → nous, nous; aux États-Unis."
+  },
+  {
+   "id": "a2.ex.l3.b4.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b4",
+   "prompt_vi": "Trả lời: Ta femme préfère aussi vivre en France ? (l'Italie)",
+   "answers": [
+    "Non, elle, elle préfère vivre en Italie."
+   ],
+   "explain": "Câu 5: ta femme → elle, elle; en Italie."
+  },
+  {
+   "id": "a2.ex.l3.b5.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b5",
+   "demo": true,
+   "prompt_vi": "Chọn beaucoup hoặc souvent: Est-ce que vous faites … du sport ?",
+   "answers": [
+    "souvent"
+   ],
+   "explain": "Hỏi tần suất chơi thể thao: souvent. (beaucoup du sport là sai: sẽ phải là beaucoup de sport.)"
+  },
+  {
+   "id": "a2.ex.l3.b5.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b5",
+   "prompt_vi": "Chọn beaucoup de hoặc vraiment: J'ai … travail.",
+   "answers": [
+    "beaucoup de"
+   ],
+   "wrong": {
+    "vraiment": {
+     "kind": "grammar",
+     "why": "Trước danh từ travail cần một từ chỉ lượng: beaucoup de."
+    }
+   },
+   "explain": "beaucoup de + danh từ."
+  },
+  {
+   "id": "a2.ex.l3.b5.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b5",
+   "prompt_vi": "Chọn souvent hoặc beaucoup: Je finis … vers 20 heures.",
+   "answers": [
+    "souvent"
+   ],
+   "explain": "Nói thường xuyên xong lúc 20 giờ: souvent."
+  },
+  {
+   "id": "a2.ex.l3.b5.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b5",
+   "prompt_vi": "Chọn beaucoup hoặc un peu de: Je fais … natation quand c'est possible.",
+   "answers": [
+    "un peu de"
+   ],
+   "wrong": {
+    "beaucoup": {
+     "kind": "grammar",
+     "why": "Trước danh từ natation cần de: un peu de (beaucoup thiếu de)."
+    }
+   },
+   "explain": "un peu de + danh từ."
+  },
+  {
+   "id": "a2.ex.l3.b5.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.3",
+   "set": "b5",
+   "prompt_vi": "Chọn un peu hoặc parfois: … du tennis.",
+   "answers": [
+    "parfois"
+   ],
+   "wrong": {
+    "un peu": {
+     "kind": "grammar",
+     "why": "un peu không đứng trước du; cần un peu de tennis. Ở đây là tần suất: parfois du tennis."
+    }
+   },
+   "explain": "Je fais parfois du tennis."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.blog",
+   "fr": "blog",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "blog",
+   "example": {
+    "fr": "Comme Quentin, créez votre blog !",
+    "vi": "Như Quentin, hãy tạo blog của bạn!"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L3"
+  },
+  {
+   "id": "a2.vocab.celibataire",
+   "fr": "célibataire",
+   "pos": "adj",
+   "vi": "độc thân",
+   "example": {
+    "fr": "Quentin a 18 ans, il est célibataire.",
+    "vi": "Quentin 18 tuổi, độc thân."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L3"
+  },
+  {
+   "id": "a2.vocab.bac",
+   "fr": "bac",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "bằng tú tài (baccalauréat)",
+   "example": {
+    "fr": "Je viens d'avoir mon bac.",
+    "vi": "Mình vừa đỗ tú tài."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L3"
+  },
+  {
+   "id": "a2.vocab.informaticien",
+   "fr": "informaticien",
+   "article": "l'",
+   "gender": "m",
+   "elision": true,
+   "pos": "n",
+   "vi": "kỹ sư tin học (nữ: informaticienne)",
+   "example": {
+    "fr": "Il est informaticien dans une grande entreprise.",
+    "vi": "Anh ấy là kỹ sư tin học ở một công ty lớn."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L3"
+  },
+  {
+   "id": "a2.vocab.entreprise",
+   "fr": "entreprise",
+   "article": "l'",
+   "gender": "f",
+   "elision": true,
+   "pos": "n",
+   "vi": "công ty, doanh nghiệp",
+   "example": {
+    "fr": "Il travaille dans une grande entreprise.",
+    "vi": "Anh ấy làm ở một công ty lớn."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L3"
+  },
+  {
+   "id": "a2.vocab.pollution",
+   "fr": "pollution",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "ô nhiễm",
+   "example": {
+    "fr": "Je n'aime pas la pollution.",
+    "vi": "Tôi không thích ô nhiễm."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L3"
+  },
+  {
+   "id": "a2.vocab.stress",
+   "fr": "stress",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "căng thẳng",
+   "example": {
+    "fr": "Je n'aime pas le stress.",
+    "vi": "Tôi không thích căng thẳng."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L3"
+  },
+  {
+   "id": "a2.vocab.natation",
+   "fr": "natation",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "môn bơi lội",
+   "example": {
+    "fr": "Je fais de la natation deux fois par semaine.",
+    "vi": "Tôi bơi hai lần một tuần."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L3"
+  },
+  {
+   "id": "a2.vocab.copain",
+   "fr": "copain",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "bạn (thân mật; nữ: copine)",
+   "example": {
+    "fr": "Je préfère sortir avec mes copains.",
+    "vi": "Tôi thích đi chơi với bạn bè hơn."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L3"
+  },
+  {
+   "id": "a2.vocab.parfois",
+   "fr": "parfois",
+   "pos": "adv",
+   "vi": "thỉnh thoảng",
+   "example": {
+    "fr": "Parfois, j'aime bien rester à la maison.",
+    "vi": "Thỉnh thoảng tôi thích ở nhà."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L3"
+  },
+  {
+   "id": "a2.vocab.rarement",
+   "fr": "rarement",
+   "pos": "adv",
+   "vi": "hiếm khi",
+   "example": {
+    "fr": "Je vais rarement à la piscine en hiver.",
+    "vi": "Mùa đông tôi hiếm khi đi bể bơi."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L3"
+  },
+  {
+   "id": "a2.vocab.foisparsemaine",
+   "fr": "fois",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "lần; deux fois par semaine = hai lần một tuần",
+   "example": {
+    "fr": "Je vais deux fois par semaine à la piscine.",
+    "vi": "Tôi đi bể bơi hai lần một tuần."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L3"
+  },
+  {
+   "id": "a2.vocab.prendreunverre",
+   "fr": "prendre un verre",
+   "pos": "expr",
+   "vi": "đi uống chút gì",
+   "example": {
+    "fr": "Avec mes amis, on prend un verre ensemble.",
+    "vi": "Mình và bạn bè cùng đi uống gì đó."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L3"
+  },
+  {
+   "id": "a2.vocab.fairelafete",
+   "fr": "faire la fête",
+   "pos": "expr",
+   "vi": "tiệc tùng, vui chơi",
+   "example": {
+    "fr": "J'adore faire la fête.",
+    "vi": "Mình mê tiệc tùng."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L3"
+  },
+  {
+   "id": "a2.vocab.engeneral",
+   "fr": "en général",
+   "pos": "expr",
+   "vi": "thường thì, nói chung",
+   "example": {
+    "fr": "En général, je préfère sortir.",
+    "vi": "Nói chung tôi thích đi chơi hơn."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L3"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.cliquer",
+   "inf": "cliquer",
+   "vi": "bấm (chuột), nhấp",
+   "examples": {
+    "present": {
+     "fr": "Je clique sur « Mes photos ».",
+     "vi": "Tôi bấm vào « Ảnh của tôi »."
+    },
+    "futur_proche": {
+     "fr": "Tu vas cliquer sur le lien.",
+     "vi": "Bạn sẽ bấm vào đường liên kết."
+    },
+    "passe_compose": {
+     "fr": "Elle a cliqué sur son blog.",
+     "vi": "Cô ấy đã bấm vào blog của anh ấy."
+    },
+    "imparfait": {
+     "fr": "Nous cliquions partout.",
+     "vi": "Chúng tôi (khi ấy) bấm lung tung."
+    },
+    "futur_simple": {
+     "fr": "Vous cliquerez ici pour m'écrire.",
+     "vi": "Bạn sẽ bấm vào đây để viết cho tôi."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "clique",
+     "tu": "cliques",
+     "il": "clique",
+     "nous": "cliquons",
+     "vous": "cliquez",
+     "ils": "cliquent"
+    },
+    "passe_compose": {
+     "je": "ai cliqué",
+     "tu": "as cliqué",
+     "il": "a cliqué",
+     "nous": "avons cliqué",
+     "vous": "avez cliqué",
+     "ils": "ont cliqué"
+    },
+    "imparfait": {
+     "je": "cliquais",
+     "tu": "cliquais",
+     "il": "cliquait",
+     "nous": "cliquions",
+     "vous": "cliquiez",
+     "ils": "cliquaient"
+    },
+    "futur_simple": {
+     "je": "cliquerai",
+     "tu": "cliqueras",
+     "il": "cliquera",
+     "nous": "cliquerons",
+     "vous": "cliquerez",
+     "ils": "cliqueront"
+    },
+    "futur_proche": {
+     "je": "vais cliquer",
+     "tu": "vas cliquer",
+     "il": "va cliquer",
+     "nous": "allons cliquer",
+     "vous": "allez cliquer",
+     "ils": "vont cliquer"
+    }
+   },
+   "pp": "cliqué",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.detester",
+   "inf": "détester",
+   "vi": "ghét",
+   "examples": {
+    "present": {
+     "fr": "Je déteste me lever tôt le matin.",
+     "vi": "Tôi ghét dậy sớm buổi sáng."
+    },
+    "futur_proche": {
+     "fr": "Tu vas détester ce film.",
+     "vi": "Bạn sẽ ghét phim này."
+    },
+    "passe_compose": {
+     "fr": "Il a détesté le voyage.",
+     "vi": "Anh ấy đã ghét chuyến đi."
+    },
+    "imparfait": {
+     "fr": "Enfant, je détestais le poisson.",
+     "vi": "Hồi nhỏ tôi ghét cá."
+    },
+    "futur_simple": {
+     "fr": "Elles détesteront la pluie.",
+     "vi": "Họ sẽ ghét mưa."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "déteste",
+     "tu": "détestes",
+     "il": "déteste",
+     "nous": "détestons",
+     "vous": "détestez",
+     "ils": "détestent"
+    },
+    "passe_compose": {
+     "je": "ai détesté",
+     "tu": "as détesté",
+     "il": "a détesté",
+     "nous": "avons détesté",
+     "vous": "avez détesté",
+     "ils": "ont détesté"
+    },
+    "imparfait": {
+     "je": "détestais",
+     "tu": "détestais",
+     "il": "détestait",
+     "nous": "détestions",
+     "vous": "détestiez",
+     "ils": "détestaient"
+    },
+    "futur_simple": {
+     "je": "détesterai",
+     "tu": "détesteras",
+     "il": "détestera",
+     "nous": "détesterons",
+     "vous": "détesterez",
+     "ils": "détesteront"
+    },
+    "futur_proche": {
+     "je": "vais détester",
+     "tu": "vas détester",
+     "il": "va détester",
+     "nous": "allons détester",
+     "vous": "allez détester",
+     "ils": "vont détester"
+    }
+   },
+   "pp": "détesté",
+   "aux": "avoir"
+  }
+ ]
+}

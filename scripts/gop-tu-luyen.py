@@ -13,6 +13,8 @@ for f in sorted(glob.glob(os.path.join(here, 'tu-luyen', '*.json'))):
 ids = [l['lesson'] for l in lessons]
 missing = set(order) - set(ids)
 if missing: sys.exit('Thiếu Leçon: %s' % missing)
+# Taxi 2!: a2.lesson.N, xếp sau Taxi 1! theo số bài.
+order += sorted({i for i in ids if i.startswith('a2.lesson.')}, key=lambda i: int(i.split('.')[-1]))
 lessons.sort(key=lambda l: order.index(l['lesson']))
 total = 0
 for l in lessons:

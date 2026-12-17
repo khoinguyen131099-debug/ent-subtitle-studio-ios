@@ -23,6 +23,10 @@ targets:
       - path: FrenchA1
         type: folder
         buildPhase: resources
+      # Taxi 2! (Leçon, ngữ pháp, từ, động từ, bài tập, audio của quyển 2), đè lên FrenchA1 theo đường dẫn
+      - path: Taxi2
+        type: folder
+        buildPhase: resources
     dependencies:
       # Thư viện tĩnh cho giọng Piper chạy trên máy (scripts/fetch-sherpa.sh tải về)
       - framework: Vendor/sherpa-onnx.xcframework

@@ -1,0 +1,1802 @@
+{
+ "lesson": {
+  "id": "a2.lesson.1",
+  "tag": "Leçon 1 (Taxi 2!)",
+  "title_vi": "Leçon 1 (Taxi 2!): Tự giới thiệu",
+  "title_fr": "Leçon 1 : Je me présente",
+  "minutes": 70,
+  "summary": "Unité 1 *Un air de famille*. Ngày đầu ở trường đại học: tự giới thiệu và hỏi người khác theo hai văn phong, **trang trọng** (đảo chủ ngữ) và **thân mật** (**est-ce que**, lên giọng). Ôn **quel, quelle, quels, quelles** và luyện ngữ điệu câu hỏi.",
+  "goals": [
+   "Tự giới thiệu và hỏi tên, ngành học, giờ, nơi chốn: **Quel est votre nom ? Tu t'appelles comment ?**",
+   "Đặt một câu hỏi theo **ba cách**: **Avez-vous… ? / Est-ce que vous avez… ? / Vous avez… ?**",
+   "Biết lúc nào dùng văn phong **trang trọng** (nói **vous** với người lạ, nhân viên) và lúc nào **thân mật** (bạn bè, **tu**)",
+   "Chia đúng **quel / quelle / quels / quelles** theo danh từ",
+   "Lên giọng hoặc xuống giọng đúng ở cuối câu hỏi"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen với bài học",
+    "say": [
+     "Chào bạn! Đây là **Leçon 1** của quyển **Taxi 2!**, thuộc Unité 1 *Un air de famille* (Không khí gia đình). Unité này là phần **ôn tập** để nối Taxi 1! với Taxi 2!, nên bạn sẽ gặp lại nhiều thứ quen, nhưng dùng tinh tế hơn.",
+     "Tình huống: hai chị em **Silvia** và **Marina Pérez** ngày đầu đến trường đại học ở Nantes. Ở phòng tiếp đón, cô thư ký nói **vous** và hỏi theo kiểu trang trọng. Một lát sau, các bạn sinh viên nói chuyện với nhau bằng **tu**, hỏi kiểu thân mật.",
+     "Mục tiêu: nhận ra và tự đặt được câu hỏi theo **ba cách**, chọn đúng văn phong, và đọc đúng ngữ điệu. Bài mất khoảng 70 phút. Việc nhỏ đầu tiên: đọc to câu **Quel est votre nom, s'il vous plaît ?**"
+    ],
+    "checklist": [
+     "Mình biết bài này học cách hỏi trang trọng và thân mật",
+     "Mình biết có ba cách đặt câu hỏi"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: ở trường đại học",
+    "say": [
+     "Từ của hai đoạn hội thoại. Chú ý **la fac** là cách nói thân mật của **la faculté / l'université**. **Être en Histoire** nghĩa là *học ngành Sử*: sau **en** không có mạo từ.",
+     "**Au premier (étage)** = ở tầng một, tức là tầng ngay trên tầng trệt (**le rez-de-chaussée**). Người Việt hay nhầm: tầng trệt của Pháp là tầng 1 của mình. Hãy che cột nghĩa rồi tự nhớ lại."
+    ],
+    "words": [
+     {
+      "fr": "une université",
+      "vi": "trường đại học",
+      "note": "giống cái: l'université"
+     },
+     {
+      "fr": "la fac",
+      "vi": "trường đại học (khẩu ngữ)",
+      "note": "viết tắt của la faculté"
+     },
+     {
+      "fr": "un étudiant / une étudiante",
+      "vi": "sinh viên nam / nữ"
+     },
+     {
+      "fr": "une carte d'étudiant",
+      "vi": "thẻ sinh viên",
+      "note": "với nữ sinh viên: une carte d'étudiante"
+     },
+     {
+      "fr": "un numéro d'étudiant",
+      "vi": "mã số sinh viên"
+     },
+     {
+      "fr": "le nom",
+      "vi": "họ, tên (họ)",
+      "note": "le prénom = tên gọi"
+     },
+     {
+      "fr": "la date de naissance",
+      "vi": "ngày sinh",
+      "note": "la naissance = sự ra đời"
+     },
+     {
+      "fr": "une adresse",
+      "vi": "địa chỉ"
+     },
+     {
+      "fr": "la présentation des cours",
+      "vi": "buổi giới thiệu các môn học"
+     },
+     {
+      "fr": "un cours",
+      "vi": "môn học, giờ học",
+      "note": "số nhiều không đổi: des cours"
+     },
+     {
+      "fr": "une salle",
+      "vi": "phòng (học, họp)",
+      "note": "en salle D12 = ở phòng D12"
+     },
+     {
+      "fr": "un couloir",
+      "vi": "hành lang",
+      "note": "au bout du couloir = cuối hành lang"
+     },
+     {
+      "fr": "le premier étage",
+      "vi": "tầng một (trên tầng trệt)",
+      "note": "au premier = ở tầng một"
+     },
+     {
+      "fr": "l'Histoire",
+      "vi": "môn Sử, ngành Sử",
+      "note": "être en Histoire = học ngành Sử"
+     },
+     {
+      "fr": "l'anglais",
+      "vi": "tiếng Anh, ngành tiếng Anh",
+      "note": "trong hội thoại viết hoa: en Anglais"
+     },
+     {
+      "fr": "une sœur",
+      "vi": "chị gái, em gái"
+     },
+     {
+      "fr": "la même famille",
+      "vi": "cùng một gia đình"
+     },
+     {
+      "fr": "un rendez-vous",
+      "vi": "cuộc hẹn",
+      "note": "avoir rendez-vous = có hẹn"
+     },
+     {
+      "fr": "expliquer",
+      "vi": "giải thích"
+     },
+     {
+      "fr": "s'inquiéter",
+      "vi": "lo lắng",
+      "note": "Ne vous inquiétez pas. = Đừng lo."
+     },
+     {
+      "fr": "se trouver",
+      "vi": "nằm ở, ở"
+     },
+     {
+      "fr": "commencer",
+      "vi": "bắt đầu"
+     },
+     {
+      "fr": "Mademoiselle",
+      "vi": "cô (gọi phụ nữ trẻ, lịch sự)"
+     },
+     {
+      "fr": "Bonne journée !",
+      "vi": "Chúc một ngày tốt lành!"
+     },
+     {
+      "fr": "Salut !",
+      "vi": "Chào! (thân mật)"
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: Dialogue 1, ở phòng tiếp đón (trang trọng)",
+    "say": [
+     "Nghe một lần không nhìn chữ: có **mấy người** nói, và **ở đâu**? (Đáp án của sách: 3 người, cô thư ký và hai chị em, ở phòng tiếp đón của trường.)",
+     "Nghe lần hai, vừa nghe vừa đọc. Gạch dưới mọi câu hỏi: cô thư ký luôn **đảo chủ ngữ** (**comment vous appelez-vous ?**, **À quelle heure commence-t-elle ?**). Để ý câu tự sửa *Dix heures. Ah non, pardon, dix heures et demie.*"
+    ],
+    "audios": [
+     {
+      "label": "Dialogue 1",
+      "audio": "a2/l01/c1-02.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Thư ký",
+      "fr": "Bonjour.",
+      "vi": "Chào các em."
+     },
+     {
+      "who": "Silvia",
+      "fr": "Bonjour.",
+      "vi": "Chào cô."
+     },
+     {
+      "who": "Thư ký",
+      "fr": "Vous êtes de nouvelles étudiantes ?",
+      "vi": "Các em là sinh viên mới à?"
+     },
+     {
+      "who": "Silvia",
+      "fr": "Oui, c'est ça.",
+      "vi": "Vâng, đúng ạ."
+     },
+     {
+      "who": "Thư ký",
+      "fr": "Quel est votre nom, s'il vous plaît ?",
+      "vi": "Em tên họ là gì?"
+     },
+     {
+      "who": "Silvia",
+      "fr": "Pérez. Silvia Pérez. Je suis en Histoire.",
+      "vi": "Pérez. Silvia Pérez. Em học ngành Sử."
+     },
+     {
+      "who": "Thư ký",
+      "fr": "Silvia Pérez. D'accord. Alors, Silvia, voici votre carte d'étudiante et deux documents avec des informations sur l'université. La présentation des cours, c'est en salle D12.",
+      "vi": "Silvia Pérez. Được rồi. Vậy Silvia, đây là thẻ sinh viên của em và hai tài liệu có thông tin về trường. Buổi giới thiệu môn học ở phòng D12."
+     },
+     {
+      "who": "Silvia",
+      "fr": "À quelle heure commence-t-elle ?",
+      "vi": "Buổi đó bắt đầu lúc mấy giờ ạ?"
+     },
+     {
+      "who": "Thư ký",
+      "fr": "À 10 heures.",
+      "vi": "Lúc 10 giờ."
+     },
+     {
+      "who": "Silvia",
+      "fr": "D'accord.",
+      "vi": "Vâng ạ."
+     },
+     {
+      "who": "Thư ký",
+      "fr": "Et vous, Mademoiselle, comment vous appelez-vous ?",
+      "vi": "Còn em, em tên là gì?"
+     },
+     {
+      "who": "Marina",
+      "fr": "Je m'appelle Marina Pérez.",
+      "vi": "Em tên là Marina Pérez."
+     },
+     {
+      "who": "Thư ký",
+      "fr": "Vous êtes de la même famille ?",
+      "vi": "Hai em cùng một nhà à?"
+     },
+     {
+      "who": "Marina",
+      "fr": "Oui. C'est ma sœur.",
+      "vi": "Vâng. Đây là chị em."
+     },
+     {
+      "who": "Thư ký",
+      "fr": "Ah, d'accord ! Alors, Marina Pérez… Vous êtes en Histoire vous aussi ?",
+      "vi": "À, ra vậy! Vậy Marina Pérez… Em cũng học Sử à?"
+     },
+     {
+      "who": "Marina",
+      "fr": "Non, je suis en Anglais.",
+      "vi": "Không ạ, em học tiếng Anh."
+     },
+     {
+      "who": "Thư ký",
+      "fr": "Hum, hum… Ah oui ! Vous, Marina, vous avez rendez-vous en salle C5. Voici votre carte d'étudiante et les informations sur la fac.",
+      "vi": "Ừm… À đúng rồi! Em Marina, em có hẹn ở phòng C5. Đây là thẻ sinh viên của em và thông tin về trường."
+     },
+     {
+      "who": "Marina",
+      "fr": "À quelle heure commence la présentation pour moi ?",
+      "vi": "Buổi giới thiệu của em bắt đầu lúc mấy giờ ạ?"
+     },
+     {
+      "who": "Thư ký",
+      "fr": "À la même heure. Dix heures. Ah non, pardon, dix heures et demie.",
+      "vi": "Cùng giờ. Mười giờ. À không, xin lỗi, mười giờ rưỡi."
+     },
+     {
+      "who": "Marina",
+      "fr": "Et après ? Que fait-on ?",
+      "vi": "Rồi sau đó thì sao ạ? Bọn em làm gì?"
+     },
+     {
+      "who": "Thư ký",
+      "fr": "Nous allons tout vous expliquer pendant la présentation. Ne vous inquiétez pas.",
+      "vi": "Chúng tôi sẽ giải thích hết cho các em trong buổi giới thiệu. Các em đừng lo."
+     },
+     {
+      "who": "Marina",
+      "fr": "Bon, d'accord. Où se trouvent les salles D12 et C5, s'il vous plaît ?",
+      "vi": "Vâng ạ. Phòng D12 và C5 ở đâu ạ?"
+     },
+     {
+      "who": "Thư ký",
+      "fr": "La C5 est au bout du couloir, à gauche. La D12 est au premier étage.",
+      "vi": "Phòng C5 ở cuối hành lang, bên trái. Phòng D12 ở tầng một."
+     },
+     {
+      "who": "Marina",
+      "fr": "Merci.",
+      "vi": "Cảm ơn cô."
+     },
+     {
+      "who": "Thư ký",
+      "fr": "Bonne journée.",
+      "vi": "Chúc các em một ngày tốt lành."
+     }
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Nghe: Dialogue 2, giữa các bạn sinh viên (thân mật)",
+    "say": [
+     "Bây giờ các bạn sinh viên nói với nhau: **tu**, **Salut !**, không đảo chủ ngữ. Nghe và đối chiếu với Dialogue 1: cùng một ý, khác cách hỏi.",
+     "So sánh: **Comment vous appelez-vous ?** → **Tu t'appelles comment ?**; **À quelle heure commence-t-elle ?** → **La présentation commence à quelle heure ?**; **Que fait-on ?** → **Qu'est-ce qu'on fait ?**"
+    ],
+    "audios": [
+     {
+      "label": "Dialogue 2",
+      "audio": "a2/l01/c1-03.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Marina",
+      "fr": "Salut !",
+      "vi": "Chào bạn!"
+     },
+     {
+      "who": "Ariane",
+      "fr": "Salut !",
+      "vi": "Chào!"
+     },
+     {
+      "who": "Marina",
+      "fr": "Je m'appelle Marina et, elle, c'est ma sœur, Silvia. Et toi, tu t'appelles comment ?",
+      "vi": "Mình tên Marina, còn đây là chị mình, Silvia. Còn bạn, bạn tên gì?"
+     },
+     {
+      "who": "Ariane",
+      "fr": "Moi, je m'appelle Ariane. Je suis en Histoire.",
+      "vi": "Mình tên Ariane. Mình học Sử."
+     },
+     {
+      "who": "Silvia",
+      "fr": "Ah ! Moi aussi !",
+      "vi": "Ồ! Mình cũng vậy!"
+     },
+     {
+      "who": "Ariane",
+      "fr": "La présentation commence à quelle heure ?",
+      "vi": "Buổi giới thiệu bắt đầu lúc mấy giờ nhỉ?"
+     },
+     {
+      "who": "Silvia",
+      "fr": "À dix heures, salle D12.",
+      "vi": "Lúc mười giờ, phòng D12."
+     },
+     {
+      "who": "Ariane",
+      "fr": "La salle D12 se trouve où ?",
+      "vi": "Phòng D12 ở đâu vậy?"
+     },
+     {
+      "who": "Silvia",
+      "fr": "Au premier.",
+      "vi": "Ở tầng một."
+     },
+     {
+      "who": "Ariane",
+      "fr": "Ok. Et après, qu'est-ce qu'on fait ?",
+      "vi": "Ok. Rồi sau đó mình làm gì?"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Mẫu: hai đoạn thoại, bốn câu hỏi",
+    "say": [
+     "Bài 2 của sách: tìm câu hỏi dùng để hỏi **a** tên, **b** giờ buổi giới thiệu, **c** chương trình trong ngày, **d** nơi buổi giới thiệu. Đọc từng cặp và tự nói: cặp nào trang trọng, cặp nào thân mật? Vì sao?",
+     "Đáp án của sách: Dialogue 1 là thư ký với sinh viên, nói **vous**, mọi câu hỏi **đảo chủ ngữ** nên **trang trọng**. Dialogue 2 là sinh viên với nhau, nói **tu**, không đảo, dùng **est-ce que** hoặc lên giọng nên **thân mật**."
+    ],
+    "examples": [
+     {
+      "fr": "a. Quel est votre nom ? / Comment vous appelez-vous ? ↔ Et toi, tu t'appelles comment ?",
+      "vi": "Hỏi tên: trang trọng ↔ thân mật"
+     },
+     {
+      "fr": "b. À quelle heure commence-t-elle ? / À quelle heure commence la présentation pour moi ? ↔ La présentation commence à quelle heure ?",
+      "vi": "Hỏi giờ: trang trọng ↔ thân mật"
+     },
+     {
+      "fr": "c. Et après ? Que fait-on ? ↔ Et après, qu'est-ce qu'on fait ?",
+      "vi": "Hỏi chương trình: trang trọng ↔ thân mật"
+     },
+     {
+      "fr": "d. Où se trouvent les salles D12 et C5 ? ↔ La salle D12 se trouve où ?",
+      "vi": "Hỏi nơi chốn: trang trọng ↔ thân mật"
+     },
+     {
+      "fr": "Quel nom ? → quel (giống đực) · Quelle heure ? → quelle (giống cái)",
+      "vi": "Quel hợp giống với danh từ đi sau"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Ngữ pháp: ba kiểu câu hỏi và văn phong",
+    "say": [
+     "Cùng một câu hỏi có **ba cách** nói: **đảo chủ ngữ** (trang trọng, hay dùng khi viết), **est-ce que** (thân mật hơn, dùng được mọi lúc), **lên giọng** (rất thân mật, chỉ khi nói).",
+     "Mở chủ đề để xem đủ: cách đảo với **il/elle** (thêm **-t-**), khi chủ ngữ là danh từ (**Marie va-t-elle… ?**), **que → qu'est-ce que → quoi**, câu phủ định, và các lỗi hay gặp. Taxi 1! đã có chủ đề **Cách đặt câu hỏi** để ôn thêm."
+    ],
+    "table": {
+     "head": [
+      "Văn phong",
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Trang trọng",
+       "động từ + **-** + chủ ngữ",
+       "**Avez-vous** votre carte d'étudiant ? **Que fait-on ?**"
+      ],
+      [
+       "Thân mật",
+       "**est-ce que** + chủ ngữ + động từ",
+       "**Est-ce que vous avez** votre carte ? **Qu'est-ce qu'on fait ?**"
+      ],
+      [
+       "Thân mật (nói)",
+       "câu khẳng định + giọng lên ↗",
+       "**Vous avez votre carte ?** ↗ **On fait quoi ?** ↗"
+      ]
+     ]
+    },
+    "grammar": "a2.grammar.inversion"
+   },
+   {
+    "id": "s5",
+    "title": "Luyện tập: đảo chủ ngữ và ba kiểu câu hỏi",
+    "say": [
+     "Xem hai ví dụ mẫu, rồi chuyển câu hỏi giữa ba văn phong. Nhớ gạch nối và **-t-**."
+    ],
+    "practice": {
+     "grammar": "a2.grammar.inversion"
+    }
+   },
+   {
+    "id": "s6",
+    "title": "Ngữ pháp: quel, quelle, quels, quelles",
+    "say": [
+     "**Quel** là tính từ nghi vấn, hợp giống và số với danh từ: **quel nom** (đực, ít), **quelle heure** (cái, ít), **quels documents** (đực, nhiều), **quelles informations** (cái, nhiều). Bốn dạng đọc giống hệt nhau [kɛl], chỉ khác khi viết.",
+     "Hai vị trí: đứng ngay trước danh từ (**Quels documents avez-vous ?**) hoặc trước **être** (**Quel est votre nom ?** thì quel hợp với **nom**)."
+    ],
+    "table": {
+     "head": [
+      "",
+      "Số ít",
+      "Số nhiều"
+     ],
+     "rows": [
+      [
+       "Giống đực",
+       "**Quel** est votre nom ?",
+       "**Quels** documents avez-vous ?"
+      ],
+      [
+       "Giống cái",
+       "Elle commence à **quelle** heure ?",
+       "**Quelles** informations donnez-vous aux étudiants ?"
+      ]
+     ]
+    },
+    "grammar": "a1.grammar.quel"
+   },
+   {
+    "id": "s7",
+    "title": "Bài 3 của sách: Juste une question",
+    "say": [
+     "Điền **quel, quelle, quels, quelles**. Tìm danh từ đi kèm, xem giống và số của nó trước rồi mới chọn."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.1",
+     "set": "b3"
+    }
+   },
+   {
+    "id": "s8",
+    "title": "Bài 4 của sách: trang trọng hay thân mật?",
+    "say": [
+     "Đọc câu hỏi và nói đó là **formelle** (trang trọng) hay **informelle** (thân mật). Mẹo: có **đảo chủ ngữ** thì trang trọng; **est-ce que** hoặc từ để hỏi đứng cuối câu (**où, quoi**) thì thân mật.",
+     "Đáp án của sách: trang trọng là câu 1, 4, 6; thân mật là câu 2, 3, 5."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.1",
+     "set": "b4"
+    }
+   },
+   {
+    "id": "s9",
+    "title": "Bài 5 của sách: Encore une question",
+    "say": [
+     "Mỗi câu hỏi viết lại theo **hai cách còn lại**. Bảng đáp án của sách có cả ba văn phong; app chấp nhận mọi cách đúng."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.1",
+     "set": "b5"
+    }
+   },
+   {
+    "id": "s10",
+    "title": "Luyện nói: Bienvenue au club, Rencontre",
+    "say": [
+     "**Bài 6**: bạn làm ở quầy tiếp đón của câu lạc bộ thể thao trường; hai sinh viên mới đến. Đóng vai ba người theo mẫu Dialogue 1 (trang trọng, **vous**, đảo chủ ngữ).",
+     "**Bài 7**: trong phòng tập, bạn làm quen một bạn sinh viên. Đóng vai hai người theo mẫu Dialogue 2 (thân mật, **tu**). Đọc to đoạn mẫu bên dưới, rồi thay tên, môn thể thao, giờ, phòng của bạn."
+    ],
+    "lines": [
+     {
+      "who": "Nhân viên",
+      "fr": "Bonjour !",
+      "vi": "Xin chào!"
+     },
+     {
+      "who": "Sinh viên",
+      "fr": "Bonjour !",
+      "vi": "Chào anh!"
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "Vous êtes nouveaux à la fac ?",
+      "vi": "Các bạn mới vào trường à?"
+     },
+     {
+      "who": "Sinh viên",
+      "fr": "Oui, et nous voulons nous inscrire au club de sport.",
+      "vi": "Vâng, và chúng em muốn đăng ký vào câu lạc bộ thể thao."
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "Quels sports vous intéressent ?",
+      "vi": "Các bạn thích môn thể thao nào?"
+     },
+     {
+      "who": "Sinh viên",
+      "fr": "Le tennis et la natation. À quelle heure ouvre la piscine ?",
+      "vi": "Quần vợt và bơi. Hồ bơi mở cửa lúc mấy giờ ạ?"
+     },
+     {
+      "who": "Bạn A",
+      "fr": "Salut ! Tu es nouveau ? Tu t'appelles comment ?",
+      "vi": "Chào! Bạn mới à? Bạn tên gì?"
+     },
+     {
+      "who": "Bạn B",
+      "fr": "Moi, c'est Paul. Je suis en Anglais. Et toi, tu fais quel sport ?",
+      "vi": "Mình là Paul. Mình học tiếng Anh. Còn bạn, bạn chơi môn gì?"
+     }
+    ]
+   },
+   {
+    "id": "au3",
+    "title": "Nghe: Prononcez, ngữ điệu câu hỏi",
+    "say": [
+     "**Bài 1**: nghe 7 câu hỏi, nói giọng **lên** ↗ hay **xuống** ↘ ở cuối. Đáp án của sách: câu **c** (**Quand commence-t-elle ?**) xuống giọng ↘; các câu a, b, d, e, f, g lên giọng ↗.",
+     "**Bài 2**: lặp lại với cùng ngữ điệu, rồi đổi ngữ điệu. Hai câu **e** và **f** không đổi được: nếu xuống giọng, chúng thành câu khẳng định (*Vous êtes sa sœur.* = Bạn là em gái cô ấy.), mất nghĩa hỏi.",
+     "Quy tắc dễ nhớ: câu hỏi **không có từ để hỏi và không đảo** thì **bắt buộc lên giọng**. Câu có từ để hỏi ở đầu thường xuống giọng."
+    ],
+    "audios": [
+     {
+      "label": "Prononcez",
+      "audio": "a2/l01/c1-04.mp3"
+     }
+    ],
+    "examples": [
+     {
+      "fr": "a. Vous vous appelez comment ? ↗",
+      "vi": "Bạn tên là gì?"
+     },
+     {
+      "fr": "b. Est-ce que vous allez à la présentation des cours ? ↗",
+      "vi": "Bạn có đi buổi giới thiệu môn học không?"
+     },
+     {
+      "fr": "c. Quand commence-t-elle ? ↘",
+      "vi": "Khi nào nó bắt đầu?"
+     },
+     {
+      "fr": "d. La salle D 12 se trouve où ? ↗",
+      "vi": "Phòng D12 ở đâu?"
+     },
+     {
+      "fr": "e. Vous êtes sa sœur ? ↗",
+      "vi": "Bạn là em gái cô ấy à?"
+     },
+     {
+      "fr": "f. Vous êtes une nouvelle étudiante ? ↗",
+      "vi": "Bạn là sinh viên mới à?"
+     },
+     {
+      "fr": "g. Et après, qu'est-ce que vous faites ? ↗",
+      "vi": "Rồi sau đó các bạn làm gì?"
+     }
+    ]
+   },
+   {
+    "id": "s11",
+    "title": "Tổng kết",
+    "say": [
+     "Bạn đã học: tự giới thiệu ở trường, **ba kiểu câu hỏi** và văn phong, **quel/quelle/quels/quelles**, ngữ điệu câu hỏi.",
+     "Chưa chắc phần đảo chủ ngữ thì quay lại bước 6 và 7. Muốn chắc hơn, bấm **Bắt đầu tự luyện** ở trang tổng quan của bài."
+    ],
+    "checklist": [
+     "Mình hỏi được tên, ngành học, giờ, nơi chốn theo cả ba cách",
+     "Mình nói được khi nào dùng đảo chủ ngữ, khi nào dùng est-ce que",
+     "Mình thêm -t- đúng chỗ: commence-t-elle, va-t-il",
+     "Mình chọn đúng quel, quelle, quels, quelles",
+     "Mình lên giọng ở câu hỏi không có từ để hỏi"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.inversion",
+   "title_vi": "Ba kiểu câu hỏi và văn phong: đảo chủ ngữ, est-ce que, lên giọng",
+   "title_fr": "Les trois types de questions (formel / informel)",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Một câu hỏi, ba cách nói",
+     "p": [
+      "Tiếng Pháp có ba cách đặt cùng một câu hỏi. Chúng **cùng nghĩa**, chỉ khác **văn phong**: trang trọng (formel) hay thân mật (informel).",
+      "==Đảo chủ ngữ== là trang trọng (nói với người lạ, ở cơ quan, khi viết). **est-ce que** là trung tính, thân mật, dùng được gần như mọi lúc. **Lên giọng** là rất thân mật, chỉ dùng khi nói."
+     ],
+     "table": {
+      "head": [
+       "Kiểu",
+       "Cấu trúc",
+       "Câu đóng (trả lời oui/non)",
+       "Câu mở (có từ để hỏi)"
+      ],
+      "rows": [
+       [
+        "Đảo chủ ngữ (formel)",
+        "(từ hỏi) + động từ**-**chủ ngữ",
+        "**Avez-vous** votre carte ?",
+        "**Où allez-vous ?** **Que fait-on ?**"
+       ],
+       [
+        "est-ce que (informel)",
+        "(từ hỏi) + **est-ce que** + chủ ngữ + động từ",
+        "**Est-ce que vous avez** votre carte ?",
+        "**Où est-ce que vous allez ?** **Qu'est-ce qu'on fait ?**"
+       ],
+       [
+        "Lên giọng (informel, nói)",
+        "chủ ngữ + động từ + (từ hỏi) ↗",
+        "**Vous avez votre carte ?** ↗",
+        "**Vous allez où ?** **On fait quoi ?**"
+       ]
+      ]
+     },
+     "examples": [
+      {
+       "fr": "Comment vous appelez-vous ?",
+       "vi": "Ông/bà/anh/chị tên là gì? (trang trọng)"
+      },
+      {
+       "fr": "Comment est-ce que tu t'appelles ?",
+       "vi": "Bạn tên gì? (thân mật)"
+      },
+      {
+       "fr": "Tu t'appelles comment ?",
+       "vi": "Bạn tên gì? (rất thân mật, khi nói)"
+      }
+     ]
+    },
+    {
+     "h": "2. Cách đảo chủ ngữ là đại từ",
+     "p": [
+      "Đặt **động từ trước đại từ chủ ngữ** và nối bằng **gạch nối**: **vous avez → avez-vous**, **tu étudies → étudies-tu**, **nous allons → allons-nous**.",
+      "{xanh:Quy tắc -t-}: khi động từ tận cùng bằng **nguyên âm** (-e, -a) và chủ ngữ là **il, elle, on**, thêm **-t-** để dễ đọc: **commence-t-elle**, **va-t-il**, **a-t-on**, **parle-t-il**. Động từ tận cùng bằng -t hoặc -d thì không thêm: **est-il**, **fait-on**, **prend-elle** (chữ d đọc như t).",
+      ":warn: Không đảo với **je** trong giao tiếp hằng ngày (trừ vài dạng cố định như **puis-je**). Hãy dùng **est-ce que je… ?**"
+     ],
+     "table": {
+      "head": [
+       "Câu thường",
+       "Đảo chủ ngữ",
+       "Ghi chú"
+      ],
+      "rows": [
+       [
+        "Vous avez…",
+        "**Avez-vous…** ?",
+        "gạch nối"
+       ],
+       [
+        "Elle commence…",
+        "**Commence-t-elle…** ?",
+        "thêm -t- (nguyên âm + elle)"
+       ],
+       [
+        "Il va…",
+        "**Va-t-il…** ?",
+        "thêm -t-"
+       ],
+       [
+        "On fait…",
+        "**Fait-on…** ?",
+        "đã có t, không thêm"
+       ],
+       [
+        "Il s'appelle…",
+        "**S'appelle-t-il** ?",
+        "động từ phản thân: đại từ se đứng trước động từ"
+       ],
+       [
+        "Je peux…",
+        "**Est-ce que je peux…** ? (Puis-je… ? rất trang trọng)",
+        "tránh đảo với je"
+       ]
+      ]
+     },
+     "examples": [
+      {
+       "fr": "À quelle heure commence-t-elle ?",
+       "vi": "Nó (buổi giới thiệu) bắt đầu lúc mấy giờ?"
+      },
+      {
+       "fr": "Comment s'appelle-t-il ?",
+       "vi": "Anh ấy tên là gì?"
+      },
+      {
+       "fr": "Que fait-on après ?",
+       "vi": "Sau đó chúng ta làm gì?"
+      }
+     ]
+    },
+    {
+     "h": "3. Khi chủ ngữ là danh từ",
+     "p": [
+      "Không đặt danh từ sau động từ như đại từ. Có hai cách:",
+      "**Cách 1 (đảo phức)**: giữ danh từ ở đầu, thêm đại từ lặp lại sau động từ: **Marie va-t-elle à la fac ?** **La présentation commence-t-elle à 10 heures ?**",
+      "**Cách 2 (đảo đơn)**: sau một từ để hỏi (**où, quand, à quelle heure, comment**), có thể đặt danh từ ra sau động từ: **À quelle heure commence la présentation ?** **Où se trouvent les salles D12 et C5 ?** ({cam:không dùng với **pourquoi** và khi động từ có tân ngữ}: *Pourquoi Marie part-elle ?*)"
+     ],
+     "examples": [
+      {
+       "fr": "Où se trouvent les salles D12 et C5 ?",
+       "vi": "Phòng D12 và C5 ở đâu?"
+      },
+      {
+       "fr": "À quelle heure commence la présentation pour moi ?",
+       "vi": "Buổi giới thiệu của em bắt đầu lúc mấy giờ?"
+      },
+      {
+       "fr": "Silvia est-elle en Histoire ?",
+       "vi": "Silvia có học ngành Sử không?"
+      }
+     ]
+    },
+    {
+     "h": "4. Que, qu'est-ce que, quoi",
+     "p": [
+      "Hỏi *cái gì* có ba dạng ứng với ba văn phong: **Que** + đảo (trang trọng) · **Qu'est-ce que** + chủ ngữ + động từ · **quoi** đứng **cuối** câu (thân mật).",
+      "{đỏ:Sai}: *Quoi tu fais ?* · *Que tu fais ?* · *Tu fais que ?*. **Quoi** không đứng đầu câu hỏi thường; **que** không đứng cuối."
+     ],
+     "table": {
+      "head": [
+       "Trang trọng",
+       "Thân mật (est-ce que)",
+       "Thân mật (nói)"
+      ],
+      "rows": [
+       [
+        "**Que fait-on ?**",
+        "**Qu'est-ce qu'on fait ?**",
+        "**On fait quoi ?**"
+       ],
+       [
+        "**Qu'étudies-tu ?**",
+        "**Qu'est-ce que tu étudies ?**",
+        "**Tu étudies quoi ?**"
+       ]
+      ]
+     },
+     "examples": [
+      {
+       "fr": "Qu'est-ce que vous faites après les cours ?",
+       "vi": "Sau giờ học các bạn làm gì?"
+      },
+      {
+       "fr": "Tu étudies quoi à la fac ?",
+       "vi": "Bạn học gì ở trường?"
+      }
+     ]
+    },
+    {
+     "h": "5. Từ để hỏi đứng ở đâu",
+     "p": [
+      "Với đảo chủ ngữ và est-ce que, từ để hỏi đứng **đầu câu**: **Où va-t-elle ?** / **Où est-ce qu'elle va ?** Với lên giọng, từ để hỏi thường ở **cuối câu**: **Elle va où ?** (cũng nói được **Où elle va ?** trong khẩu ngữ).",
+      "**Quel + danh từ** đi theo cùng quy tắc: **Quel prof d'anglais as-tu ?** / **Quel prof est-ce que tu as ?** / **Tu as quel prof d'anglais ?**"
+     ],
+     "examples": [
+      {
+       "fr": "Où va-t-elle après les cours ?",
+       "vi": "Sau giờ học cô ấy đi đâu? (trang trọng)"
+      },
+      {
+       "fr": "Où est-ce qu'elle va après les cours ?",
+       "vi": "Sau giờ học cô ấy đi đâu? (thân mật)"
+      },
+      {
+       "fr": "Elle va où après les cours ?",
+       "vi": "Sau giờ học cô ấy đi đâu? (rất thân mật)"
+      }
+     ]
+    },
+    {
+     "h": "6. Câu hỏi phủ định",
+     "p": [
+      "Đảo chủ ngữ: **ne** đứng trước khối động từ-chủ ngữ, **pas** đứng sau: **N'avez-vous pas votre carte ?** · est-ce que: **Est-ce que vous n'avez pas votre carte ?** · lên giọng: **Vous n'avez pas votre carte ?**",
+      "Trả lời câu hỏi phủ định mà ý *có* thì dùng **si**, không dùng *oui*: *Vous n'êtes pas en Histoire ?* – **Si**, je suis en Histoire."
+     ],
+     "examples": [
+      {
+       "fr": "Ne vous inquiétez-vous pas ?",
+       "vi": "Anh không lo à? (rất trang trọng, ít dùng)"
+      },
+      {
+       "fr": "Tu n'as pas cours aujourd'hui ? – Si, à 14 heures.",
+       "vi": "Hôm nay bạn không có giờ học à? – Có chứ, lúc 14 giờ."
+      }
+     ]
+    },
+    {
+     "h": "7. Ngữ điệu và lỗi người Việt hay mắc",
+     "p": [
+      "Câu hỏi **không có từ để hỏi, không đảo** (**Vous êtes sa sœur ?**) bắt buộc **lên giọng** ở cuối, vì chỉ ngữ điệu cho biết đó là câu hỏi. Câu có từ để hỏi ở đầu thường xuống giọng (**Quand commence-t-elle ?** ↘).",
+      ":no: Quên gạch nối: *avez vous*. :ok: **avez-vous**.",
+      ":no: Quên -t-: *commence-elle*. :ok: **commence-t-elle**.",
+      ":no: Trộn hai kiểu: *Est-ce que avez-vous… ?*. :ok: chọn một: **Est-ce que vous avez… ?** hoặc **Avez-vous… ?**",
+      ":idea: Mẹo: nói với thầy cô, nhân viên, người lớn tuổi thì đảo chủ ngữ hoặc est-ce que; nói với bạn bè thì lên giọng."
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.inversion.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.inversion",
+   "demo": true,
+   "prompt_vi": "Đổi sang đảo chủ ngữ (trang trọng): Vous avez votre carte d'étudiant ?",
+   "answers": [
+    "Avez-vous votre carte d'étudiant ?"
+   ],
+   "explain": "Đặt động từ trước vous, nối bằng gạch nối: avez-vous."
+  },
+  {
+   "id": "a2.ex.inversion.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.inversion",
+   "demo": true,
+   "prompt_vi": "Đổi sang đảo chủ ngữ: Elle commence à quelle heure ?",
+   "answers": [
+    "À quelle heure commence-t-elle ?"
+   ],
+   "explain": "Từ để hỏi lên đầu; commence tận cùng bằng nguyên âm, chủ ngữ elle nên thêm -t-: commence-t-elle."
+  },
+  {
+   "id": "a2.ex.inversion.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.inversion",
+   "prompt_vi": "Đổi sang đảo chủ ngữ: Vous êtes en Histoire ?",
+   "answers": [
+    "Êtes-vous en Histoire ?",
+    "Etes-vous en Histoire ?"
+   ],
+   "wrong": {
+    "Êtes vous en Histoire ?": {
+     "kind": "spelling",
+     "why": "Cần gạch nối giữa động từ và đại từ: êtes-vous."
+    }
+   },
+   "explain": "vous êtes → êtes-vous."
+  },
+  {
+   "id": "a2.ex.inversion.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.inversion",
+   "prompt_vi": "Đổi sang đảo chủ ngữ: Il va à la fac ?",
+   "answers": [
+    "Va-t-il à la fac ?"
+   ],
+   "wrong": {
+    "Va-il à la fac ?": {
+     "kind": "grammar",
+     "why": "va tận cùng bằng nguyên âm, chủ ngữ il: thêm -t-, va-t-il."
+    }
+   },
+   "explain": "Nguyên âm + il → thêm -t-: va-t-il."
+  },
+  {
+   "id": "a2.ex.inversion.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.inversion",
+   "prompt_vi": "Đổi sang đảo chủ ngữ: Qu'est-ce qu'on fait ?",
+   "answers": [
+    "Que fait-on ?"
+   ],
+   "wrong": {
+    "Que fait-t-on ?": {
+     "kind": "grammar",
+     "why": "fait đã tận cùng bằng t, không thêm -t-."
+    },
+    "Quoi fait-on ?": {
+     "kind": "grammar",
+     "why": "Câu đảo chủ ngữ dùng que, không dùng quoi ở đầu câu."
+    }
+   },
+   "explain": "Qu'est-ce que → que + đảo: que fait-on (fait có sẵn t)."
+  },
+  {
+   "id": "a2.ex.inversion.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.inversion",
+   "prompt_vi": "Đổi sang est-ce que: Où va-t-elle après les cours ?",
+   "answers": [
+    "Où est-ce qu'elle va après les cours ?"
+   ],
+   "wrong": {
+    "Où est-ce que va-t-elle après les cours ?": {
+     "kind": "grammar",
+     "why": "Sau est-ce que không đảo nữa: est-ce qu'elle va."
+    }
+   },
+   "explain": "Từ để hỏi + est-ce que + chủ ngữ + động từ; que + elle → qu'elle."
+  },
+  {
+   "id": "a2.ex.inversion.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.inversion",
+   "prompt_vi": "Đổi sang lên giọng (thân mật): Qu'étudies-tu à la fac ?",
+   "answers": [
+    "Tu étudies quoi à la fac ?"
+   ],
+   "wrong": {
+    "Tu étudies que à la fac ?": {
+     "kind": "grammar",
+     "why": "Ở cuối câu dùng quoi, không dùng que."
+    }
+   },
+   "explain": "Kiểu lên giọng: câu khẳng định + quoi ở cuối."
+  },
+  {
+   "id": "a2.ex.inversion.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.inversion",
+   "prompt_vi": "Đổi sang đảo chủ ngữ: Comment est-ce qu'il s'appelle ?",
+   "answers": [
+    "Comment s'appelle-t-il ?"
+   ],
+   "wrong": {
+    "Comment appelle-t-il ?": {
+     "kind": "grammar",
+     "why": "Động từ phản thân giữ se trước động từ: s'appelle-t-il."
+    },
+    "Comment s'appelle-il ?": {
+     "kind": "grammar",
+     "why": "appelle tận cùng bằng nguyên âm: thêm -t-."
+    }
+   },
+   "explain": "se đứng trước động từ, đảo il ra sau, thêm -t-: s'appelle-t-il."
+  },
+  {
+   "id": "a2.ex.inversion.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.inversion",
+   "prompt_vi": "Viết câu hỏi trang trọng, chủ ngữ là danh từ (đảo đơn sau từ để hỏi): où / se trouver / les salles D12 et C5",
+   "answers": [
+    "Où se trouvent les salles D12 et C5 ?",
+    "Les salles D12 et C5 où se trouvent-elles ?"
+   ],
+   "explain": "Sau từ để hỏi où, có thể đặt danh từ sau động từ: Où se trouvent les salles… ?"
+  },
+  {
+   "id": "a2.ex.inversion.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.inversion",
+   "prompt_vi": "Đổi sang đảo chủ ngữ, giữ danh từ ở đầu: Marie a son numéro d'étudiant ?",
+   "answers": [
+    "Marie a-t-elle son numéro d'étudiant ?"
+   ],
+   "wrong": {
+    "A Marie son numéro d'étudiant ?": {
+     "kind": "grammar",
+     "why": "Không đặt danh từ sau động từ ở câu đóng; giữ Marie ở đầu và thêm elle: Marie a-t-elle… ?"
+    }
+   },
+   "explain": "Danh từ + động từ-t-đại từ: Marie a-t-elle… ?"
+  },
+  {
+   "id": "a2.ex.inversion.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.inversion",
+   "prompt_vi": "Dịch sang tiếng Pháp, kiểu trang trọng (đảo): Anh có thể giải thích không?",
+   "answers": [
+    "Pouvez-vous expliquer ?",
+    "Pouvez-vous m'expliquer ?"
+   ],
+   "explain": "vous pouvez → pouvez-vous + động từ nguyên mẫu expliquer."
+  },
+  {
+   "id": "a2.ex.inversion.10",
+   "topic": "verbs",
+   "grammar": "a2.grammar.inversion",
+   "prompt_vi": "Đổi sang đảo chủ ngữ, câu phủ định: Vous n'avez pas votre carte ?",
+   "answers": [
+    "N'avez-vous pas votre carte ?"
+   ],
+   "wrong": {
+    "Avez-vous ne pas votre carte ?": {
+     "kind": "grammar",
+     "why": "ne đứng trước khối động từ-chủ ngữ, pas đứng sau: n'avez-vous pas."
+    }
+   },
+   "explain": "ne + (avez-vous) + pas: N'avez-vous pas… ?"
+  },
+  {
+   "id": "a2.ex.inversion.11",
+   "topic": "verbs",
+   "grammar": "a2.grammar.inversion",
+   "prompt_vi": "Trả lời khẳng định câu hỏi phủ định: Tu n'es pas en Anglais ? (Có, mình học tiếng Anh)",
+   "answers": [
+    "Si, je suis en Anglais",
+    "Si, je suis en anglais"
+   ],
+   "wrong": {
+    "Oui, je suis en Anglais": {
+     "kind": "grammar",
+     "why": "Trả lời có cho câu hỏi phủ định dùng si, không dùng oui."
+    }
+   },
+   "explain": "Câu hỏi phủ định + trả lời có → Si."
+  },
+  {
+   "id": "a2.ex.inversion.12",
+   "topic": "verbs",
+   "grammar": "a2.grammar.inversion",
+   "prompt_vi": "Đổi sang est-ce que: Avez-vous le numéro de la salle ?",
+   "answers": [
+    "Est-ce que vous avez le numéro de la salle ?"
+   ],
+   "wrong": {
+    "Est-ce que avez-vous le numéro de la salle ?": {
+     "kind": "grammar",
+     "why": "Không trộn est-ce que với đảo chủ ngữ."
+    }
+   },
+   "explain": "Est-ce que + vous avez (không đảo)."
+  },
+  {
+   "id": "a2.ex.l1.b3.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b3",
+   "demo": true,
+   "prompt_vi": "Điền quel, quelle, quels, quelles: … est votre nom ?",
+   "answers": [
+    "Quel"
+   ],
+   "explain": "nom là giống đực số ít: quel."
+  },
+  {
+   "id": "a2.ex.l1.b3.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b3",
+   "prompt_vi": "Điền quel, quelle, quels, quelles: Dans … salle faites-vous la présentation ? La salle 6 ou 7 ?",
+   "answers": [
+    "quelle"
+   ],
+   "wrong": {
+    "quel": {
+     "kind": "grammar",
+     "why": "salle là giống cái số ít: quelle."
+    }
+   },
+   "explain": "la salle (cái, ít) → quelle."
+  },
+  {
+   "id": "a2.ex.l1.b3.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b3",
+   "prompt_vi": "Điền: … est le numéro de téléphone de la fac ?",
+   "answers": [
+    "Quel"
+   ],
+   "wrong": {
+    "Quelle": {
+     "kind": "grammar",
+     "why": "Quel hợp với numéro (đực, ít), không hợp với la fac."
+    }
+   },
+   "explain": "Quel đi với danh từ đứng sau être: le numéro → quel."
+  },
+  {
+   "id": "a2.ex.l1.b3.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b3",
+   "prompt_vi": "Điền: … documents avez-vous ? Les bleus ou les verts ?",
+   "answers": [
+    "Quels"
+   ],
+   "wrong": {
+    "Quel": {
+     "kind": "spelling",
+     "why": "documents là số nhiều: quels."
+    },
+    "Quelles": {
+     "kind": "grammar",
+     "why": "document là giống đực: quels."
+    }
+   },
+   "explain": "les documents (đực, nhiều) → quels."
+  },
+  {
+   "id": "a2.ex.l1.b3.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b3",
+   "prompt_vi": "Điền: Tu prends … bus pour venir à l'université ? Le 49 ?",
+   "answers": [
+    "quel"
+   ],
+   "wrong": {
+    "quelle": {
+     "kind": "grammar",
+     "why": "le bus là giống đực: quel."
+    }
+   },
+   "explain": "le bus (đực, ít) → quel."
+  },
+  {
+   "id": "a2.ex.l1.b3.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b3",
+   "prompt_vi": "Điền: … sont les heures de cours pour la première semaine ?",
+   "answers": [
+    "Quelles"
+   ],
+   "wrong": {
+    "Quels": {
+     "kind": "grammar",
+     "why": "heure là giống cái: quelles."
+    },
+    "Quelle": {
+     "kind": "spelling",
+     "why": "les heures là số nhiều: quelles."
+    }
+   },
+   "explain": "les heures (cái, nhiều) → quelles."
+  },
+  {
+   "id": "a2.ex.l1.b4.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b4",
+   "demo": true,
+   "prompt_vi": "Trang trọng hay thân mật? Gõ formelle hoặc informelle: Quelle est votre adresse, s'il vous plaît ?",
+   "answers": [
+    "formelle"
+   ],
+   "explain": "Câu 1 của sách: nói vous, quel + être, s'il vous plaît: trang trọng."
+  },
+  {
+   "id": "a2.ex.l1.b4.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b4",
+   "prompt_vi": "Gõ formelle hoặc informelle: Vous habitez où exactement ?",
+   "answers": [
+    "informelle"
+   ],
+   "wrong": {
+    "formelle": {
+     "kind": "grammar",
+     "why": "Có vous nhưng không đảo, từ để hỏi où ở cuối: kiểu lên giọng, thân mật."
+    }
+   },
+   "explain": "Câu 2: từ để hỏi ở cuối câu, không đảo → thân mật."
+  },
+  {
+   "id": "a2.ex.l1.b4.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b4",
+   "prompt_vi": "Gõ formelle hoặc informelle: Qu'est-ce que vous faites après les cours ?",
+   "answers": [
+    "informelle"
+   ],
+   "wrong": {
+    "formelle": {
+     "kind": "grammar",
+     "why": "Dùng est-ce que, không đảo: thân mật theo bảng của sách."
+    }
+   },
+   "explain": "Câu 3: qu'est-ce que → thân mật."
+  },
+  {
+   "id": "a2.ex.l1.b4.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b4",
+   "prompt_vi": "Gõ formelle hoặc informelle: Avez-vous une photo pour la carte d'étudiant ?",
+   "answers": [
+    "formelle"
+   ],
+   "wrong": {
+    "informelle": {
+     "kind": "grammar",
+     "why": "avez-vous là đảo chủ ngữ: trang trọng."
+    }
+   },
+   "explain": "Câu 4: đảo chủ ngữ → trang trọng."
+  },
+  {
+   "id": "a2.ex.l1.b4.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b4",
+   "prompt_vi": "Gõ formelle hoặc informelle: Est-ce que vous avez votre numéro d'étudiant ?",
+   "answers": [
+    "informelle"
+   ],
+   "wrong": {
+    "formelle": {
+     "kind": "grammar",
+     "why": "est-ce que + không đảo: thân mật theo sách."
+    }
+   },
+   "explain": "Câu 5: est-ce que → thân mật."
+  },
+  {
+   "id": "a2.ex.l1.b4.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b4",
+   "prompt_vi": "Gõ formelle hoặc informelle: Comment allez-vous à la fac le matin ?",
+   "answers": [
+    "formelle"
+   ],
+   "wrong": {
+    "informelle": {
+     "kind": "grammar",
+     "why": "allez-vous là đảo chủ ngữ: trang trọng."
+    }
+   },
+   "explain": "Câu 6: đảo chủ ngữ → trang trọng."
+  },
+  {
+   "id": "a2.ex.l1.b5.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b5",
+   "demo": true,
+   "prompt_vi": "Viết theo kiểu est-ce que: Avez-vous le numéro de la salle, s'il vous plaît ?",
+   "answers": [
+    "Est-ce que vous avez le numéro de la salle, s'il vous plaît ?",
+    "Est-ce que vous avez le numéro de la salle ?"
+   ],
+   "explain": "Câu 1 của sách. Kiểu lên giọng: Vous avez le numéro de la salle ?"
+  },
+  {
+   "id": "a2.ex.l1.b5.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b5",
+   "prompt_vi": "Viết theo kiểu lên giọng: Avez-vous le numéro de la salle ?",
+   "answers": [
+    "Vous avez le numéro de la salle ?"
+   ],
+   "explain": "Bỏ đảo chủ ngữ, giữ câu khẳng định và lên giọng."
+  },
+  {
+   "id": "a2.ex.l1.b5.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b5",
+   "prompt_vi": "Viết theo kiểu đảo chủ ngữ: Où est-ce qu'elle va après les cours ?",
+   "answers": [
+    "Où va-t-elle après les cours ?"
+   ],
+   "wrong": {
+    "Où va-elle après les cours ?": {
+     "kind": "grammar",
+     "why": "va + elle: thêm -t-."
+    }
+   },
+   "explain": "Câu 2: Où va-t-elle… ?"
+  },
+  {
+   "id": "a2.ex.l1.b5.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b5",
+   "prompt_vi": "Viết theo kiểu lên giọng: Où est-ce qu'elle va après les cours ?",
+   "answers": [
+    "Elle va où après les cours ?",
+    "Où elle va après les cours ?"
+   ],
+   "explain": "Kiểu lên giọng: Elle va où après les cours ?"
+  },
+  {
+   "id": "a2.ex.l1.b5.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b5",
+   "prompt_vi": "Viết theo kiểu đảo chủ ngữ: Tu as quel prof d'anglais cette année ?",
+   "answers": [
+    "Quel prof d'anglais as-tu cette année ?"
+   ],
+   "explain": "Câu 3: quel + danh từ lên đầu, rồi đảo: as-tu."
+  },
+  {
+   "id": "a2.ex.l1.b5.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b5",
+   "prompt_vi": "Viết theo kiểu est-ce que: Tu as quel prof d'anglais cette année ?",
+   "answers": [
+    "Quel prof d'anglais est-ce que tu as cette année ?",
+    "Quel prof est-ce que tu as cette année ?"
+   ],
+   "explain": "Quel prof d'anglais + est-ce que + tu as."
+  },
+  {
+   "id": "a2.ex.l1.b5.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b5",
+   "prompt_vi": "Viết theo kiểu est-ce que: Comment s'appelle-t-il ?",
+   "answers": [
+    "Comment est-ce qu'il s'appelle ?"
+   ],
+   "explain": "Câu 4. Kiểu lên giọng: Il s'appelle comment ?"
+  },
+  {
+   "id": "a2.ex.l1.b5.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b5",
+   "prompt_vi": "Viết theo kiểu đảo chủ ngữ: Tu étudies quoi à la fac ?",
+   "answers": [
+    "Qu'étudies-tu à la fac ?"
+   ],
+   "wrong": {
+    "Quoi étudies-tu à la fac ?": {
+     "kind": "grammar",
+     "why": "Đảo chủ ngữ dùng que (qu' trước nguyên âm), không dùng quoi."
+    }
+   },
+   "explain": "Câu 5: quoi → que, đảo: Qu'étudies-tu ?"
+  },
+  {
+   "id": "a2.ex.l1.b5.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.1",
+   "set": "b5",
+   "prompt_vi": "Viết theo kiểu est-ce que: Tu étudies quoi à la fac ?",
+   "answers": [
+    "Qu'est-ce que tu étudies à la fac ?"
+   ],
+   "explain": "quoi → qu'est-ce que + tu étudies."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.fac",
+   "fr": "fac",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "trường đại học (khẩu ngữ, viết tắt của faculté)",
+   "example": {
+    "fr": "Voici les informations sur la fac.",
+    "vi": "Đây là thông tin về trường."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L1"
+  },
+  {
+   "id": "a2.vocab.universite",
+   "fr": "université",
+   "article": "l'",
+   "gender": "f",
+   "elision": true,
+   "pos": "n",
+   "vi": "trường đại học",
+   "example": {
+    "fr": "Silvia est étudiante à l'université de Nantes.",
+    "vi": "Silvia là sinh viên trường đại học Nantes."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L1"
+  },
+  {
+   "id": "a2.vocab.carteetudiant",
+   "fr": "carte d'étudiant",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "thẻ sinh viên",
+   "example": {
+    "fr": "Voici votre carte d'étudiante.",
+    "vi": "Đây là thẻ sinh viên của em."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L1"
+  },
+  {
+   "id": "a2.vocab.numeroetudiant",
+   "fr": "numéro d'étudiant",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "mã số sinh viên",
+   "example": {
+    "fr": "Est-ce que vous avez votre numéro d'étudiant ?",
+    "vi": "Bạn có mã số sinh viên không?"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L1"
+  },
+  {
+   "id": "a2.vocab.naissance",
+   "fr": "naissance",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "sự ra đời; la date de naissance = ngày sinh",
+   "example": {
+    "fr": "Quelle est votre date de naissance ?",
+    "vi": "Ngày sinh của bạn là ngày nào?"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L1"
+  },
+  {
+   "id": "a2.vocab.presentationcours",
+   "fr": "présentation des cours",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "buổi giới thiệu các môn học",
+   "example": {
+    "fr": "La présentation des cours, c'est en salle D12.",
+    "vi": "Buổi giới thiệu môn học ở phòng D12."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L1"
+  },
+  {
+   "id": "a2.vocab.salle",
+   "fr": "salle",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "phòng (học, họp)",
+   "example": {
+    "fr": "Vous avez rendez-vous en salle C5.",
+    "vi": "Em có hẹn ở phòng C5."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L1"
+  },
+  {
+   "id": "a2.vocab.couloir",
+   "fr": "couloir",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "hành lang; au bout du couloir = cuối hành lang",
+   "example": {
+    "fr": "La C5 est au bout du couloir, à gauche.",
+    "vi": "Phòng C5 ở cuối hành lang, bên trái."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L1"
+  },
+  {
+   "id": "a2.vocab.etage",
+   "fr": "étage",
+   "article": "l'",
+   "gender": "m",
+   "elision": true,
+   "pos": "n",
+   "vi": "tầng (trên tầng trệt); au premier étage = ở tầng một",
+   "example": {
+    "fr": "La D12 est au premier étage.",
+    "vi": "Phòng D12 ở tầng một."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L1"
+  },
+  {
+   "id": "a2.vocab.histoire",
+   "fr": "histoire",
+   "article": "l'",
+   "gender": "f",
+   "elision": true,
+   "pos": "n",
+   "vi": "lịch sử, môn Sử; câu chuyện",
+   "example": {
+    "fr": "Je suis en Histoire.",
+    "vi": "Tôi học ngành Sử."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L1"
+  },
+  {
+   "id": "a2.vocab.memefamille",
+   "fr": "même",
+   "pos": "adj",
+   "vi": "cùng, giống nhau; la même famille = cùng gia đình",
+   "example": {
+    "fr": "Vous êtes de la même famille ?",
+    "vi": "Các em cùng một nhà à?"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L1"
+  },
+  {
+   "id": "a2.vocab.rendezvous",
+   "fr": "rendez-vous",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "cuộc hẹn; avoir rendez-vous = có hẹn",
+   "example": {
+    "fr": "Marina a rendez-vous en salle C5.",
+    "vi": "Marina có hẹn ở phòng C5."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L1"
+  },
+  {
+   "id": "a2.vocab.mademoiselle",
+   "fr": "mademoiselle",
+   "pos": "n",
+   "vi": "cô (gọi phụ nữ trẻ một cách lịch sự)",
+   "example": {
+    "fr": "Et vous, Mademoiselle, comment vous appelez-vous ?",
+    "vi": "Còn cô, cô tên là gì?"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L1"
+  },
+  {
+   "id": "a2.vocab.bonnejournee",
+   "fr": "Bonne journée !",
+   "pos": "expr",
+   "vi": "Chúc một ngày tốt lành!",
+   "example": {
+    "fr": "Merci. – Bonne journée !",
+    "vi": "Cảm ơn. – Chúc một ngày tốt lành!"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L1"
+  },
+  {
+   "id": "a2.vocab.neinquietez",
+   "fr": "Ne vous inquiétez pas.",
+   "pos": "expr",
+   "vi": "Đừng lo.",
+   "example": {
+    "fr": "Nous allons tout vous expliquer. Ne vous inquiétez pas.",
+    "vi": "Chúng tôi sẽ giải thích hết. Đừng lo."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L1"
+  },
+  {
+   "id": "a2.vocab.formel",
+   "fr": "formel",
+   "pos": "adj",
+   "vi": "trang trọng (giống cái: formelle); informel = thân mật",
+   "example": {
+    "fr": "Avez-vous une photo ? C'est une question formelle.",
+    "vi": "Avez-vous une photo ? là câu hỏi trang trọng."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L1"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.expliquer",
+   "inf": "expliquer",
+   "vi": "giải thích",
+   "examples": {
+    "present": {
+     "fr": "Le professeur explique la règle.",
+     "vi": "Thầy giáo giải thích quy tắc."
+    },
+    "futur_proche": {
+     "fr": "Nous allons tout vous expliquer pendant la présentation.",
+     "vi": "Chúng tôi sẽ giải thích hết cho các em trong buổi giới thiệu."
+    },
+    "passe_compose": {
+     "fr": "Elle m'a expliqué le programme.",
+     "vi": "Cô ấy đã giải thích chương trình cho tôi."
+    },
+    "imparfait": {
+     "fr": "Il expliquait toujours avec patience.",
+     "vi": "Anh ấy lúc nào cũng giải thích kiên nhẫn."
+    },
+    "futur_simple": {
+     "fr": "Je t'expliquerai demain.",
+     "vi": "Mai mình sẽ giải thích cho bạn."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "explique",
+     "tu": "expliques",
+     "il": "explique",
+     "nous": "expliquons",
+     "vous": "expliquez",
+     "ils": "expliquent"
+    },
+    "passe_compose": {
+     "je": "ai expliqué",
+     "tu": "as expliqué",
+     "il": "a expliqué",
+     "nous": "avons expliqué",
+     "vous": "avez expliqué",
+     "ils": "ont expliqué"
+    },
+    "imparfait": {
+     "je": "expliquais",
+     "tu": "expliquais",
+     "il": "expliquait",
+     "nous": "expliquions",
+     "vous": "expliquiez",
+     "ils": "expliquaient"
+    },
+    "futur_simple": {
+     "je": "expliquerai",
+     "tu": "expliqueras",
+     "il": "expliquera",
+     "nous": "expliquerons",
+     "vous": "expliquerez",
+     "ils": "expliqueront"
+    },
+    "futur_proche": {
+     "je": "vais expliquer",
+     "tu": "vas expliquer",
+     "il": "va expliquer",
+     "nous": "allons expliquer",
+     "vous": "allez expliquer",
+     "ils": "vont expliquer"
+    }
+   },
+   "pp": "expliqué",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.sinquieter",
+   "inf": "s'inquiéter",
+   "vi": "lo lắng",
+   "examples": {
+    "present": {
+     "fr": "Ma mère s'inquiète quand je rentre tard.",
+     "vi": "Mẹ tôi lo khi tôi về muộn."
+    },
+    "futur_proche": {
+     "fr": "Tu vas t'inquiéter pour rien.",
+     "vi": "Bạn sẽ lo lắng vô ích thôi."
+    },
+    "passe_compose": {
+     "fr": "Nous nous sommes inquiétés pour toi.",
+     "vi": "Chúng tôi đã lo cho bạn."
+    },
+    "imparfait": {
+     "fr": "Elle s'inquiétait pour ses examens.",
+     "vi": "Cô ấy (khi ấy) lo về các kỳ thi."
+    },
+    "futur_simple": {
+     "fr": "Ne pars pas seul, ils s'inquiéteront.",
+     "vi": "Đừng đi một mình, họ sẽ lo đấy."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "m'inquiète",
+     "tu": "t'inquiètes",
+     "il": "s'inquiète",
+     "nous": "nous inquiétons",
+     "vous": "vous inquiétez",
+     "ils": "s'inquiètent"
+    },
+    "passe_compose": {
+     "je": "me suis inquiété",
+     "tu": "t'es inquiété",
+     "il": "s'est inquiété",
+     "nous": "nous sommes inquiétés",
+     "vous": "vous êtes inquiétés",
+     "ils": "se sont inquiétés"
+    },
+    "imparfait": {
+     "je": "m'inquiétais",
+     "tu": "t'inquiétais",
+     "il": "s'inquiétait",
+     "nous": "nous inquiétions",
+     "vous": "vous inquiétiez",
+     "ils": "s'inquiétaient"
+    },
+    "futur_simple": {
+     "je": "m'inquiéterai",
+     "tu": "t'inquiéteras",
+     "il": "s'inquiétera",
+     "nous": "nous inquiéterons",
+     "vous": "vous inquiéterez",
+     "ils": "s'inquiéteront"
+    },
+    "futur_proche": {
+     "je": "vais m'inquiéter",
+     "tu": "vas t'inquiéter",
+     "il": "va s'inquiéter",
+     "nous": "allons nous inquiéter",
+     "vous": "allez vous inquiéter",
+     "ils": "vont s'inquiéter"
+    }
+   },
+   "pp": "inquiété",
+   "aux": "etre",
+   "reflexive": true,
+   "sort": "inquiéter"
+  },
+  {
+   "id": "a2.verb.poser",
+   "inf": "poser",
+   "vi": "đặt (câu hỏi), để",
+   "examples": {
+    "present": {
+     "fr": "Je peux vous poser quelques questions ?",
+     "vi": "Tôi có thể hỏi anh vài câu không?"
+    },
+    "futur_proche": {
+     "fr": "Elle va poser une question au professeur.",
+     "vi": "Cô ấy sắp hỏi thầy một câu."
+    },
+    "passe_compose": {
+     "fr": "Il a posé son sac sur la table.",
+     "vi": "Anh ấy đã đặt túi lên bàn."
+    },
+    "imparfait": {
+     "fr": "Les enfants posaient beaucoup de questions.",
+     "vi": "Bọn trẻ (khi ấy) hỏi rất nhiều."
+    },
+    "futur_simple": {
+     "fr": "Nous poserons nos questions après la présentation.",
+     "vi": "Chúng tôi sẽ đặt câu hỏi sau buổi giới thiệu."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "pose",
+     "tu": "poses",
+     "il": "pose",
+     "nous": "posons",
+     "vous": "posez",
+     "ils": "posent"
+    },
+    "passe_compose": {
+     "je": "ai posé",
+     "tu": "as posé",
+     "il": "a posé",
+     "nous": "avons posé",
+     "vous": "avez posé",
+     "ils": "ont posé"
+    },
+    "imparfait": {
+     "je": "posais",
+     "tu": "posais",
+     "il": "posait",
+     "nous": "posions",
+     "vous": "posiez",
+     "ils": "posaient"
+    },
+    "futur_simple": {
+     "je": "poserai",
+     "tu": "poseras",
+     "il": "posera",
+     "nous": "poserons",
+     "vous": "poserez",
+     "ils": "poseront"
+    },
+    "futur_proche": {
+     "je": "vais poser",
+     "tu": "vas poser",
+     "il": "va poser",
+     "nous": "allons poser",
+     "vous": "allez poser",
+     "ils": "vont poser"
+    }
+   },
+   "pp": "posé",
+   "aux": "avoir"
+  }
+ ]
+}

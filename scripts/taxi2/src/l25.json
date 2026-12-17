@@ -1,0 +1,1179 @@
+{
+ "lesson": {
+  "id": "a2.lesson.25",
+  "tag": "Leçon 25 (Taxi 2!)",
+  "title_vi": "Leçon 25 (Taxi 2!): Truyền hình tương lai",
+  "title_fr": "Leçon 25 : La télé de demain",
+  "minutes": 70,
+  "summary": "Unité 7 **L'air du temps**. Tranh *Touchez pas à ma télé !* và phỏng vấn nhà báo **Edwige Lamarck** về TV tương lai: màn hình lớn, hơn 150 kênh, TV trên điện thoại và ô tô. Ngữ pháp: **nói về tương lai** bằng présent, aller + inf., futur simple, và **mốc thời gian**. Phát âm: **[l] / [r]**.",
+  "goals": [
+   "Hiểu phỏng vấn về TV tương lai",
+   "Dự đoán bằng futur simple",
+   "Chọn đúng présent, futur proche, futur simple",
+   "Dùng mốc thời gian tương lai",
+   "Nói khả năng và sự chắc chắn",
+   "Phân biệt [l] và [r]"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen: Touchez pas à ma télé !",
+    "say": [
+     "**Bài 1**: một ngày không TV là ý **ridicule, ennuyeuse, pas très originale, intéressante** hay **excellente**? Gợi ý sách giáo viên: ý hay, cả nhà làm việc khác: đọc sách, trò chuyện, đi xem phim, xem kịch. Một ngày không điện thoại thì **rảnh rang hơn, bớt căng thẳng**.",
+     "**Bài 2**, theo sách giáo viên: tranh 1 là gia đình **đạp xe ngày không ô tô**: cậu bé thích, cô gái mong hết ngày, em bé vui, bố mẹ thích không khí trong lành, bà chẳng thấy gì khác. Tranh 2 là **ngày không TV**: em bé gào khóc, cậu bé cãi rằng PlayStation đâu phải TV, bà đòi chương trình yêu thích, bố chán và hỏi bao giờ bật lại; chỉ mẹ thích và đọc báo."
+    ],
+    "lines": [
+     {
+      "who": "Câu mẫu",
+      "fr": "Une journée sans télé ? C'est une idée intéressante : on pourra lire et discuter en famille.",
+      "vi": "Một ngày không TV à? Ý hay đấy: cả nhà sẽ đọc sách và trò chuyện."
+     },
+     {
+      "who": "Câu mẫu",
+      "fr": "Une journée sans portable, ce sera difficile, mais on sera moins stressés.",
+      "vi": "Một ngày không điện thoại sẽ khó, nhưng sẽ bớt căng thẳng."
+     }
+    ],
+    "checklist": [
+     "Mình nêu được ý kiến về một ngày không TV",
+     "Mình tả được hai bức tranh"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: TV và tương lai",
+    "say": [
+     "Từ mới theo sách: **la chaîne** (kênh), **cool**, **l'écran** (màn hình), **ennuyeux** (chán), **le format**, **l'image**, **ce n'est pas du jeu** (thế là không công bằng), **le moyen de transport**, **nul** (dở tệ), **participer**, **plat** (phẳng), **polluant** (gây ô nhiễm), **le programme** (chương trình), **respirer** (thở), **ridicule** (lố bịch), **sans**, **sans aucun doute** (chắc chắn), **le séminaire** (hội thảo)."
+    ],
+    "words": [
+     {
+      "fr": "une chaîne de télévision",
+      "vi": "kênh truyền hình"
+     },
+     {
+      "fr": "un écran plat",
+      "vi": "màn hình phẳng"
+     },
+     {
+      "fr": "un programme",
+      "vi": "chương trình"
+     },
+     {
+      "fr": "une émission",
+      "vi": "buổi phát sóng, tiết mục"
+     },
+     {
+      "fr": "un séminaire",
+      "vi": "hội thảo"
+     },
+     {
+      "fr": "l'accès à l'image",
+      "vi": "cách tiếp cận hình ảnh"
+     },
+     {
+      "fr": "ennuyeux, ennuyeuse",
+      "vi": "chán"
+     },
+     {
+      "fr": "ridicule",
+      "vi": "lố bịch"
+     },
+     {
+      "fr": "nul, nulle",
+      "vi": "dở tệ"
+     },
+     {
+      "fr": "cool",
+      "vi": "hay, thoải mái"
+     },
+     {
+      "fr": "polluant",
+      "vi": "gây ô nhiễm"
+     },
+     {
+      "fr": "respirer",
+      "vi": "thở"
+     },
+     {
+      "fr": "ce n'est pas du jeu !",
+      "vi": "thế là không công bằng!"
+     },
+     {
+      "fr": "sans aucun doute",
+      "vi": "chắc chắn"
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: La télé de demain",
+    "say": [
+     "**Bài 1** (nghe phần đầu): đây là **phỏng vấn**; người được hỏi là **nhà báo**, nói về **TV tương lai**, vì bà dự **một hội thảo** của France Télévisions.",
+     "**Bài 2** (nghe cả bài): a **2**, b **2, 4, 5**, c **3**, d **3**.",
+     "**Bài 3a**, mốc thời gian từ gần đến xa: le week-end prochain, prochainement, dans un avenir proche, dans le futur, dans les prochaines années. **3b**: khả năng: *probablement*; chắc chắn: *va proposer, seront, pourra, je suis sûre, va avoir*."
+    ],
+    "audios": [
+     {
+      "label": "Phần đầu",
+      "audio": "a2/l25/c2-12.mp3"
+     },
+     {
+      "label": "Phần tiếp",
+      "audio": "a2/l25/c2-13.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Phóng viên",
+      "fr": "Edwige Lamarck, vous êtes journaliste et vous participez le week-end prochain à un séminaire organisé par France Télévisions. Pouvez-vous nous parler de la télévision de demain ?",
+      "vi": "Edwige Lamarck, bà là nhà báo và cuối tuần tới sẽ dự một hội thảo do France Télévisions tổ chức. Bà nói cho chúng tôi về truyền hình tương lai được không?"
+     },
+     {
+      "who": "Edwige Lamarck",
+      "fr": "Eh bien, même si Internet continue à se développer, la télévision va probablement rester le principal accès à l'image.",
+      "vi": "Dù Internet tiếp tục phát triển, truyền hình có lẽ vẫn là cách chính để xem hình ảnh."
+     },
+     {
+      "who": "Phóng viên",
+      "fr": "Ah bon ! Pourquoi ?",
+      "vi": "Thế à! Sao vậy?"
+     },
+     {
+      "who": "Edwige Lamarck",
+      "fr": "D'abord parce que regarder la télévision est la première activité de loisir des Français. Ensuite, parce que la télévision va proposer de plus en plus de programmes différents adaptés à chacun de nous. Enfin, parce que dans le futur, les écrans seront de plus en plus grands et la qualité de l'image meilleure.",
+      "vi": "Trước hết vì xem TV là hoạt động giải trí số một của người Pháp. Sau đó vì TV sẽ đưa ra ngày càng nhiều chương trình khác nhau hợp với từng người. Cuối cùng vì trong tương lai màn hình sẽ ngày càng lớn và hình ảnh đẹp hơn."
+     },
+     {
+      "who": "Phóng viên",
+      "fr": "Mais tout cela existe déjà, non ?",
+      "vi": "Nhưng những thứ đó có rồi mà?"
+     },
+     {
+      "who": "Edwige Lamarck",
+      "fr": "C'est vrai, oui, mais ça reste encore assez cher. Dans les prochaines années, je pense que tout le monde pourra s'offrir un grand écran avec plus de 150 chaînes de télévision.",
+      "vi": "Đúng vậy, nhưng vẫn còn khá đắt. Trong những năm tới, tôi nghĩ ai cũng sẽ mua được màn hình lớn với hơn 150 kênh."
+     },
+     {
+      "who": "Phóng viên",
+      "fr": "Quels vont être alors les vrais changements dans un avenir proche ?",
+      "vi": "Vậy trong tương lai gần, thay đổi thật sự sẽ là gì?"
+     },
+     {
+      "who": "Edwige Lamarck",
+      "fr": "Vous verrez. Je suis sûre que la télévision vers les téléphones portables mais aussi vers les voitures va prochainement avoir des conséquences importantes sur nos habitudes.",
+      "vi": "Rồi anh sẽ thấy. Tôi chắc rằng TV trên điện thoại và cả trên ô tô sắp tới sẽ ảnh hưởng lớn đến thói quen của chúng ta."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.25",
+     "set": "b2"
+    }
+   },
+   {
+    "id": "s3",
+    "title": "Ngữ pháp: nói về tương lai",
+    "say": [
+     "**Présent** + mốc thời gian cho việc đã định; **aller + nguyên mẫu** cho việc sắp tới; **futur simple** cho dự đoán.",
+     "Mốc: *le … prochain, bientôt, prochainement, dans un avenir proche, dans le futur, dans les prochaines années*."
+    ],
+    "grammar": "a2.grammar.futur"
+   },
+   {
+    "id": "s4",
+    "title": "Luyện tập: tương lai và mốc thời gian",
+    "say": [
+     "Bài 3 (Interview), bài 4 (Ça se passe à la télé) và bài 5 (Maintenant ou plus tard ?) của sách, chấm từng câu.",
+     "Bài 5, gợi ý sách giáo viên: 1 Elle commence la semaine prochaine. 2 Je pense qu'il arrivera bientôt. 3 Dans un avenir très proche. 4 Dans les prochaines années sans aucun doute. 5 Oui, le mois prochain."
+    ],
+    "practice": {
+     "grammar": "a2.grammar.futur"
+    }
+   },
+   {
+    "id": "s5",
+    "title": "Nói: La télé et vous",
+    "say": [
+     "**Bài 6**: trả lời 8 câu với bạn bên cạnh: xem TV bao nhiêu giờ mỗi tuần, thích và ghét chương trình nào, cải thiện chất lượng thế nào, nghĩ gì về truyền hình thực tế, TV có ở khắp nơi không, TV tương lai ra sao, Internet có thành cách xem hình chính không. Câu trả lời mẫu theo sách giáo viên."
+    ],
+    "lines": [
+     {
+      "who": "Hỏi",
+      "fr": "Regardez-vous beaucoup la télévision ?",
+      "vi": "Bạn có xem TV nhiều không?"
+     },
+     {
+      "who": "Trả lời mẫu",
+      "fr": "Je regarde la télévision tous les jours, environ quinze heures par semaine.",
+      "vi": "Tôi xem TV hằng ngày, khoảng mười lăm giờ mỗi tuần."
+     },
+     {
+      "who": "Hỏi",
+      "fr": "Quels types de programmes préférez-vous ?",
+      "vi": "Bạn thích loại chương trình nào?"
+     },
+     {
+      "who": "Trả lời mẫu",
+      "fr": "Les actualités, certains reportages et des films. Je déteste les jeux et les feuilletons américains.",
+      "vi": "Thời sự, vài phóng sự và phim. Tôi ghét trò chơi truyền hình và phim dài tập Mỹ."
+     },
+     {
+      "who": "Hỏi",
+      "fr": "Comment imaginez-vous la télévision de demain ?",
+      "vi": "Bạn hình dung TV tương lai thế nào?"
+     },
+     {
+      "who": "Trả lời mẫu",
+      "fr": "J'imagine un système à la carte, avec une liste d'émissions à choisir en fonction des goûts de chacun.",
+      "vi": "Tôi hình dung một hệ thống tự chọn, có danh sách chương trình theo sở thích từng người."
+     },
+     {
+      "who": "Hỏi",
+      "fr": "Internet deviendra-t-il un jour le principal accès à l'image ?",
+      "vi": "Một ngày nào đó Internet có thành cách xem hình chính không?"
+     },
+     {
+      "who": "Trả lời mẫu",
+      "fr": "Non, la télévision restera le meilleur accès à l'image car la taille des écrans et la qualité des images vont se développer.",
+      "vi": "Không, TV vẫn sẽ là cách tốt nhất vì màn hình sẽ lớn hơn và hình đẹp hơn."
+     }
+    ],
+    "checklist": [
+     "Mình nói được thói quen xem TV",
+     "Mình dự đoán được TV tương lai bằng futur simple"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Phát âm: Cet air, c'est elle !",
+    "say": [
+     "Phân biệt **[l]** và **[r]**. [l]: đầu lưỡi chạm trên răng cửa trên, hơi đi hai bên lưỡi. [r]: đầu lưỡi tì răng dưới, cuống lưỡi nâng lên, âm ở họng.",
+     "**Bài 1**, đáp án: giống nhau **b, e, g**; khác **a, c, d, f, h**. **Bài 2**: [l]: d excellent, g le téléphone, j la télé, q la qualité, t public. [r]: c, e, f, l, m, n, o, p, r, s. Cả hai: a ridicule, b original, h un portable, i principal, k des loisirs."
+    ],
+    "audios": [
+     {
+      "label": "Bài 1: giống hay khác",
+      "audio": "a2/l25/c2-14.mp3"
+     },
+     {
+      "label": "Bài 2, 3: [l] hay [r]",
+      "audio": "a2/l25/c2-15.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Bài 1",
+      "fr": "aurai, au lait ; écran, écran ; le garder, regarder ; poulet, pourrai ; cher, cher ; seront, selon ; clique, clique ; seul, sœur",
+      "vi": "sẽ có, cà phê sữa; màn hình; giữ nó, nhìn; gà, sẽ có thể; đắt; sẽ là, theo; nhấp chuột; một mình, chị em"
+     },
+     {
+      "who": "Bài 2",
+      "fr": "ridicule, original, intéressant, excellent, Internet, une voiture, le téléphone, un portable, principal, la télé",
+      "vi": "lố bịch, độc đáo, thú vị, xuất sắc, Internet, ô tô, điện thoại, điện thoại di động, chính, TV"
+     },
+     {
+      "who": "Bài 2",
+      "fr": "des loisirs, première, un programme, différent, je respire, un concert, la qualité, futur, prochain, public",
+      "vi": "giải trí, đầu tiên, chương trình, khác, tôi thở, buổi hòa nhạc, chất lượng, tương lai, tới, công chúng"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.25",
+     "set": "p1"
+    }
+   },
+   {
+    "id": "s6",
+    "title": "Tổng kết",
+    "say": [
+     "Bài này: phỏng vấn về **TV tương lai**; ba cách nói tương lai (**présent, aller + inf., futur simple**), mốc thời gian, **khả năng và chắc chắn**; phân biệt **[l] / [r]**."
+    ],
+    "checklist": [
+     "Mình chọn đúng présent, futur proche hay futur simple",
+     "Mình dùng được mốc thời gian tương lai",
+     "Mình nói được khả năng và sự chắc chắn",
+     "Mình phân biệt [l] và [r]"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.futur",
+   "title_vi": "Nói về tương lai: présent, futur proche, futur simple",
+   "title_fr": "L'expression du futur",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Ba cách nói tương lai",
+     "p": [
+      "**Présent** + mốc thời gian, cho việc đã lên lịch, chắc chắn: *Vous participez* **le week-end prochain** *à un séminaire.*",
+      "**aller + nguyên mẫu** (futur proche), cho việc sắp xảy ra hoặc đã có dấu hiệu: *La télévision* **va proposer** *de plus en plus de programmes.*",
+      "**Futur simple**, cho dự đoán, việc xa hơn, lời hứa: *Dans les prochaines années, tout le monde* **pourra** *s'offrir un grand écran.*"
+     ],
+     "table": {
+      "head": [
+       "Cách",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "présent",
+        "Popstar commence dans cinq minutes."
+       ],
+       [
+        "aller + inf.",
+        "Arianne Gassler va changer de chaîne bientôt."
+       ],
+       [
+        "futur simple",
+        "Je suis sûr que dans quelques années, ils seront célèbres."
+       ]
+      ]
+     }
+    },
+    {
+     "h": "2. Nhắc lại futur simple",
+     "p": [
+      "Nguyên mẫu + **-ai, -as, -a, -ons, -ez, -ont** (verbe -re bỏ e: *prendre → je prendrai*).",
+      "Gốc bất quy tắc hay gặp: **être → ser-**, **avoir → aur-**, **aller → ir-**, **faire → fer-**, **pouvoir → pourr-**, **voir → verr-**, **venir → viendr-**, **recevoir → recevr-**, **il y a → il y aura**."
+     ]
+    },
+    {
+     "h": "3. Mốc thời gian tương lai",
+     "p": [
+      "Từ gần đến xa trong bài: **le week-end prochain**, **prochainement**, **dans un avenir proche**, **dans le futur**, **dans les prochaines années**. Thêm: **bientôt**, **le mois prochain**, **dans cinq minutes**, **dans dix ans**.",
+      ":idea: **probablement** chỉ khả năng; **je suis sûr(e) que**, **sans aucun doute** chỉ chắc chắn."
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.futur.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.futur",
+   "demo": true,
+   "prompt_vi": "Chia futur simple: nous (avoir) beaucoup plus de reportages.",
+   "answers": [
+    "aurons",
+    "nous aurons"
+   ],
+   "explain": "avoir → gốc **aur-**: nous **aurons**."
+  },
+  {
+   "id": "a2.ex.futur.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.futur",
+   "demo": true,
+   "prompt_vi": "Chọn: Popstar … dans cinq minutes. (a commence, b commencera)",
+   "answers": [
+    "a",
+    "commence"
+   ],
+   "explain": "Đáp án sách: **a commence**: việc đã lên lịch, rất gần, dùng présent."
+  },
+  {
+   "id": "a2.ex.futur.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.futur",
+   "prompt_vi": "Chia futur simple: La chaîne (proposer) également plus de sport.",
+   "answers": [
+    "proposera"
+   ],
+   "explain": "Nhóm 1: proposer + a = **proposera**."
+  },
+  {
+   "id": "a2.ex.futur.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.futur",
+   "prompt_vi": "Chia futur simple: il y (avoir) bientôt un film par jour.",
+   "answers": [
+    "aura",
+    "il y aura"
+   ],
+   "wrong": {
+    "aurait": {
+     "kind": "conjugation",
+     "why": "aurait là conditionnel; ở đây cần futur simple: aura."
+    }
+   },
+   "explain": "il y a → **il y aura**."
+  },
+  {
+   "id": "a2.ex.futur.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.futur",
+   "prompt_vi": "Chia futur simple: Les jeunes (pouvoir) regarder des concerts.",
+   "answers": [
+    "pourront"
+   ],
+   "wrong": {
+    "pouront": {
+     "kind": "spelling",
+     "why": "Gốc futur của pouvoir có hai r: pourront."
+    }
+   },
+   "explain": "pouvoir → **pourr-**: ils **pourront** (hai chữ r)."
+  },
+  {
+   "id": "a2.ex.futur.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.futur",
+   "prompt_vi": "Chia futur simple: Et vous (voir) aussi un nouveau jeu.",
+   "answers": [
+    "verrez"
+   ],
+   "wrong": {
+    "voirez": {
+     "kind": "conjugation",
+     "why": "voir có gốc bất quy tắc verr-: verrez."
+    }
+   },
+   "explain": "voir → **verr-**: vous **verrez**."
+  },
+  {
+   "id": "a2.ex.futur.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.futur",
+   "prompt_vi": "Chia futur simple: il (être) possible de revoir toutes nos émissions.",
+   "answers": [
+    "sera"
+   ],
+   "explain": "être → **ser-**: il **sera**."
+  },
+  {
+   "id": "a2.ex.futur.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.futur",
+   "prompt_vi": "Chọn: Ah bon ! Arianne Gassler … de chaîne bientôt ! (a va changer, b changera)",
+   "answers": [
+    "a",
+    "va changer"
+   ],
+   "explain": "Đáp án sách: **a va changer**: tin mới, sắp xảy ra."
+  },
+  {
+   "id": "a2.ex.futur.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.futur",
+   "prompt_vi": "Chọn: Tu verras, c'est encore elle qui … la météo dans 10 ans ! (a présente, b présentera)",
+   "answers": [
+    "b",
+    "présentera"
+   ],
+   "explain": "Đáp án sách: **b présentera**: dự đoán xa (dans 10 ans)."
+  },
+  {
+   "id": "a2.ex.futur.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.futur",
+   "prompt_vi": "Chọn: Ce soir, je ne … pas : il y a Koh Lanta à la télé. (a sors, b sortirai)",
+   "answers": [
+    "a",
+    "sors"
+   ],
+   "explain": "Đáp án sách: **a sors**: quyết định cho tối nay, dùng présent."
+  },
+  {
+   "id": "a2.ex.futur.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.futur",
+   "prompt_vi": "Chọn: Je suis sûr que dans quelques années, ils … célèbres. (a sont, b seront)",
+   "answers": [
+    "b",
+    "seront"
+   ],
+   "explain": "Đáp án sách: **b seront**."
+  },
+  {
+   "id": "a2.ex.futur.10",
+   "topic": "verbs",
+   "grammar": "a2.grammar.futur",
+   "prompt_vi": "Chọn: Vous … la semaine prochaine vos places pour participer à l'émission. (a recevez, b recevrez)",
+   "answers": [
+    "b",
+    "recevrez"
+   ],
+   "explain": "Đáp án sách: **b recevrez** (recevoir → recevr-)."
+  },
+  {
+   "id": "a2.ex.futur.11",
+   "topic": "verbs",
+   "grammar": "a2.grammar.futur",
+   "prompt_vi": "Trả lời bằng mốc thời gian: Tu sais quand commence la nouvelle Star Academy ? → Elle commence …",
+   "answers": [
+    "la semaine prochaine",
+    "bientôt",
+    "le mois prochain",
+    "prochainement"
+   ],
+   "explain": "Gợi ý sách: Elle commence **la semaine prochaine**."
+  },
+  {
+   "id": "a2.ex.futur.12",
+   "topic": "verbs",
+   "grammar": "a2.grammar.futur",
+   "prompt_vi": "Trong bài, từ nào chỉ khả năng (probabilité)?",
+   "answers": [
+    "probablement"
+   ],
+   "explain": "*la télévision va* **probablement** *rester le principal accès à l'image*."
+  },
+  {
+   "id": "a2.ex.l25.b2.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.25",
+   "set": "b2",
+   "demo": true,
+   "prompt_vi": "Ví dụ, bài 1a: đây là (1 phóng sự, 2 phỏng vấn, 3 quảng cáo)",
+   "answers": [
+    "2"
+   ],
+   "explain": "Đáp án sách: **2** une interview."
+  },
+  {
+   "id": "a2.ex.l25.b2.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.25",
+   "set": "b2",
+   "prompt_vi": "Nghề của Edwige Lamarck?",
+   "answers": [
+    "journaliste",
+    "nhà báo"
+   ],
+   "explain": "Đáp án sách: **journaliste**."
+  },
+  {
+   "id": "a2.ex.l25.b2.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.25",
+   "set": "b2",
+   "prompt_vi": "Bà nói về chủ đề gì? (la télévision de …)",
+   "answers": [
+    "demain",
+    "la télévision de demain"
+   ],
+   "explain": "Đáp án sách: **la télévision de demain**."
+  },
+  {
+   "id": "a2.ex.l25.b2.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.25",
+   "set": "b2",
+   "prompt_vi": "Vì sao bà được hỏi? Bà tham gia một … do France Télévisions tổ chức.",
+   "answers": [
+    "séminaire",
+    "un séminaire"
+   ],
+   "explain": "Đáp án sách: bà dự **un séminaire** organisé par France Télévisions."
+  },
+  {
+   "id": "a2.ex.l25.b2.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.25",
+   "set": "b2",
+   "prompt_vi": "Bài 2a: theo bà (1 Internet sẽ thay TV, 2 TV có lẽ vẫn là cách xem hình chính, 3 một màn hình chung)",
+   "answers": [
+    "2"
+   ],
+   "explain": "Đáp án sách: **2**."
+  },
+  {
+   "id": "a2.ex.l25.b2.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.25",
+   "set": "b2",
+   "prompt_vi": "Bài 2b: ba ưu điểm của TV tương lai (chọn trong 1 ít quảng cáo, 2 nhiều chương trình, 3 vào thẳng Internet, 4 màn hình lớn, 5 hình đẹp). Viết ba số, ví dụ 1 2 3",
+   "answers": [
+    "2 4 5",
+    "245",
+    "2, 4, 5",
+    "2,4,5"
+   ],
+   "explain": "Đáp án sách: **2, 4, 5**."
+  },
+  {
+   "id": "a2.ex.l25.b2.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.25",
+   "set": "b2",
+   "prompt_vi": "Bài 2c: ai cũng sẽ có (1 50 kênh, 2 100 kênh, 3 hơn 150 kênh)",
+   "answers": [
+    "3"
+   ],
+   "explain": "Đáp án sách: **3** plus de 150 chaînes."
+  },
+  {
+   "id": "a2.ex.l25.b2.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.25",
+   "set": "b2",
+   "prompt_vi": "Bài 2d: TV trên điện thoại và ô tô (1 sẽ không thành công, 2 có thể một ngày thành công, 3 sắp thay đổi thói quen sống)",
+   "answers": [
+    "3"
+   ],
+   "explain": "Đáp án sách: **3**: *va prochainement avoir des conséquences importantes sur nos habitudes*."
+  },
+  {
+   "id": "a2.ex.l25.b2.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.25",
+   "set": "b2",
+   "prompt_vi": "Theo bà, xem TV là hoạt động giải trí thứ mấy của người Pháp? (première / deuxième)",
+   "answers": [
+    "première",
+    "la première",
+    "1"
+   ],
+   "explain": "*la* **première** *activité de loisir des Français*."
+  },
+  {
+   "id": "a2.ex.l25.p1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.25",
+   "set": "p1",
+   "demo": true,
+   "prompt_vi": "Ví dụ, bài 1: cặp b « écran / écran » giống hay khác? (identiques / différents)",
+   "answers": [
+    "identiques",
+    "giống"
+   ],
+   "explain": "Đáp án sách: **b, e, g** giống nhau."
+  },
+  {
+   "id": "a2.ex.l25.p1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.25",
+   "set": "p1",
+   "prompt_vi": "Cặp a « aurai / au lait »?",
+   "answers": [
+    "différents",
+    "khác"
+   ],
+   "explain": "Khác: [r] / [l]."
+  },
+  {
+   "id": "a2.ex.l25.p1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.25",
+   "set": "p1",
+   "prompt_vi": "Cặp c « le garder / regarder »?",
+   "answers": [
+    "différents",
+    "khác"
+   ],
+   "explain": "Khác: *le garder* có [l], *regarder* có [r] ở đầu."
+  },
+  {
+   "id": "a2.ex.l25.p1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.25",
+   "set": "p1",
+   "prompt_vi": "Cặp f « seront / selon »?",
+   "answers": [
+    "différents",
+    "khác"
+   ],
+   "explain": "Khác: se**r**ont / se**l**on."
+  },
+  {
+   "id": "a2.ex.l25.p1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.25",
+   "set": "p1",
+   "prompt_vi": "Cặp g « clique / clique »?",
+   "answers": [
+    "identiques",
+    "giống"
+   ],
+   "explain": "Giống nhau."
+  },
+  {
+   "id": "a2.ex.l25.p1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.25",
+   "set": "p1",
+   "prompt_vi": "Bài 2: « excellent » có [l], [r] hay cả hai?",
+   "answers": [
+    "l",
+    "[l]"
+   ],
+   "explain": "Đáp án sách: **[l]** (d)."
+  },
+  {
+   "id": "a2.ex.l25.p1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.25",
+   "set": "p1",
+   "prompt_vi": "« programme » có [l], [r] hay cả hai?",
+   "answers": [
+    "r",
+    "[r]"
+   ],
+   "explain": "Đáp án sách: **[r]** (m)."
+  },
+  {
+   "id": "a2.ex.l25.p1.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.25",
+   "set": "p1",
+   "prompt_vi": "« ridicule » có [l], [r] hay cả hai?",
+   "answers": [
+    "les deux",
+    "cả hai",
+    "r et l",
+    "l et r",
+    "[r] et [l]"
+   ],
+   "explain": "Đáp án sách: **cả hai** (a)."
+  },
+  {
+   "id": "a2.ex.l25.p1.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.25",
+   "set": "p1",
+   "prompt_vi": "« la qualité » có [l], [r] hay cả hai?",
+   "answers": [
+    "l",
+    "[l]"
+   ],
+   "explain": "Đáp án sách: **[l]** (q)."
+  },
+  {
+   "id": "a2.ex.l25.p1.09",
+   "topic": "verbs",
+   "lesson": "a2.lesson.25",
+   "set": "p1",
+   "prompt_vi": "« des loisirs » có [l], [r] hay cả hai?",
+   "answers": [
+    "les deux",
+    "cả hai",
+    "r et l",
+    "l et r",
+    "[r] et [l]"
+   ],
+   "explain": "Đáp án sách: **cả hai** (k)."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.chaine",
+   "fr": "chaîne",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "kênh truyền hình",
+   "example": {
+    "fr": "plus de 150 chaînes de télévision",
+    "vi": "hơn 150 kênh"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L25"
+  },
+  {
+   "id": "a2.vocab.ecran",
+   "fr": "écran",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "màn hình",
+   "example": {
+    "fr": "un grand écran plat",
+    "vi": "màn hình phẳng lớn"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L25"
+  },
+  {
+   "id": "a2.vocab.programme",
+   "fr": "programme",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "chương trình",
+   "example": {
+    "fr": "des programmes adaptés à chacun",
+    "vi": "chương trình hợp từng người"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L25"
+  },
+  {
+   "id": "a2.vocab.seminaire",
+   "fr": "séminaire",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "hội thảo",
+   "example": {
+    "fr": "participer à un séminaire",
+    "vi": "dự hội thảo"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L25"
+  },
+  {
+   "id": "a2.vocab.image",
+   "fr": "image",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "hình ảnh",
+   "example": {
+    "fr": "la qualité de l'image",
+    "vi": "chất lượng hình"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L25"
+  },
+  {
+   "id": "a2.vocab.ennuyeux",
+   "fr": "ennuyeux",
+   "pos": "adj",
+   "vi": "chán",
+   "example": {
+    "fr": "une idée ennuyeuse",
+    "vi": "một ý chán"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L25"
+  },
+  {
+   "id": "a2.vocab.ridicule",
+   "fr": "ridicule",
+   "pos": "adj",
+   "vi": "lố bịch",
+   "example": {
+    "fr": "C'est ridicule !",
+    "vi": "Thật lố bịch!"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L25"
+  },
+  {
+   "id": "a2.vocab.polluant",
+   "fr": "polluant",
+   "pos": "adj",
+   "vi": "gây ô nhiễm",
+   "example": {
+    "fr": "un moyen de transport polluant",
+    "vi": "phương tiện gây ô nhiễm"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L25"
+  },
+  {
+   "id": "a2.vocab.prochainement",
+   "fr": "prochainement",
+   "pos": "adv",
+   "vi": "sắp tới",
+   "example": {
+    "fr": "Le film sortira prochainement.",
+    "vi": "Phim sắp ra mắt."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L25"
+  },
+  {
+   "id": "a2.vocab.sansaucundoute",
+   "fr": "sans aucun doute",
+   "pos": "adv",
+   "vi": "chắc chắn",
+   "example": {
+    "fr": "Il y aura sans aucun doute 200 chaînes.",
+    "vi": "Chắc chắn sẽ có 200 kênh."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L25"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.respirer",
+   "inf": "respirer",
+   "vi": "thở",
+   "examples": {
+    "present": {
+     "fr": "Sans voiture, on respire mieux.",
+     "vi": "Không có ô tô, người ta thở dễ hơn."
+    },
+    "futur_proche": {
+     "fr": "Tu vas respirer l'air de la mer.",
+     "vi": "Bạn sẽ hít thở gió biển."
+    },
+    "passe_compose": {
+     "fr": "J'ai respiré profondément.",
+     "vi": "Tôi đã hít thở sâu."
+    },
+    "imparfait": {
+     "fr": "On respirait mal en ville.",
+     "vi": "Ở thành phố khó thở."
+    },
+    "futur_simple": {
+     "fr": "Nous respirerons un air plus pur.",
+     "vi": "Chúng ta sẽ thở không khí trong lành hơn."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "respire",
+     "tu": "respires",
+     "il": "respire",
+     "nous": "respirons",
+     "vous": "respirez",
+     "ils": "respirent"
+    },
+    "passe_compose": {
+     "je": "ai respiré",
+     "tu": "as respiré",
+     "il": "a respiré",
+     "nous": "avons respiré",
+     "vous": "avez respiré",
+     "ils": "ont respiré"
+    },
+    "imparfait": {
+     "je": "respirais",
+     "tu": "respirais",
+     "il": "respirait",
+     "nous": "respirions",
+     "vous": "respiriez",
+     "ils": "respiraient"
+    },
+    "futur_simple": {
+     "je": "respirerai",
+     "tu": "respireras",
+     "il": "respirera",
+     "nous": "respirerons",
+     "vous": "respirerez",
+     "ils": "respireront"
+    },
+    "futur_proche": {
+     "je": "vais respirer",
+     "tu": "vas respirer",
+     "il": "va respirer",
+     "nous": "allons respirer",
+     "vous": "allez respirer",
+     "ils": "vont respirer"
+    }
+   },
+   "pp": "respiré",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.participer",
+   "inf": "participer",
+   "vi": "tham gia",
+   "examples": {
+    "present": {
+     "fr": "Je participe à un séminaire.",
+     "vi": "Tôi tham gia một hội thảo."
+    },
+    "futur_proche": {
+     "fr": "Elle va participer à l'émission.",
+     "vi": "Cô ấy sẽ tham gia chương trình."
+    },
+    "passe_compose": {
+     "fr": "Nous avons participé au jeu.",
+     "vi": "Chúng tôi đã tham gia trò chơi."
+    },
+    "imparfait": {
+     "fr": "Il participait à tous les concours.",
+     "vi": "Anh ấy từng dự mọi cuộc thi."
+    },
+    "futur_simple": {
+     "fr": "Vous participerez la semaine prochaine.",
+     "vi": "Tuần sau anh chị sẽ tham gia."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "participe",
+     "tu": "participes",
+     "il": "participe",
+     "nous": "participons",
+     "vous": "participez",
+     "ils": "participent"
+    },
+    "passe_compose": {
+     "je": "ai participé",
+     "tu": "as participé",
+     "il": "a participé",
+     "nous": "avons participé",
+     "vous": "avez participé",
+     "ils": "ont participé"
+    },
+    "imparfait": {
+     "je": "participais",
+     "tu": "participais",
+     "il": "participait",
+     "nous": "participions",
+     "vous": "participiez",
+     "ils": "participaient"
+    },
+    "futur_simple": {
+     "je": "participerai",
+     "tu": "participeras",
+     "il": "participera",
+     "nous": "participerons",
+     "vous": "participerez",
+     "ils": "participeront"
+    },
+    "futur_proche": {
+     "je": "vais participer",
+     "tu": "vas participer",
+     "il": "va participer",
+     "nous": "allons participer",
+     "vous": "allez participer",
+     "ils": "vont participer"
+    }
+   },
+   "pp": "participé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.recevoir",
+   "inf": "recevoir",
+   "vi": "nhận",
+   "examples": {
+    "present": {
+     "fr": "Je reçois beaucoup de chaînes.",
+     "vi": "Tôi bắt được nhiều kênh."
+    },
+    "futur_proche": {
+     "fr": "Tu vas recevoir tes places.",
+     "vi": "Bạn sẽ nhận vé."
+    },
+    "passe_compose": {
+     "fr": "Nous avons reçu une invitation.",
+     "vi": "Chúng tôi đã nhận lời mời."
+    },
+    "imparfait": {
+     "fr": "Elle recevait des lettres de fans.",
+     "vi": "Cô ấy từng nhận thư người hâm mộ."
+    },
+    "futur_simple": {
+     "fr": "Vous recevrez vos places la semaine prochaine.",
+     "vi": "Tuần sau anh chị sẽ nhận vé."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "reçois",
+     "tu": "reçois",
+     "il": "reçoit",
+     "nous": "recevons",
+     "vous": "recevez",
+     "ils": "reçoivent"
+    },
+    "passe_compose": {
+     "je": "ai reçu",
+     "tu": "as reçu",
+     "il": "a reçu",
+     "nous": "avons reçu",
+     "vous": "avez reçu",
+     "ils": "ont reçu"
+    },
+    "imparfait": {
+     "je": "recevais",
+     "tu": "recevais",
+     "il": "recevait",
+     "nous": "recevions",
+     "vous": "receviez",
+     "ils": "recevaient"
+    },
+    "futur_simple": {
+     "je": "recevrai",
+     "tu": "recevras",
+     "il": "recevra",
+     "nous": "recevrons",
+     "vous": "recevrez",
+     "ils": "recevront"
+    },
+    "futur_proche": {
+     "je": "vais recevoir",
+     "tu": "vas recevoir",
+     "il": "va recevoir",
+     "nous": "allons recevoir",
+     "vous": "allez recevoir",
+     "ils": "vont recevoir"
+    }
+   },
+   "pp": "reçu",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.soffrir",
+   "inf": "s'offrir",
+   "vi": "tự mua cho mình",
+   "examples": {
+    "present": {
+     "fr": "Je m'offre un nouvel écran.",
+     "vi": "Tôi tự mua màn hình mới."
+    },
+    "futur_proche": {
+     "fr": "On va s'offrir un week-end.",
+     "vi": "Mình sẽ tự thưởng một cuối tuần."
+    },
+    "passe_compose": {
+     "fr": "Elle s'est offert un voyage.",
+     "vi": "Cô ấy đã tự thưởng một chuyến đi."
+    },
+    "imparfait": {
+     "fr": "Il s'offrait un café chaque matin.",
+     "vi": "Sáng nào anh ấy cũng tự mua một ly cà phê."
+    },
+    "futur_simple": {
+     "fr": "Tout le monde pourra s'offrir un grand écran.",
+     "vi": "Ai cũng sẽ mua được màn hình lớn."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "m'offre",
+     "tu": "t'offres",
+     "il": "s'offre",
+     "nous": "nous offrons",
+     "vous": "vous offrez",
+     "ils": "s'offrent"
+    },
+    "passe_compose": {
+     "je": "me suis offert",
+     "tu": "t'es offert",
+     "il": "s'est offert",
+     "nous": "nous sommes offert",
+     "vous": "vous êtes offert",
+     "ils": "se sont offert"
+    },
+    "imparfait": {
+     "je": "m'offrais",
+     "tu": "t'offrais",
+     "il": "s'offrait",
+     "nous": "nous offrions",
+     "vous": "vous offriez",
+     "ils": "s'offraient"
+    },
+    "futur_simple": {
+     "je": "m'offrirai",
+     "tu": "t'offriras",
+     "il": "s'offrira",
+     "nous": "nous offrirons",
+     "vous": "vous offrirez",
+     "ils": "s'offriront"
+    },
+    "futur_proche": {
+     "je": "vais m'offrir",
+     "tu": "vas t'offrir",
+     "il": "va s'offrir",
+     "nous": "allons nous offrir",
+     "vous": "allez vous offrir",
+     "ils": "vont s'offrir"
+    }
+   },
+   "pp": "offert",
+   "aux": "etre",
+   "reflexive": true,
+   "sort": "offrir"
+  }
+ ]
+}

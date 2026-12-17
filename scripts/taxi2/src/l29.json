@@ -1,0 +1,1029 @@
+{
+ "lesson": {
+  "id": "a2.lesson.29",
+  "tag": "Leçon 29 (Taxi 2!)",
+  "title_vi": "Leçon 29 (Taxi 2!): Nơi khác",
+  "title_fr": "Leçon 29 : Ailleurs",
+  "minutes": 70,
+  "summary": "Mở đầu **Unité 8: Bon voyage !** Bốn người nói du lịch với họ là gì: khám phá văn hóa, giấc mơ trước khi đi, nắng biển khi người khác làm việc, tự do. Ngữ pháp: **hợp quá khứ phân từ**. Phát âm: nghe ra phân từ hợp.",
+  "goals": [
+   "Kể lại một chuyến đi",
+   "Nói quan điểm về du lịch",
+   "Hợp phân từ với être",
+   "Hợp phân từ với COD đứng trước",
+   "Phát âm phân từ hợp"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Khởi động: Portrait",
+    "say": [
+     "Viết **mười từ đầu tiên** bạn nghĩ đến với chữ *voyage*. Hai tờ quảng cáo: **FRAM** (séjours, circuits, liberté, plaisir, Air France) và **Club Med** (découverte, circuits, monde, bonheur).",
+     "Câu trích của nhà hàng hải **Loïck Peyron**: *Le plus beau voyage, c'est celui qu'on n'a pas encore fait.* Theo sách giáo viên: chuẩn bị, mong chờ một chuyến đi còn vui hơn thực hiện nó; dù đã đi nhiều nơi tuyệt đẹp, vẫn còn bao điều để khám phá."
+    ],
+    "words": [
+     {
+      "fr": "un séjour",
+      "vi": "kỳ lưu trú"
+     },
+     {
+      "fr": "un circuit",
+      "vi": "tour đi nhiều điểm"
+     },
+     {
+      "fr": "la liberté",
+      "vi": "tự do"
+     },
+     {
+      "fr": "le bonheur",
+      "vi": "hạnh phúc"
+     },
+     {
+      "fr": "découvrir",
+      "vi": "khám phá"
+     },
+     {
+      "fr": "le printemps, l'été",
+      "vi": "mùa xuân, mùa hè"
+     },
+     {
+      "fr": "l'automne, l'hiver",
+      "vi": "mùa thu, mùa đông"
+     },
+     {
+      "fr": "un navigateur",
+      "vi": "nhà hàng hải"
+     },
+     {
+      "fr": "faire le tour du monde",
+      "vi": "đi vòng quanh thế giới"
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: Une certaine idée du voyage",
+    "say": [
+     "Bốn người nói về du lịch. Đáp án sách: người 1 **khám phá văn hóa khác**, học được nhiều; người 2 thích **tưởng tượng trước khi đi** (ứng với câu trích); người 3 thích **nắng, biển khi đồng nghiệp làm việc**; người 4 bỏ nhà đi **vòng quanh thế giới**, tìm thấy **tự do**.",
+     "**Bài 2.2**: câu nguyên văn **a1, b2, c1**."
+    ],
+    "audios": [
+     {
+      "label": "Une certaine idée du voyage",
+      "audio": "a2/l29/c2-21.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Phóng viên",
+      "fr": "Quand on vous parle de voyage, à quoi pensez-vous ?",
+      "vi": "Khi nghe nói đến du lịch, bạn nghĩ đến gì?"
+     },
+     {
+      "who": "Người 1",
+      "fr": "Pour moi, les voyages c'est vraiment important. En partant, je cherche à découvrir d'autres cultures, d'autres façons de vivre, de manger. Je crois qu'on apprend beaucoup de ses voyages, à mieux comprendre les autres, par exemple. En tout cas, moi, les choses les plus importantes que j'ai apprises dans ma vie, je les ai apprises en voyageant.",
+      "vi": "Với tôi du lịch rất quan trọng. Khi đi, tôi tìm hiểu văn hóa khác, cách sống, cách ăn khác. Tôi nghĩ ta học được nhiều từ chuyến đi, chẳng hạn hiểu người khác hơn. Dù sao thì những điều quan trọng nhất tôi học được trong đời, tôi học được khi đi du lịch."
+     },
+     {
+      "who": "Người 2",
+      "fr": "Je trouve que le plus intéressant, dans le voyage, c'est avant le départ ; l'image merveilleuse, un peu comme dans un rêve, du pays où vous allez. Et ça, pour moi, c'est quelque chose de fantastique !",
+      "vi": "Tôi thấy điều thú vị nhất của chuyến đi là trước lúc khởi hành: hình ảnh tuyệt diệu, hơi như trong mơ, về đất nước mình sắp đến. Với tôi điều đó thật tuyệt!"
+     },
+     {
+      "who": "Người 3",
+      "fr": "Quand je pense au voyage, je pense d'abord au plaisir. Le plaisir de savoir que les autres travaillent pendant ce temps-là. Oui, d'accord, je sais, c'est pas très sympa ! Mais bon, vous êtes là, au soleil, sur la plage, à l'autre bout du monde et vos collègues, eux, sont au bureau à Paris et là-bas, c'est l'hiver. C'est génial, non ?",
+      "vi": "Nghĩ đến du lịch, tôi nghĩ trước hết đến niềm vui. Vui vì biết người khác đang làm việc. Vâng, tôi biết thế không hay lắm! Nhưng bạn đang ở đó, dưới nắng, trên bãi biển ở đầu kia thế giới, còn đồng nghiệp ngồi văn phòng ở Paris, mà ở đó đang mùa đông. Tuyệt chứ?"
+     },
+     {
+      "who": "Người 4",
+      "fr": "Eh bien moi, il y a quelques années, j'avais des problèmes avec mes parents. Alors, je suis partie de chez eux et j'ai décidé de faire le tour du monde. Et en faisant ce tour du monde, j'ai découvert la liberté. Ça, c'était vraiment bien. Mais, mes problèmes, je les ai emmenés avec moi.",
+      "vi": "Còn tôi, vài năm trước tôi có chuyện với bố mẹ. Thế là tôi bỏ nhà đi và quyết định đi vòng quanh thế giới. Trong chuyến đi đó tôi khám phá ra tự do. Điều đó thật tuyệt. Nhưng những vấn đề của tôi, tôi mang theo cả."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.29",
+     "set": "b2"
+    }
+   },
+   {
+    "id": "s2",
+    "title": "Ngữ pháp: hợp quá khứ phân từ",
+    "say": [
+     "Với **être**: hợp với chủ ngữ. Với **avoir**: không hợp với chủ ngữ, nhưng **hợp với COD đứng trước** (le, la, l', les, que).",
+     "Bài 3 (Souvenirs de voyage), đáp án sách: **1b, 2e, 3d, 4a, 5c**. Bài 4 (Écrivain voyageur): **écrit, voyagé, aimée, allée, visités, allée, tombée, découvert, découverts, découverte, visités**."
+    ],
+    "grammar": "a2.grammar.accord_pp",
+    "practice": {
+     "grammar": "a2.grammar.accord_pp"
+    }
+   },
+   {
+    "id": "s3",
+    "title": "Nói: Quel type de voyageur êtes-vous ?",
+    "say": [
+     "**Bài 5**: hỏi đáp với bạn: thích đi du lịch không, đã đi đâu; đi vì sao; đi với ai, thích đi một mình hay có người đi cùng; dùng phương tiện gì, ghét phương tiện nào; mơ đến nước nào."
+    ],
+    "lines": [
+     {
+      "who": "Câu hỏi",
+      "fr": "Aimez-vous partir en voyage ? Avez-vous beaucoup voyagé ? Où êtes-vous allé(e) ?",
+      "vi": "Bạn có thích đi du lịch không? Bạn đi nhiều chưa? Bạn đã đi đâu?"
+     },
+     {
+      "who": "Câu hỏi",
+      "fr": "Préférez-vous voyager seul(e) ou accompagné(e) ?",
+      "vi": "Bạn thích đi một mình hay có người đi cùng?"
+     },
+     {
+      "who": "Câu hỏi",
+      "fr": "Y a-t-il un pays où vous rêvez d'aller ? Pourquoi ?",
+      "vi": "Có nước nào bạn mơ được đến không? Vì sao?"
+     },
+     {
+      "who": "Trả lời mẫu",
+      "fr": "Oui, j'ai beaucoup voyagé. Je suis allée au Japon. Les photos que j'ai prises là-bas, je les ai toutes gardées.",
+      "vi": "Có, tôi đi nhiều. Tôi đã đến Nhật. Ảnh tôi chụp ở đó, tôi giữ lại hết."
+     }
+    ],
+    "checklist": [
+     "Mình kể được những nơi đã đi",
+     "Mình hợp đúng phân từ khi kể"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Phát âm: La Chine, je l'ai découverte…",
+    "say": [
+     "**Bài 1**: nghe nửa câu, đoán người nói về gì nhờ phân từ có hợp hay không. Đáp án sách: a **la lettre**, b **ses poésies**, c **cette promenade**, d **ces paroles**, e **les consignes**, f **cette langue**, g **ta lettre**.",
+     "**Bài 2**: nghe câu đầy đủ để kiểm tra, rồi nhắc lại."
+    ],
+    "audios": [
+     {
+      "label": "Bài 1: nghe và đoán",
+      "audio": "a2/l29/c2-22.mp3"
+     },
+     {
+      "label": "Bài 2: câu đầy đủ, nhắc lại",
+      "audio": "a2/l29/c2-23.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Ví dụ",
+      "fr": "La Chine, je l'ai découverte l'année dernière au mois d'août.",
+      "vi": "Trung Quốc, tôi khám phá năm ngoái vào tháng tám."
+     },
+     {
+      "who": "a",
+      "fr": "La lettre, je l'ai écrite dans l'avion.",
+      "vi": "Lá thư, tôi viết trên máy bay."
+     },
+     {
+      "who": "b",
+      "fr": "Ses poésies, il les a offertes à ses amis.",
+      "vi": "Những bài thơ, anh ấy tặng bạn bè."
+     },
+     {
+      "who": "c",
+      "fr": "Cette promenade, je l'ai faite l'année dernière.",
+      "vi": "Chuyến dạo này, tôi đi năm ngoái."
+     },
+     {
+      "who": "d",
+      "fr": "Ces paroles, je les ai dites sur un ton amical.",
+      "vi": "Những lời ấy, tôi nói bằng giọng thân thiện."
+     },
+     {
+      "who": "e",
+      "fr": "Les consignes, je les ai comprises très vite.",
+      "vi": "Các chỉ dẫn, tôi hiểu rất nhanh."
+     },
+     {
+      "who": "f",
+      "fr": "Cette langue, je ne l'ai jamais vraiment apprise.",
+      "vi": "Ngôn ngữ này, tôi chưa bao giờ học thật sự."
+     },
+     {
+      "who": "g",
+      "fr": "Ta lettre, je l'ai ouverte ce matin.",
+      "vi": "Thư của bạn, tôi mở sáng nay."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.29",
+     "set": "p1"
+    }
+   },
+   {
+    "id": "s4",
+    "title": "Tổng kết",
+    "say": [
+     "Bài này: **động lực đi du lịch**, kể lại chuyến đi; **hợp quá khứ phân từ** với être và với COD đứng trước; nghe ra phân từ hợp qua phụ âm cuối."
+    ],
+    "checklist": [
+     "Mình nói được vì sao mình đi du lịch",
+     "Mình hợp phân từ với être",
+     "Mình hợp phân từ với COD đứng trước",
+     "Mình nghe ra écrit / écrite"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.accord_pp",
+   "title_vi": "Hợp giống, số của quá khứ phân từ",
+   "title_fr": "L'accord du participe passé",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Với trợ động từ être: hợp với chủ ngữ",
+     "p": [
+      "*Elle est* **partie** *pour faire le tour du monde.* *Ils sont* **allés** *au Japon.* *Elles sont* **tombées** *amoureuses de l'Asie.*"
+     ]
+    },
+    {
+     "h": "2. Với trợ động từ avoir: không hợp với chủ ngữ",
+     "p": [
+      "*Ils ont* **décidé** *de partir en Inde.* (không thêm s)",
+      "Nhưng **hợp với bổ ngữ trực tiếp (COD) khi COD đứng trước động từ**: thường là đại từ **le, la, l', les** hoặc **que** trong mệnh đề quan hệ.",
+      "*Les voyages les plus importants que j'ai* **faits** *dans ma vie, je les ai* **faits** *tout seul.*",
+      ":idea: COD đứng **sau** động từ thì không hợp: *J'ai emmené mes problèmes.* nhưng *Mes problèmes, je les ai* **emmenés**."
+     ],
+     "table": {
+      "head": [
+       "Trường hợp",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "être → hợp chủ ngữ",
+        "Elle est partie."
+       ],
+       [
+        "avoir, COD sau → không hợp",
+        "J'ai découvert la Chine."
+       ],
+       [
+        "avoir, COD la/l' trước",
+        "La Chine, je l'ai découverte."
+       ],
+       [
+        "avoir, COD les trước",
+        "Ces pays, je les ai visités."
+       ],
+       [
+        "avoir, que + COD trước",
+        "Les choses que j'ai apprises."
+       ]
+      ]
+     }
+    },
+    {
+     "h": "3. Nghe được sự hợp",
+     "p": [
+      "Phân từ tận cùng bằng phụ âm (**écrit, fait, dit, pris, offert, appris, ouvert, découvert**) đọc **khác** khi thêm **e**: *écrit* [ekʁi] → *écrite* [ekʁit]. Phân từ tận cùng -é, -i, -u thì nghe như nhau: *visité / visitée*."
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.accord_pp.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.accord_pp",
+   "demo": true,
+   "prompt_vi": "Hợp phân từ: La Chine, je l'ai (découvrir) … avec mes amis.",
+   "answers": [
+    "découverte"
+   ],
+   "wrong": {
+    "découvert": {
+     "kind": "grammar",
+     "why": "COD l' (la Chine) đứng trước nên phải thêm e: découverte."
+    }
+   },
+   "explain": "*l'* = *la Chine* (giống cái) đứng trước, trợ động từ avoir → **découverte**."
+  },
+  {
+   "id": "a2.ex.accord_pp.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.accord_pp",
+   "demo": true,
+   "prompt_vi": "Hợp phân từ: Elle est (partir) … de chez ses parents.",
+   "answers": [
+    "partie"
+   ],
+   "wrong": {
+    "parti": {
+     "kind": "grammar",
+     "why": "Trợ động từ être: hợp với chủ ngữ giống cái, thêm e."
+    }
+   },
+   "explain": "Với **être**, hợp với chủ ngữ *elle* → **partie**."
+  },
+  {
+   "id": "a2.ex.accord_pp.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.accord_pp",
+   "prompt_vi": "Bài 4: Alicia Dancourt, vous avez (écrire) … beaucoup de livres.",
+   "answers": [
+    "écrit"
+   ],
+   "wrong": {
+    "écrits": {
+     "kind": "grammar",
+     "why": "COD đứng sau động từ nên không hợp."
+    }
+   },
+   "explain": "Đáp án sách: **écrit**: COD *beaucoup de livres* đứng sau."
+  },
+  {
+   "id": "a2.ex.accord_pp.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.accord_pp",
+   "prompt_vi": "Bài 4: Est-ce que vous avez beaucoup (voyager) … ?",
+   "answers": [
+    "voyagé"
+   ],
+   "explain": "Đáp án sách: **voyagé**."
+  },
+  {
+   "id": "a2.ex.accord_pp.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.accord_pp",
+   "prompt_vi": "Bài 4: Partir en voyage, c'est une chose que j'ai toujours (aimer) …",
+   "answers": [
+    "aimée"
+   ],
+   "wrong": {
+    "aimé": {
+     "kind": "grammar",
+     "why": "que thay cho une chose, đứng trước: aimée."
+    }
+   },
+   "explain": "Đáp án sách: **aimée**: *que* = *une chose* (giống cái) đứng trước."
+  },
+  {
+   "id": "a2.ex.accord_pp.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.accord_pp",
+   "prompt_vi": "Bài 4 (Alicia trả lời): Je suis (aller) … au Japon, en Chine, en Thaïlande.",
+   "answers": [
+    "allée"
+   ],
+   "explain": "Đáp án sách: **allée**: être, chủ ngữ là phụ nữ."
+  },
+  {
+   "id": "a2.ex.accord_pp.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.accord_pp",
+   "prompt_vi": "Bài 4: Les pays que j'ai (visiter) …, ils sont nombreux !",
+   "answers": [
+    "visités"
+   ],
+   "explain": "Đáp án sách: **visités**: *que* = *les pays* (giống đực số nhiều)."
+  },
+  {
+   "id": "a2.ex.accord_pp.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.accord_pp",
+   "prompt_vi": "Bài 4: Très jeune, je suis (tomber) … amoureuse de l'Asie.",
+   "answers": [
+    "tombée"
+   ],
+   "explain": "Đáp án sách: **tombée**."
+  },
+  {
+   "id": "a2.ex.accord_pp.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.accord_pp",
+   "prompt_vi": "Bài 4: … quand j'ai (découvrir) … la Chine.",
+   "answers": [
+    "découvert"
+   ],
+   "explain": "Đáp án sách: **découvert**: COD *la Chine* đứng sau."
+  },
+  {
+   "id": "a2.ex.accord_pp.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.accord_pp",
+   "prompt_vi": "Bài 4: Et ces pays, vous les avez (découvrir) … seule ?",
+   "answers": [
+    "découverts"
+   ],
+   "explain": "Đáp án sách: **découverts**: *les* = *ces pays*."
+  },
+  {
+   "id": "a2.ex.accord_pp.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.accord_pp",
+   "prompt_vi": "Bài 4: … les autres pays, je les ai (visiter) … seule.",
+   "answers": [
+    "visités"
+   ],
+   "explain": "Đáp án sách: **visités**."
+  },
+  {
+   "id": "a2.ex.accord_pp.10",
+   "topic": "verbs",
+   "grammar": "a2.grammar.accord_pp",
+   "prompt_vi": "Bài 3: « Vous avez déjà visité cette région ? » Câu trả lời nào? (a Non, nous l'avons achetée juste après. b Oui, je l'ai découverte en 2006. c Oui, il les a prises… d Je l'ai visité… quand j'étais ado. e Non, ils nous ont laissés chez des amis.)",
+   "answers": [
+    "b"
+   ],
+   "explain": "Đáp án sách: **1b**: *cette région* giống cái → *découverte*. Cả bài: 1b, 2e, 3d, 4a, 5c."
+  },
+  {
+   "id": "a2.ex.accord_pp.11",
+   "topic": "verbs",
+   "grammar": "a2.grammar.accord_pp",
+   "prompt_vi": "Bài 3: « Comment est-ce que tu as découvert ce pays ? » → câu a, b, c, d hay e?",
+   "answers": [
+    "d"
+   ],
+   "explain": "Đáp án sách: **3d**: *ce pays* giống đực → *je l'ai visité*."
+  },
+  {
+   "id": "a2.ex.accord_pp.12",
+   "topic": "verbs",
+   "grammar": "a2.grammar.accord_pp",
+   "prompt_vi": "Bài 3: « Ce sont les photos que Marc a faites là-bas ? » → câu nào?",
+   "answers": [
+    "c"
+   ],
+   "explain": "Đáp án sách: **5c**: *il les a prises* (les photos)."
+  },
+  {
+   "id": "a2.ex.l29.b2.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.29",
+   "set": "b2",
+   "demo": true,
+   "prompt_vi": "Ví dụ: người thứ 1 nghĩ rằng (1 đi du lịch học được nhiều; 2 khi đi khó giao tiếp)",
+   "answers": [
+    "1"
+   ],
+   "explain": "Đáp án sách: **1**: *on apprend beaucoup de ses voyages*."
+  },
+  {
+   "id": "a2.ex.l29.b2.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.29",
+   "set": "b2",
+   "prompt_vi": "Người thứ 2 (1 mơ đi nhưng không đi được; 2 thích tưởng tượng đất nước sắp đến trước khi đi)",
+   "answers": [
+    "2"
+   ],
+   "explain": "Đáp án sách: **2**: *le plus intéressant… c'est avant le départ*."
+  },
+  {
+   "id": "a2.ex.l29.b2.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.29",
+   "set": "b2",
+   "prompt_vi": "Người thứ 3 (1 thích ý nghĩ được nghỉ khi người khác làm việc; 2 luôn gửi bưu thiếp cho đồng nghiệp)",
+   "answers": [
+    "1"
+   ],
+   "explain": "Đáp án sách: **1**: *le plaisir de savoir que les autres travaillent*."
+  },
+  {
+   "id": "a2.ex.l29.b2.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.29",
+   "set": "b2",
+   "prompt_vi": "Người thứ 4 (1 tìm trong chuyến đi lời giải cho vấn đề của mình; 2 đi cùng bố mẹ)",
+   "answers": [
+    "1"
+   ],
+   "explain": "Đáp án sách: **1**: cô bỏ nhà đi vòng quanh thế giới vì có chuyện với bố mẹ."
+  },
+  {
+   "id": "a2.ex.l29.b2.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.29",
+   "set": "b2",
+   "prompt_vi": "Người thứ 2 gắn với gì: các từ trên tờ quảng cáo hay câu trích của Loïck Peyron?",
+   "answers": [
+    "la citation",
+    "citation",
+    "câu trích"
+   ],
+   "explain": "Đáp án sách: người thứ 2 ứng với **câu trích**: *Le plus beau voyage, c'est celui qu'on n'a pas encore fait.*"
+  },
+  {
+   "id": "a2.ex.l29.b2.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.29",
+   "set": "b2",
+   "prompt_vi": "Câu đúng nguyên văn: (1 Les choses les plus importantes que j'ai apprises… je les ai apprises en voyageant. 2 C'est la chose la plus importante…)",
+   "answers": [
+    "1"
+   ],
+   "explain": "Đáp án sách: **a1**."
+  },
+  {
+   "id": "a2.ex.l29.b2.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.29",
+   "set": "b2",
+   "prompt_vi": "Câu đúng nguyên văn: (1 Mes parents sont partis… 2 Je suis partie de chez eux et j'ai décidé de faire le tour du monde.)",
+   "answers": [
+    "2"
+   ],
+   "explain": "Đáp án sách: **b2**."
+  },
+  {
+   "id": "a2.ex.l29.b2.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.29",
+   "set": "b2",
+   "prompt_vi": "Câu đúng nguyên văn: (1 Mes problèmes, je les ai emmenés avec moi. 2 J'ai emmené mes problèmes avec moi.)",
+   "answers": [
+    "1"
+   ],
+   "explain": "Đáp án sách: **c1**."
+  },
+  {
+   "id": "a2.ex.l29.b2.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.29",
+   "set": "b2",
+   "prompt_vi": "Trong chuyến vòng quanh thế giới, người thứ 4 đã khám phá ra điều gì? (la …)",
+   "answers": [
+    "liberté",
+    "la liberté",
+    "tự do"
+   ],
+   "explain": "*en faisant ce tour du monde, j'ai découvert la* **liberté**."
+  },
+  {
+   "id": "a2.ex.l29.p1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.29",
+   "set": "p1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: Nghe « …, je l'ai écrite dans l'avion ». Người nói về gì? (la lettre / le message / les cartes postales)",
+   "answers": [
+    "la lettre",
+    "lettre"
+   ],
+   "explain": "Đáp án sách: **La lettre**, je l'ai écrite dans l'avion. Phân từ hợp giống, số nghe ra ở phụ âm cuối."
+  },
+  {
+   "id": "a2.ex.l29.p1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.29",
+   "set": "p1",
+   "prompt_vi": "Nghe « …, il les a offertes à ses amis ». Người nói về gì? (ses poèmes / ses poésies / sa vie)",
+   "answers": [
+    "ses poésies",
+    "poésies"
+   ],
+   "explain": "Đáp án sách: **Ses poésies**, il les a offertes à ses amis. Phân từ hợp giống, số nghe ra ở phụ âm cuối."
+  },
+  {
+   "id": "a2.ex.l29.p1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.29",
+   "set": "p1",
+   "prompt_vi": "Nghe « …, je l'ai faite l'année dernière ». Người nói về gì? (ce voyage / ces excursions / cette promenade)",
+   "answers": [
+    "cette promenade",
+    "promenade"
+   ],
+   "explain": "Đáp án sách: **Cette promenade**, je l'ai faite l'année dernière. Phân từ hợp giống, số nghe ra ở phụ âm cuối."
+  },
+  {
+   "id": "a2.ex.l29.p1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.29",
+   "set": "p1",
+   "prompt_vi": "Nghe « …, je les ai dites sur un ton amical ». Người nói về gì? (cette phrase / ces paroles / ces ordres)",
+   "answers": [
+    "ces paroles",
+    "paroles"
+   ],
+   "explain": "Đáp án sách: **Ces paroles**, je les ai dites sur un ton amical. Phân từ hợp giống, số nghe ra ở phụ âm cuối."
+  },
+  {
+   "id": "a2.ex.l29.p1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.29",
+   "set": "p1",
+   "prompt_vi": "Nghe « …, je les ai comprises très vite ». Người nói về gì? (la règle / le règlement / les consignes)",
+   "answers": [
+    "les consignes",
+    "consignes"
+   ],
+   "explain": "Đáp án sách: **Les consignes**, je les ai comprises très vite. Phân từ hợp giống, số nghe ra ở phụ âm cuối."
+  },
+  {
+   "id": "a2.ex.l29.p1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.29",
+   "set": "p1",
+   "prompt_vi": "Nghe « …, je ne l'ai jamais vraiment apprise ». Người nói về gì? (ce mot / cette langue / ces leçons)",
+   "answers": [
+    "cette langue",
+    "langue"
+   ],
+   "explain": "Đáp án sách: **Cette langue**, je ne l'ai jamais vraiment apprise. Phân từ hợp giống, số nghe ra ở phụ âm cuối."
+  },
+  {
+   "id": "a2.ex.l29.p1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.29",
+   "set": "p1",
+   "prompt_vi": "Nghe « …, je l'ai ouverte ce matin ». Người nói về gì? (ton courrier / ton portable / ta lettre)",
+   "answers": [
+    "ta lettre",
+    "lettre"
+   ],
+   "explain": "Đáp án sách: **Ta lettre**, je l'ai ouverte ce matin. Phân từ hợp giống, số nghe ra ở phụ âm cuối."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.sejour",
+   "fr": "séjour",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "kỳ lưu trú",
+   "example": {
+    "fr": "un séjour au soleil",
+    "vi": "kỳ nghỉ nơi có nắng"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L29"
+  },
+  {
+   "id": "a2.vocab.circuit",
+   "fr": "circuit",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "tour đi nhiều điểm",
+   "example": {
+    "fr": "68 circuits dans le monde",
+    "vi": "68 tour khắp thế giới"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L29"
+  },
+  {
+   "id": "a2.vocab.liberte",
+   "fr": "liberté",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "tự do",
+   "example": {
+    "fr": "j'ai découvert la liberté",
+    "vi": "tôi khám phá ra tự do"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L29"
+  },
+  {
+   "id": "a2.vocab.bonheur",
+   "fr": "bonheur",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "hạnh phúc",
+   "example": {
+    "fr": "le bonheur de voyager",
+    "vi": "niềm hạnh phúc được đi"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L29"
+  },
+  {
+   "id": "a2.vocab.facon",
+   "fr": "façon",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "cách",
+   "example": {
+    "fr": "d'autres façons de vivre",
+    "vi": "những cách sống khác"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L29"
+  },
+  {
+   "id": "a2.vocab.image",
+   "fr": "image",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "hình ảnh",
+   "example": {
+    "fr": "l'image merveilleuse du pays",
+    "vi": "hình ảnh tuyệt diệu về đất nước"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L29"
+  },
+  {
+   "id": "a2.vocab.navigateur",
+   "fr": "navigateur",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "nhà hàng hải",
+   "example": {
+    "fr": "Loïck Peyron, navigateur français",
+    "vi": "Loïck Peyron, nhà hàng hải Pháp"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L29"
+  },
+  {
+   "id": "a2.vocab.merveilleux",
+   "fr": "merveilleux",
+   "pos": "adj",
+   "vi": "tuyệt diệu",
+   "example": {
+    "fr": "un voyage merveilleux",
+    "vi": "một chuyến đi tuyệt diệu"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L29"
+  },
+  {
+   "id": "a2.vocab.genial",
+   "fr": "génial",
+   "pos": "adj",
+   "vi": "tuyệt",
+   "example": {
+    "fr": "C'est génial, non ?",
+    "vi": "Tuyệt chứ?"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L29"
+  },
+  {
+   "id": "a2.vocab.printemps",
+   "fr": "printemps",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "mùa xuân",
+   "example": {
+    "fr": "au printemps",
+    "vi": "vào mùa xuân"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L29"
+  },
+  {
+   "id": "a2.vocab.automne",
+   "fr": "automne",
+   "article": "l'",
+   "gender": "m",
+   "pos": "n",
+   "vi": "mùa thu",
+   "example": {
+    "fr": "en automne",
+    "vi": "vào mùa thu"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L29"
+  },
+  {
+   "id": "a2.vocab.hiver",
+   "fr": "hiver",
+   "article": "l'",
+   "gender": "m",
+   "pos": "n",
+   "vi": "mùa đông",
+   "example": {
+    "fr": "en hiver",
+    "vi": "vào mùa đông"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L29"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.découvrir",
+   "inf": "découvrir",
+   "vi": "khám phá",
+   "examples": {
+    "present": {
+     "fr": "Je découvre d'autres cultures.",
+     "vi": "Tôi khám phá văn hóa khác."
+    },
+    "futur_proche": {
+     "fr": "Tu vas découvrir le Japon.",
+     "vi": "Bạn sẽ khám phá Nhật Bản."
+    },
+    "passe_compose": {
+     "fr": "La Chine, je l'ai découverte avec mes amis.",
+     "vi": "Trung Quốc, tôi khám phá cùng bạn bè."
+    },
+    "imparfait": {
+     "fr": "Enfant, il découvrait la mer chaque été.",
+     "vi": "Hồi nhỏ mùa hè nào anh ấy cũng được ra biển."
+    },
+    "futur_simple": {
+     "fr": "Nous découvrirons l'Inde l'an prochain.",
+     "vi": "Năm sau chúng tôi sẽ khám phá Ấn Độ."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "découvre",
+     "tu": "découvres",
+     "il": "découvre",
+     "nous": "découvrons",
+     "vous": "découvrez",
+     "ils": "découvrent"
+    },
+    "passe_compose": {
+     "je": "ai découvert",
+     "tu": "as découvert",
+     "il": "a découvert",
+     "nous": "avons découvert",
+     "vous": "avez découvert",
+     "ils": "ont découvert"
+    },
+    "imparfait": {
+     "je": "découvrais",
+     "tu": "découvrais",
+     "il": "découvrait",
+     "nous": "découvrions",
+     "vous": "découvriez",
+     "ils": "découvraient"
+    },
+    "futur_simple": {
+     "je": "découvrirai",
+     "tu": "découvriras",
+     "il": "découvrira",
+     "nous": "découvrirons",
+     "vous": "découvrirez",
+     "ils": "découvriront"
+    },
+    "futur_proche": {
+     "je": "vais découvrir",
+     "tu": "vas découvrir",
+     "il": "va découvrir",
+     "nous": "allons découvrir",
+     "vous": "allez découvrir",
+     "ils": "vont découvrir"
+    }
+   },
+   "pp": "découvert",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.emmener",
+   "inf": "emmener",
+   "vi": "dẫn theo, mang theo",
+   "examples": {
+    "present": {
+     "fr": "J'emmène mes enfants en vacances.",
+     "vi": "Tôi dẫn con đi nghỉ."
+    },
+    "futur_proche": {
+     "fr": "Je vais t'emmener à la gare.",
+     "vi": "Tôi sẽ đưa bạn ra ga."
+    },
+    "passe_compose": {
+     "fr": "Mes problèmes, je les ai emmenés avec moi.",
+     "vi": "Những vấn đề của tôi, tôi mang theo cả."
+    },
+    "imparfait": {
+     "fr": "Mes parents nous emmenaient partout.",
+     "vi": "Bố mẹ dẫn chúng tôi đi khắp nơi."
+    },
+    "futur_simple": {
+     "fr": "Nous vous emmènerons au musée.",
+     "vi": "Chúng tôi sẽ đưa anh chị đến bảo tàng."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "emmène",
+     "tu": "emmènes",
+     "il": "emmène",
+     "nous": "emmenons",
+     "vous": "emmenez",
+     "ils": "emmènent"
+    },
+    "passe_compose": {
+     "je": "ai emmené",
+     "tu": "as emmené",
+     "il": "a emmené",
+     "nous": "avons emmené",
+     "vous": "avez emmené",
+     "ils": "ont emmené"
+    },
+    "imparfait": {
+     "je": "emmenais",
+     "tu": "emmenais",
+     "il": "emmenait",
+     "nous": "emmenions",
+     "vous": "emmeniez",
+     "ils": "emmenaient"
+    },
+    "futur_simple": {
+     "je": "emmènerai",
+     "tu": "emmèneras",
+     "il": "emmènera",
+     "nous": "emmènerons",
+     "vous": "emmènerez",
+     "ils": "emmèneront"
+    },
+    "futur_proche": {
+     "je": "vais emmener",
+     "tu": "vas emmener",
+     "il": "va emmener",
+     "nous": "allons emmener",
+     "vous": "allez emmener",
+     "ils": "vont emmener"
+    }
+   },
+   "pp": "emmené",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.voyager",
+   "inf": "voyager",
+   "vi": "đi du lịch",
+   "examples": {
+    "present": {
+     "fr": "Elle voyage beaucoup.",
+     "vi": "Cô ấy đi du lịch nhiều."
+    },
+    "futur_proche": {
+     "fr": "Nous allons voyager en train.",
+     "vi": "Chúng tôi sẽ đi bằng tàu."
+    },
+    "passe_compose": {
+     "fr": "Vous avez beaucoup voyagé ?",
+     "vi": "Anh chị đã đi nhiều chưa?"
+    },
+    "imparfait": {
+     "fr": "Avant, je voyageais seul.",
+     "vi": "Trước đây tôi đi một mình."
+    },
+    "futur_simple": {
+     "fr": "Ils voyageront au printemps.",
+     "vi": "Họ sẽ đi vào mùa xuân."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "voyage",
+     "tu": "voyages",
+     "il": "voyage",
+     "nous": "voyageons",
+     "vous": "voyagez",
+     "ils": "voyagent"
+    },
+    "passe_compose": {
+     "je": "ai voyagé",
+     "tu": "as voyagé",
+     "il": "a voyagé",
+     "nous": "avons voyagé",
+     "vous": "avez voyagé",
+     "ils": "ont voyagé"
+    },
+    "imparfait": {
+     "je": "voyageais",
+     "tu": "voyageais",
+     "il": "voyageait",
+     "nous": "voyagions",
+     "vous": "voyagiez",
+     "ils": "voyageaient"
+    },
+    "futur_simple": {
+     "je": "voyagerai",
+     "tu": "voyageras",
+     "il": "voyagera",
+     "nous": "voyagerons",
+     "vous": "voyagerez",
+     "ils": "voyageront"
+    },
+    "futur_proche": {
+     "je": "vais voyager",
+     "tu": "vas voyager",
+     "il": "va voyager",
+     "nous": "allons voyager",
+     "vous": "allez voyager",
+     "ils": "vont voyager"
+    }
+   },
+   "pp": "voyagé",
+   "aux": "avoir"
+  }
+ ]
+}

@@ -83,6 +83,8 @@ jobs:
               run "$DEV" -tab 8; sleep 20
             fi
             snap "$DEV" "phap-trang-chu-$TAG"
+            # Nút Xem hết của Taxi 2! và Taxi 1!: danh sách Leçon phải cuộn tới đúng quyển.
+            for B in 2 1; do run "$DEV" -tab 8 -frbook $B; sleep 16; snap "$DEV" "phap-xemhet-taxi$B-$TAG"; done
             run "$DEV" -tab 8 -frdemo; sleep 12; snap "$DEV" "phap-trang-chu-dang-hoc-$TAG"
             for P in lessons study verbs grammar settings flashcards practice lessons/a1.lesson.1 lessons/a1.lesson.1/3 lessons/a2.lesson.1 lessons/a2.lesson.1/2 lessons/a2.lesson.1/5 lessons/a2.lesson.3 lessons/a2.lesson.7 lessons/a2.lesson.7/5 lessons/a2.lesson.8/9; do
               N=$(echo "$P" | tr '/.' '--')

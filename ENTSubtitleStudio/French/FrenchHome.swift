@@ -106,6 +106,13 @@ final class FrenchNav: ObservableObject {
         if args.contains("-frpage") { onHome = false }
         // Máy ảo chụp thử: mở thẳng bài tự luyện, ví dụ -frpractice a1.lesson.1
         if let i = args.firstIndex(of: "-frpractice"), i + 1 < args.count { practice = PracticeTarget(id: args[i + 1]) }
+        // Máy ảo chụp thử nút Xem hết của Taxi 1!/Taxi 2!, ví dụ -frbook 2
+        if let i = args.firstIndex(of: "-frbook"), i + 1 < args.count, let b = Int(args[i + 1]) {
+            Task { @MainActor [weak self] in
+                try? await Task.sleep(nanoseconds: 6_000_000_000)
+                self?.open("#/lessons", book: b)
+            }
+        }
         #endif
     }
 

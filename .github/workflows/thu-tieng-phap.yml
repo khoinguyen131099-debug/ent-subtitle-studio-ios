@@ -83,6 +83,7 @@ jobs:
               run "$DEV" -tab 8; sleep 20
             fi
             snap "$DEV" "phap-trang-chu-$TAG"
+            run "$DEV" -tab 8 -frdemo; sleep 12; snap "$DEV" "phap-trang-chu-dang-hoc-$TAG"
             for P in lessons study verbs grammar settings; do
               run "$DEV" -tab 8 -frpage $P; sleep 10; snap "$DEV" "phap-$P-$TAG"
             done

@@ -62,6 +62,7 @@ struct MainView: View {
     @EnvironmentObject var project: ProjectModel
     @EnvironmentObject var engine: TranslationEngine
     @ObservedObject private var fullScreen = FullScreenPresenter.shared
+    @ObservedObject private var french = FrenchNav.shared
     @State private var step: AppStep = .translate
     @State private var showKeys = false
     @State private var showAbout = false
@@ -69,6 +70,9 @@ struct MainView: View {
 
     @State private var menuOpen = false
     @State private var drag: CGFloat = 0
+
+    /// Mục Video và trang đầu mục Tiếng Pháp nền tối kiểu Netflix.
+    private var darkStep: Bool { step == .videos || (step == .french && french.onHome) }
 
     var body: some View {
         // Đọc vùng an toàn (tai thỏ, thanh Home) rồi vẽ toàn màn hình: nội dung chạy dưới tai thỏ,
@@ -87,7 +91,7 @@ struct MainView: View {
                         .opacity(Double(0.4 + 0.6 * progress))
                     content(ins)
                         .frame(width: geo.size.width, height: geo.size.height)
-                        .background(step == .videos ? Color.black : Theme.background)
+                        .background(darkStep ? Color.black : Theme.background)
                         .overlay(
                             Color.black.opacity(0.28 * Double(progress))
                                 .allowsHitTesting(menuOpen)
@@ -389,7 +393,7 @@ struct MainView: View {
             Button { setMenu(!menuOpen) } label: {
                 Image(systemName: "line.3.horizontal")
                     .font(.system(size: 19, weight: .medium))
-                    .foregroundColor(step == .videos ? .white : Theme.text)
+                    .foregroundColor(darkStep ? .white : Theme.text)
                     .frame(width: 48, height: 48)
                     .contentShape(Circle())
             }
@@ -407,7 +411,7 @@ struct MainView: View {
             Button { showKeys = true } label: {
                 Image(systemName: "key")
                     .font(.system(size: 17, weight: .medium))
-                    .foregroundColor(step == .videos ? .white : Theme.text)
+                    .foregroundColor(darkStep ? .white : Theme.text)
                     .frame(width: 48, height: 48)
                     .contentShape(Circle())
             }
@@ -418,9 +422,9 @@ struct MainView: View {
         .padding(.horizontal, 14)
         .padding(.top, ins.top + 4).padding(.bottom, 8)
         .padding(.leading, ins.leading).padding(.trailing, ins.trailing)
-        .background(EdgeFade(top: true, dark: step == .videos))
+        .background(EdgeFade(top: true, dark: darkStep))
         // Mục Video nền tối như Netflix: các nút nổi đổi sang kính tối, chữ trắng.
-        .foregroundColor(step == .videos ? .white : Theme.text)
-        .environment(\.colorScheme, step == .videos ? .dark : .light)
+        .foregroundColor(darkStep ? .white : Theme.text)
+        .environment(\.colorScheme, darkStep ? .dark : .light)
     }
 }

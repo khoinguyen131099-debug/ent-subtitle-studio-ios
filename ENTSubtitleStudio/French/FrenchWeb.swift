@@ -155,6 +155,30 @@ final class FrenchWeb: NSObject, ObservableObject, WKScriptMessageHandler, WKNav
         webView.load(URLRequest(url: FrenchSchemeHandler.home))
     }
 
+    /// Mở một trang của trang học, ví dụ "#/lessons/a1.lesson.10/3".
+    func go(_ hash: String) {
+        let h = hash.hasPrefix("#") ? hash : "#" + hash
+        if loaded {
+            let js = "location.hash = " + Self.jsString(h) + "; 0"
+            webView.evaluateJavaScript(js, completionHandler: nil)
+        } else if let u = URL(string: FrenchSchemeHandler.home.absoluteString + h) {
+            webView.load(URLRequest(url: u))
+        }
+    }
+
+    /// Mở khung tìm kiếm của trang học (nút kính lúp ở đầu trang).
+    func openSearch() {
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { [weak self] in
+            self?.webView.evaluateJavaScript("(function(){var b=document.querySelector('.search-btn'); if(b) b.click(); return 0})()",
+                                             completionHandler: nil)
+        }
+    }
+
+    static func jsString(_ s: String) -> String {
+        guard let d = try? JSONSerialization.data(withJSONObject: [s]), let a = String(data: d, encoding: .utf8) else { return "''" }
+        return String(a.dropFirst().dropLast())
+    }
+
     /// Chạy một đoạn JS trong trang học và trả kết quả (dùng cho tự kiểm tra).
     func evaluate(_ js: String) async -> Any? {
         await withCheckedContinuation { cont in
@@ -221,7 +245,7 @@ final class FrenchWeb: NSObject, ObservableObject, WKScriptMessageHandler, WKNav
             state.installed = !!ok;
             listeners.forEach(function (x) { if (x[0] === 'voiceschanged') { try { x[1]({ type: 'voiceschanged' }); } catch (e) {} } });
           };
-          window.addEventListener('hashchange', function () { bridge.postMessage({ cmd: 'stop' }); });
+          window.addEventListener('hashchange', function () { bridge.postMessage({ cmd: 'stop' }); bridge.postMessage({ cmd: 'route', hash: location.hash }); });
         })();
         """
     }
@@ -237,6 +261,8 @@ final class FrenchWeb: NSObject, ObservableObject, WKScriptMessageHandler, WKNav
             FrenchSpeech.shared.speak(text, rate: rate)
         case "stop":
             FrenchSpeech.shared.stop()
+        case "route":
+            FrenchNav.shared.routeChanged(body["hash"] as? String ?? "")
         default:
             break
         }
@@ -299,6 +325,20 @@ final class FrenchWeb: NSObject, ObservableObject, WKScriptMessageHandler, WKNav
 
     func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
         loaded = true
+        #if DEBUG
+        // Chụp thử trên máy ảo: tạo sẵn tiến độ mẫu để trang đầu có "Học tiếp" và "Đang học dở".
+        if ProcessInfo.processInfo.arguments.contains("-frdemo") {
+            var demo: [String: [String: [String]]] = [:]
+            for (n, k) in [(1, 99), (2, 99), (3, 15), (7, 4), (10, 8)] {
+                if let l = FrenchCatalog.lessons.first(where: { $0.number == n }) { demo[l.id] = ["done": Array(l.steps.prefix(k))] }
+            }
+            if let d = try? JSONSerialization.data(withJSONObject: demo), let json = String(data: d, encoding: .utf8) {
+                webView.evaluateJavaScript("localStorage.setItem('french-a1-lessons', \(Self.jsString(json))); 0", completionHandler: nil)
+            }
+            FrenchNav.shared.lastLesson = "a1.lesson.10"
+        }
+        #endif
+        FrenchNav.shared.refresh()
     }
 
     func webViewWebContentProcessDidTerminate(_ webView: WKWebView) {
@@ -374,68 +414,32 @@ struct FrenchWebContainer: UIViewRepresentable {
 }
 
 struct FrenchView: View {
-    @ObservedObject private var speech = FrenchSpeech.shared
-    @State private var bannerLater = false
-
-    private var showBanner: Bool {
-        guard speech.supported else { return false }
-        return speech.downloading || speech.errorText != nil || (!speech.installed && !bannerLater)
-    }
+    @ObservedObject private var nav = FrenchNav.shared
 
     var body: some View {
-        VStack(spacing: 0) {
-            if showBanner {
-                banner
-                    .padding(.horizontal, 12)
-                    .padding(.bottom, 8)
-                    .transition(.move(edge: .top).combined(with: .opacity))
-            }
-            FrenchWebContainer()
-                .ignoresSafeArea(.container, edges: .bottom)
-        }
-        .animation(.easeInOut(duration: 0.25), value: showBanner)
-        .onAppear { speech.refresh() }
-    }
-
-    private var banner: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            HStack(alignment: .top, spacing: 10) {
-                Image(systemName: "waveform")
-                    .font(.system(size: 18, weight: .semibold))
-                    .foregroundColor(Color(hex: 0x254A9E))
-                    .frame(width: 26)
-                VStack(alignment: .leading, spacing: 3) {
-                    Text("Giọng Piper tiếng Pháp").font(.system(size: 15, weight: .semibold))
-                    if speech.downloading {
-                        Text("Đang tải giọng Siwis… \(Int(speech.progress * 100))%. Giữ app mở đến khi xong.")
-                            .font(.system(size: 13.5)).foregroundColor(Theme.muted)
-                        ProgressView(value: speech.progress).tint(Color(hex: 0x254A9E))
-                    } else if let err = speech.errorText {
-                        Text(err).font(.system(size: 13.5)).foregroundColor(.red)
-                    } else {
-                        Text("Nút Nghe đang dùng giọng của máy. Tải giọng Siwis (khoảng \(speech.catalog.sizeMB) MB, một lần) để nghe bằng Piper, không cần mạng.")
-                            .font(.system(size: 13.5)).foregroundColor(Theme.muted)
-                            .fixedSize(horizontal: false, vertical: true)
+        ZStack {
+            // Trang học luôn được giữ (để tiến độ, âm thanh, chỗ đang xem không mất); trang đầu phủ lên trên.
+            VStack(spacing: 0) {
+                HStack {
+                    Button { nav.goHome() } label: {
+                        Label("Trang chủ", systemImage: "chevron.left")
+                            .font(.system(size: 15, weight: .semibold))
+                            .padding(.horizontal, 14).frame(height: 38)
+                            .contentShape(Capsule())
                     }
+                    .buttonStyle(.plain)
+                    .glass(Capsule(), interactive: true)
+                    Spacer()
                 }
-                Spacer(minLength: 0)
+                .padding(.horizontal, 12).padding(.bottom, 6)
+                FrenchWebContainer()
+                    .ignoresSafeArea(.container, edges: .bottom)
             }
-            if !speech.downloading {
-                HStack(spacing: 10) {
-                    Spacer(minLength: 0)
-                    Button(speech.errorText == nil ? "Để sau" : "Đóng") {
-                        speech.errorText = nil
-                        bannerLater = true
-                    }
-                    .buttonStyle(.bordered)
-                    Button(speech.errorText == nil ? "Tải giọng" : "Thử lại") { speech.download() }
-                        .buttonStyle(.borderedProminent)
-                        .tint(Color(hex: 0x254A9E))
-                }
-                .font(.system(size: 14.5, weight: .medium))
+            .opacity(nav.onHome ? 0 : 1)
+            .allowsHitTesting(!nav.onHome)
+            if nav.onHome {
+                FrenchHome().transition(.opacity)
             }
         }
-        .padding(14)
-        .glass(RoundedRectangle(cornerRadius: 22, style: .continuous))
     }
 }

@@ -138,6 +138,8 @@ Giữ app mở khi đang chạy việc dài (dịch, lấy phụ đề, tạo gi
 
 ### 8. Tiếng Pháp
 App học tiếng Pháp A1 (cùng nội dung với bản web french-a1) chạy ngay trong app, không cần mạng: **Leçon** 1 đến 19 kèm bản thu của sách, từ vựng, động từ, ngữ pháp, bài tập, sổ lỗi, tìm kiếm. Tiến độ lưu trên máy và giữ nguyên khi tắt app.
+
+Trang đầu nền tối kiểu Netflix: thẻ lớn **Học tiếp** đưa thẳng tới bước đang dừng của Leçon vừa học, rồi các hàng trượt ngang **Đang học dở**, **Tất cả Leçon**, **Ngữ pháp**, **Động từ hay gặp** và ô **Luyện nhanh**. Chạm thẻ để mở bài; nút **‹ Trang chủ** để quay lại.
 1. Lần đầu, bấm **Tải giọng** ở khung trên cùng để tải giọng Piper tiếng Pháp Siwis (khoảng 63 MB, cần mạng một lần). Sau đó nút **Nghe** đọc bằng giọng này; chưa tải thì dùng giọng tiếng Pháp của máy.
 2. Đổi giọng hoặc tốc độ ở **Cài đặt** của trang học.
 3. **Sao lưu** tiến độ ra tệp: tệp nằm ở **Tệp → ENT Subtitle Studio → Tiếng Pháp**.

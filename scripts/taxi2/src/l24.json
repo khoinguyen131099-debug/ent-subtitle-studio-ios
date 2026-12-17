@@ -970,7 +970,51 @@
      "fr": "Nous attirerons cinq millions de personnes.",
      "vi": "Chúng tôi sẽ thu hút năm triệu người."
     }
-   }
+   },
+   "tenses": {
+    "present": {
+     "je": "attire",
+     "tu": "attires",
+     "il": "attire",
+     "nous": "attirons",
+     "vous": "attirez",
+     "ils": "attirent"
+    },
+    "passe_compose": {
+     "je": "ai attiré",
+     "tu": "as attiré",
+     "il": "a attiré",
+     "nous": "avons attiré",
+     "vous": "avez attiré",
+     "ils": "ont attiré"
+    },
+    "imparfait": {
+     "je": "attirais",
+     "tu": "attirais",
+     "il": "attirait",
+     "nous": "attirions",
+     "vous": "attiriez",
+     "ils": "attiraient"
+    },
+    "futur_simple": {
+     "je": "attirerai",
+     "tu": "attireras",
+     "il": "attirera",
+     "nous": "attirerons",
+     "vous": "attirerez",
+     "ils": "attireront"
+    },
+    "futur_proche": {
+     "je": "vais attirer",
+     "tu": "vas attirer",
+     "il": "va attirer",
+     "nous": "allons attirer",
+     "vous": "allez attirer",
+     "ils": "vont attirer"
+    }
+   },
+   "pp": "attiré",
+   "aux": "avoir"
   },
   {
    "id": "a2.verb.réagir",
@@ -997,7 +1041,51 @@
      "fr": "Les voisins réagiront vite.",
      "vi": "Hàng xóm sẽ phản ứng nhanh."
     }
-   }
+   },
+   "tenses": {
+    "present": {
+     "je": "réagis",
+     "tu": "réagis",
+     "il": "réagit",
+     "nous": "réagissons",
+     "vous": "réagissez",
+     "ils": "réagissent"
+    },
+    "passe_compose": {
+     "je": "ai réagi",
+     "tu": "as réagi",
+     "il": "a réagi",
+     "nous": "avons réagi",
+     "vous": "avez réagi",
+     "ils": "ont réagi"
+    },
+    "imparfait": {
+     "je": "réagissais",
+     "tu": "réagissais",
+     "il": "réagissait",
+     "nous": "réagissions",
+     "vous": "réagissiez",
+     "ils": "réagissaient"
+    },
+    "futur_simple": {
+     "je": "réagirai",
+     "tu": "réagiras",
+     "il": "réagira",
+     "nous": "réagirons",
+     "vous": "réagirez",
+     "ils": "réagiront"
+    },
+    "futur_proche": {
+     "je": "vais réagir",
+     "tu": "vas réagir",
+     "il": "va réagir",
+     "nous": "allons réagir",
+     "vous": "allez réagir",
+     "ils": "vont réagir"
+    }
+   },
+   "pp": "réagi",
+   "aux": "avoir"
   },
   {
    "id": "a2.verb.regrouper",
@@ -1024,7 +1112,51 @@
      "fr": "Nous regrouperons les idées.",
      "vi": "Chúng ta sẽ gom các ý tưởng lại."
     }
-   }
+   },
+   "tenses": {
+    "present": {
+     "je": "regroupe",
+     "tu": "regroupes",
+     "il": "regroupe",
+     "nous": "regroupons",
+     "vous": "regroupez",
+     "ils": "regroupent"
+    },
+    "passe_compose": {
+     "je": "ai regroupé",
+     "tu": "as regroupé",
+     "il": "a regroupé",
+     "nous": "avons regroupé",
+     "vous": "avez regroupé",
+     "ils": "ont regroupé"
+    },
+    "imparfait": {
+     "je": "regroupais",
+     "tu": "regroupais",
+     "il": "regroupait",
+     "nous": "regroupions",
+     "vous": "regroupiez",
+     "ils": "regroupaient"
+    },
+    "futur_simple": {
+     "je": "regrouperai",
+     "tu": "regrouperas",
+     "il": "regroupera",
+     "nous": "regrouperons",
+     "vous": "regrouperez",
+     "ils": "regrouperont"
+    },
+    "futur_proche": {
+     "je": "vais regrouper",
+     "tu": "vas regrouper",
+     "il": "va regrouper",
+     "nous": "allons regrouper",
+     "vous": "allez regrouper",
+     "ils": "vont regrouper"
+    }
+   },
+   "pp": "regroupé",
+   "aux": "avoir"
   },
   {
    "id": "a2.verb.seréunir",
@@ -1051,7 +1183,53 @@
      "fr": "Vous vous réunirez où ?",
      "vi": "Các bạn sẽ tụ họp ở đâu?"
     }
-   }
+   },
+   "tenses": {
+    "present": {
+     "je": "me réunis",
+     "tu": "te réunis",
+     "il": "se réunit",
+     "nous": "nous réunissons",
+     "vous": "vous réunissez",
+     "ils": "se réunissent"
+    },
+    "passe_compose": {
+     "je": "me suis réuni",
+     "tu": "t'es réuni",
+     "il": "s'est réuni",
+     "nous": "nous sommes réunis",
+     "vous": "vous êtes réunis",
+     "ils": "se sont réunis"
+    },
+    "imparfait": {
+     "je": "me réunissais",
+     "tu": "te réunissais",
+     "il": "se réunissait",
+     "nous": "nous réunissions",
+     "vous": "vous réunissiez",
+     "ils": "se réunissaient"
+    },
+    "futur_simple": {
+     "je": "me réunirai",
+     "tu": "te réuniras",
+     "il": "se réunira",
+     "nous": "nous réunirons",
+     "vous": "vous réunirez",
+     "ils": "se réuniront"
+    },
+    "futur_proche": {
+     "je": "vais me réunir",
+     "tu": "vas te réunir",
+     "il": "va se réunir",
+     "nous": "allons nous réunir",
+     "vous": "allez vous réunir",
+     "ils": "vont se réunir"
+    }
+   },
+   "pp": "réuni",
+   "aux": "etre",
+   "reflexive": true,
+   "sort": "réunir"
   }
  ]
 }

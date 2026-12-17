@@ -1,0 +1,1175 @@
+{
+ "lesson": {
+  "id": "a2.lesson.35",
+  "tag": "Leçon 35 (Taxi 2!)",
+  "title_vi": "Leçon 35 (Taxi 2!): Ý kiến của bạn rất quan trọng",
+  "title_fr": "Leçon 35 : Votre avis nous intéresse",
+  "minutes": 80,
+  "summary": "Phỏng vấn **Richard** (hiệp hội Partage): tiền và tình đoàn kết. Khảo sát trực tuyến về **công việc**. Ngữ pháp: **indicatif hay subjonctif** sau động từ chỉ ý kiến, nghi ngờ, mong muốn. Phát âm: ngữ điệu cảm xúc.",
+  "goals": [
+   "Hiểu một cuộc phỏng vấn trên radio",
+   "Đọc hiểu bảng khảo sát",
+   "Bày tỏ đồng ý, không đồng ý",
+   "Dùng indicatif và subjonctif đúng chỗ",
+   "Nghe ra cảm xúc"
+  ],
+  "steps": [
+   {
+    "id": "au1",
+    "title": "Nghe: Qu'en pense-t-il ?",
+    "say": [
+     "**Richard**, tình nguyện viên hiệp hội **Partage** giúp người khó khăn, nói trên France Radio.",
+     "Đáp án sách bài 2: **a1, b2, c1, d3, e3, f1, g2**."
+    ],
+    "audios": [
+     {
+      "label": "Richard sur France Radio",
+      "audio": "a2/l35/c2-33.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Giới thiệu",
+      "fr": "Richard travaille à l'association Partage, une association qui aide les personnes défavorisées. Il est l'invité de l'émission d'aujourd'hui, sur France Radio.",
+      "vi": "Richard làm ở hiệp hội Partage, giúp người khó khăn. Anh là khách mời chương trình hôm nay trên France Radio."
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Richard, vous voyez chaque jour des personnes qui vivent dans des situations financières souvent difficiles. Que pensez-vous de la société actuelle ?",
+      "vi": "Richard, mỗi ngày anh gặp những người thường gặp khó khăn tài chính. Anh nghĩ gì về xã hội hiện nay?"
+     },
+     {
+      "who": "Richard",
+      "fr": "Eh bien, j'ai parfois l'impression que la seule chose qui intéresse les gens aujourd'hui, c'est l'argent. Il faut travailler plus pour gagner plus, comme disent nos hommes politiques.",
+      "vi": "Đôi khi tôi có cảm giác điều duy nhất người ta quan tâm ngày nay là tiền. Phải làm nhiều hơn để kiếm nhiều hơn, như các chính khách vẫn nói."
+     },
+     {
+      "who": "Richard",
+      "fr": "La télévision est pleine d'émissions qui ne parlent que de réussite financière, de gens riches et célèbres. Dans les magazines, c'est la même chose ! J'ai vu encore ce matin sur la couverture d'un magazine un gros titre sur les dix personnes les plus riches de la planète.",
+      "vi": "Tivi đầy chương trình chỉ nói về thành công tài chính, người giàu và nổi tiếng. Tạp chí cũng vậy! Sáng nay tôi lại thấy trên bìa một tạp chí tít lớn về mười người giàu nhất hành tinh."
+     },
+     {
+      "who": "Richard",
+      "fr": "Ce serait bien peut-être que tout le monde réalise que, dans la vie, il y a des valeurs comme la solidarité qui sont plus importantes que l'argent.",
+      "vi": "Có lẽ sẽ tốt nếu mọi người nhận ra rằng trong đời có những giá trị như tình đoàn kết quan trọng hơn tiền."
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Vous ne pensez pas que c'est un peu excessif ce que vous dites là ? Le monde n'est pas aussi sombre que ça, non ? Je suis certaine que la solidarité existe encore. Il y a de très nombreuses associations, comme la vôtre, qui aident les autres.",
+      "vi": "Anh không nghĩ điều anh nói hơi quá sao? Thế giới đâu u ám đến thế? Tôi chắc rằng tình đoàn kết vẫn còn. Có rất nhiều hiệp hội như của anh giúp đỡ người khác."
+     },
+     {
+      "who": "Richard",
+      "fr": "Je suis d'accord avec vous. Mais si chacun d'entre nous aidait les autres autour de lui, ces associations n'auraient pas besoin d'exister !",
+      "vi": "Tôi đồng ý với chị. Nhưng nếu mỗi người giúp người quanh mình, các hiệp hội này đã chẳng cần tồn tại!"
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Oui mais alors ? Comment peut-on changer les mentalités, selon vous ?",
+      "vi": "Vậy theo anh, làm sao thay đổi lối nghĩ?"
+     },
+     {
+      "who": "Richard",
+      "fr": "Je pense qu'il faut commencer par l'éducation des enfants, à l'école et en famille. Après, c'est trop tard. Malheureusement, je ne crois pas que nous soyons prêts pour ça.",
+      "vi": "Tôi nghĩ phải bắt đầu từ giáo dục trẻ em, ở trường và trong gia đình. Sau đó là quá muộn. Tiếc là tôi không tin chúng ta đã sẵn sàng cho điều đó."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.35",
+     "set": "b1"
+    }
+   },
+   {
+    "id": "s1",
+    "title": "Đọc: Enquête en ligne",
+    "say": [
+     "Trang **enquete-avenue.com**: tham gia khảo sát ý kiến và **kiếm tiền**, đăng ký **miễn phí**. Chủ đề: **công việc** (đáp án a).",
+     "Bài 3a: câu trả lời hợp với Richard là **3**. Bài 3b: *je pense que, je suis sûr que* + **indicatif**; *je ne crois pas que, j'aimerais bien que* + **subjonctif**."
+    ],
+    "lines": [
+     {
+      "who": "Trang web",
+      "fr": "Participez à des enquêtes d'opinion et gagnez de l'argent ! L'inscription est gratuite.",
+      "vi": "Hãy tham gia khảo sát ý kiến và kiếm tiền! Đăng ký miễn phí."
+     },
+     {
+      "who": "Trang web",
+      "fr": "Il est pour vous extrêmement important d'avoir un emploi avec : un très bon salaire, des collègues sympathiques, beaucoup de vacances, des activités intéressantes, un rôle utile pour la société…",
+      "vi": "Với bạn, có một công việc như sau là cực kỳ quan trọng: lương rất tốt, đồng nghiệp dễ mến, nhiều kỳ nghỉ, việc thú vị, vai trò có ích cho xã hội…"
+     },
+     {
+      "who": "Trang web",
+      "fr": "…beaucoup de responsabilités, peu de risque de chômage, la possibilité de rencontrer des gens, des horaires intéressants, la possibilité d'avoir une promotion.",
+      "vi": "…nhiều trách nhiệm, ít nguy cơ thất nghiệp, cơ hội gặp gỡ mọi người, giờ giấc thuận lợi, cơ hội thăng tiến."
+     },
+     {
+      "who": "Trả lời 2",
+      "fr": "Je ne suis pas vraiment d'accord. Je ne crois pas que ce soit la chose la plus importante.",
+      "vi": "Tôi không thật đồng ý. Tôi không nghĩ đó là điều quan trọng nhất."
+     },
+     {
+      "who": "Trả lời 3",
+      "fr": "Je ne suis pas du tout d'accord avec cette affirmation. Je suis sûr qu'il y a des valeurs plus importantes que ça dans le travail.",
+      "vi": "Tôi hoàn toàn không đồng ý. Tôi chắc rằng trong công việc có những giá trị quan trọng hơn."
+     },
+     {
+      "who": "Trả lời 4",
+      "fr": "Je ne sais pas. Peut-être oui. Mais j'aimerais bien que ce soit autre chose que le salaire qui donne envie d'aller travailler.",
+      "vi": "Tôi không biết. Có lẽ có. Nhưng tôi mong điều khiến người ta muốn đi làm là thứ gì đó khác ngoài lương."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.35",
+     "set": "r1"
+    }
+   },
+   {
+    "id": "s2",
+    "title": "Ngữ pháp: indicatif hay subjonctif",
+    "say": [
+     "Ý kiến, chắc chắn → **indicatif**. Nghi ngờ, mong muốn → **subjonctif**.",
+     "Bài 3, đáp án sách: **oblige, a, choisit, sois, saches, comprends**. Bài 4: **1c, 2b, 3a f, 4d e**."
+    ],
+    "grammar": "a2.grammar.indic_subj",
+    "practice": {
+     "grammar": "a2.grammar.indic_subj"
+    }
+   },
+   {
+    "id": "s3",
+    "title": "Nói: À vous !",
+    "say": [
+     "**Bài 6**: cùng bạn trả lời bảng câu hỏi của trang web (điều gì quan trọng với bạn trong công việc) và giải thích."
+    ],
+    "lines": [
+     {
+      "who": "Trả lời mẫu",
+      "fr": "Je suis totalement d'accord pour les collègues sympathiques. Je pense qu'on travaille mieux dans une bonne ambiance.",
+      "vi": "Tôi hoàn toàn đồng ý về đồng nghiệp dễ mến. Tôi nghĩ làm việc trong không khí tốt thì hiệu quả hơn."
+     },
+     {
+      "who": "Trả lời mẫu",
+      "fr": "Je ne crois pas que les responsabilités soient très importantes pour moi.",
+      "vi": "Tôi không nghĩ trách nhiệm là điều quá quan trọng với tôi."
+     }
+    ],
+    "checklist": [
+     "Mình nói được mình đồng ý ở mức nào",
+     "Mình dùng được je pense que và je ne crois pas que"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Phát âm: Quel ton ?",
+    "say": [
+     "Cùng một câu đọc hai lần với **cảm xúc khác nhau**.",
+     "Đáp án sách: 1a nghi ngờ, 1b giận; 2a nghi ngờ, 2b giận; 3a than phiền, 3b giận; 4a nghi ngờ, 4b giận; 5a than phiền, 5b nghi ngờ; 6a giận, 6b vui; 7a giận, 7b nghi ngờ; 8a giận, 8b vui; 9a vui, 9b nghi ngờ."
+    ],
+    "audios": [
+     {
+      "label": "Quel ton ?",
+      "audio": "a2/l35/c2-34.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Câu 1",
+      "fr": "Ce n'est pas possible !",
+      "vi": "a: nghi ngờ; b: giận"
+     },
+     {
+      "who": "Câu 2",
+      "fr": "Ça ne va pas ?",
+      "vi": "a: nghi ngờ; b: giận"
+     },
+     {
+      "who": "Câu 3",
+      "fr": "C'est toujours la même chose !",
+      "vi": "a: than phiền; b: giận"
+     },
+     {
+      "who": "Câu 4",
+      "fr": "Ce n'est pas vrai !",
+      "vi": "a: nghi ngờ; b: giận"
+     },
+     {
+      "who": "Câu 5",
+      "fr": "Encore !",
+      "vi": "a: than phiền; b: nghi ngờ"
+     },
+     {
+      "who": "Câu 6",
+      "fr": "Je suis ravi !",
+      "vi": "a: giận; b: vui"
+     },
+     {
+      "who": "Câu 7",
+      "fr": "Tu crois !",
+      "vi": "a: giận; b: nghi ngờ"
+     },
+     {
+      "who": "Câu 8",
+      "fr": "Bien sûr !",
+      "vi": "a: giận; b: vui"
+     },
+     {
+      "who": "Câu 9",
+      "fr": "Tu l'as fait !",
+      "vi": "a: vui; b: nghi ngờ"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.35",
+     "set": "p1"
+    }
+   },
+   {
+    "id": "s4",
+    "title": "Tổng kết",
+    "say": [
+     "Bài này: phỏng vấn **Richard** về tiền và tình đoàn kết, khảo sát về **công việc**; **indicatif hay subjonctif** sau động từ chỉ ý kiến, nghi ngờ, mong muốn; ngữ điệu cảm xúc."
+    ],
+    "checklist": [
+     "Mình hiểu ý kiến của Richard",
+     "Mình nói được đồng ý hay không đồng ý",
+     "Mình chọn đúng indicatif hay subjonctif",
+     "Mình nghe ra cảm xúc qua ngữ điệu"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.indic_subj",
+   "title_vi": "Thức chỉ định hay giả định?",
+   "title_fr": "Indicatif ou subjonctif ?",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Ý kiến, sự chắc chắn → indicatif",
+     "p": [
+      "*je pense que, je suis sûr(e) / certain(e) que, il est certain que, j'ai l'impression que, je crois que* + **indicatif**."
+     ],
+     "table": {
+      "head": [
+       "Câu",
+       "Thức"
+      ],
+      "rows": [
+       [
+        "Je pense que c'**est** un peu excessif.",
+        "indicatif"
+       ],
+       [
+        "Je suis certaine qu'il y **a** encore beaucoup de solidarité.",
+        "indicatif"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "2. Nghi ngờ, mong muốn → subjonctif",
+     "p": [
+      "*je ne crois pas que, je ne pense pas que, j'aimerais (bien) que, ce serait bien que, il faut que, il vaudrait mieux que* + **subjonctif**."
+     ],
+     "table": {
+      "head": [
+       "Câu",
+       "Thức"
+      ],
+      "rows": [
+       [
+        "Je ne crois pas que ce **soit** possible.",
+        "subjonctif"
+       ],
+       [
+        "Ce serait bien que l'argent **prenne** moins de place.",
+        "subjonctif"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "3. Ghi nhớ",
+     "p": [
+      "**penser, croire** khẳng định → indicatif; **phủ định** → subjonctif: *Je pense qu'il* **vient**. / *Je ne pense pas qu'il* **vienne**.",
+      ":idea: Subjonctif của être: *que je sois, que tu sois, qu'il soit, que nous soyons*. Của savoir: *que tu saches*. Của pouvoir: *qu'il puisse*."
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.indic_subj.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.indic_subj",
+   "demo": true,
+   "prompt_vi": "Ví dụ: Je pense que c'(être) … important d'avoir un bon salaire.",
+   "answers": [
+    "est"
+   ],
+   "wrong": {
+    "soit": {
+     "kind": "grammar",
+     "why": "Je pense que (khẳng định) đi với indicatif."
+    }
+   },
+   "explain": "**Je pense que** + indicatif: *c'***est**."
+  },
+  {
+   "id": "a2.ex.indic_subj.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.indic_subj",
+   "demo": true,
+   "prompt_vi": "Ví dụ: Je ne crois pas que ce (être) … la chose la plus importante.",
+   "answers": [
+    "soit"
+   ],
+   "wrong": {
+    "est": {
+     "kind": "grammar",
+     "why": "Je ne crois pas que (phủ định, nghi ngờ) đi với subjonctif."
+    }
+   },
+   "explain": "**Je ne crois pas que** + subjonctif: *ce* **soit**."
+  },
+  {
+   "id": "a2.ex.indic_subj.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.indic_subj",
+   "prompt_vi": "Bài 3: Selon moi, il faudrait qu'on (obliger) … les chômeurs à accepter un emploi.",
+   "answers": [
+    "oblige"
+   ],
+   "explain": "Đáp án sách: **oblige** (subjonctif présent, sau *il faudrait que*)."
+  },
+  {
+   "id": "a2.ex.indic_subj.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.indic_subj",
+   "prompt_vi": "Bài 3: Je suis sûr qu'il y en (avoir) … qui préfèrent rester au chômage.",
+   "answers": [
+    "a"
+   ],
+   "wrong": {
+    "ait": {
+     "kind": "grammar",
+     "why": "Je suis sûr que diễn đạt sự chắc chắn, dùng indicatif."
+    }
+   },
+   "explain": "Đáp án sách: **a** (indicatif, sau *je suis sûr que*)."
+  },
+  {
+   "id": "a2.ex.indic_subj.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.indic_subj",
+   "prompt_vi": "Bài 3: Tu crois qu'on (choisir) … d'être au chômage, peut-être ?",
+   "answers": [
+    "choisit"
+   ],
+   "wrong": {
+    "choisisse": {
+     "kind": "grammar",
+     "why": "Đáp án sách dùng indicatif sau Tu crois que."
+    }
+   },
+   "explain": "Đáp án sách: **choisit** (indicatif présent)."
+  },
+  {
+   "id": "a2.ex.indic_subj.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.indic_subj",
+   "prompt_vi": "Bài 3: J'aimerais bien que tu y (être) … un jour, juste pour voir.",
+   "answers": [
+    "sois"
+   ],
+   "wrong": {
+    "es": {
+     "kind": "grammar",
+     "why": "J'aimerais que diễn đạt mong muốn, dùng subjonctif."
+    }
+   },
+   "explain": "Đáp án sách: **sois** (subjonctif, sau *j'aimerais bien que*)."
+  },
+  {
+   "id": "a2.ex.indic_subj.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.indic_subj",
+   "prompt_vi": "Bài 3: Je n'ai pas l'impression que tu (savoir) … vraiment ce que c'est.",
+   "answers": [
+    "saches"
+   ],
+   "wrong": {
+    "sais": {
+     "kind": "grammar",
+     "why": "Câu phủ định diễn đạt nghi ngờ, dùng subjonctif."
+    }
+   },
+   "explain": "Đáp án sách: **saches** (subjonctif, phủ định *je n'ai pas l'impression que*)."
+  },
+  {
+   "id": "a2.ex.indic_subj.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.indic_subj",
+   "prompt_vi": "Bài 3: Je pense que tu ne (comprendre) … pas ce que je veux dire.",
+   "answers": [
+    "comprends"
+   ],
+   "wrong": {
+    "comprennes": {
+     "kind": "grammar",
+     "why": "Je pense que (khẳng định) đi với indicatif."
+    }
+   },
+   "explain": "Đáp án sách: **comprends** (indicatif)."
+  },
+  {
+   "id": "a2.ex.indic_subj.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.indic_subj",
+   "prompt_vi": "Bài 4: Je pense que les gens … (a puisse aider, b trouviez, c sont prêts à travailler plus)",
+   "answers": [
+    "c"
+   ],
+   "explain": "Đáp án sách: **1c**: *Je pense que les gens* **sont** *prêts…* (indicatif)."
+  },
+  {
+   "id": "a2.ex.indic_subj.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.indic_subj",
+   "prompt_vi": "Bài 4: Il vaudrait mieux que vous … (a puisse aider, b trouviez un travail bien payé, c sont prêts)",
+   "answers": [
+    "b"
+   ],
+   "explain": "Đáp án sách: **2b**: *que vous* **trouviez** (subjonctif)."
+  },
+  {
+   "id": "a2.ex.indic_subj.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.indic_subj",
+   "prompt_vi": "Bài 4: Je ne crois pas que le gouvernement … (hai đáp án: a puisse aider tout le monde, d vit aujourd'hui…, f prenne toujours les bonnes décisions)",
+   "answers": [
+    "a f",
+    "a, f",
+    "af",
+    "a,f"
+   ],
+   "explain": "Đáp án sách: **3a, f** (subjonctif)."
+  },
+  {
+   "id": "a2.ex.indic_subj.10",
+   "topic": "verbs",
+   "grammar": "a2.grammar.indic_subj",
+   "prompt_vi": "Bài 4: Il est certain qu'on … (hai đáp án: a puisse, d vit aujourd'hui dans un monde où la réussite est importante, e a tous rêvé un jour d'être riche, f prenne)",
+   "answers": [
+    "d e",
+    "d, e",
+    "de",
+    "d,e"
+   ],
+   "explain": "Đáp án sách: **4d, e** (indicatif)."
+  },
+  {
+   "id": "a2.ex.indic_subj.11",
+   "topic": "verbs",
+   "grammar": "a2.grammar.indic_subj",
+   "prompt_vi": "Bài 5: Les choses vont changer, j'en suis sûr. → Je suis sûr que …",
+   "answers": [
+    "les choses vont changer"
+   ],
+   "explain": "Đáp án sách: *Je suis sûr que* **les choses vont changer**."
+  },
+  {
+   "id": "a2.ex.indic_subj.12",
+   "topic": "verbs",
+   "grammar": "a2.grammar.indic_subj",
+   "prompt_vi": "Bài 5: Un jour, la réussite ne sera plus une valeur importante. Ce serait bien, non ? → Ce serait bien que, un jour, la réussite ne … plus une valeur importante.",
+   "answers": [
+    "soit"
+   ],
+   "wrong": {
+    "sera": {
+     "kind": "grammar",
+     "why": "Ce serait bien que diễn đạt mong muốn, dùng subjonctif."
+    }
+   },
+   "explain": "Đáp án sách: *ne* **soit** *plus* (subjonctif)."
+  },
+  {
+   "id": "a2.ex.indic_subj.13",
+   "topic": "verbs",
+   "grammar": "a2.grammar.indic_subj",
+   "prompt_vi": "Bài 5: Il n'y a plus de solidarité, j'ai l'impression. → J'ai l'impression qu'il n'y … plus de solidarité.",
+   "answers": [
+    "a"
+   ],
+   "explain": "Đáp án sách: *J'ai l'impression qu'il n'y* **a** *plus de solidarité* (indicatif)."
+  },
+  {
+   "id": "a2.ex.indic_subj.14",
+   "topic": "verbs",
+   "grammar": "a2.grammar.indic_subj",
+   "prompt_vi": "Bài 5: On peut aider tout le monde ? Il le faut absolument ! → Il faut absolument que l'on … aider tout le monde.",
+   "answers": [
+    "puisse"
+   ],
+   "wrong": {
+    "peut": {
+     "kind": "grammar",
+     "why": "Il faut que luôn đi với subjonctif."
+    }
+   },
+   "explain": "Đáp án sách: *que l'on* **puisse** *aider tout le monde*."
+  },
+  {
+   "id": "a2.ex.indic_subj.15",
+   "topic": "verbs",
+   "grammar": "a2.grammar.indic_subj",
+   "prompt_vi": "Bài 5: Certains choisissent d'être au chômage ? Je ne le pense pas. → Je ne pense pas que certains … d'être au chômage.",
+   "answers": [
+    "choisissent"
+   ],
+   "explain": "Đáp án sách: **choisissent** (subjonctif; hình thức giống indicatif ở ngôi ils)."
+  },
+  {
+   "id": "a2.ex.l35.b1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "b1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: đây là loại tài liệu gì?",
+   "answers": [
+    "une interview",
+    "interview",
+    "phỏng vấn",
+    "un entretien"
+   ],
+   "explain": "Đáp án sách: **une interview**."
+  },
+  {
+   "id": "a2.ex.l35.b1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "b1",
+   "prompt_vi": "Richard làm gì?",
+   "answers": [
+    "bénévole",
+    "bénévole à l'association Partage",
+    "il travaille à l'association Partage",
+    "tình nguyện viên"
+   ],
+   "explain": "Đáp án sách: *Richard est* **bénévole à l'association Partage**."
+  },
+  {
+   "id": "a2.ex.l35.b1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "b1",
+   "prompt_vi": "Bài 2: Nhà báo hỏi anh nghĩ gì về (1 xã hội hiện nay, 2 công việc của anh, 3 báo chí)",
+   "answers": [
+    "1"
+   ],
+   "explain": "Đáp án sách: **a1**."
+  },
+  {
+   "id": "a2.ex.l35.b1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "b1",
+   "prompt_vi": "Trong công việc, anh thường gặp (1 thanh thiếu niên, 2 người nghèo, 3 người nổi tiếng)",
+   "answers": [
+    "2"
+   ],
+   "explain": "Đáp án sách: **b2**: *des personnes défavorisées*."
+  },
+  {
+   "id": "a2.ex.l35.b1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "b1",
+   "prompt_vi": "Anh nghĩ tiền rất quan trọng (1 trong thế giới ngày nay, 2 để hạnh phúc, 3 để giúp người khác)",
+   "answers": [
+    "1"
+   ],
+   "explain": "Đáp án sách: **c1**."
+  },
+  {
+   "id": "a2.ex.l35.b1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "b1",
+   "prompt_vi": "Theo anh, truyền thông quan tâm trước hết đến (1 chính khách, 2 tương lai hành tinh, 3 người giàu)",
+   "answers": [
+    "3"
+   ],
+   "explain": "Đáp án sách: **d3**."
+  },
+  {
+   "id": "a2.ex.l35.b1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "b1",
+   "prompt_vi": "Giá trị anh nêu, quan trọng hơn tiền: (1 gia đình, 2 công việc, 3 sự đoàn kết)",
+   "answers": [
+    "3"
+   ],
+   "explain": "Đáp án sách: **e3** *la solidarité*."
+  },
+  {
+   "id": "a2.ex.l35.b1.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "b1",
+   "prompt_vi": "Nhà báo (1 không thật đồng ý với anh, 2 hoàn toàn đồng ý)",
+   "answers": [
+    "1"
+   ],
+   "explain": "Đáp án sách: **f1**."
+  },
+  {
+   "id": "a2.ex.l35.b1.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "b1",
+   "prompt_vi": "Để thay đổi lối nghĩ, theo anh phải bắt đầu từ (1 chính trị, 2 giáo dục, 3 các hiệp hội)",
+   "answers": [
+    "2"
+   ],
+   "explain": "Đáp án sách: **g2** *l'éducation*."
+  },
+  {
+   "id": "a2.ex.l35.r1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "r1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: trên trang web có thể làm gì?",
+   "answers": [
+    "donner son avis",
+    "participer à des enquêtes d'opinion",
+    "cho ý kiến",
+    "tham gia khảo sát"
+   ],
+   "explain": "Đáp án sách: **donner son avis**."
+  },
+  {
+   "id": "a2.ex.l35.r1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "r1",
+   "prompt_vi": "Đăng ký mất bao nhiêu tiền?",
+   "answers": [
+    "rien",
+    "gratuite",
+    "c'est gratuit",
+    "miễn phí",
+    "0"
+   ],
+   "explain": "Đáp án sách: *L'inscription est* **gratuite**."
+  },
+  {
+   "id": "a2.ex.l35.r1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "r1",
+   "prompt_vi": "Trang web mời gì để người dùng tham gia?",
+   "answers": [
+    "gagner de l'argent",
+    "de l'argent",
+    "kiếm tiền"
+   ],
+   "explain": "Đáp án sách: *gagnez* **de l'argent**."
+  },
+  {
+   "id": "a2.ex.l35.r1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "r1",
+   "prompt_vi": "Chủ đề chính của cuộc khảo sát: (a le travail, b l'argent, c la réussite, d le bonheur)",
+   "answers": [
+    "a"
+   ],
+   "explain": "Đáp án sách: **a le travail**."
+  },
+  {
+   "id": "a2.ex.l35.r1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "r1",
+   "prompt_vi": "Bài 3a: câu trả lời nào hợp với ý kiến của Richard về « un très bon salaire »? (1, 2, 3 hay 4)",
+   "answers": [
+    "3"
+   ],
+   "explain": "Đáp án sách: **3**: *Je ne suis pas du tout d'accord… Je suis sûr qu'il y a des valeurs plus importantes*."
+  },
+  {
+   "id": "a2.ex.l35.r1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "r1",
+   "prompt_vi": "Bài 3b: « Je suis sûr que » đi với thức nào?",
+   "answers": [
+    "indicatif",
+    "l'indicatif"
+   ],
+   "explain": "Đáp án sách: *Je suis sûr que* + **indicatif**."
+  },
+  {
+   "id": "a2.ex.l35.r1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "r1",
+   "prompt_vi": "Bài 3b: « J'aimerais bien que » đi với thức nào?",
+   "answers": [
+    "subjonctif",
+    "le subjonctif"
+   ],
+   "explain": "Đáp án sách: *J'aimerais bien que* + **subjonctif**."
+  },
+  {
+   "id": "a2.ex.l35.r1.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "r1",
+   "prompt_vi": "Bài 3c: trong lời Richard, tìm câu nghi ngờ: Malheureusement, je ne crois pas que nous … prêts pour ça.",
+   "answers": [
+    "soyons"
+   ],
+   "explain": "Đáp án sách: *je ne crois pas que nous* **soyons** *prêts*."
+  },
+  {
+   "id": "a2.ex.l35.p1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "p1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: mỗi câu được đọc hai lần, a và b, với hai cảm xúc khác nhau. Các cảm xúc trong đáp án sách là doute, colère, plainte và sentiment …",
+   "answers": [
+    "heureux"
+   ],
+   "explain": "Đáp án sách dùng: **doute** (nghi ngờ), **colère** (giận), **plainte** (than phiền), **sentiment heureux** (vui)."
+  },
+  {
+   "id": "a2.ex.l35.p1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "p1",
+   "prompt_vi": "Câu 1 « Ce n'est pas possible ! », lần a: cảm xúc gì? (doute, colère, plainte, sentiment heureux)",
+   "answers": [
+    "doute",
+    "nghi ngờ"
+   ],
+   "explain": "Đáp án sách: **1a doute**, 1b colère."
+  },
+  {
+   "id": "a2.ex.l35.p1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "p1",
+   "prompt_vi": "Câu 2 « Ça ne va pas ? », lần a: cảm xúc gì? (doute, colère, plainte, sentiment heureux)",
+   "answers": [
+    "doute",
+    "nghi ngờ"
+   ],
+   "explain": "Đáp án sách: **2a doute**, 2b colère."
+  },
+  {
+   "id": "a2.ex.l35.p1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "p1",
+   "prompt_vi": "Câu 3 « C'est toujours la même chose ! », lần a: cảm xúc gì? (doute, colère, plainte, sentiment heureux)",
+   "answers": [
+    "plainte",
+    "than phiền"
+   ],
+   "explain": "Đáp án sách: **3a plainte**, 3b colère."
+  },
+  {
+   "id": "a2.ex.l35.p1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "p1",
+   "prompt_vi": "Câu 4 « Ce n'est pas vrai ! », lần a: cảm xúc gì? (doute, colère, plainte, sentiment heureux)",
+   "answers": [
+    "doute",
+    "nghi ngờ"
+   ],
+   "explain": "Đáp án sách: **4a doute**, 4b colère."
+  },
+  {
+   "id": "a2.ex.l35.p1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "p1",
+   "prompt_vi": "Câu 5 « Encore ! », lần a: cảm xúc gì? (doute, colère, plainte, sentiment heureux)",
+   "answers": [
+    "plainte",
+    "than phiền"
+   ],
+   "explain": "Đáp án sách: **5a plainte**, 5b doute."
+  },
+  {
+   "id": "a2.ex.l35.p1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.35",
+   "set": "p1",
+   "prompt_vi": "Câu 6 « Je suis ravi ! », lần a: cảm xúc gì? (doute, colère, plainte, sentiment heureux)",
+   "answers": [
+    "colère",
+    "giận"
+   ],
+   "explain": "Đáp án sách: **6a colère**, 6b sentiment heureux."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.solidarite",
+   "fr": "solidarité",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "tình đoàn kết",
+   "example": {
+    "fr": "des valeurs comme la solidarité",
+    "vi": "những giá trị như tình đoàn kết"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L35"
+  },
+  {
+   "id": "a2.vocab.valeur",
+   "fr": "valeur",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "giá trị",
+   "example": {
+    "fr": "Questions de valeurs",
+    "vi": "Câu hỏi về giá trị"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L35"
+  },
+  {
+   "id": "a2.vocab.mentalite",
+   "fr": "mentalité",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "lối nghĩ",
+   "example": {
+    "fr": "changer les mentalités",
+    "vi": "thay đổi lối nghĩ"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L35"
+  },
+  {
+   "id": "a2.vocab.education",
+   "fr": "éducation",
+   "article": "l'",
+   "gender": "f",
+   "pos": "n",
+   "vi": "giáo dục",
+   "example": {
+    "fr": "l'éducation des enfants",
+    "vi": "giáo dục trẻ em"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L35"
+  },
+  {
+   "id": "a2.vocab.defavorise",
+   "fr": "défavorisé",
+   "pos": "adj",
+   "vi": "thiệt thòi, khó khăn",
+   "example": {
+    "fr": "les personnes défavorisées",
+    "vi": "người khó khăn"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L35"
+  },
+  {
+   "id": "a2.vocab.financier",
+   "fr": "financier",
+   "pos": "adj",
+   "vi": "tài chính",
+   "example": {
+    "fr": "des situations financières difficiles",
+    "vi": "hoàn cảnh tài chính khó khăn"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L35"
+  },
+  {
+   "id": "a2.vocab.actuel",
+   "fr": "actuel",
+   "pos": "adj",
+   "vi": "hiện nay",
+   "example": {
+    "fr": "la société actuelle",
+    "vi": "xã hội hiện nay"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L35"
+  },
+  {
+   "id": "a2.vocab.excessif",
+   "fr": "excessif",
+   "pos": "adj",
+   "vi": "quá đáng",
+   "example": {
+    "fr": "C'est un peu excessif.",
+    "vi": "Hơi quá đáng."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L35"
+  },
+  {
+   "id": "a2.vocab.responsabilite",
+   "fr": "responsabilité",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "trách nhiệm",
+   "example": {
+    "fr": "beaucoup de responsabilités",
+    "vi": "nhiều trách nhiệm"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L35"
+  },
+  {
+   "id": "a2.vocab.chomage",
+   "fr": "chômage",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "thất nghiệp",
+   "example": {
+    "fr": "peu de risque de chômage",
+    "vi": "ít nguy cơ thất nghiệp"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L35"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.réaliser",
+   "inf": "réaliser",
+   "vi": "nhận ra; thực hiện",
+   "examples": {
+    "present": {
+     "fr": "Je réalise que c'est important.",
+     "vi": "Tôi nhận ra điều đó quan trọng."
+    },
+    "futur_proche": {
+     "fr": "Tu vas réaliser ton rêve.",
+     "vi": "Bạn sẽ thực hiện được ước mơ."
+    },
+    "passe_compose": {
+     "fr": "Il a réalisé son erreur.",
+     "vi": "Anh ấy đã nhận ra lỗi."
+    },
+    "imparfait": {
+     "fr": "Elle ne réalisait pas la chance qu'elle avait.",
+     "vi": "Cô ấy không nhận ra mình may mắn."
+    },
+    "futur_simple": {
+     "fr": "Un jour, ils réaliseront.",
+     "vi": "Một ngày họ sẽ nhận ra."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "réalise",
+     "tu": "réalises",
+     "il": "réalise",
+     "nous": "réalisons",
+     "vous": "réalisez",
+     "ils": "réalisent"
+    },
+    "passe_compose": {
+     "je": "ai réalisé",
+     "tu": "as réalisé",
+     "il": "a réalisé",
+     "nous": "avons réalisé",
+     "vous": "avez réalisé",
+     "ils": "ont réalisé"
+    },
+    "imparfait": {
+     "je": "réalisais",
+     "tu": "réalisais",
+     "il": "réalisait",
+     "nous": "réalisions",
+     "vous": "réalisiez",
+     "ils": "réalisaient"
+    },
+    "futur_simple": {
+     "je": "réaliserai",
+     "tu": "réaliseras",
+     "il": "réalisera",
+     "nous": "réaliserons",
+     "vous": "réaliserez",
+     "ils": "réaliseront"
+    },
+    "futur_proche": {
+     "je": "vais réaliser",
+     "tu": "vas réaliser",
+     "il": "va réaliser",
+     "nous": "allons réaliser",
+     "vous": "allez réaliser",
+     "ils": "vont réaliser"
+    }
+   },
+   "pp": "réalisé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.aider",
+   "inf": "aider",
+   "vi": "giúp",
+   "examples": {
+    "present": {
+     "fr": "L'association aide les personnes défavorisées.",
+     "vi": "Hiệp hội giúp người khó khăn."
+    },
+    "futur_proche": {
+     "fr": "Je vais t'aider.",
+     "vi": "Tôi sẽ giúp bạn."
+    },
+    "passe_compose": {
+     "fr": "Elle m'a beaucoup aidé.",
+     "vi": "Cô ấy đã giúp tôi nhiều."
+    },
+    "imparfait": {
+     "fr": "Il aidait ses voisins.",
+     "vi": "Ông ấy từng giúp hàng xóm."
+    },
+    "futur_simple": {
+     "fr": "Nous aiderons les autres.",
+     "vi": "Chúng tôi sẽ giúp người khác."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "aide",
+     "tu": "aides",
+     "il": "aide",
+     "nous": "aidons",
+     "vous": "aidez",
+     "ils": "aident"
+    },
+    "passe_compose": {
+     "je": "ai aidé",
+     "tu": "as aidé",
+     "il": "a aidé",
+     "nous": "avons aidé",
+     "vous": "avez aidé",
+     "ils": "ont aidé"
+    },
+    "imparfait": {
+     "je": "aidais",
+     "tu": "aidais",
+     "il": "aidait",
+     "nous": "aidions",
+     "vous": "aidiez",
+     "ils": "aidaient"
+    },
+    "futur_simple": {
+     "je": "aiderai",
+     "tu": "aideras",
+     "il": "aidera",
+     "nous": "aiderons",
+     "vous": "aiderez",
+     "ils": "aideront"
+    },
+    "futur_proche": {
+     "je": "vais aider",
+     "tu": "vas aider",
+     "il": "va aider",
+     "nous": "allons aider",
+     "vous": "allez aider",
+     "ils": "vont aider"
+    }
+   },
+   "pp": "aidé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.exister",
+   "inf": "exister",
+   "vi": "tồn tại",
+   "examples": {
+    "present": {
+     "fr": "La solidarité existe encore.",
+     "vi": "Tình đoàn kết vẫn còn."
+    },
+    "futur_proche": {
+     "fr": "Ce problème va exister longtemps.",
+     "vi": "Vấn đề này sẽ còn lâu."
+    },
+    "passe_compose": {
+     "fr": "Ce métier a toujours existé.",
+     "vi": "Nghề này đã luôn tồn tại."
+    },
+    "imparfait": {
+     "fr": "Internet n'existait pas.",
+     "vi": "Hồi đó chưa có Internet."
+    },
+    "futur_simple": {
+     "fr": "Ces associations n'existeront plus.",
+     "vi": "Các hiệp hội đó sẽ không còn."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "existe",
+     "tu": "existes",
+     "il": "existe",
+     "nous": "existons",
+     "vous": "existez",
+     "ils": "existent"
+    },
+    "passe_compose": {
+     "je": "ai existé",
+     "tu": "as existé",
+     "il": "a existé",
+     "nous": "avons existé",
+     "vous": "avez existé",
+     "ils": "ont existé"
+    },
+    "imparfait": {
+     "je": "existais",
+     "tu": "existais",
+     "il": "existait",
+     "nous": "existions",
+     "vous": "existiez",
+     "ils": "existaient"
+    },
+    "futur_simple": {
+     "je": "existerai",
+     "tu": "existeras",
+     "il": "existera",
+     "nous": "existerons",
+     "vous": "existerez",
+     "ils": "existeront"
+    },
+    "futur_proche": {
+     "je": "vais exister",
+     "tu": "vas exister",
+     "il": "va exister",
+     "nous": "allons exister",
+     "vous": "allez exister",
+     "ils": "vont exister"
+    }
+   },
+   "pp": "existé",
+   "aux": "avoir"
+  }
+ ]
+}

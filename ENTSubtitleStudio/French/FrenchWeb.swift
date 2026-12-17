@@ -46,10 +46,11 @@ final class FrenchSchemeHandler: NSObject, WKURLSchemeHandler {
         let rel = String(path.drop(while: { $0 == "/" }))
         // Chỉ cho đọc tệp nằm trong thư mục Taxi2 (ưu tiên) hoặc FrenchA1.
         guard let file = Self.file(rel, in: overlay) ?? Self.file(rel, in: root),
-              let data = try? Data(contentsOf: file, options: .mappedIfSafe) else {
+              let raw = try? Data(contentsOf: file, options: .mappedIfSafe) else {
             respond(task, url: url, status: 404, type: "text/plain", body: Data("Không có tệp".utf8))
             return
         }
+        let data = TaxiBooks.markContent(raw, path: rel)
         let type = Self.mime(file.pathExtension)
         if let range = task.request.value(forHTTPHeaderField: "Range"),
            let r = Self.parseRange(range, size: data.count) {

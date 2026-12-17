@@ -636,7 +636,7 @@ struct FrenchPracticeRow: View {
                         .font(.system(size: w * 0.32, weight: .bold)).foregroundColor(.white.opacity(0.13))
                         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomTrailing).padding(10)
                     VStack(alignment: .leading, spacing: 2) {
-                        Text(l.number == nil ? "BÀI MẪU" : "LEÇON \(l.badge)").font(.system(size: 12, weight: .heavy)).opacity(0.85)
+                        Text(l.number == nil ? "BÀI MẪU" : "TAXI \(l.book)! · LEÇON \(l.badge)").font(.system(size: 12, weight: .heavy)).opacity(0.85)
                         Text("\(n) câu").font(.system(size: 22, weight: .black))
                     }
                     .padding(10)

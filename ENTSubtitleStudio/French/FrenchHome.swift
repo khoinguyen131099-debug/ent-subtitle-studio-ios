@@ -45,7 +45,8 @@ enum FrenchCatalog {
         let id = o["id"] as? String ?? ""
         let steps = (o["steps"] as? [[String: Any]] ?? []).compactMap { $0["id"] as? String }
         return FrenchLesson(id: id, number: Int(id.components(separatedBy: ".").last ?? ""),
-                            titleVi: o["title_vi"] as? String ?? id, titleFr: o["title_fr"] as? String ?? "",
+                            titleVi: TaxiBooks.mark(o["title_vi"] as? String ?? id, book: id.hasPrefix("a2.") ? 2 : 1),
+                            titleFr: TaxiBooks.mark(o["title_fr"] as? String ?? "", book: id.hasPrefix("a2.") ? 2 : 1),
                             minutes: o["minutes"] as? Int ?? 0, steps: steps)
     }
     .sorted { ($0.book, $0.number ?? 10_000, $0.id) < ($1.book, $1.number ?? 10_000, $1.id) }
@@ -517,7 +518,7 @@ struct FrenchHome: View {
             LazyVGrid(columns: [GridItem(.adaptive(minimum: wide ? 240 : 150), spacing: 10)], spacing: 10) {
                 tile("Thẻ từ vựng", "\(FrenchCatalog.vocabCount) từ, lật thẻ", "rectangle.on.rectangle.angled", 0, "#/flashcards")
                 if let f = nav.featured, TuLuyen.items[f.id] != nil {
-                    tile("Tự luyện chấm điểm", "Leçon \(f.badge), \(TuLuyen.items[f.id]?.count ?? 0) câu", "pencil.and.list.clipboard", 6, "") {
+                    tile("Tự luyện chấm điểm", "Taxi \(f.book)! · Leçon \(f.badge), \(TuLuyen.items[f.id]?.count ?? 0) câu", "pencil.and.list.clipboard", 6, "") {
                         nav.practice = PracticeTarget(id: f.id)
                     }
                 }

@@ -16,6 +16,17 @@ if missing: sys.exit('Thiếu Leçon: %s' % missing)
 # Taxi 2!: a2.lesson.N, xếp sau Taxi 1! theo số bài.
 order += sorted({i for i in ids if i.startswith('a2.lesson.')}, key=lambda i: int(i.split('.')[-1]))
 lessons.sort(key=lambda l: order.index(l['lesson']))
+# Ghi rõ quyển sau mỗi "Leçon N" trong đề, dịch và giải thích (giống TaxiBooks.mark của app).
+import re
+core = r"(Leçons? (?>\d+(?:\s*(?:đến|à|và|–|-|,)\s*\d+)*))"
+inner = re.compile(r"\(" + core + r"\)")            # "(Leçon 7)" → "(Leçon 7, Taxi 2!)"
+pat = re.compile(core + r"(?!\s*(?:\(|,\s*)Taxi)")  # "Leçon 7" → "Leçon 7 (Taxi 2!)"
+for l in lessons:
+    b = 2 if l['lesson'].startswith('a2.') else 1
+    for it in l['items']:
+        for k in ('q', 'vi', 'why'):
+            t = inner.sub(lambda m: '(%s, Taxi %d!)' % (m.group(1), b), it[k])
+            it[k] = pat.sub(lambda m: m.group(1) + ' (Taxi %d!)' % b, t)
 total = 0
 for l in lessons:
     for it in l['items']:

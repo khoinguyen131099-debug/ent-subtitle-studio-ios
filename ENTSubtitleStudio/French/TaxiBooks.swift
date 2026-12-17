@@ -4,6 +4,29 @@
 import Foundation
 
 enum TaxiBooks {
+    /// Ghi rõ quyển sau mỗi "Leçon N" (người dùng: "phân loại rõ lecon nào của taxi nào"):
+    /// "Leçon 5: …" thành "Leçon 5 (Taxi 1!): …", "Leçon 13 đến 16" thành "Leçon 13 đến 16 (Taxi 2!)".
+    /// Chỗ đã ghi "(Taxi …" thì để nguyên. Số đứng ngay sau chữ Leçon nên app vẫn lấy đúng số bài.
+    private static let core = #"(Leçons? (?>\d+(?:\s*(?:đến|à|và|–|-|,)\s*\d+)*))"#
+    /// "(Leçon 7)" thành "(Leçon 7, Taxi 2!)" cho khỏi hai lớp ngoặc.
+    private static let innerRegex = try! NSRegularExpression(pattern: #"\("# + core + #"\)"#)
+    private static let leconRegex = try! NSRegularExpression(pattern: core + #"(?!\s*(?:\(|,\s*)Taxi)"#)
+
+    static func mark(_ text: String, book: Int) -> String {
+        guard text.contains("Leçon") else { return text }
+        let a = innerRegex.stringByReplacingMatches(in: text, range: NSRange(text.startIndex..., in: text),
+                                                    withTemplate: "($1, Taxi \(book)!)")
+        return leconRegex.stringByReplacingMatches(in: a, range: NSRange(a.startIndex..., in: a),
+                                                   withTemplate: "$1 (Taxi \(book)!)")
+    }
+
+    /// Tệp nội dung của trang học: content/a1 là Taxi 1!, content/a2 là Taxi 2!.
+    static func markContent(_ data: Data, path rel: String) -> Data {
+        let book = rel.hasPrefix("content/a1/") ? 1 : rel.hasPrefix("content/a2/") ? 2 : 0
+        guard book > 0, rel.hasSuffix(".json"), let s = String(data: data, encoding: .utf8) else { return data }
+        return Data(mark(s, book: book).utf8)
+    }
+
     static let webScript = #"""
     (function () {
       if (window.__entBooks) return; window.__entBooks = true;

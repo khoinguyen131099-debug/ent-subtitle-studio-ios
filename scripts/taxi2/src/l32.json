@@ -1,0 +1,1040 @@
+{
+ "lesson": {
+  "id": "a2.lesson.32",
+  "tag": "Leçon 32 (Taxi 2!)",
+  "title_vi": "Leçon 32 (Taxi 2!): Thơ về những thành phố",
+  "title_fr": "Leçon 32 : La poésie des villes",
+  "minutes": 60,
+  "summary": "Hai bài thơ năm 1913: **Blaise Cendrars** nhớ Moscou năm mười sáu tuổi, **Valery Larbaud** nhớ những thành phố như nhớ những mối tình. Nói về một nơi mình yêu và viết bài thơ theo mẫu của Natalia.",
+  "goals": [
+   "Đọc hiểu hai bài thơ về thành phố",
+   "Tìm nơi chốn và chủ đề trong thơ",
+   "Kể lần đầu đến một nơi đặc biệt",
+   "Viết một bài thơ theo mẫu"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Đọc: Pause lecture",
+    "say": [
+     "Hai bài thơ năm 1913 về **thành phố**: Blaise Cendrars nhớ Moscou năm 16 tuổi; Valery Larbaud nhớ những thành phố *như người ta nhớ những mối tình*.",
+     "Đáp án sách: điểm chung là **nỗi nhớ, tình yêu** với thành phố; nơi được nhắc: **Moscou** (Nga), đền **Éphèse** (Thổ Nhĩ Kỳ), **Séville** (Tây Ban Nha). Bưu thiếp: Quảng trường Đỏ **3**, Éphèse **1**, Séville **2**.",
+     "Chủ đề, theo sách giáo viên: **tình yêu** (*mon cœur brûlait*, *souvenirs d'amours*), **ước muốn ra đi** (*je m'éveille avec un désir de voyage*), **kỷ niệm** (*En ce temps-là…*)."
+    ],
+    "lines": [
+     {
+      "who": "Blaise Cendrars",
+      "fr": "En ce temps-là, j'étais en mon adolescence",
+      "vi": "Thuở ấy, tôi đang tuổi thiếu niên"
+     },
+     {
+      "who": "Blaise Cendrars",
+      "fr": "J'avais à peine seize ans et je ne me souvenais déjà plus de mon enfance",
+      "vi": "Tôi mới vừa mười sáu và đã chẳng còn nhớ tuổi thơ"
+     },
+     {
+      "who": "Blaise Cendrars",
+      "fr": "J'étais à 16 000 lieues du lieu de ma naissance",
+      "vi": "Tôi ở cách nơi mình sinh ra 16 000 dặm"
+     },
+     {
+      "who": "Blaise Cendrars",
+      "fr": "J'étais à Moscou dans la ville des mille et trois clochers et des sept gares",
+      "vi": "Tôi ở Moscou, thành phố của nghìn lẻ ba gác chuông và bảy nhà ga"
+     },
+     {
+      "who": "Blaise Cendrars",
+      "fr": "Et je n'avais pas assez des sept gares et des mille et trois tours",
+      "vi": "Mà bảy nhà ga và nghìn lẻ ba ngọn tháp vẫn chưa đủ với tôi"
+     },
+     {
+      "who": "Blaise Cendrars",
+      "fr": "Car mon adolescence était si ardente et si folle",
+      "vi": "Vì tuổi trẻ tôi nồng cháy và điên rồ đến thế"
+     },
+     {
+      "who": "Blaise Cendrars",
+      "fr": "Que mon cœur tour à tour brûlait comme le temple d'Éphèse ou comme la Place Rouge de Moscou quand le soleil se couche.",
+      "vi": "Đến nỗi tim tôi lúc thì cháy như đền Éphèse, lúc như Quảng trường Đỏ Moscou khi mặt trời lặn."
+     },
+     {
+      "who": "Valery Larbaud",
+      "fr": "Des villes et encore des villes ;",
+      "vi": "Những thành phố, lại những thành phố;"
+     },
+     {
+      "who": "Valery Larbaud",
+      "fr": "J'ai des souvenirs de villes comme on a des souvenirs d'amours ;",
+      "vi": "Tôi nhớ những thành phố như người ta nhớ những mối tình;"
+     },
+     {
+      "who": "Valery Larbaud",
+      "fr": "À quoi bon en parler ? Il m'arrive parfois,",
+      "vi": "Nói ra làm gì? Đôi khi,"
+     },
+     {
+      "who": "Valery Larbaud",
+      "fr": "La nuit, de rêver que je suis là, ou bien là,",
+      "vi": "Ban đêm tôi mơ thấy mình ở đây, hay ở kia,"
+     },
+     {
+      "who": "Valery Larbaud",
+      "fr": "Et au matin je m'éveille avec un désir de voyage.",
+      "vi": "Và sáng ra tôi thức dậy với ước muốn lên đường."
+     },
+     {
+      "who": "Valery Larbaud",
+      "fr": "[…] Oh ! qu'il me soit donné, encore une fois,",
+      "vi": "[…] Ôi! Mong sao tôi được thêm một lần nữa,"
+     },
+     {
+      "who": "Valery Larbaud",
+      "fr": "De revoir quelques endroits aimés, comme",
+      "vi": "Thấy lại vài nơi chốn thân yêu, như"
+     },
+     {
+      "who": "Valery Larbaud",
+      "fr": "La place du Pacifique, à Séville…",
+      "vi": "Quảng trường Thái Bình Dương ở Séville…"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.32",
+     "set": "r1"
+    }
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: thơ và kỷ niệm",
+    "say": [
+     "Từ mới theo sách: **l'adolescence** (tuổi thiếu niên), **à peine** (vừa mới, chỉ), **ardent** (nồng cháy), **brûler** (cháy), **car** (vì), **le clocher** (gác chuông), **le désir** (ước muốn), **s'éveiller** (thức dậy), **fou / folle** (điên rồ), **illuminer** (thắp sáng), **rêver** (mơ), **le temple** (đền)."
+    ],
+    "words": [
+     {
+      "fr": "en ce temps-là",
+      "vi": "thuở ấy"
+     },
+     {
+      "fr": "à peine seize ans",
+      "vi": "mới vừa mười sáu"
+     },
+     {
+      "fr": "le lieu de ma naissance",
+      "vi": "nơi tôi sinh ra"
+     },
+     {
+      "fr": "tour à tour",
+      "vi": "lần lượt, lúc thì… lúc thì"
+     },
+     {
+      "fr": "quand le soleil se couche",
+      "vi": "khi mặt trời lặn"
+     },
+     {
+      "fr": "des endroits aimés",
+      "vi": "những nơi thân yêu"
+     },
+     {
+      "fr": "un désir de voyage",
+      "vi": "ước muốn lên đường"
+     },
+     {
+      "fr": "la tour Eiffel s'illumine",
+      "vi": "tháp Eiffel lên đèn"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Nói: Et vous ? Écrits de voyages",
+    "say": [
+     "**Bài 3**: tả cho bạn một nơi (khu phố, làng, thành phố, hòn đảo, đất nước) bạn từng khám phá và rất thích. Kể lần đầu gặp nơi ấy và vì sao bạn thích.",
+     "**Bài 4**: bạn có đọc truyện du lịch, phiêu lưu không? Biết nhà thơ, nhà văn nào viết về du lịch? Khi đi nước ngoài có đọc sách về nước đó không, có viết nhật ký, làm album ảnh hay blog không? Sách giáo viên gợi ý: **Marco Polo**, **Stendhal**, **Henri Michaux**, **Henry Morton Stanley**."
+    ],
+    "lines": [
+     {
+      "who": "Trả lời mẫu",
+      "fr": "La première fois que je suis allé à Hội An, c'était le soir. Les lanternes illuminaient la rivière. J'ai tellement aimé cette ville que j'y suis retourné trois fois.",
+      "vi": "Lần đầu tôi đến Hội An là buổi tối. Đèn lồng thắp sáng dòng sông. Tôi yêu phố ấy đến mức đã quay lại ba lần."
+     }
+    ],
+    "checklist": [
+     "Mình tả được một nơi mình yêu",
+     "Mình kể được lần đầu đến đó"
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Viết: Tous poètes",
+    "say": [
+     "**Bài 5**: tạp chí *Citadines* mở cuộc thi: kể lần đầu gặp một nơi đặc biệt theo kiểu Blaise Cendrars. Viết bài thơ của bạn theo mẫu của **Natalia**, 18 tuổi, người Ecuador."
+    ],
+    "lines": [
+     {
+      "who": "Natalia",
+      "fr": "En ce temps-là, j'étais petite",
+      "vi": "Thuở ấy, tôi còn bé"
+     },
+     {
+      "who": "Natalia",
+      "fr": "J'avais à peine 8 ans et je ne me souvenais déjà plus de mes premières années",
+      "vi": "Tôi mới vừa 8 tuổi và đã chẳng còn nhớ những năm đầu đời"
+     },
+     {
+      "who": "Natalia",
+      "fr": "J'étais à des kilomètres de chez moi",
+      "vi": "Tôi ở cách nhà hàng nghìn cây số"
+     },
+     {
+      "who": "Natalia",
+      "fr": "J'étais à New-York dans la ville des taxis jaunes et des clubs de jazz",
+      "vi": "Tôi ở New York, thành phố của taxi vàng và câu lạc bộ jazz"
+     },
+     {
+      "who": "Natalia",
+      "fr": "Et je n'avais pas assez des clubs de jazz et taxis jaunes",
+      "vi": "Mà câu lạc bộ jazz và taxi vàng vẫn chưa đủ với tôi"
+     },
+     {
+      "who": "Natalia",
+      "fr": "Car mon émotion était si grande et si forte",
+      "vi": "Vì xúc động trong tôi lớn lao và mạnh mẽ đến thế"
+     },
+     {
+      "who": "Natalia",
+      "fr": "Que mon cœur tour à tour brûlait comme un soleil d'été ou comme la tour Eiffel de Paris quand elle s'illumine.",
+      "vi": "Đến nỗi tim tôi lúc cháy như mặt trời mùa hạ, lúc như tháp Eiffel Paris khi lên đèn."
+     }
+    ],
+    "checklist": [
+     "Mình giữ khung: En ce temps-là, J'avais à peine, J'étais à…",
+     "Mình dùng si… que ở hai câu cuối"
+    ]
+   },
+   {
+    "id": "s5",
+    "title": "Tổng kết",
+    "say": [
+     "Bài này: hai bài thơ về **thành phố**, nỗi nhớ và ước muốn lên đường; tả một nơi mình yêu; viết một bài thơ theo mẫu."
+    ],
+    "checklist": [
+     "Mình đọc hiểu hai bài thơ",
+     "Mình nói được về một nơi thân yêu",
+     "Mình viết được bài thơ theo mẫu"
+    ]
+   },
+   {
+    "id": "sf1",
+    "title": "Savoir-faire Unité 8: Interview",
+    "say": [
+     "Bạn là nhà báo phỏng vấn nhiếp ảnh gia **Élisa Boguet** về **chuyến đi đầu tiên**. Nghe hai lần, ghi câu trả lời rồi viết bài *Son premier voyage*. Đáp án ở đây do mình rút từ bài nghe, sách giáo viên không có."
+    ],
+    "audios": [
+     {
+      "label": "Interview d'Élisa Boguet",
+      "audio": "a2/l32/c2-28.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Nhà báo",
+      "fr": "Élisa Boguet, vous êtes une grande voyageuse et tout le monde connaît aujourd'hui vos magnifiques photos de voyage. Vous vous souvenez de votre premier voyage ?",
+      "vi": "Élisa Boguet, chị là người đi rất nhiều và ai cũng biết những bức ảnh du lịch tuyệt đẹp của chị. Chị còn nhớ chuyến đi đầu tiên không?"
+     },
+     {
+      "who": "Élisa",
+      "fr": "Mon premier voyage ? Ah oui, je m'en souviens assez bien. J'avais 15 ans et j'étais au lycée Henri IV, à Nantes.",
+      "vi": "Chuyến đi đầu tiên à? Vâng, tôi nhớ khá rõ. Tôi 15 tuổi, học trường Henri IV ở Nantes."
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Vous pouvez nous raconter un peu comment ça s'est passé ?",
+      "vi": "Chị kể một chút chuyện diễn ra thế nào nhé?"
+     },
+     {
+      "who": "Élisa",
+      "fr": "C'était en 1987. Il y a plus de vingt ans. Avec notre professeur d'allemand, nous sommes partis pendant deux semaines en Allemagne dans une petite ville à côté de Munich.",
+      "vi": "Đó là năm 1987. Hơn hai mươi năm rồi. Cùng thầy dạy tiếng Đức, chúng tôi đi hai tuần sang Đức, một thị trấn nhỏ gần Munich."
+     },
+     {
+      "who": "Élisa",
+      "fr": "Au moment où nous sommes sortis du train, à Munich, nous avons vu nos familles d'accueil sur le quai. Elles nous attendaient avec notre nom écrit sur un papier. Je suis allée vers la dame qui avait mon nom. Elle était très gentille et elle a commencé à me parler en allemand.",
+      "vi": "Vừa bước xuống tàu ở Munich, chúng tôi thấy các gia đình đón trên sân ga. Họ chờ với tên chúng tôi viết trên giấy. Tôi đến chỗ bà cầm tên tôi. Bà rất tốt bụng và bắt đầu nói tiếng Đức với tôi."
+     },
+     {
+      "who": "Élisa",
+      "fr": "Et là, c'était terrible parce que je la regardais et je ne pouvais pas dire un mot en allemand. Je comprenais tout ce qu'elle me disait mais j'avais peur de parler. Je suis restée comme ça pendant plusieurs minutes. Sans parler. J'étais ridicule.",
+      "vi": "Lúc đó thật kinh khủng vì tôi nhìn bà mà không nói được một từ tiếng Đức. Tôi hiểu hết bà nói nhưng sợ không dám nói. Tôi đứng như thế mấy phút liền. Không nói gì. Thật buồn cười."
+     },
+     {
+      "who": "Élisa",
+      "fr": "En cours d'allemand, j'étais une bonne élève et là, plus rien. Nous avons alors quitté la gare puis nous sommes allées chez elle. Je ne sais pas pourquoi mais, à un moment, j'ai commencé à parler. Et là, à partir de ce moment-là, je n'ai plus eu de problème.",
+      "vi": "Ở lớp tiếng Đức tôi là học sinh giỏi, vậy mà lúc ấy chẳng còn gì. Rồi chúng tôi rời ga và về nhà bà. Không hiểu sao, đến một lúc tôi bắt đầu nói. Và từ lúc đó tôi không còn gặp khó khăn nữa."
+     },
+     {
+      "who": "Élisa",
+      "fr": "Les deux semaines que j'ai passées là-bas étaient vraiment super. Je suis retournée dans cette famille un an plus tard mais cette fois-ci toute seule.",
+      "vi": "Hai tuần tôi ở đó thật tuyệt. Một năm sau tôi quay lại gia đình ấy, lần này đi một mình."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.32",
+     "set": "sf1"
+    }
+   },
+   {
+    "id": "sf2",
+    "title": "Savoir-faire Unité 8: Voyage organisé",
+    "say": [
+     "Đóng vai: **A** đi tour về, **sốc** vì cách cư xử của đoàn và than phiền với người phụ trách công ty du lịch; **B** làm ở công ty, cố **bào chữa** cho đoàn. Dùng **đại từ COD, COI** và từ chỉ trình tự."
+    ],
+    "lines": [
+     {
+      "who": "A",
+      "fr": "D'abord, ils ont parlé très fort dans tous les musées. Puis, au restaurant, ils ont critiqué la cuisine devant le serveur. Je leur ai demandé de se calmer mais ils ne m'ont pas écouté !",
+      "vi": "Trước hết họ nói rất to trong mọi bảo tàng. Rồi ở nhà hàng họ chê đồ ăn ngay trước mặt người phục vụ. Tôi đã bảo họ bình tĩnh nhưng họ không nghe tôi!"
+     },
+     {
+      "who": "B",
+      "fr": "Je suis désolé. Vous savez, c'était leur premier voyage à l'étranger. Ils étaient tellement contents qu'ils ont oublié les règles. Je vais leur écrire.",
+      "vi": "Tôi rất tiếc. Anh chị biết đấy, đó là lần đầu họ ra nước ngoài. Họ vui quá nên quên phép tắc. Tôi sẽ viết thư cho họ."
+     }
+    ],
+    "checklist": [
+     "Mình than phiền được theo trình tự",
+     "Mình bào chữa được bằng câu hệ quả"
+    ]
+   },
+   {
+    "id": "sf3",
+    "title": "Savoir-faire Unité 8: Voyage en Inde",
+    "say": [
+     "Ngày 10 tháng hai bạn nhận bưu thiếp của **Pauline và Mathilde** gửi từ Bombay. Viết e-mail kể cho bạn Marco những gì họ **đã làm** trong kỳ nghỉ. Đáp án ở đây do mình rút từ tấm thiếp."
+    ],
+    "lines": [
+     {
+      "who": "Pauline",
+      "fr": "Cher Alex, Mathilde et moi, nous sommes arrivées à Bombay hier, après 9 heures d'avion. Notre hôtel est super et la ville nous plaît beaucoup.",
+      "vi": "Alex thân, mình và Mathilde đến Bombay hôm qua sau 9 tiếng bay. Khách sạn tuyệt và tụi mình rất thích thành phố."
+     },
+     {
+      "who": "Pauline",
+      "fr": "Nous partons dans deux jours à Bénarès puis à Calcutta. Nous y serons le 20 pour mon anniversaire. Nous allons ensuite descendre dans le sud de l'Inde.",
+      "vi": "Hai ngày nữa tụi mình đi Bénarès rồi Calcutta. Ngày 20 tụi mình sẽ ở đó đúng sinh nhật mình. Sau đó xuống miền nam Ấn Độ."
+     },
+     {
+      "who": "Pauline",
+      "fr": "Nous allons voyager en train : c'est beaucoup plus long mais on rencontre plus facilement des gens comme ça. À Chennai, nous allons dormir chez ma tante : elle travaille à l'Alliance française et elle a un grand appartement.",
+      "vi": "Tụi mình sẽ đi tàu: lâu hơn nhiều nhưng dễ gặp gỡ người dân. Ở Chennai tụi mình ngủ nhà dì mình: dì làm ở Alliance française và có căn hộ rộng."
+     },
+     {
+      "who": "Pauline",
+      "fr": "Nous rentrons le 9 février à Paris et le 10 à Bordeaux. Nous allons passer la soirée du 9 avec Lucas et Ben. On t'embrasse. Pauline, Mathilde",
+      "vi": "Ngày 9 tháng hai tụi mình về Paris, ngày 10 về Bordeaux. Tối 9 tụi mình đi chơi với Lucas và Ben. Hôn bạn. Pauline, Mathilde"
+     },
+     {
+      "who": "E-mail mẫu",
+      "fr": "Salut Marco, j'ai reçu ce matin une carte de Pauline et Mathilde. Quand elles ont écrit la carte, elles étaient à Bombay. Elles y sont arrivées le 14 janvier. Ensuite, elles sont allées à Bénarès puis à Calcutta, où elles ont fêté l'anniversaire de Pauline. Elles ont voyagé en train dans le sud et elles ont dormi chez la tante de Pauline à Chennai. Elles sont rentrées à Bordeaux aujourd'hui !",
+      "vi": "Chào Marco, sáng nay mình nhận thiếp của Pauline và Mathilde. Lúc viết thiếp hai bạn ở Bombay, đến đó ngày 14 tháng giêng. Sau đó đi Bénarès rồi Calcutta, mừng sinh nhật Pauline ở đó. Hai bạn đi tàu xuống miền nam và ngủ nhà dì của Pauline ở Chennai. Hôm nay hai bạn đã về Bordeaux!"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.32",
+     "set": "sf3"
+    }
+   },
+   {
+    "id": "u8",
+    "title": "Tổng kết Unité 8: Bon voyage !",
+    "say": [
+     "Unité 8 đã học: **động lực đi du lịch** và **hợp quá khứ phân từ** (Leçon 29), **kỷ niệm trên tàu**, trình tự và **en, depuis, pendant** (Leçon 30), **khách du lịch** và **đại từ COD, COI** (Leçon 31), **thơ về thành phố** (Leçon 32)."
+    ],
+    "checklist": [
+     "Mình kể được một chuyến đi",
+     "Mình hợp đúng quá khứ phân từ",
+     "Mình dùng được en, depuis, pendant",
+     "Mình thay danh từ bằng le, la, les, lui, leur"
+    ]
+   }
+  ]
+ },
+ "grammar": [],
+ "exercises": [
+  {
+   "id": "a2.ex.l32.r1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "r1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: điểm chung của hai bài thơ: đều nói về … những thành phố mình đã biết. (nỗi nhớ / niềm yêu)",
+   "answers": [
+    "nostalgie",
+    "l'amour",
+    "amour",
+    "nỗi nhớ",
+    "la nostalgie"
+   ],
+   "explain": "Đáp án sách: cả hai gợi **nỗi nhớ, tình yêu** với những thành phố tác giả từng biết."
+  },
+  {
+   "id": "a2.ex.l32.r1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "r1",
+   "prompt_vi": "Moscou là thủ đô nước nào?",
+   "answers": [
+    "Russie",
+    "la Russie",
+    "Nga"
+   ],
+   "explain": "Đáp án sách: **Moscou est la capitale de la Russie**."
+  },
+  {
+   "id": "a2.ex.l32.r1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "r1",
+   "prompt_vi": "Đền Artémis ở Éphèse thuộc nước nào ngày nay?",
+   "answers": [
+    "Turquie",
+    "la Turquie",
+    "Thổ Nhĩ Kỳ"
+   ],
+   "explain": "Đáp án sách: **en Turquie**."
+  },
+  {
+   "id": "a2.ex.l32.r1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "r1",
+   "prompt_vi": "Séville là thành phố miền nam nước nào?",
+   "answers": [
+    "Espagne",
+    "l'Espagne",
+    "Tây Ban Nha"
+   ],
+   "explain": "Đáp án sách: **Espagne** (Andalousie)."
+  },
+  {
+   "id": "a2.ex.l32.r1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "r1",
+   "prompt_vi": "Bưu thiếp số mấy là Quảng trường Đỏ ở Moscou?",
+   "answers": [
+    "3"
+   ],
+   "explain": "Đáp án sách: **3**. Đền Éphèse là **1**, Séville là **2**."
+  },
+  {
+   "id": "a2.ex.l32.r1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "r1",
+   "prompt_vi": "Bài 2: Blaise Cendrars nói về thành phố nào?",
+   "answers": [
+    "Moscou",
+    "Moscow"
+   ],
+   "explain": "Đáp án sách: **Moscou**."
+  },
+  {
+   "id": "a2.ex.l32.r1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "r1",
+   "prompt_vi": "Ông đến thành phố này lúc mấy tuổi?",
+   "answers": [
+    "seize ans",
+    "16 ans",
+    "à seize ans",
+    "16"
+   ],
+   "explain": "Đáp án sách: **à seize ans** (*J'avais à peine seize ans*)."
+  },
+  {
+   "id": "a2.ex.l32.r1.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "r1",
+   "prompt_vi": "Thành phố có ở gần nhà ông không? (oui / non)",
+   "answers": [
+    "non",
+    "không"
+   ],
+   "explain": "Đáp án sách: **non**, cách *16 000 lieues* (một đơn vị đo cũ)."
+  },
+  {
+   "id": "a2.ex.l32.r1.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "r1",
+   "prompt_vi": "Ông tả thành phố là « la ville des mille et trois … et des sept gares ».",
+   "answers": [
+    "clochers"
+   ],
+   "explain": "Đáp án sách: *la ville des mille et trois* **clochers** *et des sept gares*."
+  },
+  {
+   "id": "a2.ex.l32.r1.09",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "r1",
+   "prompt_vi": "Thơ Valery Larbaud: buổi sáng ông thức dậy với một mong muốn gì? (un désir de …)",
+   "answers": [
+    "voyage"
+   ],
+   "explain": "*Et au matin je m'éveille avec un désir de* **voyage**."
+  },
+  {
+   "id": "a2.ex.l32.r1.10",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "r1",
+   "prompt_vi": "Larbaud muốn được thấy lại nơi nào ở Séville? (la place du …)",
+   "answers": [
+    "Pacifique"
+   ],
+   "explain": "*La place du* **Pacifique**, *à Séville*."
+  },
+  {
+   "id": "a2.ex.l32.r1.11",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "r1",
+   "prompt_vi": "Chủ đề nào KHÔNG có trong hai bài thơ: l'amour, l'envie de partir, les souvenirs, la nature?",
+   "answers": [
+    "la nature",
+    "nature"
+   ],
+   "explain": "Sách giáo viên tìm thấy **tình yêu**, **ước muốn ra đi**, **kỷ niệm**; không có **thiên nhiên** (cũng không có trò chơi, lễ hội)."
+  },
+  {
+   "id": "a2.ex.l32.sf1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "sf1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: Élisa đi chuyến đầu tiên năm nào?",
+   "answers": [
+    "1987",
+    "en 1987"
+   ],
+   "explain": "*C'était en 1987.*"
+  },
+  {
+   "id": "a2.ex.l32.sf1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "sf1",
+   "prompt_vi": "Lúc đó Élisa bao nhiêu tuổi?",
+   "answers": [
+    "15 ans",
+    "quinze ans",
+    "15"
+   ],
+   "explain": "*J'avais 15 ans.*"
+  },
+  {
+   "id": "a2.ex.l32.sf1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "sf1",
+   "prompt_vi": "Cô sống ở thành phố nào?",
+   "answers": [
+    "Nantes",
+    "à Nantes"
+   ],
+   "explain": "*j'étais au lycée Henri IV, à* **Nantes**."
+  },
+  {
+   "id": "a2.ex.l32.sf1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "sf1",
+   "prompt_vi": "Cô đi nước nào, với ai? (en … avec son professeur d'allemand)",
+   "answers": [
+    "Allemagne",
+    "en Allemagne"
+   ],
+   "explain": "**En Allemagne**, một thị trấn gần Munich, với **thầy dạy tiếng Đức** (và cả lớp)."
+  },
+  {
+   "id": "a2.ex.l32.sf1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "sf1",
+   "prompt_vi": "Cô đi bằng gì?",
+   "answers": [
+    "en train",
+    "train",
+    "tàu"
+   ],
+   "explain": "*Au moment où nous sommes sortis du* **train**, *à Munich…*"
+  },
+  {
+   "id": "a2.ex.l32.sf1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "sf1",
+   "prompt_vi": "Cô đi bao lâu?",
+   "answers": [
+    "deux semaines",
+    "2 semaines",
+    "pendant deux semaines"
+   ],
+   "explain": "*nous sommes partis pendant* **deux semaines**."
+  },
+  {
+   "id": "a2.ex.l32.sf1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "sf1",
+   "prompt_vi": "Lúc đến nơi, ai chờ trên sân ga?",
+   "answers": [
+    "les familles d'accueil",
+    "familles d'accueil",
+    "nos familles d'accueil",
+    "gia đình bản xứ"
+   ],
+   "explain": "*nous avons vu nos* **familles d'accueil** *sur le quai*, cầm giấy ghi tên học sinh."
+  },
+  {
+   "id": "a2.ex.l32.sf1.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "sf1",
+   "prompt_vi": "Vì sao cô không nói được? Cô hiểu hết nhưng … de parler.",
+   "answers": [
+    "avait peur",
+    "j'avais peur",
+    "peur"
+   ],
+   "explain": "*Je comprenais tout… mais* **j'avais peur** *de parler.*"
+  },
+  {
+   "id": "a2.ex.l32.sf1.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "sf1",
+   "prompt_vi": "Tình trạng đó kéo dài bao lâu?",
+   "answers": [
+    "plusieurs minutes",
+    "pendant plusieurs minutes"
+   ],
+   "explain": "*Je suis restée comme ça pendant* **plusieurs minutes**."
+  },
+  {
+   "id": "a2.ex.l32.sf1.09",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "sf1",
+   "prompt_vi": "Cô có quay lại gia đình đó không, khi nào?",
+   "answers": [
+    "un an plus tard",
+    "oui, un an plus tard",
+    "oui un an plus tard"
+   ],
+   "explain": "*Je suis retournée dans cette famille* **un an plus tard**, lần này đi một mình."
+  },
+  {
+   "id": "a2.ex.l32.sf3.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "sf3",
+   "demo": true,
+   "prompt_vi": "Ví dụ: khi viết thiếp, Pauline và Mathilde ở đâu?",
+   "answers": [
+    "Bombay",
+    "à Bombay"
+   ],
+   "explain": "*Bombay, le 15 janvier 2009*."
+  },
+  {
+   "id": "a2.ex.l32.sf3.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "sf3",
+   "prompt_vi": "Họ đến Bombay ngày nào?",
+   "answers": [
+    "le 14 janvier",
+    "14 janvier",
+    "14"
+   ],
+   "explain": "Thiếp viết ngày 15 và ghi *arrivées à Bombay* **hier**, tức **ngày 14 tháng giêng**."
+  },
+  {
+   "id": "a2.ex.l32.sf3.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "sf3",
+   "prompt_vi": "Ngày 20 họ ở thành phố nào, vì sao?",
+   "answers": [
+    "Calcutta",
+    "à Calcutta"
+   ],
+   "explain": "*Nous y serons le 20 pour mon anniversaire*: **Calcutta**, sinh nhật của Pauline."
+  },
+  {
+   "id": "a2.ex.l32.sf3.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "sf3",
+   "prompt_vi": "Họ đi về miền nam Ấn Độ bằng gì?",
+   "answers": [
+    "en train",
+    "train",
+    "tàu"
+   ],
+   "explain": "**En train**: lâu hơn nhưng dễ gặp gỡ người dân."
+  },
+  {
+   "id": "a2.ex.l32.sf3.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "sf3",
+   "prompt_vi": "Ở Chennai họ ngủ ở đâu?",
+   "answers": [
+    "chez sa tante",
+    "chez la tante de Pauline",
+    "chez ma tante",
+    "nhà dì"
+   ],
+   "explain": "*nous allons dormir* **chez ma tante**, người làm ở Alliance française."
+  },
+  {
+   "id": "a2.ex.l32.sf3.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "sf3",
+   "prompt_vi": "Ngày 10 tháng hai họ về thành phố nào?",
+   "answers": [
+    "Bordeaux",
+    "à Bordeaux"
+   ],
+   "explain": "*Nous rentrons le 9 février à Paris et le 10 à* **Bordeaux**."
+  },
+  {
+   "id": "a2.ex.l32.sf3.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.32",
+   "set": "sf3",
+   "prompt_vi": "Bạn nhận thiếp ngày 10/2. Khi viết e-mail, họ đã đi chưa hay đã về? (rentrées / parties)",
+   "answers": [
+    "rentrées",
+    "elles sont rentrées",
+    "đã về"
+   ],
+   "explain": "Ngày 10/2 là ngày họ **về** Bordeaux, nên bạn kể ở **passé composé**: *Elles sont allées à Bénarès… Elles sont rentrées le 10.*"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.adolescence",
+   "fr": "adolescence",
+   "article": "l'",
+   "gender": "f",
+   "pos": "n",
+   "vi": "tuổi thiếu niên",
+   "example": {
+    "fr": "en mon adolescence",
+    "vi": "thuở thiếu niên"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L32"
+  },
+  {
+   "id": "a2.vocab.clocher",
+   "fr": "clocher",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "gác chuông",
+   "example": {
+    "fr": "mille et trois clochers",
+    "vi": "nghìn lẻ ba gác chuông"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L32"
+  },
+  {
+   "id": "a2.vocab.desir",
+   "fr": "désir",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "ước muốn",
+   "example": {
+    "fr": "un désir de voyage",
+    "vi": "ước muốn lên đường"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L32"
+  },
+  {
+   "id": "a2.vocab.temple",
+   "fr": "temple",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "đền",
+   "example": {
+    "fr": "le temple d'Éphèse",
+    "vi": "đền Éphèse"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L32"
+  },
+  {
+   "id": "a2.vocab.ardent",
+   "fr": "ardent",
+   "pos": "adj",
+   "vi": "nồng cháy",
+   "example": {
+    "fr": "si ardente et si folle",
+    "vi": "nồng cháy và điên rồ đến thế"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L32"
+  },
+  {
+   "id": "a2.vocab.fou",
+   "fr": "fou",
+   "pos": "adj",
+   "vi": "điên rồ",
+   "example": {
+    "fr": "une adolescence folle",
+    "vi": "tuổi trẻ điên rồ"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L32"
+  },
+  {
+   "id": "a2.vocab.a_peine",
+   "fr": "à peine",
+   "pos": "adv",
+   "vi": "vừa mới, chỉ",
+   "example": {
+    "fr": "à peine seize ans",
+    "vi": "mới vừa mười sáu"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L32"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.rêver",
+   "inf": "rêver",
+   "vi": "mơ",
+   "examples": {
+    "present": {
+     "fr": "Je rêve de voyager.",
+     "vi": "Tôi mơ được đi."
+    },
+    "futur_proche": {
+     "fr": "Tu vas rêver de Paris.",
+     "vi": "Bạn sẽ mơ về Paris."
+    },
+    "passe_compose": {
+     "fr": "J'ai rêvé que j'étais à Séville.",
+     "vi": "Tôi mơ thấy mình ở Séville."
+    },
+    "imparfait": {
+     "fr": "Enfant, il rêvait de la mer.",
+     "vi": "Hồi nhỏ anh ấy mơ về biển."
+    },
+    "futur_simple": {
+     "fr": "Nous rêverons encore.",
+     "vi": "Chúng ta sẽ còn mơ."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "rêve",
+     "tu": "rêves",
+     "il": "rêve",
+     "nous": "rêvons",
+     "vous": "rêvez",
+     "ils": "rêvent"
+    },
+    "passe_compose": {
+     "je": "ai rêvé",
+     "tu": "as rêvé",
+     "il": "a rêvé",
+     "nous": "avons rêvé",
+     "vous": "avez rêvé",
+     "ils": "ont rêvé"
+    },
+    "imparfait": {
+     "je": "rêvais",
+     "tu": "rêvais",
+     "il": "rêvait",
+     "nous": "rêvions",
+     "vous": "rêviez",
+     "ils": "rêvaient"
+    },
+    "futur_simple": {
+     "je": "rêverai",
+     "tu": "rêveras",
+     "il": "rêvera",
+     "nous": "rêverons",
+     "vous": "rêverez",
+     "ils": "rêveront"
+    },
+    "futur_proche": {
+     "je": "vais rêver",
+     "tu": "vas rêver",
+     "il": "va rêver",
+     "nous": "allons rêver",
+     "vous": "allez rêver",
+     "ils": "vont rêver"
+    }
+   },
+   "pp": "rêvé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.brûler",
+   "inf": "brûler",
+   "vi": "cháy, đốt",
+   "examples": {
+    "present": {
+     "fr": "Le soleil brûle.",
+     "vi": "Nắng cháy da."
+    },
+    "futur_proche": {
+     "fr": "Attention, tu vas te brûler !",
+     "vi": "Cẩn thận, bạn sẽ bị bỏng!"
+    },
+    "passe_compose": {
+     "fr": "Il a brûlé ses lettres.",
+     "vi": "Anh ấy đã đốt thư."
+    },
+    "imparfait": {
+     "fr": "Mon cœur brûlait.",
+     "vi": "Tim tôi bừng cháy."
+    },
+    "futur_simple": {
+     "fr": "Le feu brûlera toute la nuit.",
+     "vi": "Lửa sẽ cháy suốt đêm."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "brûle",
+     "tu": "brûles",
+     "il": "brûle",
+     "nous": "brûlons",
+     "vous": "brûlez",
+     "ils": "brûlent"
+    },
+    "passe_compose": {
+     "je": "ai brûlé",
+     "tu": "as brûlé",
+     "il": "a brûlé",
+     "nous": "avons brûlé",
+     "vous": "avez brûlé",
+     "ils": "ont brûlé"
+    },
+    "imparfait": {
+     "je": "brûlais",
+     "tu": "brûlais",
+     "il": "brûlait",
+     "nous": "brûlions",
+     "vous": "brûliez",
+     "ils": "brûlaient"
+    },
+    "futur_simple": {
+     "je": "brûlerai",
+     "tu": "brûleras",
+     "il": "brûlera",
+     "nous": "brûlerons",
+     "vous": "brûlerez",
+     "ils": "brûleront"
+    },
+    "futur_proche": {
+     "je": "vais brûler",
+     "tu": "vas brûler",
+     "il": "va brûler",
+     "nous": "allons brûler",
+     "vous": "allez brûler",
+     "ils": "vont brûler"
+    }
+   },
+   "pp": "brûlé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.illuminer",
+   "inf": "illuminer",
+   "vi": "thắp sáng",
+   "examples": {
+    "present": {
+     "fr": "Les lanternes illuminent la rue.",
+     "vi": "Đèn lồng thắp sáng con phố."
+    },
+    "futur_proche": {
+     "fr": "On va illuminer la tour.",
+     "vi": "Người ta sẽ thắp đèn ngọn tháp."
+    },
+    "passe_compose": {
+     "fr": "Le soleil a illuminé la place.",
+     "vi": "Nắng đã chiếu sáng quảng trường."
+    },
+    "imparfait": {
+     "fr": "Les feux illuminaient le ciel.",
+     "vi": "Pháo hoa rực sáng bầu trời."
+    },
+    "futur_simple": {
+     "fr": "Les étoiles illumineront la nuit.",
+     "vi": "Sao sẽ thắp sáng màn đêm."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "illumine",
+     "tu": "illumines",
+     "il": "illumine",
+     "nous": "illuminons",
+     "vous": "illuminez",
+     "ils": "illuminent"
+    },
+    "passe_compose": {
+     "je": "ai illuminé",
+     "tu": "as illuminé",
+     "il": "a illuminé",
+     "nous": "avons illuminé",
+     "vous": "avez illuminé",
+     "ils": "ont illuminé"
+    },
+    "imparfait": {
+     "je": "illuminais",
+     "tu": "illuminais",
+     "il": "illuminait",
+     "nous": "illuminions",
+     "vous": "illuminiez",
+     "ils": "illuminaient"
+    },
+    "futur_simple": {
+     "je": "illuminerai",
+     "tu": "illumineras",
+     "il": "illuminera",
+     "nous": "illuminerons",
+     "vous": "illuminerez",
+     "ils": "illumineront"
+    },
+    "futur_proche": {
+     "je": "vais illuminer",
+     "tu": "vas illuminer",
+     "il": "va illuminer",
+     "nous": "allons illuminer",
+     "vous": "allez illuminer",
+     "ils": "vont illuminer"
+    }
+   },
+   "pp": "illuminé",
+   "aux": "avoir"
+  }
+ ]
+}

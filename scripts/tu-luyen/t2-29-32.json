@@ -1,0 +1,671 @@
+[
+ {
+  "lesson": "a2.lesson.29",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Elle est ___ en Inde.",
+    "o": [
+     "partie",
+     "parti",
+     "partis",
+     "parties"
+    ],
+    "a": 0,
+    "fr": "Elle est partie en Inde.",
+    "vi": "Cô ấy đã đi Ấn Độ.",
+    "why": "Trợ động từ être: hợp với chủ ngữ giống cái số ít."
+   },
+   {
+    "t": "chon",
+    "q": "Ils ont ___ de partir.",
+    "o": [
+     "décidé",
+     "décidés",
+     "décidée",
+     "décidées"
+    ],
+    "a": 0,
+    "fr": "Ils ont décidé de partir.",
+    "vi": "Họ đã quyết định đi.",
+    "why": "avoir: không hợp với chủ ngữ."
+   },
+   {
+    "t": "chon",
+    "q": "Les photos, je les ai ___ hier.",
+    "o": [
+     "prises",
+     "pris",
+     "prise",
+     "prits"
+    ],
+    "a": 0,
+    "fr": "Les photos, je les ai prises hier.",
+    "vi": "Ảnh thì tôi chụp hôm qua.",
+    "why": "COD les (les photos, giống cái số nhiều) đứng trước: prises."
+   },
+   {
+    "t": "chon",
+    "q": "La lettre que j'ai ___ est sur la table.",
+    "o": [
+     "écrite",
+     "écrit",
+     "écrits",
+     "écrites"
+    ],
+    "a": 0,
+    "fr": "La lettre que j'ai écrite est sur la table.",
+    "vi": "Lá thư tôi viết ở trên bàn.",
+    "why": "que = la lettre đứng trước: écrite."
+   },
+   {
+    "t": "chon",
+    "q": "J'ai ___ mes problèmes avec moi.",
+    "o": [
+     "emmené",
+     "emmenés",
+     "emmenée",
+     "emmenées"
+    ],
+    "a": 0,
+    "fr": "J'ai emmené mes problèmes avec moi.",
+    "vi": "Tôi mang theo những vấn đề của mình.",
+    "why": "COD đứng sau động từ: không hợp."
+   },
+   {
+    "t": "chon",
+    "q": "Câu nào đúng?",
+    "o": [
+     "Nous sommes allés au Japon.",
+     "Nous sommes allé au Japon.",
+     "Nous avons allés au Japon.",
+     "Nous avons allé au Japon."
+    ],
+    "a": 0,
+    "fr": "Nous sommes allés au Japon.",
+    "vi": "Chúng tôi đã đi Nhật.",
+    "why": "aller dùng être và hợp với nous (số nhiều)."
+   },
+   {
+    "t": "viet",
+    "q": "Hợp phân từ: Ces pays, je les ai (visiter) … seule. → Ces pays, je les ai …",
+    "a": [
+     "Ces pays, je les ai visités seule.",
+     "Ces pays, je les ai visités seule",
+     "ces pays, je les ai visités seule",
+     "visités seule"
+    ],
+    "fr": "Ces pays, je les ai visités seule.",
+    "vi": "Những nước đó tôi đi một mình.",
+    "why": "les = ces pays (giống đực số nhiều) đứng trước."
+   },
+   {
+    "t": "viet",
+    "q": "Hợp phân từ: Les choses que j'ai (apprendre) … → Les choses que j'ai …",
+    "a": [
+     "Les choses que j'ai apprises.",
+     "Les choses que j'ai apprises",
+     "les choses que j'ai apprises",
+     "apprises"
+    ],
+    "fr": "Les choses que j'ai apprises.",
+    "vi": "Những điều tôi đã học.",
+    "why": "que = les choses (giống cái số nhiều)."
+   },
+   {
+    "t": "viet",
+    "q": "Hợp phân từ: Elles sont (tomber) … amoureuses de l'Asie. → Elles sont …",
+    "a": [
+     "Elles sont tombées amoureuses de l'Asie.",
+     "Elles sont tombées amoureuses de l'Asie",
+     "elles sont tombées amoureuses de l'asie",
+     "tombées amoureuses de l'Asie"
+    ],
+    "fr": "Elles sont tombées amoureuses de l'Asie.",
+    "vi": "Họ đã phải lòng châu Á.",
+    "why": "être: hợp với elles."
+   },
+   {
+    "t": "viet",
+    "q": "Viết từ: tự do (danh từ, la …)",
+    "a": [
+     "la liberté",
+     "liberté"
+    ],
+    "fr": "la liberté",
+    "vi": "tự do",
+    "why": "la liberté, giống cái."
+   },
+   {
+    "t": "chon",
+    "q": "Phân từ nào nghe khác khi thêm e?",
+    "o": [
+     "écrit / écrite",
+     "visité / visitée",
+     "parti / partie",
+     "vu / vue"
+    ],
+    "a": 0,
+    "fr": "La lettre, je l'ai écrite.",
+    "vi": "Lá thư tôi đã viết.",
+    "why": "Phân từ tận cùng phụ âm: thêm e thì phụ âm được đọc."
+   },
+   {
+    "t": "chon",
+    "q": "« faire le tour du monde » nghĩa là:",
+    "o": [
+     "đi vòng quanh thế giới",
+     "đi dạo trong phố",
+     "làm việc khắp nơi",
+     "xoay vòng"
+    ],
+    "a": 0,
+    "fr": "Elle a fait le tour du monde.",
+    "vi": "Cô ấy đã đi vòng quanh thế giới.",
+    "why": "faire le tour du monde."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.30",
+  "items": [
+   {
+    "t": "chon",
+    "q": "J'ai fait le trajet ___ deux heures.",
+    "o": [
+     "en",
+     "depuis",
+     "pendant",
+     "il y a"
+    ],
+    "a": 0,
+    "fr": "J'ai fait le trajet en deux heures.",
+    "vi": "Tôi đi hết quãng đường trong hai tiếng.",
+    "why": "en: thời gian cần để làm xong."
+   },
+   {
+    "t": "chon",
+    "q": "J'habite à Nîmes ___ cinq ans.",
+    "o": [
+     "depuis",
+     "en",
+     "pendant",
+     "à"
+    ],
+    "a": 0,
+    "fr": "J'habite à Nîmes depuis cinq ans.",
+    "vi": "Tôi sống ở Nîmes năm năm nay.",
+    "why": "depuis: việc bắt đầu từ trước và vẫn tiếp diễn."
+   },
+   {
+    "t": "chon",
+    "q": "Nous avons parlé ___ une heure.",
+    "o": [
+     "pendant",
+     "depuis",
+     "en",
+     "dans"
+    ],
+    "a": 0,
+    "fr": "Nous avons parlé pendant une heure.",
+    "vi": "Chúng tôi đã nói chuyện suốt một tiếng.",
+    "why": "pendant: một khoảng thời gian trọn vẹn."
+   },
+   {
+    "t": "chon",
+    "q": "Je l'ai vu ___ le train partait.",
+    "o": [
+     "au moment où",
+     "à un moment",
+     "puis",
+     "d'abord"
+    ],
+    "a": 0,
+    "fr": "Je l'ai vu au moment où le train partait.",
+    "vi": "Tôi thấy anh ấy đúng lúc tàu chạy.",
+    "why": "au moment où + mệnh đề."
+   },
+   {
+    "t": "chon",
+    "q": "___, j'ai acheté mon billet ; puis je suis monté dans le train.",
+    "o": [
+     "D'abord",
+     "Depuis",
+     "Pendant",
+     "En"
+    ],
+    "a": 0,
+    "fr": "D'abord, j'ai acheté mon billet ; puis je suis monté dans le train.",
+    "vi": "Trước hết tôi mua vé, rồi lên tàu.",
+    "why": "d'abord … puis: trình tự."
+   },
+   {
+    "t": "chon",
+    "q": "Nous nous sommes revus ___ Noël.",
+    "o": [
+     "à",
+     "pendant",
+     "depuis",
+     "au moment où"
+    ],
+    "a": 0,
+    "fr": "Nous nous sommes revus à Noël.",
+    "vi": "Chúng tôi gặp lại nhau vào dịp Noël.",
+    "why": "à + ngày lễ (à Noël, à Pâques)."
+   },
+   {
+    "t": "viet",
+    "q": "Hoàn thành: Deux ans … tard, nous nous sommes mariés.",
+    "a": [
+     "Deux ans plus tard, nous nous sommes mariés.",
+     "Deux ans plus tard, nous nous sommes mariés",
+     "deux ans plus tard, nous nous sommes mariés",
+     "plus"
+    ],
+    "fr": "Deux ans plus tard, nous nous sommes mariés.",
+    "vi": "Hai năm sau chúng tôi cưới nhau.",
+    "why": "… plus tard = … sau đó."
+   },
+   {
+    "t": "viet",
+    "q": "Điền en, depuis hoặc pendant: Je ne l'ai pas vu … 20 ans.",
+    "a": [
+     "Je ne l'ai pas vu depuis 20 ans.",
+     "Je ne l'ai pas vu depuis 20 ans",
+     "je ne l'ai pas vu depuis 20 ans",
+     "depuis"
+    ],
+    "fr": "Je ne l'ai pas vu depuis 20 ans.",
+    "vi": "Đã 20 năm tôi không gặp anh ấy.",
+    "why": "Phủ định kéo dài đến nay: depuis."
+   },
+   {
+    "t": "viet",
+    "q": "Điền en, depuis hoặc pendant: Il s'est arrêté … quatre minutes.",
+    "a": [
+     "Il s'est arrêté pendant quatre minutes.",
+     "Il s'est arrêté pendant quatre minutes",
+     "il s'est arrêté pendant quatre minutes",
+     "pendant"
+    ],
+    "fr": "Il s'est arrêté pendant quatre minutes.",
+    "vi": "Tàu đã dừng bốn phút.",
+    "why": "Khoảng thời gian trọn vẹn: pendant."
+   },
+   {
+    "t": "viet",
+    "q": "Viết từ: khoang tàu (un …)",
+    "a": [
+     "un compartiment",
+     "compartiment"
+    ],
+    "fr": "un compartiment",
+    "vi": "khoang tàu",
+    "why": "un compartiment de train."
+   },
+   {
+    "t": "chon",
+    "q": "Từ nào đọc [e] (é đóng)?",
+    "o": [
+     "cacher",
+     "mer",
+     "lettre",
+     "après"
+    ],
+    "a": 0,
+    "fr": "cacher",
+    "vi": "giấu",
+    "why": "Tận cùng -er đọc [e]; mer, lettre, après đọc [ɛ]."
+   },
+   {
+    "t": "chon",
+    "q": "Từ nào đọc [ɛ] (è mở)?",
+    "o": [
+     "vers",
+     "pied",
+     "glissé",
+     "trouvée"
+    ],
+    "a": 0,
+    "fr": "vers",
+    "vi": "về phía",
+    "why": "Phụ âm cuối r được đọc: [ɛ]."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.31",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Tu connais Marie ? Oui, je ___ connais.",
+    "o": [
+     "la",
+     "lui",
+     "les",
+     "leur"
+    ],
+    "a": 0,
+    "fr": "Oui, je la connais.",
+    "vi": "Có, tôi biết cô ấy.",
+    "why": "connaître qqn: COD → la."
+   },
+   {
+    "t": "chon",
+    "q": "Tu as téléphoné à Marie ? Oui, je ___ ai téléphoné.",
+    "o": [
+     "lui",
+     "la",
+     "l'",
+     "leur"
+    ],
+    "a": 0,
+    "fr": "Oui, je lui ai téléphoné.",
+    "vi": "Có, tôi đã gọi cho cô ấy.",
+    "why": "téléphoner à qqn: COI → lui."
+   },
+   {
+    "t": "chon",
+    "q": "Tu écris à tes parents ? Oui, je ___ écris.",
+    "o": [
+     "leur",
+     "les",
+     "lui",
+     "leurs"
+    ],
+    "a": 0,
+    "fr": "Oui, je leur écris.",
+    "vi": "Có, tôi viết thư cho bố mẹ.",
+    "why": "écrire à + số nhiều → leur (không có s)."
+   },
+   {
+    "t": "chon",
+    "q": "Tu as vu mes photos ? Non, je ne ___ ai pas vues.",
+    "o": [
+     "les",
+     "leur",
+     "lui",
+     "la"
+    ],
+    "a": 0,
+    "fr": "Non, je ne les ai pas vues.",
+    "vi": "Không, tôi chưa xem.",
+    "why": "COD số nhiều → les; vues hợp với les."
+   },
+   {
+    "t": "chon",
+    "q": "Mệnh lệnh khẳng định: (parler à Paul) →",
+    "o": [
+     "Parle-lui !",
+     "Lui parle !",
+     "Parle-le !",
+     "Parle-leur !"
+    ],
+    "a": 0,
+    "fr": "Parle-lui !",
+    "vi": "Nói với anh ấy đi!",
+    "why": "Mệnh lệnh khẳng định: đại từ sau động từ."
+   },
+   {
+    "t": "chon",
+    "q": "Mệnh lệnh: (se calmer, tu) →",
+    "o": [
+     "Calme-toi !",
+     "Calme-te !",
+     "Te calme !",
+     "Calme-moi !"
+    ],
+    "a": 0,
+    "fr": "Calme-toi !",
+    "vi": "Bình tĩnh nào!",
+    "why": "te → toi sau động từ ở mệnh lệnh khẳng định."
+   },
+   {
+    "t": "viet",
+    "q": "Trả lời với đại từ: Tu as donné la carte à Sophie ? → Non, je ne …",
+    "a": [
+     "Non, je ne lui ai pas donné la carte.",
+     "Non, je ne lui ai pas donné la carte",
+     "non, je ne lui ai pas donné la carte",
+     "je ne lui ai pas donné la carte"
+    ],
+    "fr": "Non, je ne lui ai pas donné la carte.",
+    "vi": "Không, tôi chưa đưa bản đồ cho Sophie.",
+    "why": "à Sophie → lui, đứng trước trợ động từ."
+   },
+   {
+    "t": "viet",
+    "q": "Trả lời với đại từ: Ils peuvent voir notre hôtel ? → Oui, ils peuvent …",
+    "a": [
+     "Oui, ils peuvent le voir.",
+     "Oui, ils peuvent le voir",
+     "oui, ils peuvent le voir",
+     "le voir"
+    ],
+    "fr": "Oui, ils peuvent le voir.",
+    "vi": "Có, họ xem được.",
+    "why": "Với động từ + nguyên mẫu, đại từ đứng trước nguyên mẫu."
+   },
+   {
+    "t": "viet",
+    "q": "Trả lời với đại từ: Tu m'appelles ce soir ? → Oui, je …",
+    "a": [
+     "Oui, je t'appelle ce soir.",
+     "Oui, je t'appelle ce soir",
+     "oui, je t'appelle ce soir",
+     "je t'appelle ce soir",
+     "t'appelle ce soir"
+    ],
+    "fr": "Oui, je t'appelle ce soir.",
+    "vi": "Ừ, tối nay tôi gọi bạn.",
+    "why": "me → te khi đổi người nói; te → t' trước nguyên âm."
+   },
+   {
+    "t": "viet",
+    "q": "Viết từ: khách du lịch (un …)",
+    "a": [
+     "un touriste",
+     "touriste"
+    ],
+    "fr": "un touriste",
+    "vi": "khách du lịch",
+    "why": "un touriste, une touriste."
+   },
+   {
+    "t": "chon",
+    "q": "« Ça leur fera plaisir » : leur thay cho",
+    "o": [
+     "à Elsa et Thomas",
+     "Elsa et Thomas (COD)",
+     "leur maison",
+     "à moi"
+    ],
+    "a": 0,
+    "fr": "Téléphone-leur. Ça leur fera plaisir.",
+    "vi": "Gọi cho họ đi. Họ sẽ vui.",
+    "why": "faire plaisir à qqn: COI."
+   },
+   {
+    "t": "chon",
+    "q": "Nói nhanh: « Je ne le prends pas » thường đọc là",
+    "o": [
+     "Je n'le prends pas",
+     "J'ne l'prends pas",
+     "Je ne le prends pas, đủ mọi e",
+     "J'n'le prends pas"
+    ],
+    "a": 0,
+    "fr": "Je n(e) le prends pas.",
+    "vi": "Tôi không lấy nó.",
+    "why": "Bỏ một e, giữ một e; je n(e) là nhóm cố định."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.32",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Blaise Cendrars nói về thành phố nào?",
+    "o": [
+     "Moscou",
+     "Séville",
+     "Paris",
+     "Éphèse"
+    ],
+    "a": 0,
+    "fr": "J'étais à Moscou.",
+    "vi": "Tôi ở Moscou.",
+    "why": "Bài thơ: J'étais à Moscou dans la ville des mille et trois clochers."
+   },
+   {
+    "t": "chon",
+    "q": "« J'avais à peine seize ans » nghĩa là:",
+    "o": [
+     "tôi mới vừa mười sáu",
+     "tôi gần mười sáu",
+     "tôi hơn mười sáu",
+     "tôi không mười sáu"
+    ],
+    "a": 0,
+    "fr": "J'avais à peine seize ans.",
+    "vi": "Tôi mới vừa mười sáu.",
+    "why": "à peine = vừa mới, chỉ."
+   },
+   {
+    "t": "chon",
+    "q": "Séville ở nước nào?",
+    "o": [
+     "Espagne",
+     "Russie",
+     "Turquie",
+     "Italie"
+    ],
+    "a": 0,
+    "fr": "Séville est en Espagne.",
+    "vi": "Séville ở Tây Ban Nha.",
+    "why": "Theo sách giáo viên."
+   },
+   {
+    "t": "chon",
+    "q": "« Je m'éveille avec un désir de voyage »: s'éveiller nghĩa là",
+    "o": [
+     "thức dậy",
+     "ngủ",
+     "mơ",
+     "đi xa"
+    ],
+    "a": 0,
+    "fr": "Je m'éveille avec un désir de voyage.",
+    "vi": "Tôi thức dậy với ước muốn lên đường.",
+    "why": "s'éveiller = se réveiller."
+   },
+   {
+    "t": "chon",
+    "q": "« Mon cœur brûlait »: brûler nghĩa là",
+    "o": [
+     "cháy",
+     "đông lạnh",
+     "vỡ",
+     "đập"
+    ],
+    "a": 0,
+    "fr": "Mon cœur brûlait.",
+    "vi": "Tim tôi bừng cháy.",
+    "why": "brûler = cháy, đốt."
+   },
+   {
+    "t": "chon",
+    "q": "Chủ đề nào có trong cả hai bài thơ?",
+    "o": [
+     "les souvenirs",
+     "la nature",
+     "le jeu",
+     "la fête"
+    ],
+    "a": 0,
+    "fr": "J'ai des souvenirs de villes.",
+    "vi": "Tôi nhớ những thành phố.",
+    "why": "Sách giáo viên: tình yêu, ước muốn ra đi, kỷ niệm."
+   },
+   {
+    "t": "viet",
+    "q": "Hoàn thành theo mẫu Natalia: En ce temps-là, j'… petite.",
+    "a": [
+     "En ce temps-là, j'étais petite.",
+     "En ce temps-là, j'étais petite",
+     "en ce temps-là, j'étais petite",
+     "étais"
+    ],
+    "fr": "En ce temps-là, j'étais petite.",
+    "vi": "Thuở ấy tôi còn bé.",
+    "why": "Imparfait để tả bối cảnh quá khứ."
+   },
+   {
+    "t": "viet",
+    "q": "Hoàn thành: Mon émotion était … grande … mon cœur brûlait. (si… que)",
+    "a": [
+     "Mon émotion était si grande que mon cœur brûlait.",
+     "Mon émotion était si grande que mon cœur brûlait",
+     "mon émotion était si grande que mon cœur brûlait",
+     "si, que",
+     "si que",
+     "si … que"
+    ],
+    "fr": "Mon émotion était si grande que mon cœur brûlait.",
+    "vi": "Xúc động lớn đến nỗi tim tôi bừng cháy.",
+    "why": "si + tính từ + que (Leçon 27)."
+   },
+   {
+    "t": "viet",
+    "q": "Viết từ: ước muốn (un …)",
+    "a": [
+     "un désir",
+     "désir"
+    ],
+    "fr": "un désir",
+    "vi": "ước muốn",
+    "why": "un désir de voyage."
+   },
+   {
+    "t": "viet",
+    "q": "Viết từ: gác chuông (un …)",
+    "a": [
+     "un clocher",
+     "clocher"
+    ],
+    "fr": "un clocher",
+    "vi": "gác chuông",
+    "why": "la ville des mille et trois clochers."
+   },
+   {
+    "t": "chon",
+    "q": "Élisa Boguet đi chuyến đầu tiên năm bao nhiêu tuổi?",
+    "o": [
+     "15 ans",
+     "16 ans",
+     "18 ans",
+     "8 ans"
+    ],
+    "a": 0,
+    "fr": "J'avais 15 ans.",
+    "vi": "Tôi 15 tuổi.",
+    "why": "Savoir-faire Unité 8: J'avais 15 ans et j'étais au lycée Henri IV."
+   },
+   {
+    "t": "chon",
+    "q": "Khi xuống tàu, vì sao Élisa không nói được?",
+    "o": [
+     "cô sợ nói",
+     "cô không hiểu",
+     "cô bị ốm",
+     "cô quên tên"
+    ],
+    "a": 0,
+    "fr": "J'avais peur de parler.",
+    "vi": "Tôi sợ không dám nói.",
+    "why": "Cô hiểu hết nhưng sợ nói."
+   }
+  ]
+ }
+]

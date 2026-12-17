@@ -1,0 +1,1412 @@
+{
+ "lesson": {
+  "id": "a2.lesson.13",
+  "tag": "Leçon 13 (Taxi 2!)",
+  "title_vi": "Leçon 13 (Taxi 2!): Những quyết tâm đầu năm",
+  "title_fr": "Leçon 13 : De bonnes résolutions",
+  "minutes": 70,
+  "summary": "Mở đầu **Unité 4 Parcours santé**. Ngày 1 tháng 1 người Pháp chúc nhau *bonne année, bonne santé* và hứa với bản thân: bơi nhiều hơn, bỏ thuốc, ngủ sớm, tiêu ít tiền. Học cách **giả định điều không có thật**: **Si + imparfait, conditionnel** (*Si je pouvais, j'arrêterais de fumer*), các **tính từ bất định** **chaque, plusieurs, quelques, certain(e)s, tous les**, và ngữ điệu phân biệt **lời khuyên** với **sự bực bội**.",
+  "goals": [
+   "Hiểu một bài báo và một phóng sự về quyết tâm đầu năm",
+   "Phân biệt quyết tâm **chắc chắn**, **rụt rè** và **giả tưởng**",
+   "Đặt câu giả định: **Si + imparfait → conditionnel présent**",
+   "Dùng **chaque, plusieurs, quelques, certain(e)s, tous les / toutes les**",
+   "Trả lời **Que feriez-vous si… ?**",
+   "Nghe ngữ điệu: lời khuyên hay bực bội"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen với bài học",
+    "say": [
+     "Ở Pháp, đêm 31 tháng 12 là **la Saint-Sylvestre**. Qua 0 giờ, người ta chúc nhau **Bonne année ! Bonne santé !** và nói về **les bonnes résolutions** (những quyết tâm tốt).",
+     "Câu hay nghe nhất: **Cette année, je m'y mets !** (Năm nay tôi bắt tay vào làm thật!). Việc nhỏ đầu tiên: nói to câu đó."
+    ],
+    "checklist": [
+     "Mình biết bài này về quyết tâm đầu năm và câu giả định với si"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: sức khỏe và quyết tâm",
+    "say": [
+     "Từ mới theo sách giáo viên: **l'alimentation** (ăn uống), **un auteur** (tác giả), **se cultiver** (trau dồi văn hóa), **l'emploi** (việc làm), **un entraîneur** (huấn luyện viên), **gentil** (tử tế), **inutile** (vô ích), **un maître** (người làm chủ), **la messagerie** (hộp thư), **plusieurs** (nhiều), **professionnel** (thuộc nghề nghiệp), **rarement / régulièrement** (hiếm khi / đều đặn), **une règle** (quy tắc), **une résolution** (quyết tâm), **respecter** (giữ, tôn trọng), **se souhaiter** (chúc nhau)."
+    ],
+    "words": [
+     {
+      "fr": "une résolution",
+      "vi": "quyết tâm, lời hứa với bản thân",
+      "note": "prendre une résolution"
+     },
+     {
+      "fr": "respecter",
+      "vi": "giữ (lời hứa), tôn trọng",
+      "note": "respecter ses résolutions"
+     },
+     {
+      "fr": "se souhaiter",
+      "vi": "chúc nhau",
+      "note": "on se souhaite une bonne année"
+     },
+     {
+      "fr": "la santé",
+      "vi": "sức khỏe"
+     },
+     {
+      "fr": "l'alimentation",
+      "vi": "chế độ ăn uống",
+      "note": "giống cái"
+     },
+     {
+      "fr": "se cultiver",
+      "vi": "trau dồi văn hóa, hiểu biết"
+     },
+     {
+      "fr": "un entraîneur",
+      "vi": "huấn luyện viên"
+     },
+     {
+      "fr": "un auteur",
+      "vi": "tác giả"
+     },
+     {
+      "fr": "la messagerie",
+      "vi": "hộp thư điện tử"
+     },
+     {
+      "fr": "être maître de",
+      "vi": "làm chủ được"
+     },
+     {
+      "fr": "l'emploi",
+      "vi": "việc làm",
+      "note": "giống đực"
+     },
+     {
+      "fr": "professionnel, professionnelle",
+      "vi": "thuộc nghề nghiệp"
+     },
+     {
+      "fr": "une règle",
+      "vi": "quy tắc"
+     },
+     {
+      "fr": "inutile",
+      "vi": "vô ích, không cần thiết"
+     },
+     {
+      "fr": "gentil, gentille",
+      "vi": "tử tế, ngoan"
+     },
+     {
+      "fr": "rarement",
+      "vi": "hiếm khi"
+     },
+     {
+      "fr": "régulièrement",
+      "vi": "đều đặn"
+     },
+     {
+      "fr": "plusieurs",
+      "vi": "nhiều (hơn hai)"
+     },
+     {
+      "fr": "dépenser",
+      "vi": "tiêu (tiền)"
+     },
+     {
+      "fr": "s'y mettre",
+      "vi": "bắt tay vào làm"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Đọc: Cinq bonnes résolutions",
+    "say": [
+     "Trang báo *Le Journal de l'Entreprise*, tháng 1 năm 2009: **năm quyết tâm để bắt đầu năm mới**. **Bài 1b**: bài viết vào **đầu năm mới**. **Bài 1a**, đáp án của sách: chủ đề Điện ảnh, văn hóa là bài 1, Kinh tế việc làm bài 2, Sức khỏe bài 3, Tin học bài 4, Thể thao bài 5.",
+     "**Bài 2**, nghề của người được phỏng vấn, theo sách giáo viên: **a** huấn luyện viên thể thao → bài 5; **b** bác sĩ → bài 2; **c** kỹ sư tin học → bài 4; **d** tác giả cuốn *Mieux vivre* → bài 3; **e** phụ trách văn hóa ở tòa thị chính Paris → bài 1."
+    ],
+    "table": {
+     "head": [
+      "",
+      "Résolution",
+      "Nghĩa",
+      "Người trả lời"
+     ],
+     "rows": [
+      [
+       "1",
+       "Je me cultive",
+       "Tôi trau dồi văn hóa: đọc sách, đi nhà hát, rạp phim, bảo tàng",
+       "Luc Barand, responsable culturel"
+      ],
+      [
+       "2",
+       "Moins de temps au travail",
+       "Bớt thời gian ở chỗ làm, nghĩ cho mình nhiều hơn",
+       "Arnaud Rochette, médecin"
+      ],
+      [
+       "3",
+       "Je mange mieux le midi",
+       "Ăn trưa tốt hơn: quy tắc ăn uống ở chỗ làm",
+       "Corinne Tahlmann, auteur de Mieux vivre"
+      ],
+      [
+       "4",
+       "Je passe moins de temps sur ma messagerie",
+       "Bớt thời gian đọc thư điện tử",
+       "Grégoire Labarde, informaticien"
+      ],
+      [
+       "5",
+       "Je fais du sport",
+       "Chơi thể thao để kiểm soát căng thẳng",
+       "Boris Beck, entraîneur sportif"
+      ]
+     ]
+    },
+    "lines": [
+     {
+      "who": "Gợi ý 1",
+      "fr": "Apprendre dix nouveaux mots de français par jour.",
+      "vi": "Học mười từ tiếng Pháp mới mỗi ngày."
+     },
+     {
+      "who": "Gợi ý 2",
+      "fr": "Conduire moins vite.",
+      "vi": "Lái xe chậm lại."
+     },
+     {
+      "who": "Gợi ý 3",
+      "fr": "Cette année, je vais arrêter de fumer.",
+      "vi": "Năm nay tôi sẽ bỏ thuốc."
+     },
+     {
+      "who": "Gợi ý 4",
+      "fr": "Je vais passer plus de temps avec ma famille.",
+      "vi": "Tôi sẽ dành nhiều thời gian hơn cho gia đình."
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: … cette année, je m'y mets !",
+    "say": [
+     "Nhà báo **Anne Dutilleul** hỏi sáu người Paris trong đêm giao thừa. **Bài 1**, chủ đề được nói đến: **a** thể thao, **b** tiệc tùng, **d** tiền bạc, **e** sức khỏe, **f** nhà hát, **g** trường học (không có dọn nhà, đọc sách).",
+     "**Bài 2**, quyết tâm của từng người theo sách giáo viên: **1** đi bơi vài lần một tuần; **2** bỏ thuốc (không tin mình làm được), chơi thể thao; **3** ngủ sớm hơn, bớt tiệc với bạn; **4** tiêu ít tiền, thôi mua đồ vô ích, đi nhà hát thường hơn; **5** học giỏi, điểm tốt, ngoan với bố mẹ; **6** đã thôi hứa vì chẳng bao giờ giữ được."
+    ],
+    "audios": [
+     {
+      "label": "Reportage",
+      "audio": "a2/l13/c1-34.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Dẫn",
+      "fr": "Chaque année, c'est la même chose. Le 1er janvier on se souhaite une bonne année, une bonne santé et on prend tous de bonnes résolutions. Mais qui les respecte vraiment ? Anne Dutilleul a interviewé plusieurs Parisiens pendant la nuit de la Saint-Sylvestre.",
+      "vi": "Năm nào cũng vậy. Ngày 1 tháng 1 người ta chúc nhau năm mới tốt lành, sức khỏe, và ai cũng hứa những điều tốt. Nhưng ai thật sự giữ được? Anne Dutilleul đã phỏng vấn nhiều người Paris trong đêm giao thừa."
+     },
+     {
+      "who": "Anne",
+      "fr": "S'il vous plaît, vous avez pris des résolutions pour cette année ?",
+      "vi": "Xin lỗi, anh chị đã có quyết tâm gì cho năm nay chưa?"
+     },
+     {
+      "who": "Người 1",
+      "fr": "Ah oui ! J'ai décidé d'aller plusieurs fois par semaine à la piscine.",
+      "vi": "Có chứ! Tôi đã quyết định đi bơi vài lần mỗi tuần."
+     },
+     {
+      "who": "Người 2",
+      "fr": "Si je pouvais, j'arrêterais de fumer. Mais bon, c'est vraiment difficile. Non, je ne sais pas. Je vais peut-être essayer de faire régulièrement du sport. Ce serait bien, non ?",
+      "vi": "Nếu được thì tôi đã bỏ thuốc. Nhưng mà khó thật. Không, tôi không biết. Có lẽ tôi sẽ thử chơi thể thao đều đặn. Thế thì hay nhỉ?"
+     },
+     {
+      "who": "Người 3",
+      "fr": "Alors moi, cette année, j'ai décidé de me coucher plus tôt et de moins faire la fête avec mes copains. Quoi ? Ouais, ouais… non mais vous verrez !",
+      "vi": "Còn tôi, năm nay tôi đã quyết định đi ngủ sớm hơn và bớt tiệc tùng với bạn bè. Gì cơ? Ừ, ừ… rồi mọi người sẽ thấy!"
+     },
+     {
+      "who": "Người 4",
+      "fr": "J'aimerais bien dépenser moins d'argent, arrêter d'acheter certains trucs inutiles. Et puis, si j'avais le temps, j'aimerais aussi aller plus souvent au théâtre. J'y vais trop rarement.",
+      "vi": "Tôi rất muốn tiêu ít tiền hơn, thôi mua mấy thứ vô ích. Rồi nếu có thời gian, tôi cũng muốn đi nhà hát thường hơn. Tôi đi quá ít."
+     },
+     {
+      "who": "Người 5",
+      "fr": "Euh… bien travailler à l'école… avoir de bonnes notes… et puis… euh… être gentil avec mes parents.",
+      "vi": "Ờ… học giỏi ở trường… được điểm tốt… và… ờ… ngoan với bố mẹ."
+     },
+     {
+      "who": "Người 6",
+      "fr": "Oh ! là ! là ! Tous les ans, c'est la même chose. Je prends quelques bonnes résolutions et, après, je ne les respecte pas. Alors maintenant, je n'en prends plus.",
+      "vi": "Trời ơi! Năm nào cũng thế. Tôi hứa vài điều tốt rồi sau đó không giữ. Nên giờ tôi không hứa nữa."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Bài 3: ba kiểu quyết tâm",
+    "say": [
+     "Đọc lại lời thoại và xếp theo ba kiểu. Đáp án của sách giáo viên ở bảng dưới.",
+     "**Bài 3b**: quyết tâm **giả tưởng** (sẽ không thành) dùng **si + imparfait** rồi **conditionnel présent**."
+    ],
+    "table": {
+     "head": [
+      "Kiểu",
+      "Cách nói",
+      "Ví dụ trong bài"
+     ],
+     "rows": [
+      [
+       "ferme (chắc chắn)",
+       "j'ai décidé de…, câu khẳng định",
+       "J'ai décidé d'aller à la piscine plusieurs fois par semaine. J'ai décidé de me coucher plus tôt."
+      ],
+      [
+       "timide (rụt rè)",
+       "je vais peut-être essayer de…, j'aimerais bien…",
+       "Je vais peut-être essayer de faire régulièrement du sport. J'aimerais bien dépenser moins d'argent."
+      ],
+      [
+       "fictive (giả tưởng)",
+       "si + imparfait, conditionnel",
+       "Si je pouvais, j'arrêterais de fumer. Si j'avais le temps, j'aimerais aller plus souvent au théâtre."
+      ]
+     ]
+    }
+   },
+   {
+    "id": "s5",
+    "title": "Ngữ pháp: giả định với si",
+    "say": [
+     "**Si + imparfait, conditionnel présent**: nói điều **không có thật ở hiện tại** hoặc khó xảy ra. *Si j'avais le temps* (thực ra tôi không có thời gian), *j'irais au théâtre*.",
+     "Bạn đã học ở Taxi 1 **si + présent, futur** cho điều có thể xảy ra. Mở chủ đề để so sánh hai kiểu và xem lỗi hay gặp nhất."
+    ],
+    "grammar": "a2.grammar.hypothese"
+   },
+   {
+    "id": "s6",
+    "title": "Luyện tập: si + imparfait, conditionnel",
+    "practice": {
+     "grammar": "a2.grammar.hypothese"
+    },
+    "say": [
+     "Xem hai ví dụ mẫu rồi làm. Câu hỏi luôn là: vế nào có **si**? Vế đó dùng imparfait, vế kia dùng conditionnel."
+    ]
+   },
+   {
+    "id": "s7",
+    "title": "Bài 3 của sách: Imparfait ou conditionnel ?",
+    "say": [
+     "Chọn dạng đúng. Đáp án của sách: **1** avais, ferais. **2** pouvait, prendrait. **3** dépenserais, fumais. **4** mangiez, auriez. **5** ne seraient, faisaient.",
+     "Chú ý câu 3 và 5: vế **si** đứng sau, nhưng quy tắc không đổi: **si** luôn đi với imparfait."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.13",
+     "set": "b3"
+    }
+   },
+   {
+    "id": "s8",
+    "title": "Bài 4 của sách: Ah ! si c'était possible…",
+    "say": [
+     "Trả lời *Non, mais si…* theo mẫu: *Tu fais régulièrement du sport ? Non, mais si je ne travaillais pas, j'en ferais régulièrement.* Đáp án gợi ý của sách giáo viên ở phần luyện tập."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.13",
+     "set": "b4"
+    }
+   },
+   {
+    "id": "s9",
+    "title": "Ngữ pháp: tính từ bất định",
+    "say": [
+     "**chaque** + danh từ số ít, **tous les / toutes les** + số nhiều, **plusieurs** (nhiều, hơn hai), **quelques** (vài), **certain(e)s** (một số).",
+     "Bạn đã gặp **tout** ở Leçon 2. Mở chủ đề để xem cách chọn giữa chúng."
+    ],
+    "grammar": "a2.grammar.adjindefinis"
+   },
+   {
+    "id": "s10",
+    "title": "Luyện tập: chaque, plusieurs, quelques, certains",
+    "practice": {
+     "grammar": "a2.grammar.adjindefinis"
+    },
+    "say": [
+     "Ba câu hỏi: số ít hay số nhiều? đực hay cái? ý là ít, nhiều hay mỗi một?"
+    ]
+   },
+   {
+    "id": "s11",
+    "title": "Bài 5 của sách: Quelle est la question ?",
+    "say": [
+     "Tìm câu hỏi cho câu trả lời, dùng **chaque, tous / toutes, plusieurs, quelques, certain(e)s**. Đáp án của sách giáo viên ở phần luyện tập."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.13",
+     "set": "b5"
+    }
+   },
+   {
+    "id": "s12",
+    "title": "Nói: Et vous ? và Si…",
+    "say": [
+     "**Bài 6**: bạn có hay hứa đầu năm không? vào lúc nào? kiểu gì? có giữ không? **Bài 7**: *Que feriez-vous si…* Câu trả lời gợi ý của sách giáo viên ở dưới."
+    ],
+    "lines": [
+     {
+      "who": "1",
+      "fr": "Si j'avais plus de temps libre, je dormirais plus.",
+      "vi": "Nếu có nhiều thời gian rảnh hơn, tôi sẽ ngủ nhiều hơn."
+     },
+     {
+      "who": "2",
+      "fr": "Si je trouvais 1 000 euros dans la rue, je chercherais à qui cet argent appartient.",
+      "vi": "Nếu nhặt được 1 000 euro ngoài đường, tôi sẽ tìm xem tiền này của ai."
+     },
+     {
+      "who": "3",
+      "fr": "Si on me proposait de travailler plusieurs années à l'étranger, j'accepterais immédiatement.",
+      "vi": "Nếu có người mời tôi làm việc vài năm ở nước ngoài, tôi sẽ nhận ngay."
+     },
+     {
+      "who": "4",
+      "fr": "Si j'avais un an de vacances, je ferais le tour du monde.",
+      "vi": "Nếu được nghỉ một năm, tôi sẽ đi vòng quanh thế giới."
+     },
+     {
+      "who": "5",
+      "fr": "Si mon fils de quatorze ans fumait, je parlerais avec lui pour comprendre pourquoi.",
+      "vi": "Nếu con trai mười bốn tuổi của tôi hút thuốc, tôi sẽ nói chuyện với nó để hiểu vì sao."
+     },
+     {
+      "who": "Bài 6",
+      "fr": "Je ne prends plus de résolutions parce que je ne les respecte jamais.",
+      "vi": "Tôi không hứa nữa vì chẳng bao giờ giữ được."
+     }
+    ],
+    "checklist": [
+     "Mình trả lời được ba câu Que feriez-vous si…",
+     "Mình kể được mình hay hứa gì đầu năm"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Nghe: Prononcez, c'est un ordre ?",
+    "say": [
+     "Cùng một câu **si…**, ngữ điệu cho biết người nói đang **khuyên** (giọng nhẹ, đi xuống mềm) hay **bực bội** (giọng nhấn mạnh, lên cao rồi rơi gắt). Đáp án của sách: **a** khuyên, **b** bực, **c** bực, **d** khuyên, **e** khuyên, **f** bực, **g** bực, **h** khuyên.",
+     "**Bài 2**: nhắc lại từng câu với đúng ngữ điệu."
+    ],
+    "audios": [
+     {
+      "label": "C'est un ordre ?",
+      "audio": "a2/l13/c1-35.mp3"
+     }
+    ],
+    "table": {
+     "head": [
+      "Câu",
+      "Ý định"
+     ],
+     "rows": [
+      [
+       "a Si ton alimentation était bonne, ta santé serait bonne aussi !",
+       "conseil (khuyên)"
+      ],
+      [
+       "b Si tu partais plus tôt du bureau, tu pourrais te cultiver !",
+       "irritation (bực)"
+      ],
+      [
+       "c Si vous respectiez les règles, votre entraîneur serait gentil !",
+       "irritation"
+      ],
+      [
+       "d Si tu faisais régulièrement du sport, ce serait bien !",
+       "conseil"
+      ],
+      [
+       "e Si tu partais plus tôt du bureau, tu pourrais te cultiver !",
+       "conseil"
+      ],
+      [
+       "f Si ton alimentation était bonne, ta santé serait bonne aussi !",
+       "irritation"
+      ],
+      [
+       "g Si tu faisais régulièrement du sport, ce serait bien !",
+       "irritation"
+      ],
+      [
+       "h Si vous respectiez les règles, votre entraîneur serait gentil !",
+       "conseil"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "s13",
+    "title": "Tổng kết",
+    "say": [
+     "Bạn đã học: quyết tâm đầu năm, ba kiểu quyết tâm, **si + imparfait, conditionnel**, và **chaque, plusieurs, quelques, certain(e)s, tous les**.",
+     "Bấm **Bắt đầu tự luyện** ở trang tổng quan của bài để kiểm tra lại."
+    ],
+    "checklist": [
+     "Mình kể được quyết tâm của ba người trong phóng sự",
+     "Mình không bao giờ dùng conditionnel sau si",
+     "Mình nói được Si j'avais le temps, je…",
+     "Mình chọn đúng chaque + số ít, plusieurs + số nhiều",
+     "Mình nghe ra lời khuyên và lời bực bội"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.hypothese",
+   "title_vi": "Giả định: si + imparfait, conditionnel",
+   "title_fr": "L'hypothèse : si + imparfait, conditionnel présent",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Cấu trúc",
+     "p": [
+      "**Si + imparfait**, **conditionnel présent**.",
+      "*Si je pouvais, j'arrêterais de fumer.* *S'il avait le temps, il ferait un peu de sport.*"
+     ],
+     "table": {
+      "head": [
+       "Vế si",
+       "Vế kết quả"
+      ],
+      "rows": [
+       [
+        "Si j'avais le temps,",
+        "j'irais au théâtre."
+       ],
+       [
+        "Si tu mangeais mieux,",
+        "tu serais en forme."
+       ],
+       [
+        "Si nous habitions à Paris,",
+        "nous sortirions plus."
+       ],
+       [
+        "S'ils faisaient du sport,",
+        "ils seraient moins stressés."
+       ]
+      ]
+     }
+    },
+    {
+     "h": "2. Nghĩa: điều không có thật",
+     "p": [
+      "Câu này nói điều **trái với hiện tại** hoặc **khó xảy ra**: *Si j'étais riche* (thực ra tôi không giàu), *j'achèterais une maison*.",
+      "So với Taxi 1: **Si + présent, futur** nói điều **có thể xảy ra**: *S'il fait beau demain, j'irai à la plage.* Còn *S'il faisait beau, j'irais à la plage* là đang mưa, chỉ mơ thôi."
+     ],
+     "examples": [
+      {
+       "fr": "Si j'ai le temps ce soir, j'irai au cinéma.",
+       "vi": "Nếu tối nay có thời gian, tôi sẽ đi xem phim. (có thể)"
+      },
+      {
+       "fr": "Si j'avais le temps, j'irais au cinéma.",
+       "vi": "Giá mà tôi có thời gian, tôi sẽ đi xem phim. (nhưng không có)"
+      }
+     ]
+    },
+    {
+     "h": "3. Lỗi hay gặp nhất",
+     "p": [
+      ":no: *Si j'aurais le temps…* → :ok: **Si j'avais le temps…**",
+      "{đỏ:Không bao giờ} dùng conditionnel ngay sau **si**. Conditionnel ở vế **kia**."
+     ]
+    },
+    {
+     "h": "4. Thứ tự hai vế và si → s'",
+     "p": [
+      "Hai vế đổi chỗ được: *Tu dépenserais moins d'argent* **si** *tu fumais moins.* Khi vế si đứng trước, có dấu phẩy.",
+      "**si + il / ils → s'il / s'ils**: *S'il pouvait…* Nhưng **si elle** giữ nguyên: *Si elle pouvait…*"
+     ]
+    },
+    {
+     "h": "5. Nhắc lại cách chia",
+     "p": [
+      "**imparfait**: gốc của *nous* ở présent + **-ais, -ais, -ait, -ions, -iez, -aient** (*nous faisons → je faisais*). Riêng **être → j'étais**.",
+      "**conditionnel**: gốc của futur + cùng đuôi đó (*je ferai → je ferais, j'aurai → j'aurais, je pourrai → je pourrais*)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2.grammar.adjindefinis",
+   "title_vi": "Tính từ bất định: chaque, plusieurs, quelques, certains",
+   "title_fr": "Les adjectifs indéfinis",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. chaque và tous les",
+     "p": [
+      "**chaque** + danh từ **số ít**, không đổi giống: *chaque année, chaque semaine*.",
+      "**tous les / toutes les** + số nhiều, cùng nghĩa: *tous les ans, toutes les semaines*. (Xem lại **tout** ở Leçon 2.)",
+      ":no: *chaque ans* → :ok: **chaque année** hoặc **tous les ans**."
+     ]
+    },
+    {
+     "h": "2. plusieurs",
+     "p": [
+      "**plusieurs** = nhiều (hơn hai), luôn số nhiều, **không đổi giống**, không có mạo từ: *plusieurs fois, plusieurs amies*."
+     ]
+    },
+    {
+     "h": "3. quelques",
+     "p": [
+      "**quelques** = vài, một ít (số lượng nhỏ), số nhiều, không đổi giống: *quelques kilos, quelques bonnes résolutions*.",
+      "Đi sau mạo từ xác định được: *les quelques amis que j'ai*."
+     ]
+    },
+    {
+     "h": "4. certains, certaines",
+     "p": [
+      "**certains / certaines** = một số (không phải tất cả), **hợp giống**: *certains trucs inutiles, certaines choses, certaines personnes*."
+     ],
+     "table": {
+      "head": [
+       "",
+       "đực",
+       "cái"
+      ],
+      "rows": [
+       [
+        "chaque (số ít)",
+        "chaque jour",
+        "chaque semaine"
+       ],
+       [
+        "tous les / toutes les",
+        "tous les jours",
+        "toutes les semaines"
+       ],
+       [
+        "plusieurs",
+        "plusieurs amis",
+        "plusieurs fois"
+       ],
+       [
+        "quelques",
+        "quelques kilos",
+        "quelques résolutions"
+       ],
+       [
+        "certains / certaines",
+        "certains trucs",
+        "certaines choses"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "5. Chọn từ nào?",
+     "p": [
+      "Nói **mỗi một, đều đặn** → chaque / tous les. Nói **số lượng ít** → quelques. Nói **số lượng khá nhiều** → plusieurs. Nói **một phần, không phải tất cả** → certain(e)s."
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.hypothese.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.hypothese",
+   "demo": true,
+   "prompt_vi": "Chia: Si je (pouvoir), j'(arrêter) de fumer.",
+   "answers": [
+    "Si je pouvais, j'arrêterais de fumer."
+   ],
+   "explain": "Vế si: imparfait **pouvais**. Vế kia: conditionnel **arrêterais**."
+  },
+  {
+   "id": "a2.ex.hypothese.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.hypothese",
+   "demo": true,
+   "prompt_vi": "Chia: S'il (avoir) le temps, il (faire) un peu de sport.",
+   "answers": [
+    "S'il avait le temps, il ferait un peu de sport."
+   ],
+   "explain": "avoir → **avait**; faire → futur fera → conditionnel **ferait**."
+  },
+  {
+   "id": "a2.ex.hypothese.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.hypothese",
+   "prompt_vi": "Chia: Si j'(avoir) de l'argent, je (voyager) plus.",
+   "answers": [
+    "Si j'avais de l'argent, je voyagerais plus."
+   ],
+   "wrong": {
+    "Si j'aurais de l'argent, je voyagerais plus.": {
+     "kind": "grammar",
+     "why": "Sau si dùng imparfait, không dùng conditionnel: si j'avais."
+    }
+   },
+   "explain": "**avais / voyagerais**."
+  },
+  {
+   "id": "a2.ex.hypothese.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.hypothese",
+   "prompt_vi": "Chia: Si tu (manger) mieux, tu (être) en forme.",
+   "answers": [
+    "Si tu mangeais mieux, tu serais en forme."
+   ],
+   "explain": "manger → nous mangeons → **mangeais** (giữ e trước a); être → futur sera → **serais**."
+  },
+  {
+   "id": "a2.ex.hypothese.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.hypothese",
+   "prompt_vi": "Chia: Nous (sortir) plus si nous (habiter) à Paris.",
+   "answers": [
+    "Nous sortirions plus si nous habitions à Paris."
+   ],
+   "explain": "Vế si đứng sau vẫn là imparfait **habitions**; vế kia **sortirions**."
+  },
+  {
+   "id": "a2.ex.hypothese.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.hypothese",
+   "prompt_vi": "Chia: Si elle (venir), on (aller) au restaurant.",
+   "answers": [
+    "Si elle venait, on irait au restaurant."
+   ],
+   "explain": "venir → **venait**; aller → futur ira → **irait**."
+  },
+  {
+   "id": "a2.ex.hypothese.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.hypothese",
+   "prompt_vi": "Chia: Si vous (faire) attention, vous n'(avoir) pas de problèmes.",
+   "answers": [
+    "Si vous faisiez attention, vous n'auriez pas de problèmes."
+   ],
+   "explain": "faire → nous faisons → **faisiez**; avoir → **auriez**."
+  },
+  {
+   "id": "a2.ex.hypothese.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.hypothese",
+   "prompt_vi": "Chia: Si j'(être) riche, j'(acheter) une maison à la mer.",
+   "answers": [
+    "Si j'étais riche, j'achèterais une maison à la mer."
+   ],
+   "explain": "être → **étais** (bất quy tắc); acheter → **achèterais** (có è)."
+  },
+  {
+   "id": "a2.ex.hypothese.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.hypothese",
+   "prompt_vi": "Dịch: Nếu có thời gian, tôi sẽ đi nhà hát thường hơn. (giả định, thực ra không có)",
+   "answers": [
+    "Si j'avais le temps, j'irais plus souvent au théâtre.",
+    "Si j'avais le temps, j'irais au théâtre plus souvent."
+   ],
+   "explain": "Không có thật → **si + imparfait, conditionnel**: avais / irais."
+  },
+  {
+   "id": "a2.ex.hypothese.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.hypothese",
+   "prompt_vi": "Có thể xảy ra (Taxi 1): S'il (faire) beau demain, nous (aller) à la plage.",
+   "answers": [
+    "S'il fait beau demain, nous irons à la plage."
+   ],
+   "explain": "Điều **có thể xảy ra** ngày mai → **si + présent, futur**: fait / irons."
+  },
+  {
+   "id": "a2.ex.hypothese.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.hypothese",
+   "prompt_vi": "Dịch: Bạn sẽ làm gì nếu bạn có một năm nghỉ? (vous)",
+   "answers": [
+    "Que feriez-vous si vous aviez un an de vacances ?",
+    "Qu'est-ce que vous feriez si vous aviez un an de vacances ?"
+   ],
+   "explain": "**feriez** (conditionnel) + si **aviez** (imparfait)."
+  },
+  {
+   "id": "a2.ex.adjindefinis.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adjindefinis",
+   "demo": true,
+   "prompt_vi": "Điền: ___ année, on prend de bonnes résolutions. (mỗi)",
+   "answers": [
+    "Chaque"
+   ],
+   "explain": "**chaque** + số ít: chaque année."
+  },
+  {
+   "id": "a2.ex.adjindefinis.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adjindefinis",
+   "demo": true,
+   "prompt_vi": "Điền: J'arrête d'acheter ___ trucs inutiles. (một số)",
+   "answers": [
+    "certains"
+   ],
+   "explain": "truc giống đực số nhiều → **certains**."
+  },
+  {
+   "id": "a2.ex.adjindefinis.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adjindefinis",
+   "prompt_vi": "Điền: Je vais à la piscine ___ fois par semaine. (nhiều)",
+   "answers": [
+    "plusieurs"
+   ],
+   "explain": "**plusieurs fois**: plusieurs không đổi giống."
+  },
+  {
+   "id": "a2.ex.adjindefinis.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adjindefinis",
+   "prompt_vi": "Điền: Il a pris ___ kilos. (vài)",
+   "answers": [
+    "quelques"
+   ],
+   "explain": "Số lượng ít → **quelques** kilos."
+  },
+  {
+   "id": "a2.ex.adjindefinis.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adjindefinis",
+   "prompt_vi": "Điền: Elle va chez ses parents ___ les semaines.",
+   "answers": [
+    "toutes"
+   ],
+   "explain": "semaines giống cái số nhiều → **toutes les semaines**."
+  },
+  {
+   "id": "a2.ex.adjindefinis.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adjindefinis",
+   "prompt_vi": "Điền: ___ personnes ne respectent jamais leurs résolutions. (một số)",
+   "answers": [
+    "Certaines"
+   ],
+   "explain": "personne giống cái → **Certaines**."
+  },
+  {
+   "id": "a2.ex.adjindefinis.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adjindefinis",
+   "prompt_vi": "Viết lại với chaque: Ils font ça tous les jours.",
+   "answers": [
+    "Ils font ça chaque jour."
+   ],
+   "wrong": {
+    "Ils font ça chaque jours.": {
+     "kind": "grammar",
+     "why": "chaque đi với danh từ số ít: chaque jour."
+    }
+   },
+   "explain": "tous les jours = **chaque jour** (số ít)."
+  },
+  {
+   "id": "a2.ex.adjindefinis.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adjindefinis",
+   "prompt_vi": "Điền: J'ai ___ amies à Lyon. (nhiều)",
+   "answers": [
+    "plusieurs"
+   ],
+   "explain": "**plusieurs** không đổi theo giống: plusieurs amies."
+  },
+  {
+   "id": "a2.ex.adjindefinis.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adjindefinis",
+   "prompt_vi": "Dịch: Tôi đọc vài trang mỗi tối.",
+   "answers": [
+    "Je lis quelques pages chaque soir.",
+    "Je lis quelques pages tous les soirs."
+   ],
+   "explain": "**quelques pages** + **chaque soir / tous les soirs**."
+  },
+  {
+   "id": "a2.ex.adjindefinis.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adjindefinis",
+   "prompt_vi": "Điền: ___ ans, c'est la même chose. (mọi)",
+   "answers": [
+    "Tous les"
+   ],
+   "explain": "ans giống đực số nhiều → **Tous les** ans."
+  },
+  {
+   "id": "a2.ex.l13.b3.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.13",
+   "set": "b3",
+   "demo": true,
+   "prompt_vi": "Chọn: Si j'(avais/aurais) le temps, je (faisais/ferais) plus de sport. Viết lại câu.",
+   "answers": [
+    "Si j'avais le temps, je ferais plus de sport."
+   ],
+   "explain": "Đáp án của sách: **avais, ferais**."
+  },
+  {
+   "id": "a2.ex.l13.b3.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.13",
+   "set": "b3",
+   "prompt_vi": "Chọn: Si elle (pouvait/pourrait), elle (prenait/prendrait) des vacances.",
+   "answers": [
+    "Si elle pouvait, elle prendrait des vacances."
+   ],
+   "explain": "**pouvait, prendrait**."
+  },
+  {
+   "id": "a2.ex.l13.b3.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.13",
+   "set": "b3",
+   "prompt_vi": "Chọn: Tu (dépensais/dépenserais) moins d'argent, si tu (fumais/fumerais) moins.",
+   "answers": [
+    "Tu dépenserais moins d'argent, si tu fumais moins.",
+    "Tu dépenserais moins d'argent si tu fumais moins."
+   ],
+   "explain": "Vế si đứng sau: **fumais**; vế kia **dépenserais**."
+  },
+  {
+   "id": "a2.ex.l13.b3.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.13",
+   "set": "b3",
+   "prompt_vi": "Chọn: Si vous (mangiez/mangeriez) mieux, vous n'(aviez/auriez) pas de problèmes de santé.",
+   "answers": [
+    "Si vous mangiez mieux, vous n'auriez pas de problèmes de santé."
+   ],
+   "explain": "**mangiez, auriez**."
+  },
+  {
+   "id": "a2.ex.l13.b3.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.13",
+   "set": "b3",
+   "prompt_vi": "Chọn: Ils (n'étaient/ne seraient) pas toujours malades, s'ils (faisaient/feraient) attention à leur santé.",
+   "answers": [
+    "Ils ne seraient pas toujours malades, s'ils faisaient attention à leur santé.",
+    "Ils ne seraient pas toujours malades s'ils faisaient attention à leur santé."
+   ],
+   "explain": "**ne seraient, faisaient**."
+  },
+  {
+   "id": "a2.ex.l13.b4.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.13",
+   "set": "b4",
+   "demo": true,
+   "prompt_vi": "Trả lời Non, mais si…: Tu fais régulièrement du sport ? (travailler)",
+   "answers": [
+    "Non, mais si je ne travaillais pas, j'en ferais régulièrement."
+   ],
+   "explain": "Mẫu của sách: **en** thay du sport; si + imparfait, conditionnel."
+  },
+  {
+   "id": "a2.ex.l13.b4.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.13",
+   "set": "b4",
+   "prompt_vi": "Trả lời Non, mais si…: Il arrête de fumer ? (pouvoir)",
+   "answers": [
+    "Non, mais s'il pouvait, il arrêterait.",
+    "Non, mais s'il pouvait, il arrêterait de fumer."
+   ],
+   "explain": "Gợi ý của sách: **s'il pouvait, il arrêterait**."
+  },
+  {
+   "id": "a2.ex.l13.b4.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.13",
+   "set": "b4",
+   "prompt_vi": "Trả lời Non, mais si…: Vous achetez souvent des livres ? (avoir plus d'argent)",
+   "answers": [
+    "Non, mais si j'avais plus d'argent, j'en achèterais plus souvent.",
+    "Non, mais si nous avions plus d'argent, nous en achèterions plus souvent."
+   ],
+   "explain": "**en** thay des livres: j'**en** achèterais."
+  },
+  {
+   "id": "a2.ex.l13.b4.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.13",
+   "set": "b4",
+   "prompt_vi": "Trả lời Non, mais si…: Tu parles plusieurs langues ? (vivre à l'étranger, apprendre)",
+   "answers": [
+    "Non, mais si je vivais à l'étranger, j'apprendrais rapidement une langue étrangère.",
+    "Non, mais si je vivais à l'étranger, j'en apprendrais plusieurs."
+   ],
+   "explain": "vivre → nous vivons → **vivais**; apprendre → **apprendrais**."
+  },
+  {
+   "id": "a2.ex.l13.b4.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.13",
+   "set": "b4",
+   "prompt_vi": "Trả lời Non, mais si…: Elle a des bonnes notes à l'école ? (travailler plus)",
+   "answers": [
+    "Non, mais si elle travaillait plus, elle aurait de meilleures notes.",
+    "Non, mais si elle travaillait plus, elle aurait de bonnes notes."
+   ],
+   "explain": "**travaillait / aurait**; gợi ý của sách: de meilleures notes."
+  },
+  {
+   "id": "a2.ex.l13.b5.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.13",
+   "set": "b5",
+   "demo": true,
+   "prompt_vi": "Tìm câu hỏi: « Oui, ils font ça quotidiennement. » (dùng tous)",
+   "answers": [
+    "Est-ce qu'ils font ça tous les jours ?",
+    "Ils font ça tous les jours ?"
+   ],
+   "explain": "quotidiennement = **tous les jours**."
+  },
+  {
+   "id": "a2.ex.l13.b5.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.13",
+   "set": "b5",
+   "prompt_vi": "Tìm câu hỏi: « Oui, il a pris cinq kilos. » (dùng quelques)",
+   "answers": [
+    "Il a pris quelques kilos, non ?",
+    "Est-ce qu'il a pris quelques kilos ?",
+    "Il a pris quelques kilos ?"
+   ],
+   "explain": "Gợi ý của sách: **Il a pris quelques kilos, non ?**"
+  },
+  {
+   "id": "a2.ex.l13.b5.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.13",
+   "set": "b5",
+   "prompt_vi": "Tìm câu hỏi: « Non, nous avons un ami ici ; c'est tout. » (dùng plusieurs)",
+   "answers": [
+    "Est-ce que vous avez plusieurs amis ici ?",
+    "Vous avez plusieurs amis ici ?",
+    "Avez-vous plusieurs amis ici ?"
+   ],
+   "explain": "Gợi ý của sách: **Est-ce que vous avez plusieurs amis ici ?**"
+  },
+  {
+   "id": "a2.ex.l13.b5.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.13",
+   "set": "b5",
+   "prompt_vi": "Tìm câu hỏi: « Oui, j'ai parlé de mes projets à ma mère et à mes deux sœurs. » (dùng certaines)",
+   "answers": [
+    "Est-ce que tu as parlé de tes projets à certaines personnes ?",
+    "Tu as parlé de tes projets à certaines personnes ?"
+   ],
+   "explain": "personnes giống cái → **certaines personnes**."
+  },
+  {
+   "id": "a2.ex.l13.b5.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.13",
+   "set": "b5",
+   "prompt_vi": "Tìm câu hỏi: « Non, elle va seulement deux fois par mois chez eux. » (dùng toutes hoặc chaque)",
+   "answers": [
+    "Est-ce qu'elle va chez eux toutes les semaines ?",
+    "Est-ce qu'elle va chez eux chaque semaine ?",
+    "Elle va chez eux toutes les semaines ?",
+    "Elle va chez eux chaque semaine ?"
+   ],
+   "explain": "Gợi ý của sách: **toutes les semaines / chaque semaine**."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.resolution",
+   "fr": "résolution",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "quyết tâm",
+   "example": {
+    "fr": "J'ai pris de bonnes résolutions.",
+    "vi": "Tôi đã có những quyết tâm tốt."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L13"
+  },
+  {
+   "id": "a2.vocab.alimentation",
+   "fr": "alimentation",
+   "article": "l'",
+   "gender": "f",
+   "pos": "n",
+   "vi": "chế độ ăn uống",
+   "example": {
+    "fr": "une bonne alimentation au travail",
+    "vi": "ăn uống tốt ở chỗ làm"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L13"
+  },
+  {
+   "id": "a2.vocab.entraineur",
+   "fr": "entraîneur",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "huấn luyện viên",
+   "example": {
+    "fr": "un entraîneur sportif",
+    "vi": "một huấn luyện viên thể thao"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L13"
+  },
+  {
+   "id": "a2.vocab.auteur",
+   "fr": "auteur",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "tác giả",
+   "example": {
+    "fr": "l'auteur du livre Mieux vivre",
+    "vi": "tác giả cuốn Mieux vivre"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L13"
+  },
+  {
+   "id": "a2.vocab.messagerie",
+   "fr": "messagerie",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "hộp thư điện tử",
+   "example": {
+    "fr": "Je passe moins de temps sur ma messagerie.",
+    "vi": "Tôi bớt thời gian cho hộp thư."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L13"
+  },
+  {
+   "id": "a2.vocab.regle",
+   "fr": "règle",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "quy tắc",
+   "example": {
+    "fr": "Quelles sont les règles d'une bonne alimentation ?",
+    "vi": "Quy tắc ăn uống tốt là gì?"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L13"
+  },
+  {
+   "id": "a2.vocab.emploi",
+   "fr": "emploi",
+   "article": "l'",
+   "gender": "m",
+   "pos": "n",
+   "vi": "việc làm",
+   "example": {
+    "fr": "un magazine Économie-Emploi",
+    "vi": "một tạp chí Kinh tế Việc làm"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L13"
+  },
+  {
+   "id": "a2.vocab.inutile",
+   "fr": "inutile",
+   "pos": "adj",
+   "vi": "vô ích",
+   "example": {
+    "fr": "des trucs inutiles",
+    "vi": "những thứ vô ích"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L13"
+  },
+  {
+   "id": "a2.vocab.professionnel",
+   "fr": "professionnel",
+   "pos": "adj",
+   "vi": "thuộc nghề nghiệp",
+   "example": {
+    "fr": "la vie professionnelle",
+    "vi": "đời sống nghề nghiệp"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L13"
+  },
+  {
+   "id": "a2.vocab.regulierement",
+   "fr": "régulièrement",
+   "pos": "adv",
+   "vi": "đều đặn",
+   "example": {
+    "fr": "Je fais régulièrement du sport.",
+    "vi": "Tôi chơi thể thao đều đặn."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L13"
+  },
+  {
+   "id": "a2.vocab.rarement",
+   "fr": "rarement",
+   "pos": "adv",
+   "vi": "hiếm khi",
+   "example": {
+    "fr": "J'y vais trop rarement.",
+    "vi": "Tôi đến đó quá ít."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L13"
+  },
+  {
+   "id": "a2.vocab.plusieurs",
+   "fr": "plusieurs",
+   "pos": "adj",
+   "vi": "nhiều (hơn hai)",
+   "example": {
+    "fr": "plusieurs fois par semaine",
+    "vi": "nhiều lần mỗi tuần"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L13"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.respecter",
+   "inf": "respecter",
+   "vi": "giữ (lời hứa), tôn trọng",
+   "examples": {
+    "present": {
+     "fr": "Qui respecte vraiment ses résolutions ?",
+     "vi": "Ai thật sự giữ được quyết tâm?"
+    },
+    "futur_proche": {
+     "fr": "Je vais respecter les règles.",
+     "vi": "Tôi sẽ tuân thủ quy tắc."
+    },
+    "passe_compose": {
+     "fr": "Il n'a pas respecté sa promesse.",
+     "vi": "Anh ấy đã không giữ lời hứa."
+    },
+    "imparfait": {
+     "fr": "Avant, je respectais toujours mes résolutions.",
+     "vi": "Trước đây tôi luôn giữ được quyết tâm."
+    },
+    "futur_simple": {
+     "fr": "Vous respecterez l'horaire.",
+     "vi": "Các bạn sẽ đúng giờ."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "respecte",
+     "tu": "respectes",
+     "il": "respecte",
+     "nous": "respectons",
+     "vous": "respectez",
+     "ils": "respectent"
+    },
+    "passe_compose": {
+     "je": "ai respecté",
+     "tu": "as respecté",
+     "il": "a respecté",
+     "nous": "avons respecté",
+     "vous": "avez respecté",
+     "ils": "ont respecté"
+    },
+    "imparfait": {
+     "je": "respectais",
+     "tu": "respectais",
+     "il": "respectait",
+     "nous": "respections",
+     "vous": "respectiez",
+     "ils": "respectaient"
+    },
+    "futur_simple": {
+     "je": "respecterai",
+     "tu": "respecteras",
+     "il": "respectera",
+     "nous": "respecterons",
+     "vous": "respecterez",
+     "ils": "respecteront"
+    },
+    "futur_proche": {
+     "je": "vais respecter",
+     "tu": "vas respecter",
+     "il": "va respecter",
+     "nous": "allons respecter",
+     "vous": "allez respecter",
+     "ils": "vont respecter"
+    }
+   },
+   "pp": "respecté",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.cultiver",
+   "inf": "se cultiver",
+   "vi": "trau dồi văn hóa",
+   "examples": {
+    "present": {
+     "fr": "Je me cultive en lisant.",
+     "vi": "Tôi trau dồi hiểu biết bằng cách đọc."
+    },
+    "futur_proche": {
+     "fr": "Cette année, je vais me cultiver.",
+     "vi": "Năm nay tôi sẽ trau dồi văn hóa."
+    },
+    "passe_compose": {
+     "fr": "Elle s'est cultivée en voyageant.",
+     "vi": "Cô ấy trau dồi hiểu biết qua du lịch."
+    },
+    "imparfait": {
+     "fr": "Il se cultivait au musée chaque dimanche.",
+     "vi": "Chủ nhật nào anh ấy cũng đến bảo tàng để học hỏi."
+    },
+    "futur_simple": {
+     "fr": "Tu te cultiveras au théâtre.",
+     "vi": "Bạn sẽ học hỏi ở nhà hát."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "me cultive",
+     "tu": "te cultives",
+     "il": "se cultive",
+     "nous": "nous cultivons",
+     "vous": "vous cultivez",
+     "ils": "se cultivent"
+    },
+    "passe_compose": {
+     "je": "me suis cultivé",
+     "tu": "t'es cultivé",
+     "il": "s'est cultivé",
+     "nous": "nous sommes cultivés",
+     "vous": "vous êtes cultivés",
+     "ils": "se sont cultivés"
+    },
+    "imparfait": {
+     "je": "me cultivais",
+     "tu": "te cultivais",
+     "il": "se cultivait",
+     "nous": "nous cultivions",
+     "vous": "vous cultiviez",
+     "ils": "se cultivaient"
+    },
+    "futur_simple": {
+     "je": "me cultiverai",
+     "tu": "te cultiveras",
+     "il": "se cultivera",
+     "nous": "nous cultiverons",
+     "vous": "vous cultiverez",
+     "ils": "se cultiveront"
+    },
+    "futur_proche": {
+     "je": "vais me cultiver",
+     "tu": "vas te cultiver",
+     "il": "va se cultiver",
+     "nous": "allons nous cultiver",
+     "vous": "allez vous cultiver",
+     "ils": "vont se cultiver"
+    }
+   },
+   "pp": "cultivé",
+   "aux": "etre",
+   "reflexive": true,
+   "sort": "cultiver"
+  },
+  {
+   "id": "a2.verb.depenser",
+   "inf": "dépenser",
+   "vi": "tiêu (tiền)",
+   "examples": {
+    "present": {
+     "fr": "Je dépense trop d'argent.",
+     "vi": "Tôi tiêu quá nhiều tiền."
+    },
+    "futur_proche": {
+     "fr": "On va dépenser moins cette année.",
+     "vi": "Năm nay mình sẽ tiêu ít hơn."
+    },
+    "passe_compose": {
+     "fr": "Elle a dépensé cent euros.",
+     "vi": "Cô ấy đã tiêu một trăm euro."
+    },
+    "imparfait": {
+     "fr": "Nous dépensions tout en vacances.",
+     "vi": "Chúng tôi từng tiêu hết tiền vào kỳ nghỉ."
+    },
+    "futur_simple": {
+     "fr": "Vous dépenserez moins en vélo.",
+     "vi": "Đi xe đạp bạn sẽ tiêu ít hơn."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "dépense",
+     "tu": "dépenses",
+     "il": "dépense",
+     "nous": "dépensons",
+     "vous": "dépensez",
+     "ils": "dépensent"
+    },
+    "passe_compose": {
+     "je": "ai dépensé",
+     "tu": "as dépensé",
+     "il": "a dépensé",
+     "nous": "avons dépensé",
+     "vous": "avez dépensé",
+     "ils": "ont dépensé"
+    },
+    "imparfait": {
+     "je": "dépensais",
+     "tu": "dépensais",
+     "il": "dépensait",
+     "nous": "dépensions",
+     "vous": "dépensiez",
+     "ils": "dépensaient"
+    },
+    "futur_simple": {
+     "je": "dépenserai",
+     "tu": "dépenseras",
+     "il": "dépensera",
+     "nous": "dépenserons",
+     "vous": "dépenserez",
+     "ils": "dépenseront"
+    },
+    "futur_proche": {
+     "je": "vais dépenser",
+     "tu": "vas dépenser",
+     "il": "va dépenser",
+     "nous": "allons dépenser",
+     "vous": "allez dépenser",
+     "ils": "vont dépenser"
+    }
+   },
+   "pp": "dépensé",
+   "aux": "avoir"
+  }
+ ]
+}

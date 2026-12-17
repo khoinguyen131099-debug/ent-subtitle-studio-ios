@@ -1,0 +1,1265 @@
+{
+ "lesson": {
+  "id": "a2.lesson.15",
+  "tag": "Leçon 15 (Taxi 2!)",
+  "title_vi": "Leçon 15 (Taxi 2!): Mai tôi bỏ thuốc",
+  "title_fr": "Leçon 15 : Demain, j'arrête…",
+  "minutes": 75,
+  "summary": "Chương trình radio **Ma santé m'intéresse**: bác sĩ **Delattre** khuyên Thierry, 45 tuổi, đã bỏ thuốc nhiều lần mà lần nào cũng hút lại. Học cách **khuyên** và nói **điều bắt buộc**: **devoir + infinitif**, **il faut que, il vaut mieux que, il est important que + subjonctif présent**. Tập phân biệt **[s] / [z]** và nghe ra động từ ở subjonctif (*je tienne* / *je tiens*).",
+  "goals": [
+   "Hiểu một chương trình radio tư vấn sức khỏe",
+   "Đọc phiếu lời khuyên bỏ thuốc và nhận ra lời khuyên với lời bắt buộc",
+   "Chia **subjonctif présent** của động từ thường và bất quy tắc",
+   "Khuyên bằng **il vaut mieux que, il faudrait que, ce serait bien que**",
+   "Nói bắt buộc bằng **il faut que, il est indispensable que, devoir**",
+   "Trình bày một vấn đề và xin lời khuyên"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen với bài học",
+    "say": [
+     "**Bài 1**: tranh vẽ một du khách giữa sa mạc hỏi đường tới **bureau de tabac** (quầy bán thuốc lá). Người dân chỉ: gần nhất là 500 km, ngược hướng. Du khách vẫn vui vẻ: *Parfait ! Je suis sur la bonne voie !* Họa sĩ chế giễu người nghiện thuốc: sẵn sàng đi 500 km để hút một điếu.",
+     "Việc nhỏ đầu tiên: nói to tên bài **Demain, j'arrête !** (Mai tôi bỏ!), câu người nghiện thuốc nào cũng từng nói."
+    ],
+    "checklist": [
+     "Mình biết bài này về bỏ thuốc và subjonctif"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: lời khuyên và sức khỏe",
+    "say": [
+     "Từ mới theo sách giáo viên: **associer** (gắn với), **le bureau de tabac** (quầy thuốc lá), **conseiller** (khuyên), **une émission** (chương trình), **un événement** (sự kiện), **fumer** (hút thuốc), **heureux** (vui, hạnh phúc), **il vaut mieux** (tốt hơn là), **une période** (khoảng thời gian), **le poids** (cân nặng), **souhaiter** (mong), **le succès** (thành công)."
+    ],
+    "words": [
+     {
+      "fr": "fumer",
+      "vi": "hút thuốc"
+     },
+     {
+      "fr": "un fumeur, une fumeuse",
+      "vi": "người hút thuốc",
+      "note": "un ancien fumeur"
+     },
+     {
+      "fr": "la cigarette",
+      "vi": "thuốc lá điếu"
+     },
+     {
+      "fr": "le bureau de tabac",
+      "vi": "quầy bán thuốc lá"
+     },
+     {
+      "fr": "conseiller",
+      "vi": "khuyên"
+     },
+     {
+      "fr": "un conseil",
+      "vi": "lời khuyên"
+     },
+     {
+      "fr": "il vaut mieux que",
+      "vi": "tốt hơn là",
+      "note": "valoir"
+     },
+     {
+      "fr": "il est indispensable que",
+      "vi": "nhất thiết phải"
+     },
+     {
+      "fr": "une émission",
+      "vi": "chương trình (radio, TV)"
+     },
+     {
+      "fr": "une période",
+      "vi": "khoảng thời gian, giai đoạn"
+     },
+     {
+      "fr": "un événement heureux",
+      "vi": "một sự kiện vui"
+     },
+     {
+      "fr": "associer à",
+      "vi": "gắn với"
+     },
+     {
+      "fr": "le poids",
+      "vi": "cân nặng",
+      "note": "prendre du poids"
+     },
+     {
+      "fr": "le succès",
+      "vi": "thành công",
+      "note": "sans succès"
+     },
+     {
+      "fr": "se détendre",
+      "vi": "thư giãn"
+     },
+     {
+      "fr": "recommencer",
+      "vi": "bắt đầu lại"
+     },
+     {
+      "fr": "éviter de",
+      "vi": "tránh"
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: Ma santé m'intéresse",
+    "say": [
+     "**Bài 2.1**: **a** chương trình về sức khỏe; **b** phát **mỗi thứ Bảy**; **c** chủ đề hôm nay: **cách bỏ thuốc lá**.",
+     "**Bài 2.2a**, theo sách giáo viên: Thierry đã bỏ thuốc nhưng một hai tháng lại hút. Bác sĩ khuyên chọn lúc ít lo lắng (kỳ nghỉ chẳng hạn), gắn ngày bỏ thuốc với một **sự kiện vui**, và muốn thư giãn thì **chơi thể thao, đi bộ**. **Bài 2c**: bác sĩ nhắc các lời khuyên số **2, 3 và 5** trong phiếu."
+    ],
+    "audios": [
+     {
+      "label": "Ma santé m'intéresse",
+      "audio": "a2/l15/c1-39.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Laurent",
+      "fr": "Bonjour et bienvenue dans l'émission Ma santé m'intéresse. Comme chaque samedi, nous parlerons de santé et vous pourrez bien sûr poser toutes vos questions.",
+      "vi": "Xin chào và chào mừng đến với chương trình Ma santé m'intéresse. Như mọi thứ Bảy, chúng ta sẽ nói về sức khỏe và dĩ nhiên các bạn có thể đặt mọi câu hỏi."
+     },
+     {
+      "who": "Laurent",
+      "fr": "Nous recevons cette semaine Jean-François Delattre, médecin et auteur du livre Et si j'arrêtais de fumer ? Il répondra aujourd'hui aux questions des personnes qui veulent arrêter la cigarette.",
+      "vi": "Tuần này chúng tôi đón Jean-François Delattre, bác sĩ và tác giả cuốn Et si j'arrêtais de fumer ? Hôm nay ông sẽ trả lời những người muốn bỏ thuốc."
+     },
+     {
+      "who": "Laurent",
+      "fr": "Nous avons une première question de Thierry. Thierry, vous avez quarante-cinq ans et vous habitez à La Baule, je crois.",
+      "vi": "Câu hỏi đầu tiên của Thierry. Thierry, anh 45 tuổi và sống ở La Baule phải không."
+     },
+     {
+      "who": "Thierry",
+      "fr": "Eh bien, voilà. Je fume beaucoup… en fait, j'ai déjà essayé plusieurs fois d'arrêter de fumer mais c'est toujours la même chose… j'arrête un mois ou deux et puis, à chaque fois, je recommence à fumer.",
+      "vi": "Thế này. Tôi hút nhiều… thật ra tôi đã thử bỏ nhiều lần nhưng lần nào cũng vậy… tôi bỏ được một hai tháng rồi lại hút."
+     },
+     {
+      "who": "Thierry",
+      "fr": "Vous comprenez, la cigarette, ça me calme, quoi, principalement au travail… et puis j'ai commencé à 16 ans. Alors, comment dire, c'est difficile d'arrêter aujourd'hui.",
+      "vi": "Anh hiểu đấy, thuốc lá làm tôi bình tĩnh, nhất là ở chỗ làm… mà tôi hút từ năm 16 tuổi. Nên giờ bỏ khó lắm."
+     },
+     {
+      "who": "Delattre",
+      "fr": "Premier conseil : il faut que vous choisissiez une période où vous n'avez pas trop de problèmes personnels ou professionnels pour arrêter de fumer… pendant les vacances, par exemple. C'est vraiment important de choisir le bon moment.",
+      "vi": "Lời khuyên đầu tiên: anh phải chọn lúc không có quá nhiều chuyện riêng hay chuyện công việc để bỏ thuốc… trong kỳ nghỉ chẳng hạn. Chọn đúng lúc rất quan trọng."
+     },
+     {
+      "who": "Delattre",
+      "fr": "Il vaut mieux aussi que vous associiez cette date à un événement heureux : beaucoup de personnes arrêtent de fumer, par exemple, après la naissance de leur premier enfant.",
+      "vi": "Tốt hơn nữa là anh gắn ngày đó với một sự kiện vui: nhiều người bỏ thuốc sau khi đứa con đầu lòng ra đời."
+     },
+     {
+      "who": "Thierry",
+      "fr": "Oui mais pour me détendre, qu'est-ce que je peux faire ?",
+      "vi": "Vâng nhưng để thư giãn thì tôi làm gì?"
+     },
+     {
+      "who": "Delattre",
+      "fr": "Vous devez faire du sport ! Bougez. Marchez aussi souvent que possible. Vous verrez, cela vous aidera.",
+      "vi": "Anh phải chơi thể thao! Vận động đi. Đi bộ càng nhiều càng tốt. Rồi anh sẽ thấy, nó sẽ giúp anh."
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Đọc: questionnaire và fiche conseil",
+    "say": [
+     "**Bài 2b**: điền bảng hỏi cho Thierry. Đáp án của sách: *Fumer me détend* **oui**; *Je fume très peu* **non**; *Je fume pour le plaisir et chez moi seulement* **non**; *J'ai commencé très tôt, c'est trop tard pour arrêter* **non**; *J'ai déjà essayé sans succès* **oui**.",
+     "**Bài 3, Réfléchissons un peu**: xếp sáu lời trong phiếu. Đáp án của sách: **lời khuyên**: *il faudrait + infinitif / que*, *il vaut mieux que*, *il est important que*. **Bắt buộc**: *il est indispensable que*, mệnh lệnh *faites*, *il faut que*."
+    ],
+    "table": {
+     "head": [
+      "Fiche conseil",
+      "Nghĩa",
+      "Loại"
+     ],
+     "rows": [
+      [
+       "1 Il faudrait d'abord que vous évitiez de passer trop de temps avec des fumeurs.",
+       "Trước hết anh nên tránh ở lâu với người hút thuốc.",
+       "conseil"
+      ],
+      [
+       "2 Il est indispensable que vous arrêtiez la cigarette à un moment où vous n'avez pas trop de problèmes dans votre vie.",
+       "Nhất thiết phải bỏ thuốc vào lúc đời mình không nhiều chuyện.",
+       "obligation"
+      ],
+      [
+       "3 Il vaut mieux que vous commenciez à une date particulière pour vous.",
+       "Tốt hơn là bắt đầu vào một ngày đặc biệt với mình.",
+       "conseil"
+      ],
+      [
+       "4 Si vous prenez du poids, il est important que vous preniez rendez-vous chez votre médecin.",
+       "Nếu tăng cân, điều quan trọng là hẹn gặp bác sĩ.",
+       "conseil"
+      ],
+      [
+       "5 Faites des activités qui vous permettent de bouger.",
+       "Hãy làm những hoạt động giúp anh vận động.",
+       "obligation"
+      ],
+      [
+       "6 Il faut que vous en parliez à d'anciens fumeurs.",
+       "Anh phải nói chuyện đó với những người từng hút thuốc.",
+       "obligation"
+      ]
+     ]
+    },
+    "practice": {
+     "lesson": "a2.lesson.15",
+     "set": "b2"
+    }
+   },
+   {
+    "id": "s4",
+    "title": "Ngữ pháp: subjonctif présent, khuyên và bắt buộc",
+    "say": [
+     "Sau **il faut que, il vaut mieux que, il est important que, il est indispensable que, il faudrait que, ce serait bien que**, động từ chia ở **subjonctif présent**.",
+     "Cách chia: lấy gốc của **ils** ở présent (*ils parlent → parl-*) + **-e, -es, -e, -ions, -iez, -ent**. Mở chủ đề để xem các động từ bất quy tắc và cách nói bằng **devoir + infinitif**."
+    ],
+    "grammar": "a2.grammar.subjonctif"
+   },
+   {
+    "id": "s5",
+    "title": "Luyện tập: subjonctif",
+    "practice": {
+     "grammar": "a2.grammar.subjonctif"
+    },
+    "say": [
+     "Hai bước: tìm gốc của **ils** ở présent, rồi thêm đuôi. Với nous và vous, dạng giống imparfait."
+    ]
+   },
+   {
+    "id": "s6",
+    "title": "Bài 4 của sách: Pas facile d'arrêter !",
+    "say": [
+     "Chia subjonctif và nói câu là **bắt buộc** hay **lời khuyên**. Đáp án của sách: **1** j'arrête (bắt buộc), **2** vous ne voyiez plus (khuyên), **3** qu'elle choisisse (bắt buộc), **4** qu'ils en parlent (khuyên), **5** que tu fasses (khuyên)."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.15",
+     "set": "b4"
+    }
+   },
+   {
+    "id": "s7",
+    "title": "Bài 5 và 6 của sách",
+    "say": [
+     "**Bài 5**: năm lời bạn nói với một người bạn suốt ngày ngồi trước TV. Gợi ý của sách giáo viên ở dưới. **Bài 6**: nối câu. Đáp án của sách: **1b, 2a, 3e, 4c, 5d**."
+    ],
+    "lines": [
+     {
+      "who": "Bài 5",
+      "fr": "Il faut que tu marches 20 minutes chaque jour.",
+      "vi": "Bạn phải đi bộ 20 phút mỗi ngày."
+     },
+     {
+      "who": "Bài 5",
+      "fr": "Il est important que tu fasses du sport.",
+      "vi": "Điều quan trọng là bạn chơi thể thao."
+     },
+     {
+      "who": "Bài 5",
+      "fr": "Il est indispensable que tu sortes plus souvent.",
+      "vi": "Bạn nhất thiết phải ra ngoài thường hơn."
+     },
+     {
+      "who": "Bài 5",
+      "fr": "Il vaut mieux que tu partes en randonnée avec tes amis.",
+      "vi": "Tốt hơn là bạn đi dã ngoại với bạn bè."
+     },
+     {
+      "who": "Bài 5",
+      "fr": "Tu dois absolument trouver des activités à l'extérieur.",
+      "vi": "Bạn nhất định phải tìm hoạt động ngoài trời."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.15",
+     "set": "b6"
+    }
+   },
+   {
+    "id": "s8",
+    "title": "Nói: Radio conseils",
+    "say": [
+     "Như chương trình *Ma santé m'intéresse*, bạn trình bày một vấn đề (sức khỏe, công việc, tiền bạc…) trước lớp và xin lời khuyên. Bạn có thể nhận hoặc từ chối lời khuyên. Mẫu theo sách giáo viên."
+    ],
+    "lines": [
+     {
+      "who": "Xavier",
+      "fr": "Bonjour. Je m'appelle Xavier, j'ai trente-huit ans. Je suis au chômage et je n'arrive pas à retrouver un travail. Je reste seul à la maison toute la journée. Est-ce que vous avez des conseils à me donner ?",
+      "vi": "Xin chào. Tôi là Xavier, 38 tuổi. Tôi thất nghiệp và không tìm lại được việc. Tôi ở nhà một mình cả ngày. Mọi người có lời khuyên nào cho tôi không?"
+     },
+     {
+      "who": "Lớp",
+      "fr": "Vous devriez envoyer votre CV dans plusieurs entreprises.",
+      "vi": "Anh nên gửi CV cho nhiều công ty."
+     },
+     {
+      "who": "Lớp",
+      "fr": "Il est indispensable que vous ayez une activité dans une association pour rester actif.",
+      "vi": "Anh nhất thiết phải có một hoạt động trong một hội để luôn năng động."
+     },
+     {
+      "who": "Lớp",
+      "fr": "Il faudrait suivre un stage de recherche d'emploi.",
+      "vi": "Anh nên học một khóa tìm việc."
+     }
+    ],
+    "checklist": [
+     "Mình trình bày được một vấn đề",
+     "Mình cho được ba lời khuyên với subjonctif"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Nghe: Que tu dises dix !",
+    "say": [
+     "**Bài 1**: giống hay khác? Đáp án của sách: **a** fasse / fasse (giống), **b** lisse / lise (khác: [s] / [z]), **c** dise / dix (khác: [z] / [s]). Một chữ **s** giữa hai nguyên âm đọc **[z]**; **ss** đọc **[s]**.",
+     "**Bài 2**: nghe ra dạng động từ. Đáp án của sách: **a** je tienne, **b** vous trouvez, **c** on te reconnaît, **d** tu finisses, **e** je tiens, **f** elle choisisse, **g** elle choisit, **h** vous trouviez, **i** on te reconnaisse, **j** tu finis. Mẹo: subjonctif thường có **phụ âm cuối được đọc** (*finisse* [finis], *tienne* [tjɛn]) và **vous trouviez** có [je]."
+    ],
+    "audios": [
+     {
+      "label": "Mots",
+      "audio": "a2/l15/c1-40.mp3"
+     },
+     {
+      "label": "Phrases",
+      "audio": "a2/l15/c1-41.mp3"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.15",
+     "set": "p1"
+    }
+   },
+   {
+    "id": "s9",
+    "title": "Tổng kết",
+    "say": [
+     "Bạn đã học: hiểu chương trình tư vấn, phân biệt lời khuyên và bắt buộc, **subjonctif présent**, **devoir + infinitif**, âm **[s] / [z]**.",
+     "Bấm **Bắt đầu tự luyện** ở trang tổng quan của bài để kiểm tra lại."
+    ],
+    "checklist": [
+     "Mình kể được ba lời khuyên của bác sĩ Delattre",
+     "Mình chia được que je parle, que nous parlions",
+     "Mình thuộc que je fasse, que j'aille, que je sois, que j'aie",
+     "Mình nói được Il vaut mieux que tu…",
+     "Mình nghe ra je tiens / je tienne"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.subjonctif",
+   "title_vi": "Subjonctif présent: khuyên và bắt buộc",
+   "title_fr": "Le subjonctif présent ; devoir + infinitif",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Khi nào dùng",
+     "p": [
+      "Sau một lời **bắt buộc** hoặc **khuyên** + **que**: *Il faut que vous* **en parliez**. *Il vaut mieux que vous* **arrêtiez** *maintenant.*",
+      "**Bắt buộc**: il faut que, il est indispensable que. **Khuyên**: il vaut mieux que, il est important que, il faudrait que, ce serait bien que."
+     ]
+    },
+    {
+     "h": "2. Cách chia động từ thường",
+     "p": [
+      "Gốc = **ils** ở présent bỏ **-ent**: *ils parlent → parl-, ils finissent → finiss-, ils prennent → prenn-*.",
+      "Đuôi: **-e, -es, -e, -ions, -iez, -ent**. **nous, vous** giống imparfait: *que nous parlions, que vous parliez*."
+     ],
+     "table": {
+      "head": [
+       "",
+       "parler",
+       "finir",
+       "prendre"
+      ],
+      "rows": [
+       [
+        "que je",
+        "parle",
+        "finisse",
+        "prenne"
+       ],
+       [
+        "que tu",
+        "parles",
+        "finisses",
+        "prennes"
+       ],
+       [
+        "qu'il / elle",
+        "parle",
+        "finisse",
+        "prenne"
+       ],
+       [
+        "que nous",
+        "parlions",
+        "finissions",
+        "prenions"
+       ],
+       [
+        "que vous",
+        "parliez",
+        "finissiez",
+        "preniez"
+       ],
+       [
+        "qu'ils / elles",
+        "parlent",
+        "finissent",
+        "prennent"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "3. Bất quy tắc phải thuộc",
+     "p": [
+      "Theo sách: **aller, avoir, être, faire, pouvoir, savoir, vouloir**."
+     ],
+     "table": {
+      "head": [
+       "",
+       "que je",
+       "que nous"
+      ],
+      "rows": [
+       [
+        "être",
+        "sois",
+        "soyons"
+       ],
+       [
+        "avoir",
+        "aie",
+        "ayons"
+       ],
+       [
+        "aller",
+        "aille",
+        "allions"
+       ],
+       [
+        "faire",
+        "fasse",
+        "fassions"
+       ],
+       [
+        "pouvoir",
+        "puisse",
+        "puissions"
+       ],
+       [
+        "savoir",
+        "sache",
+        "sachions"
+       ],
+       [
+        "vouloir",
+        "veuille",
+        "voulions"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "4. Hai gốc: voir, venir, choisir",
+     "p": [
+      "Một số động từ có gốc **nous** khác: *voir* → que je **voie**, que vous **voyiez**; *venir* → que je **vienne**, que nous **venions**; *tenir* → que je **tienne**.",
+      ":warn: Đừng quên **i** ở *que nous* **associions**, *que vous* **choisissiez**, *que vous* **voyiez**."
+     ]
+    },
+    {
+     "h": "5. Cách khác: devoir + infinitif, il faut + infinitif",
+     "p": [
+      "**devoir + infinitif** (bắt buộc): *Vous* **devez faire** *du sport.* Ở conditionnel là khuyên: *Vous* **devriez** *envoyer votre CV.*",
+      "Nói chung chung, không chỉ ai: **il faut / il faudrait + infinitif**: *Il faudrait suivre un stage.*"
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.subjonctif.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.subjonctif",
+   "demo": true,
+   "prompt_vi": "Chia subjonctif: Il faut que vous (en parler) à d'anciens fumeurs.",
+   "answers": [
+    "Il faut que vous en parliez à d'anciens fumeurs.",
+    "en parliez"
+   ],
+   "explain": "ils parlent → parl- + **-iez**: que vous **parliez**."
+  },
+  {
+   "id": "a2.ex.subjonctif.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.subjonctif",
+   "demo": true,
+   "prompt_vi": "Chia subjonctif: Il est important que tu (faire) du sport.",
+   "answers": [
+    "Il est important que tu fasses du sport.",
+    "fasses"
+   ],
+   "explain": "faire bất quy tắc → que tu **fasses**."
+  },
+  {
+   "id": "a2.ex.subjonctif.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.subjonctif",
+   "prompt_vi": "Chia: Il faut que je (partir) maintenant.",
+   "answers": [
+    "parte",
+    "Il faut que je parte maintenant."
+   ],
+   "explain": "ils partent → **que je parte**."
+  },
+  {
+   "id": "a2.ex.subjonctif.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.subjonctif",
+   "prompt_vi": "Chia: Il vaut mieux que vous (choisir) une période calme.",
+   "answers": [
+    "choisissiez",
+    "Il vaut mieux que vous choisissiez une période calme."
+   ],
+   "explain": "ils choisissent → choisiss- + iez: **choisissiez**."
+  },
+  {
+   "id": "a2.ex.subjonctif.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.subjonctif",
+   "prompt_vi": "Chia: Il est indispensable que tu (être) à l'heure.",
+   "answers": [
+    "sois",
+    "Il est indispensable que tu sois à l'heure."
+   ],
+   "wrong": {
+    "es": {
+     "kind": "conjugation",
+     "why": "Sau il est indispensable que dùng subjonctif: que tu sois."
+    }
+   },
+   "explain": "être → que tu **sois**."
+  },
+  {
+   "id": "a2.ex.subjonctif.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.subjonctif",
+   "prompt_vi": "Chia: Il faut que nous (aller) chez le médecin.",
+   "answers": [
+    "allions",
+    "Il faut que nous allions chez le médecin."
+   ],
+   "explain": "aller → que j'aille, nhưng **que nous allions**."
+  },
+  {
+   "id": "a2.ex.subjonctif.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.subjonctif",
+   "prompt_vi": "Chia: Ce serait bien qu'elle (avoir) plus de temps.",
+   "answers": [
+    "ait",
+    "Ce serait bien qu'elle ait plus de temps."
+   ],
+   "explain": "avoir → qu'elle **ait**."
+  },
+  {
+   "id": "a2.ex.subjonctif.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.subjonctif",
+   "prompt_vi": "Chia: Il est important que vous (prendre) rendez-vous.",
+   "answers": [
+    "preniez",
+    "Il est important que vous preniez rendez-vous."
+   ],
+   "explain": "vous giống imparfait: que vous **preniez**."
+  },
+  {
+   "id": "a2.ex.subjonctif.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.subjonctif",
+   "prompt_vi": "Chia: Il faudrait qu'ils (pouvoir) se reposer.",
+   "answers": [
+    "puissent",
+    "Il faudrait qu'ils puissent se reposer."
+   ],
+   "explain": "pouvoir → qu'ils **puissent**."
+  },
+  {
+   "id": "a2.ex.subjonctif.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.subjonctif",
+   "prompt_vi": "Nói bằng devoir: Bạn phải chơi thể thao. (vous)",
+   "answers": [
+    "Vous devez faire du sport."
+   ],
+   "explain": "**devoir + infinitif**: vous devez faire."
+  },
+  {
+   "id": "a2.ex.subjonctif.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.subjonctif",
+   "prompt_vi": "Dịch: Tốt hơn là bạn đi gặp bác sĩ. (tu)",
+   "answers": [
+    "Il vaut mieux que tu ailles voir un médecin.",
+    "Il vaut mieux que tu ailles chez le médecin."
+   ],
+   "explain": "aller → que tu **ailles**."
+  },
+  {
+   "id": "a2.ex.l15.b2.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.15",
+   "set": "b2",
+   "demo": true,
+   "prompt_vi": "Bảng hỏi cho Thierry: « Fumer me détend. » (oui / non)",
+   "answers": [
+    "oui"
+   ],
+   "explain": "Thierry: *la cigarette, ça me calme* → **oui**."
+  },
+  {
+   "id": "a2.ex.l15.b2.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.15",
+   "set": "b2",
+   "prompt_vi": "« Je fume très peu. » (oui / non)",
+   "answers": [
+    "non"
+   ],
+   "explain": "*Je fume beaucoup* → **non**."
+  },
+  {
+   "id": "a2.ex.l15.b2.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.15",
+   "set": "b2",
+   "prompt_vi": "« Je fume pour le plaisir et chez moi seulement. » (oui / non)",
+   "answers": [
+    "non"
+   ],
+   "explain": "Anh ấy hút *principalement au travail* → **non**."
+  },
+  {
+   "id": "a2.ex.l15.b2.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.15",
+   "set": "b2",
+   "prompt_vi": "« J'ai déjà essayé sans succès. » (oui / non)",
+   "answers": [
+    "oui"
+   ],
+   "explain": "*j'ai déjà essayé plusieurs fois… je recommence* → **oui**."
+  },
+  {
+   "id": "a2.ex.l15.b2.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.15",
+   "set": "b2",
+   "prompt_vi": "Phiếu: « Il est indispensable que vous arrêtiez… » là lời khuyên hay bắt buộc? (conseil / obligation)",
+   "answers": [
+    "obligation"
+   ],
+   "explain": "**il est indispensable que** = bắt buộc."
+  },
+  {
+   "id": "a2.ex.l15.b2.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.15",
+   "set": "b2",
+   "prompt_vi": "Phiếu: « Il vaut mieux que vous commenciez à une date particulière » là gì? (conseil / obligation)",
+   "answers": [
+    "conseil"
+   ],
+   "explain": "**il vaut mieux que** = lời khuyên."
+  },
+  {
+   "id": "a2.ex.l15.b4.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.15",
+   "set": "b4",
+   "demo": true,
+   "prompt_vi": "Chia: Oh là là ! Il faut absolument que j'(arrêter) de fumer.",
+   "answers": [
+    "arrête",
+    "Il faut absolument que j'arrête de fumer."
+   ],
+   "explain": "Đáp án của sách: **j'arrête** (bắt buộc)."
+  },
+  {
+   "id": "a2.ex.l15.b4.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.15",
+   "set": "b4",
+   "prompt_vi": "Chia: Selon moi, il vaut mieux que vous ne (voir) plus de fumeurs pour le moment.",
+   "answers": [
+    "voyiez",
+    "vous ne voyiez plus"
+   ],
+   "explain": "voir: vous giống imparfait → **voyiez** (khuyên)."
+  },
+  {
+   "id": "a2.ex.l15.b4.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.15",
+   "set": "b4",
+   "prompt_vi": "Chia: Il est indispensable qu'elle (choisir) le bon moment pour ça.",
+   "answers": [
+    "choisisse"
+   ],
+   "explain": "**qu'elle choisisse** (bắt buộc)."
+  },
+  {
+   "id": "a2.ex.l15.b4.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.15",
+   "set": "b4",
+   "prompt_vi": "Chia: Ce serait bien qu'ils en (parler) à leur médecin.",
+   "answers": [
+    "parlent"
+   ],
+   "explain": "**qu'ils en parlent** (khuyên)."
+  },
+  {
+   "id": "a2.ex.l15.b4.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.15",
+   "set": "b4",
+   "prompt_vi": "Chia: Tu vas avoir des problèmes de santé ; il faudrait que tu (faire) attention.",
+   "answers": [
+    "fasses"
+   ],
+   "explain": "**que tu fasses** (khuyên)."
+  },
+  {
+   "id": "a2.ex.l15.b6.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.15",
+   "set": "b6",
+   "demo": true,
+   "prompt_vi": "Trả lời câu « Je vais bien. C'est juste un petit problème de santé ! » bằng il vaut mieux que (tu, aller voir un médecin).",
+   "answers": [
+    "Oui, mais il vaut mieux que tu ailles voir un médecin.",
+    "Il vaut mieux que tu ailles voir un médecin."
+   ],
+   "explain": "Đáp án 1b."
+  },
+  {
+   "id": "a2.ex.l15.b6.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.15",
+   "set": "b6",
+   "prompt_vi": "Trả lời « Mon mari est stressé ; et moi, je fume plus qu'avant. » bằng il faut que (vous, prendre des vacances).",
+   "answers": [
+    "Il faut que vous preniez des vacances tous les deux.",
+    "Il faut que vous preniez des vacances."
+   ],
+   "explain": "Đáp án 2a: **que vous preniez**."
+  },
+  {
+   "id": "a2.ex.l15.b6.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.15",
+   "set": "b6",
+   "prompt_vi": "Trả lời « Elle a perdu trente kilos. » bằng il faudrait que (elle, faire attention).",
+   "answers": [
+    "Il faudrait qu'elle fasse attention.",
+    "Il faudrait qu'elle fasse attention, c'est beaucoup !"
+   ],
+   "explain": "Đáp án 3e: **qu'elle fasse attention**."
+  },
+  {
+   "id": "a2.ex.l15.b6.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.15",
+   "set": "b6",
+   "prompt_vi": "Nối: « Vous n'avez pas pris rendez-vous chez le docteur Évrard ? » → c hay d? (c Ce serait bien qu'on y pense. / d Il vaut mieux que tu les laisses…)",
+   "answers": [
+    "c"
+   ],
+   "explain": "4c: *ce serait bien qu'on y pense* (y = à prendre rendez-vous)."
+  },
+  {
+   "id": "a2.ex.l15.p1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.15",
+   "set": "p1",
+   "demo": true,
+   "prompt_vi": "« fasse – fasse »: giống hay khác? (identiques / différents)",
+   "answers": [
+    "identiques"
+   ],
+   "explain": "Đáp án của sách: a giống nhau."
+  },
+  {
+   "id": "a2.ex.l15.p1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.15",
+   "set": "p1",
+   "prompt_vi": "« lisse – lise »: giống hay khác?",
+   "answers": [
+    "différents"
+   ],
+   "explain": "lisse [lis] có **ss** = [s]; lise [liz] có **s** giữa hai nguyên âm = [z]."
+  },
+  {
+   "id": "a2.ex.l15.p1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.15",
+   "set": "p1",
+   "prompt_vi": "Câu a « il faut que je ___ »: tiens hay tienne?",
+   "answers": [
+    "tienne"
+   ],
+   "explain": "Sau il faut que → subjonctif **tienne** [tjɛn], có n đọc rõ."
+  },
+  {
+   "id": "a2.ex.l15.p1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.15",
+   "set": "p1",
+   "prompt_vi": "Câu b « Ça vaut mieux si vous ___ un autre moyen »: trouvez hay trouviez?",
+   "answers": [
+    "trouvez"
+   ],
+   "explain": "Sau **si** không dùng subjonctif → **trouvez**."
+  },
+  {
+   "id": "a2.ex.l15.p1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.15",
+   "set": "p1",
+   "prompt_vi": "Câu g « Elle sait ce qu'elle préfère alors elle ___ elle-même le menu »: choisit hay choisisse?",
+   "answers": [
+    "choisit"
+   ],
+   "explain": "Không có il faut que → indicatif **choisit** [ʃwazi], không đọc s cuối."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.fumeur",
+   "fr": "fumeur",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "người hút thuốc",
+   "example": {
+    "fr": "Parlez-en à d'anciens fumeurs.",
+    "vi": "Hãy nói với những người từng hút thuốc."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L15"
+  },
+  {
+   "id": "a2.vocab.burtabac",
+   "fr": "bureau de tabac",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "quầy bán thuốc lá",
+   "example": {
+    "fr": "Le prochain bureau de tabac, s'il vous plaît ?",
+    "vi": "Quầy thuốc lá gần nhất ở đâu ạ?"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L15"
+  },
+  {
+   "id": "a2.vocab.emission",
+   "fr": "émission",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "chương trình phát sóng",
+   "example": {
+    "fr": "une émission de radio sur la santé",
+    "vi": "một chương trình radio về sức khỏe"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L15"
+  },
+  {
+   "id": "a2.vocab.evenement",
+   "fr": "événement",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "sự kiện",
+   "example": {
+    "fr": "un événement heureux",
+    "vi": "một sự kiện vui"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L15"
+  },
+  {
+   "id": "a2.vocab.periode",
+   "fr": "période",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "giai đoạn, khoảng thời gian",
+   "example": {
+    "fr": "une période calme",
+    "vi": "một giai đoạn yên ổn"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L15"
+  },
+  {
+   "id": "a2.vocab.poids",
+   "fr": "poids",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "cân nặng",
+   "example": {
+    "fr": "Si vous prenez du poids…",
+    "vi": "Nếu bạn tăng cân…"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L15"
+  },
+  {
+   "id": "a2.vocab.succes",
+   "fr": "succès",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "thành công",
+   "example": {
+    "fr": "J'ai déjà essayé sans succès.",
+    "vi": "Tôi đã thử nhưng không thành."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L15"
+  },
+  {
+   "id": "a2.vocab.heureux",
+   "fr": "heureux",
+   "pos": "adj",
+   "vi": "vui, hạnh phúc",
+   "example": {
+    "fr": "une date heureuse",
+    "vi": "một ngày vui"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L15"
+  },
+  {
+   "id": "a2.vocab.indispensable",
+   "fr": "indispensable",
+   "pos": "adj",
+   "vi": "không thể thiếu, bắt buộc",
+   "example": {
+    "fr": "Il est indispensable que vous arrêtiez.",
+    "vi": "Anh nhất thiết phải bỏ."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L15"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.fumer",
+   "inf": "fumer",
+   "vi": "hút thuốc",
+   "examples": {
+    "present": {
+     "fr": "Je fume beaucoup.",
+     "vi": "Tôi hút nhiều."
+    },
+    "futur_proche": {
+     "fr": "Il ne va plus fumer.",
+     "vi": "Anh ấy sẽ không hút nữa."
+    },
+    "passe_compose": {
+     "fr": "J'ai fumé pendant vingt ans.",
+     "vi": "Tôi đã hút suốt hai mươi năm."
+    },
+    "imparfait": {
+     "fr": "Elle fumait au travail.",
+     "vi": "Cô ấy từng hút ở chỗ làm."
+    },
+    "futur_simple": {
+     "fr": "Tu ne fumeras plus après les vacances.",
+     "vi": "Sau kỳ nghỉ bạn sẽ không hút nữa."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "fume",
+     "tu": "fumes",
+     "il": "fume",
+     "nous": "fumons",
+     "vous": "fumez",
+     "ils": "fument"
+    },
+    "passe_compose": {
+     "je": "ai fumé",
+     "tu": "as fumé",
+     "il": "a fumé",
+     "nous": "avons fumé",
+     "vous": "avez fumé",
+     "ils": "ont fumé"
+    },
+    "imparfait": {
+     "je": "fumais",
+     "tu": "fumais",
+     "il": "fumait",
+     "nous": "fumions",
+     "vous": "fumiez",
+     "ils": "fumaient"
+    },
+    "futur_simple": {
+     "je": "fumerai",
+     "tu": "fumeras",
+     "il": "fumera",
+     "nous": "fumerons",
+     "vous": "fumerez",
+     "ils": "fumeront"
+    },
+    "futur_proche": {
+     "je": "vais fumer",
+     "tu": "vas fumer",
+     "il": "va fumer",
+     "nous": "allons fumer",
+     "vous": "allez fumer",
+     "ils": "vont fumer"
+    }
+   },
+   "pp": "fumé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.conseiller",
+   "inf": "conseiller",
+   "vi": "khuyên",
+   "examples": {
+    "present": {
+     "fr": "Que conseillez-vous à Thierry ?",
+     "vi": "Ông khuyên Thierry điều gì?"
+    },
+    "futur_proche": {
+     "fr": "Je vais te conseiller un bon livre.",
+     "vi": "Tôi sẽ giới thiệu bạn một cuốn sách hay."
+    },
+    "passe_compose": {
+     "fr": "Le médecin m'a conseillé de marcher.",
+     "vi": "Bác sĩ khuyên tôi đi bộ."
+    },
+    "imparfait": {
+     "fr": "Mon père me conseillait toujours.",
+     "vi": "Bố tôi luôn khuyên tôi."
+    },
+    "futur_simple": {
+     "fr": "Elle vous conseillera.",
+     "vi": "Cô ấy sẽ tư vấn cho bạn."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "conseille",
+     "tu": "conseilles",
+     "il": "conseille",
+     "nous": "conseillons",
+     "vous": "conseillez",
+     "ils": "conseillent"
+    },
+    "passe_compose": {
+     "je": "ai conseillé",
+     "tu": "as conseillé",
+     "il": "a conseillé",
+     "nous": "avons conseillé",
+     "vous": "avez conseillé",
+     "ils": "ont conseillé"
+    },
+    "imparfait": {
+     "je": "conseillais",
+     "tu": "conseillais",
+     "il": "conseillait",
+     "nous": "conseillions",
+     "vous": "conseilliez",
+     "ils": "conseillaient"
+    },
+    "futur_simple": {
+     "je": "conseillerai",
+     "tu": "conseilleras",
+     "il": "conseillera",
+     "nous": "conseillerons",
+     "vous": "conseillerez",
+     "ils": "conseilleront"
+    },
+    "futur_proche": {
+     "je": "vais conseiller",
+     "tu": "vas conseiller",
+     "il": "va conseiller",
+     "nous": "allons conseiller",
+     "vous": "allez conseiller",
+     "ils": "vont conseiller"
+    }
+   },
+   "pp": "conseillé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.eviter",
+   "inf": "éviter",
+   "vi": "tránh",
+   "examples": {
+    "present": {
+     "fr": "J'évite les fumeurs.",
+     "vi": "Tôi tránh người hút thuốc."
+    },
+    "futur_proche": {
+     "fr": "On va éviter les embouteillages.",
+     "vi": "Mình sẽ tránh tắc đường."
+    },
+    "passe_compose": {
+     "fr": "Il a évité le café.",
+     "vi": "Anh ấy đã tránh cà phê."
+    },
+    "imparfait": {
+     "fr": "Nous évitions de sortir le soir.",
+     "vi": "Chúng tôi tránh ra ngoài buổi tối."
+    },
+    "futur_simple": {
+     "fr": "Vous éviterez le sel.",
+     "vi": "Bạn sẽ tránh muối."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "évite",
+     "tu": "évites",
+     "il": "évite",
+     "nous": "évitons",
+     "vous": "évitez",
+     "ils": "évitent"
+    },
+    "passe_compose": {
+     "je": "ai évité",
+     "tu": "as évité",
+     "il": "a évité",
+     "nous": "avons évité",
+     "vous": "avez évité",
+     "ils": "ont évité"
+    },
+    "imparfait": {
+     "je": "évitais",
+     "tu": "évitais",
+     "il": "évitait",
+     "nous": "évitions",
+     "vous": "évitiez",
+     "ils": "évitaient"
+    },
+    "futur_simple": {
+     "je": "éviterai",
+     "tu": "éviteras",
+     "il": "évitera",
+     "nous": "éviterons",
+     "vous": "éviterez",
+     "ils": "éviteront"
+    },
+    "futur_proche": {
+     "je": "vais éviter",
+     "tu": "vas éviter",
+     "il": "va éviter",
+     "nous": "allons éviter",
+     "vous": "allez éviter",
+     "ils": "vont éviter"
+    }
+   },
+   "pp": "évité",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.associer",
+   "inf": "associer",
+   "vi": "gắn với, kết hợp",
+   "examples": {
+    "present": {
+     "fr": "J'associe cette date à un événement heureux.",
+     "vi": "Tôi gắn ngày này với một sự kiện vui."
+    },
+    "futur_proche": {
+     "fr": "Nous allons associer sport et plaisir.",
+     "vi": "Chúng ta sẽ kết hợp thể thao và niềm vui."
+    },
+    "passe_compose": {
+     "fr": "Elle a associé ses amis au projet.",
+     "vi": "Cô ấy rủ bạn bè cùng tham gia dự án."
+    },
+    "imparfait": {
+     "fr": "On associait le tabac à la liberté.",
+     "vi": "Người ta từng gắn thuốc lá với tự do."
+    },
+    "futur_simple": {
+     "fr": "Vous associerez musique et danse.",
+     "vi": "Các bạn sẽ kết hợp nhạc và múa."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "associe",
+     "tu": "associes",
+     "il": "associe",
+     "nous": "associons",
+     "vous": "associez",
+     "ils": "associent"
+    },
+    "passe_compose": {
+     "je": "ai associé",
+     "tu": "as associé",
+     "il": "a associé",
+     "nous": "avons associé",
+     "vous": "avez associé",
+     "ils": "ont associé"
+    },
+    "imparfait": {
+     "je": "associais",
+     "tu": "associais",
+     "il": "associait",
+     "nous": "associions",
+     "vous": "associiez",
+     "ils": "associaient"
+    },
+    "futur_simple": {
+     "je": "associerai",
+     "tu": "associeras",
+     "il": "associera",
+     "nous": "associerons",
+     "vous": "associerez",
+     "ils": "associeront"
+    },
+    "futur_proche": {
+     "je": "vais associer",
+     "tu": "vas associer",
+     "il": "va associer",
+     "nous": "allons associer",
+     "vous": "allez associer",
+     "ils": "vont associer"
+    }
+   },
+   "pp": "associé",
+   "aux": "avoir"
+  }
+ ]
+}

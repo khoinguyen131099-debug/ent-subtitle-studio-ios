@@ -1,0 +1,1510 @@
+{
+ "lesson": {
+  "id": "a2.lesson.14",
+  "tag": "Leçon 14 (Taxi 2!)",
+  "title_vi": "Leçon 14 (Taxi 2!): Ăn tốt hơn, vận động nhiều hơn",
+  "title_fr": "Leçon 14 : Manger mieux, bouger plus",
+  "minutes": 75,
+  "summary": "Phiếu khuyên ăn uống **Manger mieux, bouger plus** với 9 mốc mỗi ngày (5 phần rau quả, 3 sản phẩm sữa, bớt đường, muối, chất béo, 30 phút đi bộ nhanh). Một mục radio cho biết người Pháp có làm theo không. Học **đại từ en và y** (*j'en mange, je n'y arrive pas*), **đại từ bất định** (*certains, plusieurs, quelques-uns, les autres, tous*), âm mũi **[ɑ̃]** và cách đọc **tous** [tu] / [tus].",
+  "goals": [
+   "Đọc hiểu một phiếu khuyên sức khỏe",
+   "Nghe hiểu một bản tin ngắn về thói quen ăn uống và thể thao",
+   "Thay danh từ bằng **en** (số lượng, de + nom) và **y** (à + nơi chốn, à + điều gì)",
+   "Dùng **certain(e)s, plusieurs, quelques-un(e)s, les autres, tous / toutes** làm đại từ",
+   "Kể mình ăn gì trong ngày, có chú ý sức khỏe không",
+   "Đọc đúng **[ɑ̃]** và **tous**"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen với bài học",
+    "say": [
+     "**Manger mieux, bouger plus** là khẩu hiệu của chương trình dinh dưỡng quốc gia Pháp (trang mangerbouger.fr), do viện phòng bệnh **INPES**, Bảo hiểm y tế và Bộ Y tế làm.",
+     "Việc nhỏ đầu tiên: nói to **Cinq fruits et légumes par jour** (năm phần rau quả mỗi ngày), câu người Pháp nào cũng thuộc."
+    ],
+    "checklist": [
+     "Mình biết bài này về ăn uống, vận động và đại từ en, y"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: ăn uống và vận động",
+    "say": [
+     "Từ mới theo sách giáo viên: **aider** (giúp), **l'appétit** (sự thèm ăn), **à volonté** (tùy thích), **bouger** (vận động), **la consommation** (lượng tiêu thụ), **l'équivalent** (tương đương), **les féculents** (tinh bột: cơm, bánh mì, mì, khoai), **une fiche** (phiếu), **limiter** (hạn chế), **les matières grasses** (chất béo), **la nutrition** (dinh dưỡng), **un repère** (mốc), **les produits laitiers** (sản phẩm sữa), **quotidien** (hằng ngày), **rapide** (nhanh), **le sel** (muối), **semblable** (giống nhau), **voire** (thậm chí)."
+    ],
+    "words": [
+     {
+      "fr": "bouger",
+      "vi": "vận động, cử động"
+     },
+     {
+      "fr": "les féculents",
+      "vi": "đồ ăn tinh bột (bánh mì, cơm, mì, khoai)",
+      "note": "giống đực"
+     },
+     {
+      "fr": "les produits laitiers",
+      "vi": "sản phẩm từ sữa (sữa, sữa chua, phô mai)"
+     },
+     {
+      "fr": "les matières grasses",
+      "vi": "chất béo"
+     },
+     {
+      "fr": "le sucre",
+      "vi": "đường"
+     },
+     {
+      "fr": "le sel",
+      "vi": "muối"
+     },
+     {
+      "fr": "limiter",
+      "vi": "hạn chế"
+     },
+     {
+      "fr": "la consommation",
+      "vi": "lượng tiêu thụ, việc ăn uống"
+     },
+     {
+      "fr": "un repère",
+      "vi": "mốc, chuẩn"
+     },
+     {
+      "fr": "à volonté",
+      "vi": "tùy thích"
+     },
+     {
+      "fr": "selon l'appétit",
+      "vi": "tùy theo sức ăn"
+     },
+     {
+      "fr": "voire",
+      "vi": "thậm chí"
+     },
+     {
+      "fr": "au quotidien",
+      "vi": "hằng ngày"
+     },
+     {
+      "fr": "l'équivalent de",
+      "vi": "tương đương với"
+     },
+     {
+      "fr": "la marche rapide",
+      "vi": "đi bộ nhanh"
+     },
+     {
+      "fr": "faire un footing",
+      "vi": "chạy bộ"
+     },
+     {
+      "fr": "la nutrition",
+      "vi": "dinh dưỡng"
+     },
+     {
+      "fr": "une fiche conseils",
+      "vi": "phiếu lời khuyên"
+     },
+     {
+      "fr": "arriver à + infinitif",
+      "vi": "làm được, thành công",
+      "note": "je n'y arrive pas"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Đọc: 9 repères de consommation",
+    "say": [
+     "**Bài 1.1**, các nhân vật trong tranh: một người tập thể dục, một người nấu ăn, một người thấy mình béo quá, một người đi bộ, một người trượt ván. **Bài 1.2**: đây là **phiếu lời khuyên để khỏe mạnh** (b).",
+     "Chín mốc trong phiếu, theo trang mangerbouger.fr, ở bảng dưới."
+    ],
+    "table": {
+     "head": [
+      "Mốc",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "Au moins 5 fruits et légumes par jour",
+       "Ít nhất 5 phần rau quả mỗi ngày"
+      ],
+      [
+       "Des féculents à chaque repas, selon l'appétit",
+       "Tinh bột ở mỗi bữa, tùy sức ăn"
+      ],
+      [
+       "3 produits laitiers par jour (voire 4 pour les enfants, les ados et les plus de 55 ans)",
+       "3 sản phẩm sữa mỗi ngày (thậm chí 4 cho trẻ em, thiếu niên, người trên 55)"
+      ],
+      [
+       "De la viande, du poisson ou des œufs, 1 à 2 fois par jour",
+       "Thịt, cá hoặc trứng, 1 đến 2 lần mỗi ngày"
+      ],
+      [
+       "Limiter sa consommation de matières grasses",
+       "Hạn chế chất béo"
+      ],
+      [
+       "Limiter sa consommation de sucre",
+       "Hạn chế đường"
+      ],
+      [
+       "Limiter sa consommation de sel",
+       "Hạn chế muối"
+      ],
+      [
+       "De l'eau à volonté",
+       "Nước uống tùy thích"
+      ],
+      [
+       "Au moins l'équivalent de 30 minutes de marche rapide par jour (1 heure pour les enfants)",
+       "Ít nhất tương đương 30 phút đi bộ nhanh mỗi ngày (1 giờ cho trẻ em)"
+      ]
+     ]
+    },
+    "practice": {
+     "lesson": "a2.lesson.14",
+     "set": "b1"
+    }
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: Les temps changent",
+    "say": [
+     "Jérôme kể với Laurence về một cuộc điều tra sức khỏe người Pháp. Theo sách giáo viên, người Pháp **làm theo**: bớt đường, bớt chất béo, ăn thịt hoặc cá mỗi ngày. **Không làm theo**: 5 phần rau quả, tinh bột, sản phẩm sữa (ở trẻ em), vận động. **Không nhắc**: muối, nước.",
+     "**Bài 2a**, en thay cho gì: **1** des fruits et légumes, **2** des féculents, **3** de la viande ou du poisson, **4** un footing. **Bài 2b**: *Je n'y arrive pas* = **tôi không làm được việc chạy bộ đều đặn** (3). **Bài 3**: **certaines** thay *femmes*, **plusieurs** thay *footings*."
+    ],
+    "audios": [
+     {
+      "label": "Chronique radio",
+      "audio": "a2/l14/c1-36.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Laurence",
+      "fr": "Jérôme, vous nous parlez ce matin d'une enquête récente sur la santé des Français, c'est ça ?",
+      "vi": "Jérôme, sáng nay anh nói về một cuộc điều tra mới về sức khỏe người Pháp phải không?"
+     },
+     {
+      "who": "Jérôme",
+      "fr": "Oui, Laurence. Bonne nouvelle ! Cette enquête montre d'abord que les Français mangent mieux. Moins de sucre ou de matières grasses par exemple. Mais on est loin des 5 fruits et légumes par jour !",
+      "vi": "Đúng, Laurence. Tin vui! Trước hết, điều tra cho thấy người Pháp ăn tốt hơn. Ví dụ ít đường, ít chất béo hơn. Nhưng còn xa mới đạt 5 phần rau quả mỗi ngày!"
+     },
+     {
+      "who": "Jérôme",
+      "fr": "Plus de 60 % des enfants en mangent moins de 3 par jour. Et 40 % consomment moins de 3 produits laitiers par jour également.",
+      "vi": "Hơn 60% trẻ em ăn ít hơn 3 phần mỗi ngày. Và 40% dùng ít hơn 3 sản phẩm sữa mỗi ngày."
+     },
+     {
+      "who": "Jérôme",
+      "fr": "Pour nous, les adultes, c'est un peu différent. Notre problème, ce sont les féculents : nous n'en mangeons pas assez souvent. Mais nous consommons de la viande ou du poisson au moins une fois par jour, ce qui est bien. Certains en mangent même midi et soir.",
+      "vi": "Với người lớn chúng ta thì hơi khác. Vấn đề là tinh bột: chúng ta ăn không đủ thường xuyên. Nhưng chúng ta ăn thịt hoặc cá ít nhất một lần mỗi ngày, thế là tốt. Có người còn ăn cả trưa lẫn tối."
+     },
+     {
+      "who": "Laurence",
+      "fr": "Et pour le sport, est-ce que c'est mieux qu'avant aussi ?",
+      "vi": "Còn thể thao, có khá hơn trước không?"
+     },
+     {
+      "who": "Jérôme",
+      "fr": "Ah oui, aujourd'hui un Français sur deux fait régulièrement du sport, environ une heure par semaine. Et les femmes sont plus sportives que les hommes, Laurence.",
+      "vi": "Có, ngày nay cứ hai người Pháp thì một người chơi thể thao đều đặn, khoảng một giờ mỗi tuần. Và phụ nữ năng thể thao hơn đàn ông đấy, Laurence."
+     },
+     {
+      "who": "Laurence",
+      "fr": "Non ! Vraiment ? Mais comment font-elles toutes ces femmes ? J'aimerais bien, moi, faire régulièrement un footing, mais je n'y arrive pas ! Quand je pense que certaines en font un tous les dimanches ou plusieurs par semaine !",
+      "vi": "Không! Thật à? Mấy chị ấy làm thế nào vậy? Tôi rất muốn chạy bộ đều đặn mà không làm nổi! Nghĩ đến chuyện có người chạy mỗi Chủ nhật hay mấy lần một tuần!"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.14",
+     "set": "b2"
+    }
+   },
+   {
+    "id": "s4",
+    "title": "Ngữ pháp: en và y",
+    "say": [
+     "**en** thay **un(e), du, de la, des, de + danh từ** (số lượng). **y** thay **à + nơi chốn** hoặc **à + điều gì / việc gì**.",
+     "Bạn đã gặp **y** chỉ nơi chốn ở Taxi 1. Bài này thêm **y** với động từ đi cùng **à** (*penser à, arriver à*) và **en** với số lượng. Mở chủ đề để xem."
+    ],
+    "grammar": "a2.grammar.eny"
+   },
+   {
+    "id": "s5",
+    "title": "Luyện tập: en và y",
+    "practice": {
+     "grammar": "a2.grammar.eny"
+    },
+    "say": [
+     "Câu hỏi luôn là: danh từ đi sau **de** (hoặc mạo từ bộ phận) hay sau **à**? Nếu là người sau à, không dùng y."
+    ]
+   },
+   {
+    "id": "s6",
+    "title": "Bài 3 của sách: Facile à dire, difficile à faire",
+    "say": [
+     "Điền **en** hoặc **y** vào đoạn hội thoại. Đáp án của sách: **y, en, en, y, y**."
+    ],
+    "lines": [
+     {
+      "who": "A",
+      "fr": "Tu manges cinq fruits et légumes par jour, toi ?",
+      "vi": "Bạn có ăn năm phần rau quả mỗi ngày không?"
+     },
+     {
+      "who": "B",
+      "fr": "Je voudrais bien mais je n'y arrive pas.",
+      "vi": "Mình muốn lắm nhưng không làm được."
+     },
+     {
+      "who": "A",
+      "fr": "Eh bien, moi, j'en mange au moins cinq, sans problème.",
+      "vi": "Còn mình, mình ăn ít nhất năm phần, không vấn đề gì."
+     },
+     {
+      "who": "B",
+      "fr": "Oui mais, toi, tu as beaucoup de courage. Moi, je n'en ai pas assez.",
+      "vi": "Ừ nhưng bạn có nhiều quyết tâm. Mình thì không đủ."
+     },
+     {
+      "who": "A",
+      "fr": "Et attends, je vais aussi dans une salle de sport !",
+      "vi": "Mà khoan, mình còn đi phòng tập nữa!"
+     },
+     {
+      "who": "B",
+      "fr": "Ah bon ! Tu y vas tous les jours ?",
+      "vi": "Thật à! Ngày nào bạn cũng đến đó à?"
+     },
+     {
+      "who": "A",
+      "fr": "Non, non, deux ou trois fois par semaine. C'est déjà bien !",
+      "vi": "Không, hai ba lần một tuần thôi. Thế đã là tốt!"
+     },
+     {
+      "who": "B",
+      "fr": "Ça aussi, j'y pense parfois mais non, vraiment, je ne peux pas.",
+      "vi": "Cái đó mình cũng có nghĩ đến, nhưng thật sự mình không làm được."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.14",
+     "set": "b3"
+    }
+   },
+   {
+    "id": "s7",
+    "title": "Ngữ pháp: đại từ bất định",
+    "say": [
+     "**certain(e)s, plusieurs, quelques-un(e)s, les autres, tous / toutes** đứng **một mình** thay cho danh từ: *J'ai acheté des fruits, certains étaient très chers !*",
+     "Ở Leçon 13 bạn dùng chúng làm **tính từ** (đi kèm danh từ). Mở chủ đề để thấy chỗ khác nhau, nhất là **quelques → quelques-uns**."
+    ],
+    "grammar": "a2.grammar.pronomsindefinis"
+   },
+   {
+    "id": "s8",
+    "title": "Luyện tập: certains, plusieurs, quelques-uns",
+    "practice": {
+     "grammar": "a2.grammar.pronomsindefinis"
+    },
+    "say": [
+     "Nhìn danh từ được thay: đực hay cái? Rồi chọn dạng đúng."
+    ]
+   },
+   {
+    "id": "s9",
+    "title": "Bài 4 của sách: Associations",
+    "say": [
+     "Nối câu hỏi với câu trả lời. Đáp án của sách: **1b, 2e, 3a, 4c, 5d**."
+    ],
+    "table": {
+     "head": [
+      "Câu hỏi",
+      "Trả lời"
+     ],
+     "rows": [
+      [
+       "1 Tu as mangé tous les chocolats ?",
+       "b Non, quelques-uns seulement."
+      ],
+      [
+       "2 Quand est-ce qu'elles vont à la piscine ?",
+       "e Quelques-unes y vont le week-end et les autres y vont le soir, dans la semaine."
+      ],
+      [
+       "3 Et ses amis ? Qu'est-ce qu'ils en pensent ?",
+       "a Certains ne comprennent pas pourquoi il n'y arrive pas."
+      ],
+      [
+       "4 Il fait un footing seul ?",
+       "c Non, ils sont plusieurs."
+      ],
+      [
+       "5 Et tes amies, elles mangent aussi au bureau le midi ?",
+       "d Certaines d'entre elles, oui, mais pas toutes."
+      ]
+     ]
+    },
+    "practice": {
+     "lesson": "a2.lesson.14",
+     "set": "b4"
+    }
+   },
+   {
+    "id": "s10",
+    "title": "Nói: Qu'en pensez-vous ?",
+    "say": [
+     "Trả lời 5 câu với bạn học: ở nước bạn có trang web cho lời khuyên ăn uống không? bạn có chú ý đồ ăn không? có theo 9 mốc không? bạn ăn gì ba bữa? bữa nào quan trọng nhất? Câu gợi ý của sách giáo viên ở dưới.",
+     "Thông tin thêm của sách: đàn ông Pháp trung bình nặng 74 kg, cao 1,75 m; phụ nữ 61 kg, cao 1,64 m. Từ 20 đến 50 tuổi, đàn ông tăng khoảng 5 kg, phụ nữ 7,5 kg."
+    ],
+    "lines": [
+     {
+      "who": "1",
+      "fr": "Oui, il en existe plusieurs. Je trouve que c'est une très bonne idée.",
+      "vi": "Có, có nhiều trang. Tôi thấy đó là ý rất hay."
+     },
+     {
+      "who": "2",
+      "fr": "Oui, je fais très attention à ce que je mange parce que je veux être en forme.",
+      "vi": "Có, tôi rất chú ý những gì mình ăn vì muốn khỏe."
+     },
+     {
+      "who": "3",
+      "fr": "J'essaie, mais je n'y arrive pas toujours.",
+      "vi": "Tôi cố, nhưng không phải lúc nào cũng làm được."
+     },
+     {
+      "who": "4",
+      "fr": "Pour le petit déjeuner, je mange du pain grillé et je bois du café. Au déjeuner, je mange un plat chaud et un fruit. Au dîner, je mange de la soupe et un dessert.",
+      "vi": "Bữa sáng tôi ăn bánh mì nướng và uống cà phê. Bữa trưa ăn một món nóng và một quả. Bữa tối ăn súp và tráng miệng."
+     },
+     {
+      "who": "5",
+      "fr": "Pour moi, le repas le plus important, c'est le déjeuner.",
+      "vi": "Với tôi, bữa quan trọng nhất là bữa trưa."
+     }
+    ],
+    "checklist": [
+     "Mình kể được ba bữa ăn trong ngày",
+     "Mình dùng được j'en mange, je n'y arrive pas"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Nghe: Une banane sur un banc, âm [ɑ̃]",
+    "say": [
+     "Nghe và nói có âm mũi **[ɑ̃]** (an, en, am, em) hay không. Đáp án của sách: **có** ở a la santé, b les enfants, c manger, e important, f féculents, j les parents, k autant, l différent, n le dimanche, o par exemple. **Không** ở d moins d'activités, g repas, h une banane, i matière grasse, m les femmes, p c'est ça.",
+     "Bẫy: **banane** có **an** nhưng sau là nguyên âm **e** nên không mũi [banan]. **femme** đọc [fam], không mũi."
+    ],
+    "audios": [
+     {
+      "label": "Une banane sur un banc",
+      "audio": "a2/l14/c1-37.mp3"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.14",
+     "set": "p1"
+    }
+   },
+   {
+    "id": "au3",
+    "title": "Nghe: Un pour tous, tous pour un !",
+    "say": [
+     "**tous** là **tính từ** (đi trước le, les, ces + danh từ) đọc **[tu]**: *tous les chats*. **tous** là **đại từ** (đứng một mình) đọc **[tus]**: *Ils ont tous les dents longues* = Tous ont les dents longues.",
+     "Đáp án của sách: **a** [tu], **b** [tus], **c** [tu], **d** [tus], **e** [tus], **f** [tu]."
+    ],
+    "audios": [
+     {
+      "label": "Tous",
+      "audio": "a2/l14/c1-38.mp3"
+     }
+    ],
+    "table": {
+     "head": [
+      "Câu",
+      "tous",
+      "Vì sao"
+     ],
+     "rows": [
+      [
+       "a Tous les matins du monde est un très beau film.",
+       "[tu]",
+       "tính từ + les matins"
+      ],
+      [
+       "b Rendez-vous tous au restaurant.",
+       "[tus]",
+       "đại từ: tất cả các bạn"
+      ],
+      [
+       "c De tous les fruits, celui que je préfère, c'est la pomme.",
+       "[tu]",
+       "tính từ + les fruits"
+      ],
+      [
+       "d Je ne les connais pas tous.",
+       "[tus]",
+       "đại từ, đứng cuối"
+      ],
+      [
+       "e Il ne faut pas tous les manger d'un coup !",
+       "[tus]",
+       "đại từ: les là tân ngữ của manger"
+      ],
+      [
+       "f Tu pourras aller à la piscine tous les jours.",
+       "[tu]",
+       "tính từ + les jours"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "s11",
+    "title": "Tổng kết",
+    "say": [
+     "Bạn đã học: 9 mốc ăn uống, bản tin về thói quen người Pháp, **en** và **y**, đại từ bất định, âm **[ɑ̃]** và hai cách đọc **tous**.",
+     "Bấm **Bắt đầu tự luyện** ở trang tổng quan của bài để kiểm tra lại."
+    ],
+    "checklist": [
+     "Mình nói được 5 mốc ăn uống",
+     "Mình thay được des féculents bằng en",
+     "Mình thay được à la piscine, à faire du sport bằng y",
+     "Mình nói « je pense à elle », không nói « j'y pense » khi là người",
+     "Mình đọc đúng tous [tu] và [tus]"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.eny",
+   "title_vi": "Đại từ en và y",
+   "title_fr": "Les pronoms en et y",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. en thay cho số lượng",
+     "p": [
+      "**en** thay **un(e), du, de la, de l', des + danh từ**: *Des féculents ? Ah oui,* **j'en mange** *assez souvent.*",
+      "Có số đếm thì giữ số ở cuối: *Tu fais un footing ? Oui,* **j'en fais un** *dimanche.* *Plus de 60 % des enfants* **en** *mangent* **moins de 3**."
+     ]
+    },
+    {
+     "h": "2. en với phủ định và với de",
+     "p": [
+      "Phủ định: *Je ne mange pas de viande* → **Je n'en mange pas**. Passé composé: **Je n'en ai pas mangé**.",
+      "**en** cũng thay **de + điều gì** sau động từ đi với de: *Tu parles de ton projet ? Oui,* **j'en parle**. *Qu'est-ce que tu* **en** *penses ?*"
+     ]
+    },
+    {
+     "h": "3. y thay cho à + nơi chốn",
+     "p": [
+      "**y** thay **à, au, en, dans, chez + nơi chốn**: *Elles vont à la piscine le dimanche ; et si* **j'y allais** *avec elles ?*"
+     ]
+    },
+    {
+     "h": "4. y thay cho à + điều gì, việc gì",
+     "p": [
+      "Với động từ đi với **à**: *penser à, arriver à, faire attention à, s'intéresser à*.",
+      "*J'aimerais faire du sport mais* **je n'y arrive pas** (= je n'arrive pas à faire du sport). *Tu penses à ton rendez-vous ? Oui,* **j'y pense**.",
+      ":warn: **y** {đỏ:không bao giờ} thay cho người: *Je pense à mes amis* → **Je pense à eux**, không nói ~~j'y pense~~."
+     ]
+    },
+    {
+     "h": "5. Vị trí",
+     "p": [
+      "en và y đứng **trước động từ chia** (hoặc trước trợ động từ ở passé composé): *j'en ai mangé, je n'y suis pas allé*.",
+      "Với động từ + infinitif, đứng trước **infinitif**: *Je vais* **y** *aller. Tu veux* **en** *manger ?*"
+     ],
+     "table": {
+      "head": [
+       "Thay cho",
+       "Đại từ",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "du pain, des fruits, un footing",
+        "en",
+        "J'en mange. J'en fais un."
+       ],
+       [
+        "de + chose (parler de)",
+        "en",
+        "J'en parle."
+       ],
+       [
+        "à la piscine, en France",
+        "y",
+        "J'y vais."
+       ],
+       [
+        "à + chose (penser à)",
+        "y",
+        "J'y pense."
+       ],
+       [
+        "à + personne",
+        "lui, leur, à lui, à eux",
+        "Je pense à eux."
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "a2.grammar.pronomsindefinis",
+   "title_vi": "Đại từ bất định",
+   "title_fr": "Les pronoms indéfinis",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Đứng một mình, thay danh từ",
+     "p": [
+      "**certain(e)s, plusieurs, quelques-un(e)s, les autres, tous / toutes** thay cho một nhóm đã nói: *J'ai acheté des fruits,* **certains** *étaient très chers !*"
+     ]
+    },
+    {
+     "h": "2. Bảng dạng",
+     "p": [
+      "Chú ý tính từ **quelques** thành đại từ **quelques-uns / quelques-unes**."
+     ],
+     "table": {
+      "head": [
+       "Tính từ (L13)",
+       "Đại từ (L14)",
+       "Nghĩa"
+      ],
+      "rows": [
+       [
+        "certains amis / certaines amies",
+        "certains / certaines",
+        "một số"
+       ],
+       [
+        "plusieurs footings",
+        "plusieurs",
+        "nhiều"
+       ],
+       [
+        "quelques chocolats / quelques amies",
+        "quelques-uns / quelques-unes",
+        "vài cái, vài người"
+       ],
+       [
+        "les autres femmes",
+        "les autres",
+        "những người còn lại"
+       ],
+       [
+        "tous les chocolats / toutes les amies",
+        "tous [tus] / toutes",
+        "tất cả"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "3. Với en và d'entre",
+     "p": [
+      "Khi đứng làm bổ ngữ, thêm **en** trước động từ: *Des footings ? Elle* **en** *fait* **plusieurs**. *Des chocolats ? J'***en** *ai mangé* **quelques-uns**.",
+      "Chỉ rõ nhóm bằng **d'entre + đại từ nhấn**: **Certaines d'entre elles**, *oui, mais pas toutes.*"
+     ]
+    },
+    {
+     "h": "4. tous làm đại từ",
+     "p": [
+      "Đại từ **tous** đọc **[tus]**: *Ils sont* **tous** *là. Je ne les connais pas* **tous**.",
+      "**toutes** giống cái: *Elles sont* **toutes** *sportives.*"
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.eny.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.eny",
+   "demo": true,
+   "prompt_vi": "Trả lời bằng en: Tu manges des féculents ? Oui, …",
+   "answers": [
+    "Oui, j'en mange."
+   ],
+   "explain": "des féculents → **en**, đứng trước động từ."
+  },
+  {
+   "id": "a2.ex.eny.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.eny",
+   "demo": true,
+   "prompt_vi": "Trả lời bằng y: Elles vont à la piscine ? Oui, …",
+   "answers": [
+    "Oui, elles y vont."
+   ],
+   "explain": "à la piscine (nơi chốn) → **y**."
+  },
+  {
+   "id": "a2.ex.eny.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.eny",
+   "prompt_vi": "Trả lời phủ định bằng en: Tu bois du café ? Non, …",
+   "answers": [
+    "Non, je n'en bois pas."
+   ],
+   "explain": "**ne + en + động từ + pas**: je n'en bois pas."
+  },
+  {
+   "id": "a2.ex.eny.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.eny",
+   "prompt_vi": "Trả lời bằng en, giữ số: Tu as un vélo ? Oui, …",
+   "answers": [
+    "Oui, j'en ai un."
+   ],
+   "explain": "un vélo → **en** + giữ **un** ở cuối."
+  },
+  {
+   "id": "a2.ex.eny.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.eny",
+   "prompt_vi": "Trả lời bằng y: Tu penses à tes vacances ? Oui, …",
+   "answers": [
+    "Oui, j'y pense."
+   ],
+   "explain": "penser **à** + chose → **y**."
+  },
+  {
+   "id": "a2.ex.eny.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.eny",
+   "prompt_vi": "Trả lời: Tu penses à ta mère ? Oui, …",
+   "answers": [
+    "Oui, je pense à elle."
+   ],
+   "wrong": {
+    "Oui, j'y pense.": {
+     "kind": "grammar",
+     "why": "y không thay cho người: je pense à elle."
+    }
+   },
+   "explain": "Người → **à elle**, không dùng y."
+  },
+  {
+   "id": "a2.ex.eny.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.eny",
+   "prompt_vi": "Passé composé với en: Vous avez mangé des fruits ? Oui, nous …",
+   "answers": [
+    "Oui, nous en avons mangé."
+   ],
+   "explain": "en đứng **trước trợ động từ**: nous en avons mangé."
+  },
+  {
+   "id": "a2.ex.eny.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.eny",
+   "prompt_vi": "Động từ + infinitif: Tu vas aller au marché ? Oui, je …",
+   "answers": [
+    "Oui, je vais y aller."
+   ],
+   "explain": "y đứng **trước infinitif**: je vais y aller."
+  },
+  {
+   "id": "a2.ex.eny.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.eny",
+   "prompt_vi": "Trả lời bằng y: Tu arrives à faire du sport ? Non, …",
+   "answers": [
+    "Non, je n'y arrive pas."
+   ],
+   "explain": "arriver **à** faire du sport → **y**."
+  },
+  {
+   "id": "a2.ex.eny.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.eny",
+   "prompt_vi": "Trả lời bằng en: Il parle de son travail ? Oui, il …",
+   "answers": [
+    "Oui, il en parle."
+   ],
+   "explain": "parler **de** + chose → **en**."
+  },
+  {
+   "id": "a2.ex.pronomsindefinis.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronomsindefinis",
+   "demo": true,
+   "prompt_vi": "Điền: J'ai acheté des fruits, ___ étaient très chers. (một số)",
+   "answers": [
+    "certains"
+   ],
+   "explain": "fruits giống đực → **certains**."
+  },
+  {
+   "id": "a2.ex.pronomsindefinis.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronomsindefinis",
+   "demo": true,
+   "prompt_vi": "Điền: Tu as mangé tous les chocolats ? Non, ___ seulement. (vài cái)",
+   "answers": [
+    "quelques-uns"
+   ],
+   "explain": "chocolats giống đực → **quelques-uns** (có gạch nối)."
+  },
+  {
+   "id": "a2.ex.pronomsindefinis.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronomsindefinis",
+   "prompt_vi": "Điền: Ses amies ? ___ vont à la piscine le week-end. (vài người)",
+   "answers": [
+    "Quelques-unes"
+   ],
+   "wrong": {
+    "Quelques": {
+     "kind": "grammar",
+     "why": "Đứng một mình phải dùng đại từ quelques-unes."
+    }
+   },
+   "explain": "amies giống cái → **Quelques-unes**."
+  },
+  {
+   "id": "a2.ex.pronomsindefinis.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronomsindefinis",
+   "prompt_vi": "Điền: Des footings ? Elle en fait ___ par semaine. (nhiều)",
+   "answers": [
+    "plusieurs"
+   ],
+   "explain": "**plusieurs**, không đổi giống, đi cùng **en**."
+  },
+  {
+   "id": "a2.ex.pronomsindefinis.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronomsindefinis",
+   "prompt_vi": "Điền: Quelques-unes y vont le week-end et ___ y vont le soir. (những người còn lại)",
+   "answers": [
+    "les autres"
+   ],
+   "explain": "**les autres** = những người còn lại."
+  },
+  {
+   "id": "a2.ex.pronomsindefinis.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronomsindefinis",
+   "prompt_vi": "Điền: Les étudiants sont là ? Oui, ils sont ___ là. (tất cả)",
+   "answers": [
+    "tous"
+   ],
+   "explain": "Đại từ **tous**, đọc [tus]."
+  },
+  {
+   "id": "a2.ex.pronomsindefinis.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronomsindefinis",
+   "prompt_vi": "Điền: Tes collègues mangent au bureau ? ___ d'entre elles, oui, mais pas toutes. (một số)",
+   "answers": [
+    "Certaines"
+   ],
+   "explain": "collègues ở đây giống cái (elles) → **Certaines d'entre elles**."
+  },
+  {
+   "id": "a2.ex.pronomsindefinis.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronomsindefinis",
+   "prompt_vi": "Dịch: Có người không hiểu vì sao anh ấy không làm được.",
+   "answers": [
+    "Certains ne comprennent pas pourquoi il n'y arrive pas."
+   ],
+   "explain": "**Certains** (một số người) + **n'y arrive pas**."
+  },
+  {
+   "id": "a2.ex.pronomsindefinis.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronomsindefinis",
+   "prompt_vi": "Điền: Les filles sont ___ sportives. (tất cả, giống cái)",
+   "answers": [
+    "toutes"
+   ],
+   "explain": "Giống cái số nhiều → **toutes**."
+  },
+  {
+   "id": "a2.ex.pronomsindefinis.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronomsindefinis",
+   "prompt_vi": "Trả lời: Il fait un footing seul ? Non, ils sont ___.",
+   "answers": [
+    "plusieurs"
+   ],
+   "explain": "Đáp án bài 4 của sách: **ils sont plusieurs**."
+  },
+  {
+   "id": "a2.ex.l14.b1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "b1",
+   "demo": true,
+   "prompt_vi": "Vrai ou faux: Il faut manger moins de fruits et légumes par jour.",
+   "answers": [
+    "faux"
+   ],
+   "explain": "Phiếu nói **ít nhất 5** phần mỗi ngày → **faux** (đáp án của sách: a sai)."
+  },
+  {
+   "id": "a2.ex.l14.b1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "b1",
+   "prompt_vi": "Vrai ou faux: On peut manger des œufs à chaque repas.",
+   "answers": [
+    "faux"
+   ],
+   "explain": "Thịt, cá hoặc trứng chỉ **1 đến 2 lần** mỗi ngày → faux."
+  },
+  {
+   "id": "a2.ex.l14.b1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "b1",
+   "prompt_vi": "Vrai ou faux: Il est important de limiter la consommation de féculents.",
+   "answers": [
+    "faux"
+   ],
+   "explain": "Phiếu khuyên tinh bột **ở mỗi bữa** → faux."
+  },
+  {
+   "id": "a2.ex.l14.b1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "b1",
+   "prompt_vi": "Vrai ou faux: On peut boire autant d'eau qu'on veut.",
+   "answers": [
+    "vrai"
+   ],
+   "explain": "**De l'eau à volonté** → vrai."
+  },
+  {
+   "id": "a2.ex.l14.b1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "b1",
+   "prompt_vi": "Vrai ou faux: Manger moins de sucre, de matières grasses et de sel est meilleur pour la santé.",
+   "answers": [
+    "vrai"
+   ],
+   "explain": "Ba mốc **Limiter…** → vrai."
+  },
+  {
+   "id": "a2.ex.l14.b1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "b1",
+   "prompt_vi": "Vrai ou faux: Les enfants doivent faire moins d'activités sportives que leurs parents.",
+   "answers": [
+    "faux"
+   ],
+   "explain": "Trẻ em cần **1 giờ**, người lớn 30 phút → faux."
+  },
+  {
+   "id": "a2.ex.l14.b2.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "b2",
+   "demo": true,
+   "prompt_vi": "en thay cho gì? « Plus de 60 % des enfants en mangent moins de 3 par jour. »",
+   "answers": [
+    "des fruits et légumes"
+   ],
+   "explain": "Đáp án của sách: 1c **des fruits et légumes**."
+  },
+  {
+   "id": "a2.ex.l14.b2.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "b2",
+   "prompt_vi": "en thay cho gì? « Nous n'en mangeons pas assez souvent. »",
+   "answers": [
+    "des féculents"
+   ],
+   "explain": "2a **des féculents**."
+  },
+  {
+   "id": "a2.ex.l14.b2.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "b2",
+   "prompt_vi": "en thay cho gì? « Certains en mangent midi et soir. »",
+   "answers": [
+    "de la viande ou du poisson"
+   ],
+   "explain": "3d **de la viande ou du poisson**."
+  },
+  {
+   "id": "a2.ex.l14.b2.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "b2",
+   "prompt_vi": "en thay cho gì? « Certaines en font un tous les dimanches. »",
+   "answers": [
+    "un footing"
+   ],
+   "explain": "4b **un footing**."
+  },
+  {
+   "id": "a2.ex.l14.b2.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "b2",
+   "prompt_vi": "Cứ mấy người Pháp thì một người chơi thể thao đều đặn? (viết số)",
+   "answers": [
+    "deux",
+    "2",
+    "un sur deux",
+    "un Français sur deux"
+   ],
+   "explain": "*un Français sur deux* fait régulièrement du sport."
+  },
+  {
+   "id": "a2.ex.l14.b3.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "b3",
+   "demo": true,
+   "prompt_vi": "Điền en hoặc y: Je voudrais bien mais je n'… arrive pas.",
+   "answers": [
+    "y"
+   ],
+   "explain": "arriver **à** (manger cinq fruits) → **y**."
+  },
+  {
+   "id": "a2.ex.l14.b3.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "b3",
+   "prompt_vi": "Điền en hoặc y: Eh bien, moi, j'… mange au moins cinq.",
+   "answers": [
+    "en"
+   ],
+   "explain": "cinq fruits et légumes → **en** + giữ số."
+  },
+  {
+   "id": "a2.ex.l14.b3.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "b3",
+   "prompt_vi": "Điền en hoặc y: Tu as beaucoup de courage. Moi, je n'… ai pas assez.",
+   "answers": [
+    "en"
+   ],
+   "explain": "du courage → **en**."
+  },
+  {
+   "id": "a2.ex.l14.b3.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "b3",
+   "prompt_vi": "Điền en hoặc y: Tu … vas tous les jours ? (à la salle de sport)",
+   "answers": [
+    "y"
+   ],
+   "explain": "nơi chốn → **y**."
+  },
+  {
+   "id": "a2.ex.l14.b3.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "b3",
+   "prompt_vi": "Điền en hoặc y: Ça aussi, j'… pense parfois.",
+   "answers": [
+    "y"
+   ],
+   "explain": "penser **à** ça → **y**."
+  },
+  {
+   "id": "a2.ex.l14.b4.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "b4",
+   "demo": true,
+   "prompt_vi": "Trả lời « Tu as mangé tous les chocolats ? » bằng đại từ bất định: Non, …",
+   "answers": [
+    "Non, quelques-uns seulement."
+   ],
+   "explain": "Đáp án của sách: 1b."
+  },
+  {
+   "id": "a2.ex.l14.b4.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "b4",
+   "prompt_vi": "Nối: « Il fait un footing seul ? » → chữ cái nào? (a Certains ne comprennent pas… / c Non, ils sont plusieurs. / d Certaines d'entre elles…)",
+   "answers": [
+    "c"
+   ],
+   "explain": "4c: **Non, ils sont plusieurs.**"
+  },
+  {
+   "id": "a2.ex.l14.b4.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "b4",
+   "prompt_vi": "Nối: « Et ses amis ? Qu'est-ce qu'ils en pensent ? » → chữ cái nào? (a Certains ne comprennent pas… / c Non, ils sont plusieurs. / e Quelques-unes y vont…)",
+   "answers": [
+    "a"
+   ],
+   "explain": "3a: **Certains ne comprennent pas pourquoi il n'y arrive pas.**"
+  },
+  {
+   "id": "a2.ex.l14.b4.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "b4",
+   "prompt_vi": "Nối: « Quand est-ce qu'elles vont à la piscine ? » → chữ cái nào? (b Non, quelques-uns seulement. / d Certaines d'entre elles… / e Quelques-unes y vont le week-end…)",
+   "answers": [
+    "e"
+   ],
+   "explain": "2e: chỉ e trả lời **khi nào**."
+  },
+  {
+   "id": "a2.ex.l14.p1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "p1",
+   "demo": true,
+   "prompt_vi": "« la santé » có âm [ɑ̃] không? (oui / non)",
+   "answers": [
+    "oui"
+   ],
+   "explain": "s**an**té: an + phụ âm t → [ɑ̃]."
+  },
+  {
+   "id": "a2.ex.l14.p1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "p1",
+   "prompt_vi": "« une banane » có âm [ɑ̃] không?",
+   "answers": [
+    "non"
+   ],
+   "explain": "ba**na**ne: n đi với nguyên âm e sau → không mũi [banan]."
+  },
+  {
+   "id": "a2.ex.l14.p1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "p1",
+   "prompt_vi": "« les femmes » có âm [ɑ̃] không?",
+   "answers": [
+    "non"
+   ],
+   "explain": "femme đọc [fam]: mm + e, không mũi."
+  },
+  {
+   "id": "a2.ex.l14.p1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "p1",
+   "prompt_vi": "« par exemple » có âm [ɑ̃] không?",
+   "answers": [
+    "oui"
+   ],
+   "explain": "ex**em**ple: em + phụ âm p → [ɑ̃]."
+  },
+  {
+   "id": "a2.ex.l14.p1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "p1",
+   "prompt_vi": "« Rendez-vous tous au restaurant » : tous đọc [tu] hay [tus]?",
+   "answers": [
+    "[tus]",
+    "tus"
+   ],
+   "explain": "tous là đại từ (tất cả các bạn) → **[tus]**."
+  },
+  {
+   "id": "a2.ex.l14.p1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.14",
+   "set": "p1",
+   "prompt_vi": "« à la piscine tous les jours » : tous đọc [tu] hay [tus]?",
+   "answers": [
+    "[tu]",
+    "tu"
+   ],
+   "explain": "tous + les jours: tính từ → **[tu]**."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.feculent",
+   "fr": "féculent",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "đồ ăn tinh bột",
+   "example": {
+    "fr": "Des féculents à chaque repas.",
+    "vi": "Tinh bột ở mỗi bữa."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L14"
+  },
+  {
+   "id": "a2.vocab.produitlaitier",
+   "fr": "produit laitier",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "sản phẩm sữa",
+   "example": {
+    "fr": "3 produits laitiers par jour",
+    "vi": "3 sản phẩm sữa mỗi ngày"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L14"
+  },
+  {
+   "id": "a2.vocab.matieregrasse",
+   "fr": "matière grasse",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "chất béo",
+   "example": {
+    "fr": "Limiter les matières grasses.",
+    "vi": "Hạn chế chất béo."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L14"
+  },
+  {
+   "id": "a2.vocab.sel",
+   "fr": "sel",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "muối",
+   "example": {
+    "fr": "Limiter sa consommation de sel.",
+    "vi": "Hạn chế ăn muối."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L14"
+  },
+  {
+   "id": "a2.vocab.consommation",
+   "fr": "consommation",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "lượng tiêu thụ",
+   "example": {
+    "fr": "9 repères de consommation",
+    "vi": "9 mốc tiêu thụ"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L14"
+  },
+  {
+   "id": "a2.vocab.repere",
+   "fr": "repère",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "mốc, chuẩn",
+   "example": {
+    "fr": "des repères pour vous aider au quotidien",
+    "vi": "các mốc để giúp bạn hằng ngày"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L14"
+  },
+  {
+   "id": "a2.vocab.appetit",
+   "fr": "appétit",
+   "article": "l'",
+   "gender": "m",
+   "pos": "n",
+   "vi": "sự thèm ăn, sức ăn",
+   "example": {
+    "fr": "selon l'appétit",
+    "vi": "tùy sức ăn"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L14"
+  },
+  {
+   "id": "a2.vocab.nutrition",
+   "fr": "nutrition",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "dinh dưỡng",
+   "example": {
+    "fr": "un programme de nutrition",
+    "vi": "một chương trình dinh dưỡng"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L14"
+  },
+  {
+   "id": "a2.vocab.quotidien",
+   "fr": "quotidien",
+   "pos": "adj",
+   "vi": "hằng ngày",
+   "example": {
+    "fr": "la vie quotidienne",
+    "vi": "đời sống hằng ngày"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L14"
+  },
+  {
+   "id": "a2.vocab.semblable",
+   "fr": "semblable",
+   "pos": "adj",
+   "vi": "giống nhau",
+   "example": {
+    "fr": "Nos habitudes sont semblables.",
+    "vi": "Thói quen của chúng ta giống nhau."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L14"
+  },
+  {
+   "id": "a2.vocab.voire",
+   "fr": "voire",
+   "pos": "adv",
+   "vi": "thậm chí",
+   "example": {
+    "fr": "3 produits laitiers, voire 4",
+    "vi": "3 sản phẩm sữa, thậm chí 4"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L14"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.bouger",
+   "inf": "bouger",
+   "vi": "vận động, cử động",
+   "examples": {
+    "present": {
+     "fr": "Nous bougeons trop peu.",
+     "vi": "Chúng ta vận động quá ít."
+    },
+    "futur_proche": {
+     "fr": "Je vais bouger plus cette année.",
+     "vi": "Năm nay tôi sẽ vận động nhiều hơn."
+    },
+    "passe_compose": {
+     "fr": "Il n'a pas bougé de la journée.",
+     "vi": "Cả ngày anh ấy không nhúc nhích."
+    },
+    "imparfait": {
+     "fr": "Les enfants bougeaient tout le temps.",
+     "vi": "Bọn trẻ cứ chạy nhảy suốt."
+    },
+    "futur_simple": {
+     "fr": "Tu bougeras après le repas.",
+     "vi": "Bạn sẽ vận động sau bữa ăn."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "bouge",
+     "tu": "bouges",
+     "il": "bouge",
+     "nous": "bougeons",
+     "vous": "bougez",
+     "ils": "bougent"
+    },
+    "passe_compose": {
+     "je": "ai bougé",
+     "tu": "as bougé",
+     "il": "a bougé",
+     "nous": "avons bougé",
+     "vous": "avez bougé",
+     "ils": "ont bougé"
+    },
+    "imparfait": {
+     "je": "bougeais",
+     "tu": "bougeais",
+     "il": "bougeait",
+     "nous": "bougions",
+     "vous": "bougiez",
+     "ils": "bougeaient"
+    },
+    "futur_simple": {
+     "je": "bougerai",
+     "tu": "bougeras",
+     "il": "bougera",
+     "nous": "bougerons",
+     "vous": "bougerez",
+     "ils": "bougeront"
+    },
+    "futur_proche": {
+     "je": "vais bouger",
+     "tu": "vas bouger",
+     "il": "va bouger",
+     "nous": "allons bouger",
+     "vous": "allez bouger",
+     "ils": "vont bouger"
+    }
+   },
+   "pp": "bougé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.limiter",
+   "inf": "limiter",
+   "vi": "hạn chế",
+   "examples": {
+    "present": {
+     "fr": "Je limite le sucre.",
+     "vi": "Tôi hạn chế đường."
+    },
+    "futur_proche": {
+     "fr": "On va limiter le sel.",
+     "vi": "Mình sẽ hạn chế muối."
+    },
+    "passe_compose": {
+     "fr": "Elle a limité sa consommation de café.",
+     "vi": "Cô ấy đã hạn chế uống cà phê."
+    },
+    "imparfait": {
+     "fr": "Nous limitions les sorties.",
+     "vi": "Chúng tôi từng hạn chế đi chơi."
+    },
+    "futur_simple": {
+     "fr": "Vous limiterez les matières grasses.",
+     "vi": "Bạn sẽ hạn chế chất béo."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "limite",
+     "tu": "limites",
+     "il": "limite",
+     "nous": "limitons",
+     "vous": "limitez",
+     "ils": "limitent"
+    },
+    "passe_compose": {
+     "je": "ai limité",
+     "tu": "as limité",
+     "il": "a limité",
+     "nous": "avons limité",
+     "vous": "avez limité",
+     "ils": "ont limité"
+    },
+    "imparfait": {
+     "je": "limitais",
+     "tu": "limitais",
+     "il": "limitait",
+     "nous": "limitions",
+     "vous": "limitiez",
+     "ils": "limitaient"
+    },
+    "futur_simple": {
+     "je": "limiterai",
+     "tu": "limiteras",
+     "il": "limitera",
+     "nous": "limiterons",
+     "vous": "limiterez",
+     "ils": "limiteront"
+    },
+    "futur_proche": {
+     "je": "vais limiter",
+     "tu": "vas limiter",
+     "il": "va limiter",
+     "nous": "allons limiter",
+     "vous": "allez limiter",
+     "ils": "vont limiter"
+    }
+   },
+   "pp": "limité",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.consommer",
+   "inf": "consommer",
+   "vi": "tiêu thụ, ăn uống",
+   "examples": {
+    "present": {
+     "fr": "Nous consommons de la viande une fois par jour.",
+     "vi": "Chúng ta ăn thịt một lần mỗi ngày."
+    },
+    "futur_proche": {
+     "fr": "Je vais consommer moins de sucre.",
+     "vi": "Tôi sẽ ăn ít đường hơn."
+    },
+    "passe_compose": {
+     "fr": "Ils ont consommé trop de sel.",
+     "vi": "Họ đã ăn quá nhiều muối."
+    },
+    "imparfait": {
+     "fr": "Avant, on consommait plus de pain.",
+     "vi": "Trước đây người ta ăn nhiều bánh mì hơn."
+    },
+    "futur_simple": {
+     "fr": "Les enfants consommeront 4 produits laitiers.",
+     "vi": "Trẻ em sẽ dùng 4 sản phẩm sữa."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "consomme",
+     "tu": "consommes",
+     "il": "consomme",
+     "nous": "consommons",
+     "vous": "consommez",
+     "ils": "consomment"
+    },
+    "passe_compose": {
+     "je": "ai consommé",
+     "tu": "as consommé",
+     "il": "a consommé",
+     "nous": "avons consommé",
+     "vous": "avez consommé",
+     "ils": "ont consommé"
+    },
+    "imparfait": {
+     "je": "consommais",
+     "tu": "consommais",
+     "il": "consommait",
+     "nous": "consommions",
+     "vous": "consommiez",
+     "ils": "consommaient"
+    },
+    "futur_simple": {
+     "je": "consommerai",
+     "tu": "consommeras",
+     "il": "consommera",
+     "nous": "consommerons",
+     "vous": "consommerez",
+     "ils": "consommeront"
+    },
+    "futur_proche": {
+     "je": "vais consommer",
+     "tu": "vas consommer",
+     "il": "va consommer",
+     "nous": "allons consommer",
+     "vous": "allez consommer",
+     "ils": "vont consommer"
+    }
+   },
+   "pp": "consommé",
+   "aux": "avoir"
+  }
+ ]
+}

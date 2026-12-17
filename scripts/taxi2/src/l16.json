@@ -1,0 +1,1072 @@
+{
+ "lesson": {
+  "id": "a2.lesson.16",
+  "tag": "Leçon 16 (Taxi 2!)",
+  "title_vi": "Leçon 16 (Taxi 2!): Ngày hội thể thao",
+  "title_fr": "Leçon 16 : La journée du sport",
+  "minutes": 75,
+  "summary": "Đọc áp phích **Journée nationale du sport** ở Québec và một **manifeste** (tuyên ngôn) kêu gọi vận động: thực trạng, mục tiêu, khẩu hiệu. Dùng lại **subjonctif** để nêu mục tiêu (*il est important que vous rappeliez…*) và **si + imparfait, conditionnel** để đề xuất. Cuối bài là **Savoir-faire Unité 4**: trả lời thư bạn đọc, khuyên bạn qua điện thoại, viết giả định với *si*, ghi lời nhắn điện thoại.",
+  "goals": [
+   "Hiểu một áp phích và một manifeste về sức khỏe",
+   "Tìm từ theo định nghĩa: la cause, entraîner, augmenter…",
+   "Phân biệt câu nêu thực trạng, câu nêu mục tiêu và khẩu hiệu",
+   "Nói về lối sống của mình: thể thao, đi lại, hút thuốc, ăn uống",
+   "Viết một manifeste ngắn",
+   "Savoir-faire: khuyên, giả định với si, ghi lời nhắn điện thoại"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen: Journée du sport",
+    "say": [
+     "**Bài 1.1**, đáp án của sách: đây là **Journée nationale du sport et de l'activité physique**, ngày **10 tháng 10 năm 2008** ở **Québec** (hoạt động kéo dài ngày 10, 11 và 12). Khẩu hiệu: *Au Québec, on aime la vie*.",
+     "**Câu c**, gợi ý của sách giáo viên: người ta đi làm bằng xe đạp hay đi bộ, có đi bộ đường dài, đạp xe gia đình, buổi học thử cầu lông, khúc côn cầu, trượt băng, yoga, nhảy dây, aikido; khánh thành sân tập và đường xe đạp mới.",
+     "**Bài 1.2**: tài liệu 2 là **b, un manifeste** (một bản tuyên ngôn), không phải quảng cáo hay bài báo."
+    ],
+    "checklist": [
+     "Mình biết manifeste là tuyên ngôn kêu gọi"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: sức khỏe cộng đồng",
+    "say": [
+     "Từ mới theo sách giáo viên: **augmenter** (tăng), **la cause** (nguyên nhân), **le décès** (tử vong), **la décision** (quyết định), **entraîner** (dẫn đến), **les gens** (người ta), **l'influence** (ảnh hưởng), **la maladie** (bệnh), **le manifeste**, **le manque** (sự thiếu), **mondial** (toàn cầu), **nombreux** (nhiều), **physique** (thể chất), **politique** (chính trị), **la population** (dân số, người dân), **le risque** (nguy cơ), **suffisant** (đủ), **le tabac** (thuốc lá)."
+    ],
+    "words": [
+     {
+      "fr": "l'activité physique",
+      "vi": "vận động thể chất"
+     },
+     {
+      "fr": "suffisant(e)",
+      "vi": "đủ",
+      "note": "insuffisant = không đủ"
+     },
+     {
+      "fr": "le manque de",
+      "vi": "sự thiếu"
+     },
+     {
+      "fr": "la cause de",
+      "vi": "nguyên nhân của"
+     },
+     {
+      "fr": "entraîner",
+      "vi": "dẫn đến, gây ra",
+      "note": "cũng có nghĩa huấn luyện"
+     },
+     {
+      "fr": "le décès",
+      "vi": "ca tử vong"
+     },
+     {
+      "fr": "le risque",
+      "vi": "nguy cơ"
+     },
+     {
+      "fr": "augmenter",
+      "vi": "tăng lên"
+     },
+     {
+      "fr": "la maladie",
+      "vi": "bệnh"
+     },
+     {
+      "fr": "de nombreux, de nombreuses",
+      "vi": "nhiều"
+     },
+     {
+      "fr": "mondial(e)",
+      "vi": "toàn cầu"
+     },
+     {
+      "fr": "la population",
+      "vi": "người dân, dân số"
+     },
+     {
+      "fr": "les gens",
+      "vi": "người ta"
+     },
+     {
+      "fr": "le mode de vie",
+      "vi": "lối sống"
+     },
+     {
+      "fr": "l'alimentation",
+      "vi": "chế độ ăn"
+     },
+     {
+      "fr": "avoir une influence sur",
+      "vi": "có ảnh hưởng đến"
+     },
+     {
+      "fr": "prendre une décision",
+      "vi": "ra quyết định"
+     },
+     {
+      "fr": "les responsables politiques",
+      "vi": "giới chính trị, người làm chính sách"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Đọc: Faites du sport !",
+    "say": [
+     "Đọc từng câu của manifeste. Để ý cách viết: hai câu đầu nêu **thực trạng** (indicatif), ba câu sau nêu **mục tiêu** với **il est important que / il est indispensable que / il faudrait que + subjonctif**.",
+     "**Bài 3a**: tìm từ theo định nghĩa. Đáp án của sách: **1** la cause, **2** de nombreuses, **3** entraîne, **4** l'alimentation, **5** augmente, **6** prendre des décisions, **7** les gens / la population. **3b**, từ liên quan sức khỏe: une activité physique, de nombreuses maladies, le manque d'exercice physique, une mauvaise alimentation, risque de décès, mode de vie."
+    ],
+    "lines": [
+     {
+      "who": "Khẩu hiệu",
+      "fr": "Faites du sport !",
+      "vi": "Hãy chơi thể thao!"
+     },
+     {
+      "who": "Thực trạng",
+      "fr": "Aujourd'hui, plus de 65 % de la population mondiale n'a pas une activité physique suffisante et ce manque d'activité est la cause de nombreuses maladies.",
+      "vi": "Ngày nay hơn 65% dân số thế giới không vận động đủ, và sự thiếu vận động này là nguyên nhân của nhiều bệnh."
+     },
+     {
+      "who": "Thực trạng",
+      "fr": "Le manque d'exercice physique entraîne deux millions de décès par an. Associé à une mauvaise alimentation et au tabac, ce risque de décès augmente.",
+      "vi": "Thiếu tập luyện gây ra hai triệu ca tử vong mỗi năm. Kèm với ăn uống kém và thuốc lá, nguy cơ tử vong này còn tăng."
+     },
+     {
+      "who": "Mục tiêu",
+      "fr": "Autour de vous, il est important que vous rappeliez que le manque d'activité est dangereux pour la santé : à tout âge, il est bon de faire au moins trente minutes d'activité physique par jour.",
+      "vi": "Quanh bạn, điều quan trọng là bạn nhắc mọi người rằng thiếu vận động nguy hiểm cho sức khỏe: ở mọi lứa tuổi, nên vận động ít nhất ba mươi phút mỗi ngày."
+     },
+     {
+      "who": "Mục tiêu",
+      "fr": "Il est également indispensable que les gens comprennent que le mode de vie et l'alimentation ont une influence sur les risques de décès.",
+      "vi": "Cũng nhất thiết phải để mọi người hiểu rằng lối sống và chế độ ăn ảnh hưởng đến nguy cơ tử vong."
+     },
+     {
+      "who": "Mục tiêu",
+      "fr": "Il faudrait enfin que les responsables politiques prennent des décisions pour donner à la population l'envie de faire des activités physiques.",
+      "vi": "Cuối cùng, giới chính trị nên ra những quyết định để người dân muốn vận động."
+     },
+     {
+      "who": "Khẩu hiệu",
+      "fr": "Ensemble, bougeons !",
+      "vi": "Cùng nhau vận động nào!"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.16",
+     "set": "b1"
+    }
+   },
+   {
+    "id": "s4",
+    "title": "Bài 2: Que comprenez-vous ?",
+    "say": [
+     "**Bài 2.1**, đáp án của sách: **a** sai (65% là **dân số thế giới**, không phải người Pháp); **b** đúng (hai triệu ca tử vong mỗi năm); **c** đúng (nguy cơ tăng); **d** sai (**ba mươi** phút, không phải mười); **e** sai (văn bản không nói vậy).",
+     "**Bài 2.2**: câu nêu **thực trạng** là hai câu đầu; câu nêu **mục tiêu** bắt đầu bằng *il est important que, il est indispensable que, il faudrait que*; **khẩu hiệu**: *Faites du sport !* và *Ensemble, bougeons !* Để ý khẩu hiệu dùng **mệnh lệnh** (impératif)."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.16",
+     "set": "b2"
+    }
+   },
+   {
+    "id": "s5",
+    "title": "Nói: Et vous ?",
+    "say": [
+     "**Bài 3**: trả lời sáu câu hỏi về lối sống của bạn. Mẫu dưới đây theo gợi ý của sách giáo viên, phỏng theo một người ở Hà Nội. Thêm một bước của sách: khuyên lại bạn mình nếu bạn ấy vận động chưa đủ, ví dụ *Ton activité physique est insuffisante, il faut que tu fasses un peu de sport.*"
+    ],
+    "lines": [
+     {
+      "who": "Câu 1",
+      "fr": "Pensez-vous que, chaque jour, vous avez une activité physique suffisante ? Je ne sais pas… Je marche un peu tous les jours mais je ne fais pas de sport.",
+      "vi": "Bạn có nghĩ mỗi ngày mình vận động đủ không? Tôi không biết… Ngày nào tôi cũng đi bộ một chút nhưng không chơi thể thao."
+     },
+     {
+      "who": "Câu 2",
+      "fr": "Est-ce que vous vous déplacez souvent à pied, en rollers ou à vélo ? À Hanoï, je prends ma moto, c'est plus rapide. Mais le week-end, je fais du vélo autour du lac.",
+      "vi": "Bạn có hay đi bộ, trượt patin hay đạp xe không? Ở Hà Nội tôi đi xe máy cho nhanh. Nhưng cuối tuần tôi đạp xe quanh hồ."
+     },
+     {
+      "who": "Câu 3",
+      "fr": "Faites-vous du sport régulièrement ? Oui, je nage deux fois par semaine : ça me calme après le travail.",
+      "vi": "Bạn có chơi thể thao đều không? Có, tôi bơi hai lần mỗi tuần: nó giúp tôi thư giãn sau giờ làm."
+     },
+     {
+      "who": "Câu 4",
+      "fr": "Quel type de sport pratiquez-vous ? Je fais de la natation et un peu de badminton.",
+      "vi": "Bạn chơi môn gì? Tôi bơi và chơi cầu lông một chút."
+     },
+     {
+      "who": "Câu 5",
+      "fr": "Fumez-vous ? Non, je n'ai jamais fumé, et je ne fumerai jamais ! C'est trop mauvais pour la santé.",
+      "vi": "Bạn có hút thuốc không? Không, tôi chưa bao giờ hút và sẽ không bao giờ hút! Rất có hại cho sức khỏe."
+     },
+     {
+      "who": "Câu 6",
+      "fr": "Faites-vous attention à votre mode de vie ? Oui, je mange beaucoup de légumes et je bois beaucoup d'eau.",
+      "vi": "Bạn có để ý lối sống không? Có, tôi ăn nhiều rau và uống nhiều nước."
+     }
+    ],
+    "checklist": [
+     "Mình trả lời được sáu câu hỏi",
+     "Mình khuyên được bạn bằng il faut que tu…"
+    ]
+   },
+   {
+    "id": "s6",
+    "title": "Nói và viết: Quelles décisions prendre ?",
+    "say": [
+     "**Bài 4**: nếu bạn là người làm chính sách, bạn sẽ quyết định gì? Dùng **il faudrait que + subjonctif** và **si + imparfait, conditionnel**. Gợi ý của sách giáo viên ở dưới.",
+     "**Bài 5, viết**: viết một manifeste theo mẫu: **1** thực trạng (indicatif), **2** mục tiêu (il est important que, il est indispensable que, il faudrait que + subjonctif), **3** khẩu hiệu (impératif). Chủ đề tùy bạn: nghiêm túc (chống nghèo đói) hay vui (quyền được nằm trên giường cả ngày)."
+    ],
+    "lines": [
+     {
+      "who": "Gợi ý 1",
+      "fr": "Il faudrait qu'il y ait plus de gymnases et de salles de sport et qu'ils soient moins chers.",
+      "vi": "Cần có thêm nhà thi đấu và phòng tập, và chúng phải rẻ hơn."
+     },
+     {
+      "who": "Gợi ý 2",
+      "fr": "Il faudrait que tous les enfants aient la possibilité de faire le sport de leur choix.",
+      "vi": "Mọi trẻ em nên có cơ hội chơi môn thể thao mình chọn."
+     },
+     {
+      "who": "Gợi ý 3",
+      "fr": "Si nous étions responsables politiques, nous donnerions plus d'argent au ministère de la Jeunesse et des Sports.",
+      "vi": "Nếu chúng tôi làm chính sách, chúng tôi sẽ cấp thêm tiền cho Bộ Thanh niên và Thể thao."
+     },
+     {
+      "who": "Manifeste mẫu",
+      "fr": "Aujourd'hui, à Hanoï, beaucoup de gens prennent leur moto pour faire cinq cents mètres. Il est important que chacun marche un peu chaque jour. Il faudrait que la ville crée plus de trottoirs libres. Marchons ensemble !",
+      "vi": "Ngày nay ở Hà Nội, nhiều người đi xe máy cho quãng năm trăm mét. Điều quan trọng là ai cũng đi bộ một chút mỗi ngày. Thành phố nên làm thêm vỉa hè thông thoáng. Cùng đi bộ nào!"
+     }
+    ],
+    "checklist": [
+     "Mình viết được manifeste có đủ thực trạng, mục tiêu, khẩu hiệu"
+    ]
+   },
+   {
+    "id": "s7",
+    "title": "Savoir-faire 1: Courrier des lecteurs",
+    "say": [
+     "Bạn làm cho tạp chí **Voilà !**. Đọc ba lá thư và đưa ra một hay nhiều giải pháp. Đây là phần tổng hợp cuối Unité 4, nên dùng đủ cách khuyên: **il faut que, il vaut mieux que, il faudrait que, ce serait bien que + subjonctif**, **vous devriez + infinitif**, **si + imparfait, conditionnel**. Sách giáo viên không có đáp án cho phần này; các câu dưới là bài mẫu."
+    ],
+    "lines": [
+     {
+      "who": "Carla, 19 tuổi, Nice",
+      "fr": "Ils n'aiment pas mon petit ami. J'aimerais vivre avec le garçon que j'aime mais mes parents le détestent. Ils pensent aussi que je suis trop jeune pour cela. Que dois-je faire ?",
+      "vi": "Bố mẹ không thích bạn trai tôi. Tôi muốn sống với người tôi yêu nhưng bố mẹ ghét anh ấy. Họ còn cho rằng tôi quá trẻ. Tôi phải làm gì?"
+     },
+     {
+      "who": "Trả lời Carla",
+      "fr": "Il vaut mieux que vous invitiez votre ami chez vos parents pour qu'ils le connaissent. Si j'étais vous, j'attendrais un peu avant de partir vivre avec lui.",
+      "vi": "Tốt hơn là bạn mời bạn trai về nhà để bố mẹ biết anh ấy. Nếu là bạn, tôi sẽ đợi thêm một chút rồi mới dọn về sống chung."
+     },
+     {
+      "who": "Antoine, Paris",
+      "fr": "Je gagne plus de 2000 € par mois mais j'ai tout le temps des problèmes d'argent parce que j'adore faire les magasins et que j'achète tout le temps des vêtements.",
+      "vi": "Tôi kiếm hơn 2000 € mỗi tháng nhưng lúc nào cũng thiếu tiền vì tôi mê đi mua sắm và mua quần áo liên tục."
+     },
+     {
+      "who": "Trả lời Antoine",
+      "fr": "Il faudrait que vous fassiez un budget chaque mois. Vous devriez laisser votre carte bancaire à la maison quand vous sortez.",
+      "vi": "Bạn nên lập ngân sách mỗi tháng. Bạn nên để thẻ ngân hàng ở nhà khi ra ngoài."
+     },
+     {
+      "who": "Marisa, Reims",
+      "fr": "Mon mari rentre tous les soirs vers 21 h ou 22 h. Il me dit qu'il a beaucoup de travail au bureau. J'aimerais passer plus de temps avec lui.",
+      "vi": "Chồng tôi tối nào cũng về lúc 21 hay 22 giờ. Anh ấy nói có nhiều việc ở văn phòng. Tôi muốn có thêm thời gian bên anh ấy."
+     },
+     {
+      "who": "Trả lời Marisa",
+      "fr": "Il est important que vous en parliez avec lui. Ce serait bien que vous gardiez un soir par semaine pour vous deux.",
+      "vi": "Điều quan trọng là chị nói chuyện đó với anh ấy. Sẽ tốt nếu hai người giữ một tối mỗi tuần cho riêng mình."
+     }
+    ]
+   },
+   {
+    "id": "s8",
+    "title": "Savoir-faire 2 và 3: Conseil d'ami, Avec des si",
+    "say": [
+     "**SF2, đóng vai**: một người vừa có việc ở thành phố không quen ai, thấy cô đơn; người kia gọi điện khuyên cách kết bạn. Mẫu ở dưới.",
+     "**SF3**: hoàn thành các giả định của trang **www.avec-des-si.com** (*Avec des si, on mettrait Paris en bouteille*, câu thành ngữ: với chữ *nếu* thì việc gì cũng làm được). Nhớ: **si + imparfait, conditionnel**."
+    ],
+    "lines": [
+     {
+      "who": "Bạn ở xa",
+      "fr": "Je ne connais personne ici, je me sens un peu seul.",
+      "vi": "Ở đây mình chẳng quen ai, thấy hơi cô đơn."
+     },
+     {
+      "who": "Bạn khuyên",
+      "fr": "Il faudrait que tu t'inscrives dans un club de sport. Et il vaut mieux que tu acceptes les invitations de tes collègues.",
+      "vi": "Cậu nên đăng ký một câu lạc bộ thể thao. Và tốt hơn là cậu nhận lời mời của đồng nghiệp."
+     },
+     {
+      "who": "Si 1",
+      "fr": "Si j'avais du temps et de l'argent, je ferais le tour du monde.",
+      "vi": "Nếu có thời gian và tiền, tôi sẽ đi vòng quanh thế giới."
+     },
+     {
+      "who": "Si 2",
+      "fr": "Si je devais garder un seul objet, je garderais mon téléphone avec toutes mes photos.",
+      "vi": "Nếu chỉ được giữ một đồ vật, tôi sẽ giữ điện thoại có tất cả ảnh của tôi."
+     },
+     {
+      "who": "Si 3",
+      "fr": "Si j'étais un artiste, je peindrais la baie d'Ha Long.",
+      "vi": "Nếu là họa sĩ, tôi sẽ vẽ vịnh Hạ Long."
+     },
+     {
+      "who": "Si 4",
+      "fr": "Si je pouvais, je parlerais toutes les langues du monde.",
+      "vi": "Nếu có thể, tôi sẽ nói được mọi ngôn ngữ trên thế giới."
+     },
+     {
+      "who": "Si 5",
+      "fr": "Si je devais prendre une autre nationalité, je prendrais la nationalité française.",
+      "vi": "Nếu phải mang quốc tịch khác, tôi sẽ chọn quốc tịch Pháp."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.16",
+     "set": "sf3"
+    }
+   },
+   {
+    "id": "au1",
+    "title": "Savoir-faire 4: Tous en réunion",
+    "say": [
+     "Bạn làm ở **công ty Barraud** và nhận hai cuộc gọi lúc 15h10 và 15h12 ngày 16/01/09. Hãy ghi lời nhắn. Lời nhắn mẫu (tự soạn từ bản ghi): **1** *Pour Mme Renaud, de la part de la directrice de l'école de Mélanie : sa fille est malade, il faudrait qu'elle aille la chercher à l'école.* **2** *Pour M. Barraud, de la part de M. Martinez (05 46 50 50 94) : il faut qu'il le rappelle avant demain.*",
+     "Để ý cách nhận cuộc gọi: *Entreprise Barraud, bonjour.* *Je suis désolée mais Madame Renaud est en réunion. Je peux prendre un message ?*"
+    ],
+    "audios": [
+     {
+      "label": "Dialogue 1",
+      "audio": "a2/l16/c1-42.mp3"
+     },
+     {
+      "label": "Dialogue 2",
+      "audio": "a2/l16/c1-43.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Thư ký",
+      "fr": "Entreprise Barraud, bonjour.",
+      "vi": "Công ty Barraud xin nghe."
+     },
+     {
+      "who": "Bà hiệu trưởng",
+      "fr": "Bonjour Madame. Je voudrais parler à Madame Renaud s'il vous plaît.",
+      "vi": "Chào chị. Tôi muốn nói chuyện với bà Renaud ạ."
+     },
+     {
+      "who": "Thư ký",
+      "fr": "Je suis désolée mais Madame Renaud est en réunion. Je peux prendre un message ?",
+      "vi": "Xin lỗi, bà Renaud đang họp. Tôi ghi lời nhắn được không ạ?"
+     },
+     {
+      "who": "Bà hiệu trưởng",
+      "fr": "Euh, oui. Je suis la directrice de l'école de sa fille, Mélanie. Vous pouvez dire à Madame Renaud que sa fille est malade. Il faudrait qu'elle vienne à l'école la chercher si possible.",
+      "vi": "Vâng. Tôi là hiệu trưởng trường của con gái bà ấy, Mélanie. Chị nhắn giúp bà Renaud là con gái bị ốm. Nếu được thì bà ấy nên đến trường đón cháu."
+     },
+     {
+      "who": "Thư ký",
+      "fr": "D'accord. Je lui laisse le message.",
+      "vi": "Vâng. Tôi sẽ để lại lời nhắn cho bà ấy."
+     },
+     {
+      "who": "Bà hiệu trưởng",
+      "fr": "Merci. Au revoir.",
+      "vi": "Cảm ơn. Chào chị."
+     },
+     {
+      "who": "Thư ký",
+      "fr": "Entreprise Barraud, bonjour.",
+      "vi": "Công ty Barraud xin nghe."
+     },
+     {
+      "who": "M. Martinez",
+      "fr": "Bonjour. Est-ce que je pourrais parler à Monsieur Barraud s'il vous plaît ?",
+      "vi": "Chào chị. Tôi có thể nói chuyện với ông Barraud không ạ?"
+     },
+     {
+      "who": "Thư ký",
+      "fr": "Monsieur Barraud est en réunion. Je peux prendre un message ?",
+      "vi": "Ông Barraud đang họp. Tôi ghi lời nhắn được không ạ?"
+     },
+     {
+      "who": "M. Martinez",
+      "fr": "Ah ! Est-ce qu'il pourrait me rappeler alors ?",
+      "vi": "Ồ! Vậy ông ấy có thể gọi lại cho tôi không?"
+     },
+     {
+      "who": "Thư ký",
+      "fr": "Oui, vous êtes Monsieur… ?",
+      "vi": "Vâng, ông tên là…?"
+     },
+     {
+      "who": "M. Martinez",
+      "fr": "Martinez. M-A-R-T-I-N-E-Z.",
+      "vi": "Martinez. M-A-R-T-I-N-E-Z."
+     },
+     {
+      "who": "Thư ký",
+      "fr": "Je vais prendre aussi votre numéro de téléphone s'il vous plaît.",
+      "vi": "Cho tôi xin luôn số điện thoại của ông."
+     },
+     {
+      "who": "M. Martinez",
+      "fr": "Oui bien sûr, c'est le 05 46 50 50 94.",
+      "vi": "Vâng, số 05 46 50 50 94."
+     },
+     {
+      "who": "Thư ký",
+      "fr": "Je lui demande de vous rappeler, c'est tout ?",
+      "vi": "Tôi nhắn ông ấy gọi lại cho ông, vậy thôi ạ?"
+     },
+     {
+      "who": "M. Martinez",
+      "fr": "Oui. Euh, non. Dites-lui qu'il faut qu'il me rappelle avant demain.",
+      "vi": "Vâng. À không. Chị nói với ông ấy là phải gọi lại cho tôi trước ngày mai."
+     },
+     {
+      "who": "Thư ký",
+      "fr": "Très bien, Monsieur. Bonne journée.",
+      "vi": "Vâng thưa ông. Chúc ông một ngày tốt lành."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.16",
+     "set": "sf4"
+    }
+   },
+   {
+    "id": "s9",
+    "title": "Tổng kết Unité 4",
+    "say": [
+     "Unité 4 (Leçon 13 đến 16) về **sức khỏe và lối sống**: giả định với **si + imparfait, conditionnel**, adjectifs indéfinis, đại từ **en, y**, pronoms indéfinis, **subjonctif présent** để khuyên và bắt buộc.",
+     "Bấm **Bắt đầu tự luyện** ở trang tổng quan của bài để kiểm tra lại."
+    ],
+    "checklist": [
+     "Mình đọc được một manifeste và tìm ra thực trạng, mục tiêu, khẩu hiệu",
+     "Mình viết được ba lời khuyên với subjonctif",
+     "Mình viết được giả định Si j'avais…, je…",
+     "Mình nhận và ghi được lời nhắn điện thoại",
+     "Mình nói được về lối sống của mình"
+    ]
+   }
+  ]
+ },
+ "grammar": [],
+ "exercises": [
+  {
+   "id": "a2.ex.l16.b1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.16",
+   "set": "b1",
+   "demo": true,
+   "prompt_vi": "Tìm trong manifeste từ có nghĩa « la raison » (lý do).",
+   "answers": [
+    "la cause",
+    "cause"
+   ],
+   "explain": "*ce manque d'activité est* **la cause** *de nombreuses maladies*."
+  },
+  {
+   "id": "a2.ex.l16.b1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.16",
+   "set": "b1",
+   "prompt_vi": "Từ có nghĩa « de beaucoup de » (nhiều)?",
+   "answers": [
+    "de nombreuses",
+    "nombreuses",
+    "de nombreux"
+   ],
+   "explain": "*la cause de* **nombreuses** *maladies*."
+  },
+  {
+   "id": "a2.ex.l16.b1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.16",
+   "set": "b1",
+   "prompt_vi": "Từ có nghĩa « avoir pour conséquence » (dẫn đến)?",
+   "answers": [
+    "entraîne",
+    "entraîner"
+   ],
+   "wrong": {
+    "entraine": {
+     "kind": "accent",
+     "why": "Viết đúng: entraîne (có dấu mũ trên î)."
+    }
+   },
+   "explain": "*Le manque d'exercice physique* **entraîne** *deux millions de décès*."
+  },
+  {
+   "id": "a2.ex.l16.b1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.16",
+   "set": "b1",
+   "prompt_vi": "Từ có nghĩa « la nourriture » (đồ ăn)?",
+   "answers": [
+    "l'alimentation",
+    "alimentation"
+   ],
+   "explain": "*une mauvaise* **alimentation**."
+  },
+  {
+   "id": "a2.ex.l16.b1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.16",
+   "set": "b1",
+   "prompt_vi": "Từ có nghĩa « est plus important » (tăng lên)?",
+   "answers": [
+    "augmente",
+    "augmenter"
+   ],
+   "explain": "*ce risque de décès* **augmente**."
+  },
+  {
+   "id": "a2.ex.l16.b1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.16",
+   "set": "b1",
+   "prompt_vi": "Từ có nghĩa « les personnes »?",
+   "answers": [
+    "les gens",
+    "gens",
+    "la population"
+   ],
+   "explain": "**les gens** hoặc **la population**."
+  },
+  {
+   "id": "a2.ex.l16.b2.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.16",
+   "set": "b2",
+   "demo": true,
+   "prompt_vi": "Vrai ou faux: « Plus de 65 % des Français ne font pas assez d'exercice. »",
+   "answers": [
+    "faux"
+   ],
+   "explain": "Sai: 65% là **dân số thế giới** (population mondiale)."
+  },
+  {
+   "id": "a2.ex.l16.b2.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.16",
+   "set": "b2",
+   "prompt_vi": "Vrai ou faux: « Chaque année, le manque d'activité est la cause de nombreux décès. »",
+   "answers": [
+    "vrai"
+   ],
+   "explain": "Đúng: hai triệu ca mỗi năm."
+  },
+  {
+   "id": "a2.ex.l16.b2.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.16",
+   "set": "b2",
+   "prompt_vi": "Vrai ou faux: « Ce problème est plus important chez les personnes qui fument et mangent mal. »",
+   "answers": [
+    "vrai"
+   ],
+   "explain": "Đúng: *associé à une mauvaise alimentation et au tabac, ce risque augmente*."
+  },
+  {
+   "id": "a2.ex.l16.b2.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.16",
+   "set": "b2",
+   "prompt_vi": "Vrai ou faux: « Il faudrait que tout le monde fasse dix minutes d'exercice par jour. »",
+   "answers": [
+    "faux"
+   ],
+   "explain": "Sai: **ba mươi** phút."
+  },
+  {
+   "id": "a2.ex.l16.b2.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.16",
+   "set": "b2",
+   "prompt_vi": "« Ensemble, bougeons ! » là thực trạng, mục tiêu hay khẩu hiệu? (situation / objectif / slogan)",
+   "answers": [
+    "slogan"
+   ],
+   "explain": "Khẩu hiệu, dùng mệnh lệnh *bougeons*."
+  },
+  {
+   "id": "a2.ex.l16.b2.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.16",
+   "set": "b2",
+   "prompt_vi": "Chia lại theo manifeste: Il est indispensable que les gens (comprendre)…",
+   "answers": [
+    "comprennent"
+   ],
+   "explain": "ils comprennent → **qu'ils comprennent** (subjonctif)."
+  },
+  {
+   "id": "a2.ex.l16.sf3.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.16",
+   "set": "sf3",
+   "demo": true,
+   "prompt_vi": "Hoàn thành: Si j'(avoir) du temps et de l'argent, je (faire) le tour du monde.",
+   "answers": [
+    "Si j'avais du temps et de l'argent, je ferais le tour du monde.",
+    "avais, ferais"
+   ],
+   "explain": "si + **imparfait** (avais), mệnh đề chính **conditionnel** (ferais)."
+  },
+  {
+   "id": "a2.ex.l16.sf3.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.16",
+   "set": "sf3",
+   "prompt_vi": "Hoàn thành: Si je (pouvoir), je (parler) toutes les langues.",
+   "answers": [
+    "Si je pouvais, je parlerais toutes les langues.",
+    "pouvais, parlerais"
+   ],
+   "wrong": {
+    "Si je pourrais, je parlerais toutes les langues.": {
+     "kind": "grammar",
+     "why": "Sau si không dùng conditionnel: si je pouvais."
+    }
+   },
+   "explain": "**si je pouvais**, **je parlerais**."
+  },
+  {
+   "id": "a2.ex.l16.sf3.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.16",
+   "set": "sf3",
+   "prompt_vi": "Hoàn thành: Si j'(être) un artiste, je (peindre) la mer.",
+   "answers": [
+    "Si j'étais un artiste, je peindrais la mer.",
+    "étais, peindrais"
+   ],
+   "explain": "**étais**, **peindrais**."
+  },
+  {
+   "id": "a2.ex.l16.sf3.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.16",
+   "set": "sf3",
+   "prompt_vi": "Dịch: Nếu là bạn, tôi sẽ đợi một chút. (vous)",
+   "answers": [
+    "Si j'étais vous, j'attendrais un peu.",
+    "À votre place, j'attendrais un peu."
+   ],
+   "explain": "*Si j'étais vous* / *À votre place* + conditionnel."
+  },
+  {
+   "id": "a2.ex.l16.sf4.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.16",
+   "set": "sf4",
+   "demo": true,
+   "prompt_vi": "Dialogue 1: Mme Renaud phải làm gì? Viết lời nhắn với il faudrait qu'elle…",
+   "answers": [
+    "Il faudrait qu'elle aille chercher sa fille à l'école.",
+    "Il faudrait qu'elle vienne chercher sa fille à l'école.",
+    "Il faudrait qu'elle vienne la chercher à l'école."
+   ],
+   "explain": "Con gái Mélanie bị ốm: *il faudrait qu'elle* **vienne** *(aille) la chercher*."
+  },
+  {
+   "id": "a2.ex.l16.sf4.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.16",
+   "set": "sf4",
+   "prompt_vi": "Dialogue 1: ai gọi? (le médecin / la directrice de l'école)",
+   "answers": [
+    "la directrice de l'école"
+   ],
+   "explain": "*Je suis la directrice de l'école de sa fille.*"
+  },
+  {
+   "id": "a2.ex.l16.sf4.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.16",
+   "set": "sf4",
+   "prompt_vi": "Dialogue 2: người gọi tên gì?",
+   "answers": [
+    "Martinez",
+    "M. Martinez",
+    "Monsieur Martinez"
+   ],
+   "explain": "Ông đánh vần **M-A-R-T-I-N-E-Z**."
+  },
+  {
+   "id": "a2.ex.l16.sf4.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.16",
+   "set": "sf4",
+   "prompt_vi": "Dialogue 2: M. Barraud phải gọi lại trước khi nào? Viết lời nhắn với il faut qu'il…",
+   "answers": [
+    "Il faut qu'il le rappelle avant demain.",
+    "Il faut qu'il rappelle M. Martinez avant demain.",
+    "Il faut qu'il rappelle avant demain."
+   ],
+   "explain": "*Dites-lui qu'il faut qu'il me* **rappelle** *avant demain.*"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.manifeste",
+   "fr": "manifeste",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "bản tuyên ngôn",
+   "example": {
+    "fr": "un manifeste pour le sport",
+    "vi": "một tuyên ngôn vì thể thao"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L16"
+  },
+  {
+   "id": "a2.vocab.deces",
+   "fr": "décès",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "ca tử vong",
+   "example": {
+    "fr": "deux millions de décès par an",
+    "vi": "hai triệu ca tử vong mỗi năm"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L16"
+  },
+  {
+   "id": "a2.vocab.cause",
+   "fr": "cause",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "nguyên nhân",
+   "example": {
+    "fr": "la cause de nombreuses maladies",
+    "vi": "nguyên nhân của nhiều bệnh"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L16"
+  },
+  {
+   "id": "a2.vocab.manque",
+   "fr": "manque",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "sự thiếu",
+   "example": {
+    "fr": "le manque d'activité",
+    "vi": "sự thiếu vận động"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L16"
+  },
+  {
+   "id": "a2.vocab.risque",
+   "fr": "risque",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "nguy cơ",
+   "example": {
+    "fr": "Le risque augmente.",
+    "vi": "Nguy cơ tăng lên."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L16"
+  },
+  {
+   "id": "a2.vocab.population",
+   "fr": "population",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "người dân, dân số",
+   "example": {
+    "fr": "la population mondiale",
+    "vi": "dân số thế giới"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L16"
+  },
+  {
+   "id": "a2.vocab.influence",
+   "fr": "influence",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "ảnh hưởng",
+   "example": {
+    "fr": "L'alimentation a une influence sur la santé.",
+    "vi": "Chế độ ăn ảnh hưởng đến sức khỏe."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L16"
+  },
+  {
+   "id": "a2.vocab.suffisant",
+   "fr": "suffisant",
+   "pos": "adj",
+   "vi": "đủ",
+   "example": {
+    "fr": "une activité physique suffisante",
+    "vi": "vận động đủ"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L16"
+  },
+  {
+   "id": "a2.vocab.mondial",
+   "fr": "mondial",
+   "pos": "adj",
+   "vi": "toàn cầu",
+   "example": {
+    "fr": "la journée mondiale de la santé",
+    "vi": "ngày sức khỏe thế giới"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L16"
+  },
+  {
+   "id": "a2.vocab.physique",
+   "fr": "physique",
+   "pos": "adj",
+   "vi": "thể chất",
+   "example": {
+    "fr": "l'exercice physique",
+    "vi": "tập luyện thể chất"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L16"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.augmenter",
+   "inf": "augmenter",
+   "vi": "tăng",
+   "examples": {
+    "present": {
+     "fr": "Le risque augmente.",
+     "vi": "Nguy cơ tăng."
+    },
+    "futur_proche": {
+     "fr": "Les prix vont augmenter.",
+     "vi": "Giá sẽ tăng."
+    },
+    "passe_compose": {
+     "fr": "Mon salaire a augmenté.",
+     "vi": "Lương tôi đã tăng."
+    },
+    "imparfait": {
+     "fr": "La population augmentait chaque année.",
+     "vi": "Dân số tăng mỗi năm."
+    },
+    "futur_simple": {
+     "fr": "Le nombre de cyclistes augmentera.",
+     "vi": "Số người đạp xe sẽ tăng."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "augmente",
+     "tu": "augmentes",
+     "il": "augmente",
+     "nous": "augmentons",
+     "vous": "augmentez",
+     "ils": "augmentent"
+    },
+    "passe_compose": {
+     "je": "ai augmenté",
+     "tu": "as augmenté",
+     "il": "a augmenté",
+     "nous": "avons augmenté",
+     "vous": "avez augmenté",
+     "ils": "ont augmenté"
+    },
+    "imparfait": {
+     "je": "augmentais",
+     "tu": "augmentais",
+     "il": "augmentait",
+     "nous": "augmentions",
+     "vous": "augmentiez",
+     "ils": "augmentaient"
+    },
+    "futur_simple": {
+     "je": "augmenterai",
+     "tu": "augmenteras",
+     "il": "augmentera",
+     "nous": "augmenterons",
+     "vous": "augmenterez",
+     "ils": "augmenteront"
+    },
+    "futur_proche": {
+     "je": "vais augmenter",
+     "tu": "vas augmenter",
+     "il": "va augmenter",
+     "nous": "allons augmenter",
+     "vous": "allez augmenter",
+     "ils": "vont augmenter"
+    }
+   },
+   "pp": "augmenté",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.entrainer",
+   "inf": "entraîner",
+   "vi": "dẫn đến; huấn luyện",
+   "examples": {
+    "present": {
+     "fr": "Le tabac entraîne des maladies.",
+     "vi": "Thuốc lá gây ra bệnh."
+    },
+    "futur_proche": {
+     "fr": "Il va entraîner l'équipe.",
+     "vi": "Anh ấy sẽ huấn luyện đội."
+    },
+    "passe_compose": {
+     "fr": "Ce manque a entraîné des problèmes.",
+     "vi": "Sự thiếu hụt này đã gây ra nhiều vấn đề."
+    },
+    "imparfait": {
+     "fr": "Elle entraînait les enfants le samedi.",
+     "vi": "Cô ấy huấn luyện bọn trẻ mỗi thứ Bảy."
+    },
+    "futur_simple": {
+     "fr": "Cette décision entraînera des changements.",
+     "vi": "Quyết định này sẽ kéo theo thay đổi."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "entraîne",
+     "tu": "entraînes",
+     "il": "entraîne",
+     "nous": "entraînons",
+     "vous": "entraînez",
+     "ils": "entraînent"
+    },
+    "passe_compose": {
+     "je": "ai entraîné",
+     "tu": "as entraîné",
+     "il": "a entraîné",
+     "nous": "avons entraîné",
+     "vous": "avez entraîné",
+     "ils": "ont entraîné"
+    },
+    "imparfait": {
+     "je": "entraînais",
+     "tu": "entraînais",
+     "il": "entraînait",
+     "nous": "entraînions",
+     "vous": "entraîniez",
+     "ils": "entraînaient"
+    },
+    "futur_simple": {
+     "je": "entraînerai",
+     "tu": "entraîneras",
+     "il": "entraînera",
+     "nous": "entraînerons",
+     "vous": "entraînerez",
+     "ils": "entraîneront"
+    },
+    "futur_proche": {
+     "je": "vais entraîner",
+     "tu": "vas entraîner",
+     "il": "va entraîner",
+     "nous": "allons entraîner",
+     "vous": "allez entraîner",
+     "ils": "vont entraîner"
+    }
+   },
+   "pp": "entraîné",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.rappeler",
+   "inf": "rappeler",
+   "vi": "gọi lại; nhắc",
+   "examples": {
+    "present": {
+     "fr": "Je vous rappelle demain.",
+     "vi": "Mai tôi gọi lại cho anh."
+    },
+    "futur_proche": {
+     "fr": "Elle va te rappeler.",
+     "vi": "Cô ấy sẽ gọi lại cho bạn."
+    },
+    "passe_compose": {
+     "fr": "Il m'a rappelé à 15 h.",
+     "vi": "Anh ấy gọi lại cho tôi lúc 15 giờ."
+    },
+    "imparfait": {
+     "fr": "Ma mère me rappelait toujours de manger.",
+     "vi": "Mẹ tôi luôn nhắc tôi ăn."
+    },
+    "futur_simple": {
+     "fr": "Nous vous rappellerons.",
+     "vi": "Chúng tôi sẽ gọi lại cho anh."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "rappelle",
+     "tu": "rappelles",
+     "il": "rappelle",
+     "nous": "rappelons",
+     "vous": "rappelez",
+     "ils": "rappellent"
+    },
+    "passe_compose": {
+     "je": "ai rappelé",
+     "tu": "as rappelé",
+     "il": "a rappelé",
+     "nous": "avons rappelé",
+     "vous": "avez rappelé",
+     "ils": "ont rappelé"
+    },
+    "imparfait": {
+     "je": "rappelais",
+     "tu": "rappelais",
+     "il": "rappelait",
+     "nous": "rappelions",
+     "vous": "rappeliez",
+     "ils": "rappelaient"
+    },
+    "futur_simple": {
+     "je": "rappellerai",
+     "tu": "rappelleras",
+     "il": "rappellera",
+     "nous": "rappellerons",
+     "vous": "rappellerez",
+     "ils": "rappelleront"
+    },
+    "futur_proche": {
+     "je": "vais rappeler",
+     "tu": "vas rappeler",
+     "il": "va rappeler",
+     "nous": "allons rappeler",
+     "vous": "allez rappeler",
+     "ils": "vont rappeler"
+    }
+   },
+   "pp": "rappelé",
+   "aux": "avoir"
+  }
+ ]
+}

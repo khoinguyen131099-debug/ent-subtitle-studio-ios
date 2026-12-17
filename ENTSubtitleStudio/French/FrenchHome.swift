@@ -111,10 +111,20 @@ final class FrenchNav: ObservableObject {
 
     func practiceChanged() { practiceVersion += 1 }
 
-    func open(_ hash: String) {
+    func open(_ hash: String, book: Int? = nil) {
         FrenchSpeech.shared.stop()
         FrenchWeb.shared.go(hash)
         withAnimation(.easeInOut(duration: 0.22)) { onHome = false }
+        // Xem hết của Taxi 1!/Taxi 2!: cuộn danh sách Leçon tới đúng quyển (TaxiBooks.swift).
+        if let book {
+            let tok = String(Int(Date().timeIntervalSince1970 * 1000))
+            let js = "window.__entDoJump && window.__entDoJump('\(book)', '\(tok)'); 0"
+            for t in [0.15, 0.6, 1.5] {
+                DispatchQueue.main.asyncAfter(deadline: .now() + t) {
+                    Task { _ = await FrenchWeb.shared.evaluate(js) }
+                }
+            }
+        }
     }
 
     func goHome() {
@@ -217,11 +227,11 @@ struct FrenchHome: View {
                             ForEach(nav.inProgress) { continueCard($0) }
                         }
                     }
-                    section("Taxi 1!", more: "#/lessons") {
+                    section("Taxi 1!", more: "#/lessons", book: 1) {
                         ForEach(FrenchCatalog.lessons(book: 1)) { poster($0) }
                     }
                     if !FrenchCatalog.lessons(book: 2).isEmpty {
-                        section("Taxi 2!", more: "#/lessons") {
+                        section("Taxi 2!", more: "#/lessons", book: 2) {
                             ForEach(FrenchCatalog.lessons(book: 2)) { poster($0) }
                         }
                     }
@@ -373,12 +383,12 @@ struct FrenchHome: View {
 
     // MARK: Hàng cuộn ngang
 
-    private func section<C: View>(_ title: String, more: String?, @ViewBuilder _ content: () -> C) -> some View {
+    private func section<C: View>(_ title: String, more: String?, book: Int? = nil, @ViewBuilder _ content: () -> C) -> some View {
         VStack(alignment: .leading, spacing: 10) {
             HStack(alignment: .firstTextBaseline, spacing: 8) {
                 Text(title).font(.system(size: 19, weight: .bold))
                 if let more {
-                    Button { nav.open(more) } label: {
+                    Button { nav.open(more, book: book) } label: {
                         Text("Xem hết ›").font(.system(size: 13.5, weight: .semibold)).foregroundColor(NetflixStyle.secondary)
                     }
                     .buttonStyle(.plain)

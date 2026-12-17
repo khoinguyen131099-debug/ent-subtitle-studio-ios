@@ -338,8 +338,12 @@
     ],
     "audios": [
      {
-      "label": "Évaluation 2",
+      "label": "Objectif 1: Musée des Beaux-arts",
       "audio": "a2/l24/c2-11.mp3"
+     },
+     {
+      "label": "Objectif 2: Office du tourisme",
+      "audio": "a2/l24/c2-12.mp3"
      }
     ],
     "lines": [

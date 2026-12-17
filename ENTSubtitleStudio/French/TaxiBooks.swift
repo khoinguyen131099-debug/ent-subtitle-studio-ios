@@ -10,10 +10,11 @@ enum TaxiBooks {
       var css = document.createElement('style');
       css.textContent = '.ent-book{grid-column:1/-1;display:flex;align-items:baseline;gap:10px;margin:14px 0 2px;}' +
         '.ent-book:first-child{margin-top:4px;}' +
+        '.ent-book{scroll-margin-top:calc(70px + env(safe-area-inset-top, 0px));}' +
         '.ent-book b{font-size:1.35rem;font-weight:900;letter-spacing:.2px;color:#fff;}' +
         '.ent-book span{color:rgba(255,255,255,.6);font-size:.92rem;}';
       (document.head || document.documentElement).appendChild(css);
-      var busy = false;
+      var busy = false, doneTok = null, curTok = null;
       function head(name, n, key) {
         var d = document.createElement('div');
         d.className = 'ent-book'; d.setAttribute('data-book', key);
@@ -22,6 +23,21 @@ enum TaxiBooks {
         d.appendChild(b); d.appendChild(s);
         return d;
       }
+      // Nút "Xem hết" của Taxi 1!/Taxi 2! ở trang đầu đặt window.__entJump = '1' hoặc '2':
+      // khi danh sách Leçon đã có tiêu đề quyển đó thì cuộn tới đúng tiêu đề.
+      function jump() {
+        var k = window.__entJump; if (!k) return;
+        if (!/^#\/lessons\/?$/.test(location.hash)) return;
+        var e = document.querySelector('.ent-book[data-book="' + k + '"]');
+        if (!e) return;
+        window.__entJump = null; doneTok = curTok;
+        var go = function () { e.scrollIntoView({ block: 'start' }); };
+        go(); setTimeout(go, 120); setTimeout(go, 400);
+      }
+      window.__entDoJump = function (k, tok) {
+        if (tok && tok === doneTok) return;
+        curTok = tok || null; window.__entJump = k; fix(); jump();
+      };
       function fix() {
         var g = document.querySelector('[data-testid="lesson-list"]');
         if (!g) return;
@@ -40,10 +56,11 @@ enum TaxiBooks {
           return c === w || (c.className === 'ent-book' && w.className === 'ent-book' &&
             c.getAttribute('data-book') === w.getAttribute('data-book') && c.textContent === w.textContent);
         });
-        if (same) return;
+        if (same) { jump(); return; }
         busy = true;
         g.replaceChildren.apply(g, want);
         setTimeout(function () { busy = false; }, 0);
+        jump();
       }
       new MutationObserver(function () { if (!busy) fix(); })
         .observe(document.documentElement, { childList: true, subtree: true });

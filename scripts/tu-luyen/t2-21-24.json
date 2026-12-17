@@ -1,0 +1,641 @@
+[
+ {
+  "lesson": "a2.lesson.21",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Tu as déjà téléchargé ce film ? Non, je ne l'ai ___ téléchargé.",
+    "o": [
+     "pas encore",
+     "plus",
+     "jamais rien",
+     "personne"
+    ],
+    "a": 0,
+    "fr": "Non, je ne l'ai pas encore téléchargé.",
+    "vi": "Chưa, tôi chưa tải phim đó.",
+    "why": "Câu hỏi với déjà thì phủ định là ne… pas encore (chưa)."
+   },
+   {
+    "t": "chon",
+    "q": "Il est toujours sur Facebook ? Non, il n'y est ___.",
+    "o": [
+     "pas encore",
+     "plus",
+     "rien",
+     "personne"
+    ],
+    "a": 1,
+    "fr": "Non, il n'y est plus.",
+    "vi": "Không, anh ấy không còn dùng nữa.",
+    "why": "toujours (vẫn còn) đổi thành ne… plus (không còn nữa)."
+   },
+   {
+    "t": "chon",
+    "q": "Tu achètes souvent sur Internet ? Non, je n'achète ___ sur Internet.",
+    "o": [
+     "jamais",
+     "pas encore",
+     "personne",
+     "rien"
+    ],
+    "a": 0,
+    "fr": "Non, je n'achète jamais sur Internet.",
+    "vi": "Không, tôi không bao giờ mua trên mạng.",
+    "why": "souvent / toujours / parfois đổi thành ne… jamais."
+   },
+   {
+    "t": "chon",
+    "q": "Tu as quelque chose à installer ? Non, je n'ai ___ à installer.",
+    "o": [
+     "personne",
+     "rien",
+     "plus",
+     "jamais"
+    ],
+    "a": 1,
+    "fr": "Non, je n'ai rien à installer.",
+    "vi": "Không, tôi chẳng có gì để cài.",
+    "why": "quelque chose đổi thành ne… rien."
+   },
+   {
+    "t": "chon",
+    "q": "Quelqu'un t'a écrit ? Non, ___ ne m'a écrit.",
+    "o": [
+     "rien",
+     "personne",
+     "jamais",
+     "plus"
+    ],
+    "a": 1,
+    "fr": "Non, personne ne m'a écrit.",
+    "vi": "Không, chẳng ai viết cho tôi.",
+    "why": "quelqu'un làm chủ ngữ đổi thành personne ne + động từ."
+   },
+   {
+    "t": "chon",
+    "q": "Tu as vu quelqu'un ? Non, je n'ai vu ___.",
+    "o": [
+     "rien",
+     "personne",
+     "jamais",
+     "pas"
+    ],
+    "a": 1,
+    "fr": "Non, je n'ai vu personne.",
+    "vi": "Không, tôi không thấy ai.",
+    "why": "Ở passé composé, personne đứng sau quá khứ phân từ: je n'ai vu personne."
+   },
+   {
+    "t": "viet",
+    "q": "Viết lại phủ định: J'ai déjà enregistré le document. → Je …",
+    "a": [
+     "Je n'ai pas encore enregistré le document.",
+     "je n'ai pas encore enregistré le document",
+     "Je n'ai pas encore enregistré le document"
+    ],
+    "fr": "Je n'ai pas encore enregistré le document.",
+    "vi": "Tôi chưa lưu tài liệu.",
+    "why": "déjà → ne… pas encore, bao quanh trợ động từ avoir."
+   },
+   {
+    "t": "viet",
+    "q": "Viết lại phủ định: Elle utilise encore son vieil ordinateur. → Elle …",
+    "a": [
+     "Elle n'utilise plus son vieil ordinateur.",
+     "elle n'utilise plus son vieil ordinateur"
+    ],
+    "fr": "Elle n'utilise plus son vieil ordinateur.",
+    "vi": "Cô ấy không còn dùng máy tính cũ nữa.",
+    "why": "encore (vẫn còn) → ne… plus."
+   },
+   {
+    "t": "viet",
+    "q": "Viết lại phủ định: J'ai acheté quelque chose. → Je …",
+    "a": [
+     "Je n'ai rien acheté.",
+     "je n'ai rien acheté"
+    ],
+    "fr": "Je n'ai rien acheté.",
+    "vi": "Tôi chẳng mua gì.",
+    "why": "Ở passé composé, rien đứng trước quá khứ phân từ (khác personne)."
+   },
+   {
+    "t": "viet",
+    "q": "Điền: télécharger ở passé composé, nous: Nous ___ la nouvelle application.",
+    "a": [
+     "avons téléchargé"
+    ],
+    "fr": "Nous avons téléchargé la nouvelle application.",
+    "vi": "Chúng tôi đã tải ứng dụng mới.",
+    "why": "télécharger nhóm 1, avoir + téléchargé."
+   },
+   {
+    "t": "chon",
+    "q": "Từ nào nghĩa là « tìm kiếm thông tin »?",
+    "o": [
+     "rechercher",
+     "enregistrer",
+     "installer",
+     "télécharger"
+    ],
+    "a": 0,
+    "fr": "Je recherche des informations sur Internet.",
+    "vi": "Tôi tìm thông tin trên mạng.",
+    "why": "rechercher = tìm kiếm; enregistrer = lưu; installer = cài; télécharger = tải về."
+   },
+   {
+    "t": "chon",
+    "q": "Trong « mercredi », chữ e câm có đọc không?",
+    "o": [
+     "có, vì đứng sau hai phụ âm",
+     "không bao giờ đọc",
+     "chỉ đọc khi nói nhanh",
+     "tùy người nói"
+    ],
+    "a": 0,
+    "fr": "mer-cre-di",
+    "vi": "thứ tư",
+    "why": "e caduc đứng sau hai phụ âm (rc) thì giữ để dễ đọc."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.22",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Je reste à la maison ___ la pluie.",
+    "o": [
+     "parce que",
+     "à cause de",
+     "puisque",
+     "grâce à"
+    ],
+    "a": 1,
+    "fr": "Je reste à la maison à cause de la pluie.",
+    "vi": "Tôi ở nhà vì trời mưa.",
+    "why": "Trước danh từ, nguyên nhân xấu: à cause de."
+   },
+   {
+    "t": "chon",
+    "q": "J'ai trouvé un travail ___ mon professeur.",
+    "o": [
+     "à cause de",
+     "grâce à",
+     "parce que",
+     "puisque"
+    ],
+    "a": 1,
+    "fr": "J'ai trouvé un travail grâce à mon professeur.",
+    "vi": "Tôi tìm được việc nhờ thầy.",
+    "why": "Trước danh từ, nguyên nhân tốt: grâce à."
+   },
+   {
+    "t": "chon",
+    "q": "Je ne viens pas ___ je suis malade.",
+    "o": [
+     "à cause de",
+     "grâce à",
+     "parce que",
+     "de"
+    ],
+    "a": 2,
+    "fr": "Je ne viens pas parce que je suis malade.",
+    "vi": "Tôi không đến vì tôi ốm.",
+    "why": "Trước một mệnh đề (có chủ ngữ, động từ): parce que."
+   },
+   {
+    "t": "chon",
+    "q": "___ tu connais le quartier, choisis le café !",
+    "o": [
+     "Puisque",
+     "À cause de",
+     "Grâce à",
+     "Parce que de"
+    ],
+    "a": 0,
+    "fr": "Puisque tu connais le quartier, choisis le café !",
+    "vi": "Vì bạn biết khu này rồi, bạn chọn quán đi!",
+    "why": "puisque: nguyên nhân người nghe đã biết, thường đứng đầu câu."
+   },
+   {
+    "t": "chon",
+    "q": "Pourquoi tu es fatigué ? ___ j'ai mal dormi.",
+    "o": [
+     "Parce que",
+     "À cause de",
+     "Grâce à",
+     "Puisque de"
+    ],
+    "a": 0,
+    "fr": "Parce que j'ai mal dormi.",
+    "vi": "Vì tôi ngủ không ngon.",
+    "why": "Trả lời câu hỏi pourquoi bằng parce que."
+   },
+   {
+    "t": "viet",
+    "q": "Điền à cause de hoặc grâce à: Le café a fermé ___ la crise.",
+    "a": [
+     "à cause de"
+    ],
+    "fr": "Le café a fermé à cause de la crise.",
+    "vi": "Quán đóng cửa vì khủng hoảng.",
+    "why": "Hậu quả xấu nên dùng à cause de."
+   },
+   {
+    "t": "viet",
+    "q": "Điền à cause de hoặc grâce à: Les bistrots revivent ___ les nouvelles idées.",
+    "a": [
+     "grâce aux"
+    ],
+    "fr": "Les bistrots revivent grâce aux nouvelles idées.",
+    "vi": "Các quán bistro sống lại nhờ những ý tưởng mới.",
+    "why": "Kết quả tốt nên dùng grâce à; à + les = aux."
+   },
+   {
+    "t": "viet",
+    "q": "Điền: à cause de + le bruit → … bruit",
+    "a": [
+     "à cause du"
+    ],
+    "fr": "à cause du bruit",
+    "vi": "vì tiếng ồn",
+    "why": "de + le gộp thành du."
+   },
+   {
+    "t": "chon",
+    "q": "Năm 1910 nước Pháp có khoảng bao nhiêu quán cà phê theo bài?",
+    "o": [
+     "510 000",
+     "200 000",
+     "49 000",
+     "6 000"
+    ],
+    "a": 0,
+    "fr": "En 1910, il y avait 510 000 cafés.",
+    "vi": "Năm 1910 có 510 000 quán cà phê.",
+    "why": "Số liệu của tài liệu 1: 510 000 năm 1910, 200 000 năm 1960."
+   },
+   {
+    "t": "chon",
+    "q": "« disparaître » ở passé composé, ils: Beaucoup de cafés ___.",
+    "o": [
+     "ont disparu",
+     "sont disparus",
+     "ont disparaît",
+     "disparaissaient"
+    ],
+    "a": 0,
+    "fr": "Beaucoup de cafés ont disparu.",
+    "vi": "Nhiều quán cà phê đã biến mất.",
+    "why": "disparaître đi với avoir, quá khứ phân từ disparu."
+   },
+   {
+    "t": "viet",
+    "q": "Chia: se ressembler, présent, ils: Tous les cafés ___.",
+    "a": [
+     "se ressemblent"
+    ],
+    "fr": "Tous les cafés se ressemblent.",
+    "vi": "Các quán cà phê đều giống nhau.",
+    "why": "Động từ phản thân nhóm 1: ils se ressemblent."
+   },
+   {
+    "t": "chon",
+    "q": "« Ça m'énerve ! » thể hiện cảm xúc gì?",
+    "o": [
+     "tiêu cực",
+     "tích cực",
+     "trung tính",
+     "ngạc nhiên vui"
+    ],
+    "a": 0,
+    "fr": "Ça m'énerve !",
+    "vi": "Bực quá!",
+    "why": "énerver = làm bực mình: biểu hiện tiêu cực, như trong bài phát âm."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.23",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Gérondif của « prendre »:",
+    "o": [
+     "en prenant",
+     "en prendant",
+     "en pris",
+     "en prendre"
+    ],
+    "a": 0,
+    "fr": "en prenant",
+    "vi": "vừa lấy, bằng cách đi",
+    "why": "nous prenons → en prenant."
+   },
+   {
+    "t": "chon",
+    "q": "Gérondif của « être »:",
+    "o": [
+     "en étant",
+     "en sant",
+     "en êtant",
+     "en soyant"
+    ],
+    "a": 0,
+    "fr": "en étant",
+    "vi": "khi là",
+    "why": "Ba dạng bất quy tắc: en étant, en ayant, en sachant."
+   },
+   {
+    "t": "chon",
+    "q": "Gérondif của « savoir »:",
+    "o": [
+     "en savant",
+     "en sachant",
+     "en sait",
+     "en sachons"
+    ],
+    "a": 1,
+    "fr": "en sachant",
+    "vi": "khi biết",
+    "why": "Bất quy tắc: en sachant."
+   },
+   {
+    "t": "chon",
+    "q": "J'ai trouvé l'hôtel ___ sur Internet.",
+    "o": [
+     "en cherchant",
+     "en cherche",
+     "cherchant en",
+     "en chercher"
+    ],
+    "a": 0,
+    "fr": "J'ai trouvé l'hôtel en cherchant sur Internet.",
+    "vi": "Tôi tìm ra khách sạn nhờ tìm trên mạng.",
+    "why": "en + gốc nous + -ant: nous cherchons → en cherchant."
+   },
+   {
+    "t": "chon",
+    "q": "« Les gens aiment prendre un verre en regardant la mer. » Gérondif chỉ:",
+    "o": [
+     "cách thức",
+     "nguyên nhân",
+     "đồng thời",
+     "mục đích"
+    ],
+    "a": 2,
+    "fr": "Les gens aiment prendre un verre en regardant la mer.",
+    "vi": "Người ta thích vừa uống vừa ngắm biển.",
+    "why": "Hai việc diễn ra cùng lúc: simultanéité."
+   },
+   {
+    "t": "chon",
+    "q": "« En réservant à la dernière minute, ils ne trouvent pas d'hôtel. » Gérondif chỉ:",
+    "o": [
+     "cách thức",
+     "nguyên nhân",
+     "đồng thời",
+     "điều kiện tương lai"
+    ],
+    "a": 1,
+    "fr": "En réservant à la dernière minute, ils ne trouvent pas d'hôtel.",
+    "vi": "Vì đặt phút chót nên họ không tìm được khách sạn.",
+    "why": "Trả lời câu hỏi pourquoi: cause."
+   },
+   {
+    "t": "viet",
+    "q": "Viết gérondif của « manger »",
+    "a": [
+     "en mangeant"
+    ],
+    "fr": "en mangeant",
+    "vi": "vừa ăn",
+    "why": "Giữ chữ e như nous mangeons: en mangeant."
+   },
+   {
+    "t": "viet",
+    "q": "Viết gérondif của « finir »",
+    "a": [
+     "en finissant"
+    ],
+    "fr": "en finissant",
+    "vi": "khi kết thúc",
+    "why": "nous finissons → en finissant."
+   },
+   {
+    "t": "viet",
+    "q": "Biến đổi: Il écoute de la musique et il travaille en même temps. → Il travaille …",
+    "a": [
+     "en écoutant de la musique"
+    ],
+    "fr": "Il travaille en écoutant de la musique.",
+    "vi": "Anh ấy vừa làm vừa nghe nhạc.",
+    "why": "Cùng chủ ngữ, cùng lúc: en écoutant."
+   },
+   {
+    "t": "viet",
+    "q": "Biến đổi với vous: Vous vous reposez et vous découvrez la région. → Vous découvrez la région …",
+    "a": [
+     "en vous reposant"
+    ],
+    "fr": "Vous découvrez la région en vous reposant.",
+    "vi": "Bạn khám phá vùng này mà vẫn nghỉ ngơi.",
+    "why": "Đại từ phản thân theo chủ ngữ: en vous reposant."
+   },
+   {
+    "t": "chon",
+    "q": "Từ nào có nguyên âm [ɑ̃]?",
+    "o": [
+     "temps",
+     "vin",
+     "on",
+     "pain"
+    ],
+    "a": 0,
+    "fr": "temps",
+    "vi": "thời gian",
+    "why": "temps [tɑ̃]; vin, pain [ɛ̃]; on [ɔ̃]."
+   },
+   {
+    "t": "chon",
+    "q": "« un week-end prolongé » là:",
+    "o": [
+     "cuối tuần kéo dài",
+     "cuối tuần bị hủy",
+     "cuối tuần làm thêm",
+     "cuối tuần ở nhà"
+    ],
+    "a": 0,
+    "fr": "un week-end prolongé",
+    "vi": "cuối tuần dài ba, bốn ngày",
+    "why": "prolonger = kéo dài."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.24",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Hội nào tổ chức La fête des voisins?",
+    "o": [
+     "Immeubles en fête",
+     "Fête de la Musique",
+     "Office du tourisme",
+     "Comité du tourisme"
+    ],
+    "a": 0,
+    "fr": "L'association Immeubles en fête organise la fête des voisins.",
+    "vi": "Hội Immeubles en fête tổ chức ngày hội hàng xóm.",
+    "why": "Theo bài đọc trang 71."
+   },
+   {
+    "t": "chon",
+    "q": "Mục đích của ngày hội: réagir face à l'indifférence et à la …",
+    "o": [
+     "solitude",
+     "pollution",
+     "fatigue",
+     "crise"
+    ],
+    "a": 0,
+    "fr": "Réagir face à l'indifférence et à la solitude.",
+    "vi": "Phản ứng trước sự thờ ơ và cô đơn.",
+    "why": "Khung Pourquoi ? của bài."
+   },
+   {
+    "t": "chon",
+    "q": "« la convivialité d'autrefois » nghĩa là:",
+    "o": [
+     "không khí thân mật ngày xưa",
+     "lễ hội ngày xưa",
+     "hàng xóm cũ",
+     "bữa tiệc lớn"
+    ],
+    "a": 0,
+    "fr": "retrouver la convivialité d'autrefois",
+    "vi": "tìm lại không khí thân mật ngày xưa",
+    "why": "convivialité = sự vui vẻ bên nhau; autrefois = ngày xưa."
+   },
+   {
+    "t": "chon",
+    "q": "« En regroupant cinq millions de personnes, l'association a rencontré un succès. » Gérondif chỉ:",
+    "o": [
+     "cách thức hoặc nguyên nhân",
+     "đồng thời",
+     "mục đích",
+     "thời gian tương lai"
+    ],
+    "a": 0,
+    "fr": "En regroupant cinq millions de personnes…",
+    "vi": "Nhờ tập hợp năm triệu người…",
+    "why": "Thành công đến nhờ việc tập hợp: cách thức, nguyên nhân."
+   },
+   {
+    "t": "viet",
+    "q": "Điền: Les habitants ___ (se réunir, présent) en bas de l'immeuble.",
+    "a": [
+     "se réunissent"
+    ],
+    "fr": "Les habitants se réunissent en bas de l'immeuble.",
+    "vi": "Cư dân tụ họp dưới chân tòa nhà.",
+    "why": "réunir chia như finir: ils réunissent; thêm se."
+   },
+   {
+    "t": "viet",
+    "q": "Điền: Cette fête ___ (attirer, futur simple) beaucoup de monde.",
+    "a": [
+     "attirera"
+    ],
+    "fr": "Cette fête attirera beaucoup de monde.",
+    "vi": "Ngày hội này sẽ thu hút rất đông người.",
+    "why": "Futur simple nhóm 1: attirer + a."
+   },
+   {
+    "t": "chon",
+    "q": "Thư từ chối lời mời nên có gì? Chọn ý KHÔNG cần.",
+    "o": [
+     "số tài khoản ngân hàng",
+     "lời cảm ơn",
+     "lý do không đến",
+     "lời chúc"
+    ],
+    "a": 0,
+    "fr": "Merci pour votre invitation… Je ne pourrai pas venir parce que…",
+    "vi": "Cảm ơn lời mời… Tôi không đến được vì…",
+    "why": "Đề Savoir-faire yêu cầu: cảm ơn, nói không đến, giải thích, chúc."
+   },
+   {
+    "t": "chon",
+    "q": "Vì sao Sébastien không đến sinh nhật Léo?",
+    "o": [
+     "ở nhà bà tại Bordeaux",
+     "đi bơi",
+     "ốm",
+     "đi cuối tuần với bố mẹ"
+    ],
+    "a": 0,
+    "fr": "Il est chez sa grand-mère à Bordeaux jusqu'à mardi.",
+    "vi": "Cậu ấy ở nhà bà tại Bordeaux đến thứ ba.",
+    "why": "Tin nhắn của Annabelle."
+   },
+   {
+    "t": "chon",
+    "q": "Toufik không đến vì:",
+    "o": [
+     "à cause de ses problèmes de santé",
+     "grâce à ses amis",
+     "parce qu'il va à la piscine",
+     "puisqu'il travaille"
+    ],
+    "a": 0,
+    "fr": "Toufik ne pourra pas participer, à cause de ses problèmes de santé.",
+    "vi": "Toufik không dự được vì vấn đề sức khỏe.",
+    "why": "Nguyên nhân xấu trước danh từ: à cause de (Leçon 22)."
+   },
+   {
+    "t": "viet",
+    "q": "Viết lại cho lịch sự: Je veux réserver deux places. → Je …",
+    "a": [
+     "Je voudrais réserver deux places.",
+     "je voudrais réserver deux places",
+     "J'aimerais réserver deux places.",
+     "j'aimerais réserver deux places"
+    ],
+    "fr": "Je voudrais réserver deux places.",
+    "vi": "Tôi muốn đặt hai chỗ.",
+    "why": "Conditionnel présent để nhờ lịch sự: je voudrais, j'aimerais."
+   },
+   {
+    "t": "chon",
+    "q": "Bảo tàng Beaux-arts đóng cửa ngày nào?",
+    "o": [
+     "mardi",
+     "lundi",
+     "dimanche",
+     "samedi"
+    ],
+    "a": 0,
+    "fr": "Le musée est ouvert tous les jours sauf le mardi.",
+    "vi": "Bảo tàng mở mọi ngày trừ thứ ba.",
+    "why": "Bài nghe Évaluation 2."
+   },
+   {
+    "t": "chon",
+    "q": "Office du tourisme yêu cầu nói ít nhất mấy ngoại ngữ?",
+    "o": [
+     "deux",
+     "une",
+     "trois",
+     "quatre"
+    ],
+    "a": 0,
+    "fr": "Si vous parlez au moins deux langues étrangères…",
+    "vi": "Nếu bạn nói ít nhất hai ngoại ngữ…",
+    "why": "au moins deux langues étrangères."
+   }
+  ]
+ }
+]

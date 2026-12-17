@@ -1,0 +1,1057 @@
+{
+ "lesson": {
+  "id": "a2.lesson.24",
+  "tag": "Leçon 24 (Taxi 2!)",
+  "title_vi": "Leçon 24 (Taxi 2!): Ngày hội hàng xóm",
+  "title_fr": "Leçon 24 : La fête des voisins",
+  "minutes": 90,
+  "summary": "Áp phích và bài giới thiệu **La fête des voisins** của hội *Immeubles en fête*: hàng xóm gặp nhau bên ly nước để chống **thờ ơ và cô đơn**. Bài đọc, không có ngữ pháp mới: hiểu sáu câu hỏi Ai, Khi nào, Ở đâu, Vì sao, Thế nào, rồi tự trình bày và viết trang web cho một sự kiện của mình. Cuối bài: **Savoir-faire Unité 6** (Fête de la Musique, thư từ chối lời mời, tin nhắn sinh nhật Léo) và **Évaluation 2** kiểu DELF.",
+  "goals": [
+   "Tả một áp phích sự kiện",
+   "Hiểu bài giới thiệu La fête des voisins",
+   "Nói về đời sống hội đoàn",
+   "Trình bày một dự án ngày hội",
+   "Viết trang web giới thiệu sự kiện"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen: áp phích Immeubles en fête",
+    "say": [
+     "Quan sát áp phích. **Bài 1a**, theo sách giáo viên: áp phích nhiều màu, vẽ một con phố có nhà, quán cà phê, cửa hàng; hàng chục người cười nói, cầm ly, có bàn tiệc; người ta mang món ăn tới. Mọi tầng lớp, lứa tuổi, nền văn hóa trộn vào nhau. Trên tranh ghi *La fête des voisins, Immeubles en fête, mardi 27 mai 2008*.",
+     "**Bài 1b**: mục đích là kéo mọi người ra khỏi nhà để **gặp và trò chuyện với hàng xóm**, chống lại sự **cô lập** của xã hội hiện đại."
+    ],
+    "lines": [
+     {
+      "who": "Áp phích",
+      "fr": "La fête des voisins. Immeubles en fête. Mardi 27 mai 2008.",
+      "vi": "Ngày hội hàng xóm. Khu nhà vui hội. Thứ ba 27 tháng 5 năm 2008."
+     },
+     {
+      "who": "Câu mẫu",
+      "fr": "On voit une rue avec des immeubles et des cafés. Les gens discutent, un verre à la main.",
+      "vi": "Ta thấy một con phố có nhà và quán cà phê. Người ta trò chuyện, tay cầm ly."
+     }
+    ],
+    "checklist": [
+     "Mình tả được áp phích",
+     "Mình nói được mục đích của ngày hội"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: đời sống hội đoàn",
+    "say": [
+     "Từ mới theo sách: **attirer** (thu hút), **autrefois** (ngày xưa), **avoir peur** (sợ), **la convivialité** (sự thân mật, vui vẻ bên nhau), **en bas** (ở dưới), **face à** (trước, đối mặt), **l'indifférence** (sự thờ ơ), **la manifestation** (sự kiện, ngày hội; cũng là cuộc biểu tình), **le participant** (người tham gia), **le pique-nique**, **réagir** (phản ứng), **regrouper** (tập hợp), **la solitude** (sự cô đơn).",
+     ":idea: Ở Pháp, **une association** (hội, theo luật 1901) là cách người dân tự tổ chức hoạt động chung: thể thao, văn hóa, khu phố."
+    ],
+    "words": [
+     {
+      "fr": "une association",
+      "vi": "hội, hiệp hội"
+     },
+     {
+      "fr": "une manifestation",
+      "vi": "sự kiện, ngày hội",
+      "note": "cũng có nghĩa cuộc biểu tình"
+     },
+     {
+      "fr": "un participant",
+      "vi": "người tham gia"
+     },
+     {
+      "fr": "attirer",
+      "vi": "thu hút"
+     },
+     {
+      "fr": "regrouper",
+      "vi": "tập hợp"
+     },
+     {
+      "fr": "la convivialité",
+      "vi": "không khí thân mật, vui vẻ"
+     },
+     {
+      "fr": "l'indifférence",
+      "vi": "sự thờ ơ"
+     },
+     {
+      "fr": "la solitude",
+      "vi": "sự cô đơn"
+     },
+     {
+      "fr": "réagir face à",
+      "vi": "phản ứng trước"
+     },
+     {
+      "fr": "autrefois",
+      "vi": "ngày xưa"
+     },
+     {
+      "fr": "en bas de l'immeuble",
+      "vi": "ở dưới chân tòa nhà"
+     },
+     {
+      "fr": "avoir peur de",
+      "vi": "sợ"
+     },
+     {
+      "fr": "se retrouver autour d'un verre",
+      "vi": "gặp nhau bên ly nước"
+     },
+     {
+      "fr": "un pique-nique",
+      "vi": "bữa ăn ngoài trời"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Đọc: bình luận của người tham gia",
+    "say": [
+     "**Bài 2 (Jour de fête)**, đáp án sách giáo viên: a hàng xóm **không quen nhau**; b người ta **sợ nhau** vì không quen; c ta **chẳng biết gì** về những người gặp hằng ngày; d có người **thấy cô đơn**, không còn bạn bè hay gia đình."
+    ],
+    "lines": [
+     {
+      "who": "Solange, journaliste",
+      "fr": "J'habite là depuis sept ans et je ne connaissais personne. Jusqu'à ce soir !",
+      "vi": "Tôi sống ở đây bảy năm mà chẳng quen ai. Cho tới tối nay!"
+     },
+     {
+      "who": "Marc, étudiant",
+      "fr": "Ici, les personnes âgées avaient peur des jeunes. Maintenant, c'est fini, les gens se parlent !",
+      "vi": "Ở đây người già từng sợ người trẻ. Giờ thì hết rồi, mọi người nói chuyện với nhau!"
+     },
+     {
+      "who": "Antoine, ouvrier",
+      "fr": "De son voisin, on ne connaît que le nom sur la porte, un bonjour, c'est tout. C'est bien de se retrouver autour d'un verre.",
+      "vi": "Về hàng xóm, ta chỉ biết cái tên trên cửa, một câu chào, thế thôi. Gặp nhau bên ly nước thật hay."
+     },
+     {
+      "who": "Lise, retraitée",
+      "fr": "Ça fait plaisir, on se sent moins seule…",
+      "vi": "Vui lắm, mình thấy bớt cô đơn…"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Đọc: La fête des voisins",
+    "say": [
+     "**Bài 2 (C'est quoi exactement, cette journée ?)**, đáp án: 1 hội **Immeubles en fête** tổ chức; 2 **mỗi năm**, 27/5/2009 là lần thứ mười; 3 **dưới chân tòa nhà, trong vườn, ngoài phố, trong nhà**; 4 phát triển **không khí thân mật và tình đoàn kết** giữa hàng xóm để chống **thờ ơ và cô đơn**; 5 **người dân khắp nước Pháp**, và cả châu Âu; 6 tụ họp với hàng xóm, **uống một ly**, ai muốn thì mang **đồ picnic** để tiếp tục buổi tối.",
+     "Chú ý *En regroupant* là gérondif vừa học ở Leçon 23."
+    ],
+    "lines": [
+     {
+      "who": "Bài báo",
+      "fr": "L'association « Immeubles en fête » a imaginé une manifestation qui donne à tous l'envie de se retrouver autour d'un verre entre voisins.",
+      "vi": "Hội « Immeubles en fête » đã nghĩ ra một ngày hội khiến ai cũng muốn gặp hàng xóm bên ly nước."
+     },
+     {
+      "who": "Bài báo",
+      "fr": "En regroupant cinq millions de personnes, l'association a rencontré un succès important et espère attirer autant de participants pour son dixième anniversaire, le 27 mai 2009.",
+      "vi": "Tập hợp được năm triệu người, hội đã thành công lớn và mong thu hút ngần ấy người tham gia cho lần sinh nhật thứ mười, ngày 27/5/2009."
+     },
+     {
+      "who": "Bài báo",
+      "fr": "Grâce à cet événement, les habitants se réunissent entre voisins et prennent un verre, dans leur jardin ou en bas de leur immeuble, pour retrouver la convivialité d'autrefois.",
+      "vi": "Nhờ sự kiện này, cư dân tụ họp với hàng xóm và uống một ly, trong vườn hay dưới chân tòa nhà, để tìm lại không khí thân mật ngày xưa."
+     },
+     {
+      "who": "Bài báo",
+      "fr": "Et pour ceux qui le souhaitent, pourquoi ne pas organiser un pique-nique pour continuer la soirée ensemble ?",
+      "vi": "Còn ai muốn thì sao không tổ chức một bữa picnic để cùng nhau kéo dài buổi tối?"
+     },
+     {
+      "who": "Khung tóm tắt",
+      "fr": "Pourquoi ? Réagir face à l'indifférence et à la solitude. Comment ? Se retrouver autour d'un verre entre voisins. Quand ? À partir de 19 heures. Qui ? Les habitants de toute la France. Où ? L'immeuble, la maison, la rue ou le jardin.",
+      "vi": "Vì sao? Phản ứng trước sự thờ ơ và cô đơn. Thế nào? Gặp hàng xóm bên ly nước. Khi nào? Từ 19 giờ. Ai? Người dân khắp nước Pháp. Ở đâu? Tòa nhà, ngôi nhà, con phố hay khu vườn."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.24",
+     "set": "b1"
+    }
+   },
+   {
+    "id": "s5",
+    "title": "Nói: À vous !",
+    "say": [
+     "**Bài 3**: giống *Immeubles en fête*, nghĩ ra một ngày hội riêng (*Le dimanche en rollers, Café, cafés, Tous à la piscine, la Fête de l'Internet…*). Dùng sáu câu hỏi của bài 2 làm khung: ai tổ chức, có đều đặn không, ở đâu, mục đích, ai tham gia, làm gì để tham gia. Đoạn mẫu do app soạn."
+    ],
+    "lines": [
+     {
+      "who": "Đoạn mẫu",
+      "fr": "Notre association « Tous à vélo » organise une journée sans voiture dans notre quartier, chaque année, le premier dimanche de juin.",
+      "vi": "Hội « Tous à vélo » của chúng tôi tổ chức một ngày không ô tô trong khu phố, mỗi năm vào chủ nhật đầu tháng Sáu."
+     },
+     {
+      "who": "Đoạn mẫu",
+      "fr": "L'objectif, c'est de respirer un air plus pur et de rencontrer ses voisins en se promenant.",
+      "vi": "Mục đích là hít thở không khí trong lành hơn và gặp hàng xóm khi đi dạo."
+     },
+     {
+      "who": "Đoạn mẫu",
+      "fr": "Tout le monde peut participer : il suffit de venir avec son vélo ou ses rollers, à partir de 10 heures, place de la Mairie.",
+      "vi": "Ai cũng tham gia được: chỉ cần mang xe đạp hay giày trượt tới, từ 10 giờ, ở quảng trường tòa thị chính."
+     }
+    ],
+    "checklist": [
+     "Mình trình bày được một dự án ngày hội theo sáu câu hỏi"
+    ]
+   },
+   {
+    "id": "s6",
+    "title": "Viết: Prochaine édition",
+    "say": [
+     "**Bài 4**: lần đầu thành công, bạn muốn làm tiếp và lập một **trang web**. Theo mẫu trang 71, viết trang giới thiệu hội và **lần tổ chức sau**: đoạn giới thiệu, rồi khung *Pourquoi ? Comment ? Quand ? Qui ? Où ?*. Đoạn mẫu do app soạn.",
+     "Thảo luận thêm (sách giáo viên): bạn nghĩ gì về câu *De son voisin, on ne connaît que le nom sur la porte* và *retrouver la convivialité d'autrefois*?"
+    ],
+    "lines": [
+     {
+      "who": "Trang mẫu",
+      "fr": "« Tous à vélo » : deuxième édition ! L'année dernière, plus de 2 000 participants ont roulé dans les rues du quartier. Cette année, nous espérons attirer encore plus de monde, le dimanche 6 juin.",
+      "vi": "« Tous à vélo »: lần thứ hai! Năm ngoái hơn 2 000 người đã đạp xe trên các con phố. Năm nay chúng tôi mong thu hút đông hơn nữa, chủ nhật 6 tháng Sáu."
+     },
+     {
+      "who": "Trang mẫu",
+      "fr": "Pourquoi ? Moins de pollution, plus de convivialité. Quand ? De 10 heures à 18 heures. Qui ? Les habitants du quartier et leurs amis. Où ? Place de la Mairie.",
+      "vi": "Vì sao? Ít ô nhiễm hơn, thân mật hơn. Khi nào? Từ 10 đến 18 giờ. Ai? Cư dân khu phố và bạn bè. Ở đâu? Quảng trường tòa thị chính."
+     }
+    ],
+    "checklist": [
+     "Mình viết được trang giới thiệu một sự kiện"
+    ]
+   },
+   {
+    "id": "s8",
+    "title": "Savoir-faire 1: Fête de la Musique",
+    "say": [
+     "Đóng vai. **A**: sinh viên trường thương mại, hỏi chủ tịch hội sinh viên về buổi tối Fête de la Musique. **B**: chủ tịch hội, trả lời theo tờ quảng cáo của **Satellit Café**: chủ nhật 21/6/2009, từ 22 giờ; miễn phí đến 1 giờ, sau 1 giờ 10 € kèm 2 ly; nhạc Cuba, Brazil, châu Phi và DJ Manik. Hội thoại mẫu do app soạn."
+    ],
+    "lines": [
+     {
+      "who": "Sinh viên",
+      "fr": "Bonjour ! C'est vous qui organisez la soirée pour la Fête de la Musique ?",
+      "vi": "Chào anh! Anh tổ chức buổi tối Fête de la Musique phải không?"
+     },
+     {
+      "who": "Chủ tịch hội",
+      "fr": "Oui, c'est le dimanche 21 juin, au Satellit Café, à partir de 22 heures.",
+      "vi": "Đúng, chủ nhật 21 tháng 6, ở Satellit Café, từ 22 giờ."
+     },
+     {
+      "who": "Sinh viên",
+      "fr": "C'est payant ?",
+      "vi": "Có mất tiền không?"
+     },
+     {
+      "who": "Chủ tịch hội",
+      "fr": "C'est gratuit jusqu'à une heure. Après, c'est dix euros avec deux verres offerts.",
+      "vi": "Miễn phí đến một giờ sáng. Sau đó mười euro, tặng hai ly."
+     },
+     {
+      "who": "Sinh viên",
+      "fr": "Et quelle musique il y aura ?",
+      "vi": "Thế sẽ có nhạc gì?"
+     },
+     {
+      "who": "Chủ tịch hội",
+      "fr": "Des rythmes cubains, brésiliens et africains, et on dansera jusqu'au bout de la nuit avec DJ Manik.",
+      "vi": "Nhịp điệu Cuba, Brazil, châu Phi, và nhảy suốt đêm với DJ Manik."
+     },
+     {
+      "who": "Sinh viên",
+      "fr": "C'est où exactement ?",
+      "vi": "Chính xác là ở đâu?"
+     },
+     {
+      "who": "Chủ tịch hội",
+      "fr": "Au 44 rue de la Folie Méricourt, dans le onzième. Métro Saint-Ambroise ou Oberkampf.",
+      "vi": "Số 44 phố Folie Méricourt, quận 11. Tàu điện Saint-Ambroise hoặc Oberkampf."
+     }
+    ]
+   },
+   {
+    "id": "s9",
+    "title": "Savoir-faire 2: Invitation",
+    "say": [
+     "Anne và Romain Desroches mời bạn dự tiệc mừng nhà mới thứ bảy 25/4/2009 từ 20 giờ ở Quimper, xác nhận trước 1/4. Bạn không đến được. Viết thư: **cảm ơn**, **nói không đến được**, **giải thích lý do**, **chúc một buổi tối vui**. Thư mẫu do app soạn."
+    ],
+    "lines": [
+     {
+      "who": "Thư mẫu",
+      "fr": "Chers Anne et Romain, merci beaucoup pour votre gentille invitation. Malheureusement, je ne pourrai pas venir le 25 avril parce que je serai à Lyon pour le mariage de ma cousine. Je suis vraiment désolé(e) ! Je vous souhaite une très bonne soirée dans votre nouvelle maison. Je viendrai la voir bientôt, promis. Bises, Nguyên",
+      "vi": "Anne và Romain thân mến, cảm ơn nhiều vì lời mời. Tiếc là mình không đến được ngày 25/4 vì sẽ ở Lyon dự đám cưới em họ. Mình thật xin lỗi! Chúc hai bạn một buổi tối thật vui ở nhà mới. Hứa sẽ sớm đến xem nhà. Thân, Nguyên"
+     }
+    ],
+    "checklist": [
+     "Mình viết được thư từ chối lời mời, có lý do"
+    ]
+   },
+   {
+    "id": "au3",
+    "title": "Savoir-faire 3: Anniversaire de Léo",
+    "say": [
+     "Bạn tổ chức sinh nhật con trai **Léo**, vẫn chờ vài câu trả lời. Về nhà có mấy tin nhắn trên máy trả lời. Nghe và hoàn thành danh sách.",
+     "Đáp án từ bản ghi: **Sébastien** không đến (ở nhà bà tại Bordeaux đến thứ ba). **Anthony** đến cùng Roxanne nhưng **không trước 15 giờ** (đi bơi 14 đến 15 giờ). **Toufik** không đến (vấn đề **sức khỏe**, có hẹn bác sĩ chuyên khoa)."
+    ],
+    "audios": [
+     {
+      "label": "Messages",
+      "audio": "a2/l24/c2-10.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Máy trả lời",
+      "fr": "Bonjour, vous êtes bien chez Mélina et Pierre. Nous ne sommes pas là pour le moment mais laissez-nous un message.",
+      "vi": "Xin chào, đây là nhà Mélina và Pierre. Hiện chúng tôi không có nhà, xin để lại lời nhắn."
+     },
+     {
+      "who": "Annabelle",
+      "fr": "Bonjour Mélina, c'est Annabelle, la maman de Sébastien. Je suis vraiment désolée mais Sébastien ne pourra pas venir demain pour l'anniversaire de Léo parce qu'il est chez sa grand-mère à Bordeaux jusqu'à mardi. Bonne journée et bon anniversaire à Léo !",
+      "vi": "Chào Mélina, Annabelle đây, mẹ của Sébastien. Thật tiếc là mai Sébastien không đến sinh nhật Léo được vì cháu ở nhà bà tại Bordeaux đến thứ ba. Chúc một ngày vui và chúc mừng sinh nhật Léo!"
+     },
+     {
+      "who": "Roxanne",
+      "fr": "Salut ! C'est Roxanne. Pas de problème pour demain. Je viendrai avec Anthony mais pas avant 15 heures parce qu'Anthony va à la piscine comme tous les samedis de 14 à 15 heures. À demain, alors !",
+      "vi": "Chào! Roxanne đây. Mai được nhé. Mình sẽ đến cùng Anthony nhưng không trước 15 giờ vì thứ bảy nào Anthony cũng đi bơi từ 14 đến 15 giờ. Hẹn mai nhé!"
+     },
+     {
+      "who": "Mme Hamada",
+      "fr": "Bonjour, je suis Madame Hamada, la maman de Toufik. Je vous remercie beaucoup pour votre invitation mais Toufik ne pourra pas participer à l'anniversaire de Léo demain, à cause de ses problèmes de santé. Nous avons rendez-vous avec un spécialiste demain après-midi et ce n'est pas possible de changer le rendez-vous. Toufik est vraiment très triste de ne pas venir à la fête. Merci beaucoup encore une fois et bonne journée !",
+      "vi": "Chào chị, tôi là bà Hamada, mẹ của Toufik. Cảm ơn chị nhiều vì lời mời nhưng mai Toufik không dự sinh nhật Léo được vì vấn đề sức khỏe. Chiều mai chúng tôi có hẹn với bác sĩ chuyên khoa và không đổi hẹn được. Toufik rất buồn vì không đến được. Cảm ơn chị lần nữa và chúc một ngày tốt lành!"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.24",
+     "set": "sf3"
+    }
+   },
+   {
+    "id": "au4",
+    "title": "Évaluation 2: nghe và đọc kiểu DELF",
+    "say": [
+     "**Nghe** hai lần: tin nhắn tổng đài của **Musée des Beaux-arts**, rồi thông báo tuyển dụng của **Office du tourisme de La Rochelle** trên đài. **Đọc**: email xác nhận chuyến bay Skyair của Jérôme Teulière.",
+     "Đáp án từ bản ghi và tài liệu: bài 1: **1 b, 2 b, bấm 2**. Bài 2: **1 c, 2 a, 3 a và c, 4 c, 5 a, 6 b**. Đọc: **1 c**; số xác nhận và **giấy tờ tùy thân có ảnh**; **a** La Rochelle-Londres; chuyến về **8746**, đến **17:50**."
+    ],
+    "audios": [
+     {
+      "label": "Évaluation 2",
+      "audio": "a2/l24/c2-11.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Bảo tàng",
+      "fr": "Bienvenue au Musée des Beaux-arts. Notre musée est ouvert tous les jours sauf le mardi, de 10 h à 12 h 30 et de 14 h à 18 h. Si vous voulez connaître le programme des expositions, tapez 1. Si vous voulez réserver une visite pour un groupe, tapez 2. Pour réécouter ce message, tapez 3. Pour laisser un message, tapez 4.",
+      "vi": "Chào mừng đến Bảo tàng Mỹ thuật. Bảo tàng mở cửa mọi ngày trừ thứ ba, từ 10 giờ đến 12 giờ 30 và từ 14 đến 18 giờ. Muốn biết chương trình triển lãm, bấm 1. Đặt tham quan cho đoàn, bấm 2. Nghe lại, bấm 3. Để lại lời nhắn, bấm 4."
+     },
+     {
+      "who": "Đài phát thanh",
+      "fr": "L'Office du tourisme de La Rochelle recherche trois hôtesses d'accueil pour les mois de juillet et août. Si vous parlez au moins deux langues étrangères, si vous avez une expérience de l'accueil et si vous êtes bien sûr intéressé(e) par cette offre, envoyez votre candidature à l'Office du tourisme, 15 rue de la Gare, 17000 La Rochelle avant le 15 avril. France Radio La Rochelle, il est midi.",
+      "vi": "Văn phòng du lịch La Rochelle tuyển ba nhân viên lễ tân cho tháng 7 và tháng 8. Nếu bạn nói ít nhất hai ngoại ngữ, có kinh nghiệm lễ tân và tất nhiên quan tâm đến việc này, hãy gửi hồ sơ tới Văn phòng du lịch, 15 phố Gare, 17000 La Rochelle trước ngày 15/4. Đài France Radio La Rochelle, bây giờ là 12 giờ trưa."
+     },
+     {
+      "who": "Email Skyair",
+      "fr": "Votre numéro de confirmation est : S691GP. Au moment de l'enregistrement, vous aurez besoin de votre numéro de confirmation et d'une pièce d'identité avec photo. Vol retour : vendredi 17/10/2008, vol 8746, départ de Londres Stansted à 15:20 et arrivée La Rochelle à 17:50.",
+      "vi": "Số xác nhận của bạn: S691GP. Khi làm thủ tục, bạn cần số xác nhận và giấy tờ tùy thân có ảnh. Chuyến về: thứ sáu 17/10/2008, chuyến 8746, rời London Stansted lúc 15:20, đến La Rochelle lúc 17:50."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.24",
+     "set": "ev"
+    }
+   },
+   {
+    "id": "s10",
+    "title": "Évaluation 2: nói và viết",
+    "say": [
+     "**Nói**, chọn một: kể về một **thầy cô đã để lại dấu ấn** hoặc **trò yêu thích hồi nhỏ** (imparfait, Leçon 13 đến 16); rồi đóng vai: bạn **căng thẳng** vì mai phỏng vấn xin việc, người bạn đưa **lời khuyên**.",
+     "**Viết** (60 đến 80 từ): bạn vừa ở Paris vài ngày, gửi bưu thiếp kể cho bạn bè những gì đã làm (passé composé và imparfait). Bưu thiếp mẫu do app soạn."
+    ],
+    "lines": [
+     {
+      "who": "Bạn",
+      "fr": "Je suis stressé : demain, j'ai un entretien pour un travail.",
+      "vi": "Mình căng thẳng quá: mai mình có buổi phỏng vấn xin việc."
+     },
+     {
+      "who": "Người bạn",
+      "fr": "À ta place, je me coucherais tôt. Tu devrais aussi relire l'annonce et préparer tes questions.",
+      "vi": "Nếu là cậu, mình sẽ đi ngủ sớm. Cậu cũng nên đọc lại tin tuyển dụng và chuẩn bị câu hỏi."
+     },
+     {
+      "who": "Bưu thiếp mẫu",
+      "fr": "Chère Lan, je t'écris de Paris ! Il faisait beau toute la semaine. Lundi, j'ai visité le Louvre : il y avait beaucoup de monde mais j'ai enfin vu la Joconde. Mercredi, nous sommes montés en haut de la tour Eiffel, la vue était magnifique. Hier soir, on a dîné dans un petit bistrot à Montmartre. Je rentre dimanche. Grosses bises, Nguyên",
+      "vi": "Lan thân mến, mình viết từ Paris! Cả tuần trời đẹp. Thứ hai mình thăm Louvre: rất đông người nhưng cuối cùng cũng thấy nàng Mona Lisa. Thứ tư bọn mình lên đỉnh tháp Eiffel, cảnh tuyệt đẹp. Tối qua ăn ở một quán nhỏ ở Montmartre. Chủ nhật mình về. Thân, Nguyên"
+     }
+    ]
+   },
+   {
+    "id": "s7",
+    "title": "Tổng kết Unité 6",
+    "say": [
+     "Unité 6 **Loisirs** cho bạn: **phủ định ne… plus / jamais / rien / personne** (Leçon 21), **nói nguyên nhân** (Leçon 22), **gérondif** (Leçon 23), và cách **đọc, trình bày, viết về một sự kiện** (Leçon 24).",
+     "Bấm **Bắt đầu tự luyện** ở trang tổng quan của bài để kiểm tra lại."
+    ],
+    "checklist": [
+     "Mình hiểu bài giới thiệu La fête des voisins",
+     "Mình kể được vấn đề cô đơn, thờ ơ giữa hàng xóm",
+     "Mình trình bày và viết được một dự án sự kiện",
+     "Mình làm xong bài nghe và đọc Évaluation 2"
+    ]
+   }
+  ]
+ },
+ "grammar": [],
+ "exercises": [
+  {
+   "id": "a2.ex.l24.b1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "b1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: bình luận a (Solange) nói đến vấn đề gì? (1 hàng xóm không quen nhau, 2 sợ người trẻ, 3 cô đơn)",
+   "answers": [
+    "1"
+   ],
+   "explain": "Đáp án của sách: **a** hàng xóm **không quen biết nhau** (*je ne connaissais personne*)."
+  },
+  {
+   "id": "a2.ex.l24.b1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "b1",
+   "prompt_vi": "Bình luận b (Marc): người già trước đây sợ ai?",
+   "answers": [
+    "les jeunes",
+    "jeunes",
+    "người trẻ"
+   ],
+   "explain": "*les personnes âgées avaient peur des* **jeunes**: người ta sợ nhau vì không quen nhau."
+  },
+  {
+   "id": "a2.ex.l24.b1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "b1",
+   "prompt_vi": "Bình luận d (Lise, retraitée): bà cảm thấy bớt gì? (on se sent moins …)",
+   "answers": [
+    "seule",
+    "seul"
+   ],
+   "explain": "*on se sent moins* **seule**: một số người thấy **cô đơn**. Giống cái vì Lise là phụ nữ."
+  },
+  {
+   "id": "a2.ex.l24.b1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "b1",
+   "prompt_vi": "Ai tổ chức ngày hội này? (L'association « … »)",
+   "answers": [
+    "Immeubles en fête",
+    "immeubles en fete"
+   ],
+   "explain": "Đáp án: hội **Immeubles en fête**."
+  },
+  {
+   "id": "a2.ex.l24.b1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "b1",
+   "prompt_vi": "Ngày hội có tổ chức đều đặn không? (oui / non)",
+   "answers": [
+    "oui"
+   ],
+   "explain": "Đáp án: **oui**, mỗi năm; ngày 27/5/2009 là lần thứ mười (*son dixième anniversaire*)."
+  },
+  {
+   "id": "a2.ex.l24.b1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "b1",
+   "prompt_vi": "Ngày 27 mai 2009 là sinh nhật lần thứ mấy của ngày hội? (viết số)",
+   "answers": [
+    "10",
+    "dix",
+    "dixième"
+   ],
+   "explain": "*son* **dixième** *anniversaire*."
+  },
+  {
+   "id": "a2.ex.l24.b1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "b1",
+   "prompt_vi": "Hội đã tập hợp bao nhiêu người? (… millions)",
+   "answers": [
+    "5",
+    "cinq",
+    "cinq millions",
+    "5 millions"
+   ],
+   "explain": "*En regroupant* **cinq millions** *de personnes*."
+  },
+  {
+   "id": "a2.ex.l24.b1.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "b1",
+   "prompt_vi": "Mấy giờ bắt đầu? (À partir de … heures)",
+   "answers": [
+    "19",
+    "19 heures",
+    "dix-neuf"
+   ],
+   "explain": "*Quand ? À partir de* **19 heures**."
+  },
+  {
+   "id": "a2.ex.l24.b1.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "b1",
+   "prompt_vi": "Mục đích (Pourquoi ?): réagir face à l'indifférence et à la …",
+   "answers": [
+    "solitude",
+    "la solitude"
+   ],
+   "explain": "*Réagir face à l'indifférence et à la* **solitude**."
+  },
+  {
+   "id": "a2.ex.l24.b1.09",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "b1",
+   "prompt_vi": "Ai được tham gia?",
+   "answers": [
+    "les habitants de toute la France",
+    "tout le monde",
+    "les habitants"
+   ],
+   "explain": "*Qui ? Les habitants de toute la France* (sách giáo viên: và cả châu Âu)."
+  },
+  {
+   "id": "a2.ex.l24.b1.10",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "b1",
+   "prompt_vi": "Ai muốn kéo dài buổi tối thì có thể tổ chức gì?",
+   "answers": [
+    "un pique-nique",
+    "pique-nique",
+    "pique nique"
+   ],
+   "explain": "*pourquoi ne pas organiser* **un pique-nique** *pour continuer la soirée ensemble ?*"
+  },
+  {
+   "id": "a2.ex.l24.b1.11",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "b1",
+   "prompt_vi": "« En regroupant cinq millions de personnes » dùng dạng gì? (Leçon 23)",
+   "answers": [
+    "gérondif",
+    "le gérondif",
+    "gerondif"
+   ],
+   "explain": "**Gérondif** (*en regroupant*) chỉ cách hội đạt thành công."
+  },
+  {
+   "id": "a2.ex.l24.sf3.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "sf3",
+   "demo": true,
+   "prompt_vi": "Ví dụ: Sébastien có đến được không? (oui / non)",
+   "answers": [
+    "non"
+   ],
+   "explain": "**non**: *Sébastien ne pourra pas venir… il est chez sa grand-mère à Bordeaux jusqu'à mardi*."
+  },
+  {
+   "id": "a2.ex.l24.sf3.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "sf3",
+   "prompt_vi": "Sébastien ở nhà bà tại thành phố nào?",
+   "answers": [
+    "Bordeaux",
+    "à Bordeaux"
+   ],
+   "explain": "*chez sa grand-mère à* **Bordeaux** *jusqu'à mardi*."
+  },
+  {
+   "id": "a2.ex.l24.sf3.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "sf3",
+   "prompt_vi": "Anthony có đến không? (oui / non)",
+   "answers": [
+    "oui"
+   ],
+   "explain": "**oui**, Roxanne nói *Je viendrai avec Anthony*."
+  },
+  {
+   "id": "a2.ex.l24.sf3.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "sf3",
+   "prompt_vi": "Anthony đến từ mấy giờ? (pas avant … heures)",
+   "answers": [
+    "15",
+    "15 heures",
+    "quinze"
+   ],
+   "explain": "*pas avant* **15 heures** vì thứ bảy nào Anthony cũng đi bơi từ 14 đến 15 giờ."
+  },
+  {
+   "id": "a2.ex.l24.sf3.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "sf3",
+   "prompt_vi": "Anthony làm gì từ 14 đến 15 giờ mỗi thứ bảy? (Il va à la …)",
+   "answers": [
+    "piscine",
+    "la piscine"
+   ],
+   "explain": "*Anthony va à la* **piscine** *comme tous les samedis*."
+  },
+  {
+   "id": "a2.ex.l24.sf3.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "sf3",
+   "prompt_vi": "Toufik có đến không? (oui / non)",
+   "answers": [
+    "non"
+   ],
+   "explain": "**non**: *Toufik ne pourra pas participer*."
+  },
+  {
+   "id": "a2.ex.l24.sf3.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "sf3",
+   "prompt_vi": "Vì sao Toufik không đến? (à cause de ses problèmes de …)",
+   "answers": [
+    "santé",
+    "sante"
+   ],
+   "explain": "*à cause de ses problèmes de* **santé**: chiều mai có hẹn với bác sĩ chuyên khoa, không đổi được."
+  },
+  {
+   "id": "a2.ex.l24.sf3.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "sf3",
+   "prompt_vi": "Mẹ của Toufik tên gì? (Madame …)",
+   "answers": [
+    "Hamada"
+   ],
+   "explain": "*je suis Madame* **Hamada**, *la maman de Toufik*."
+  },
+  {
+   "id": "a2.ex.l24.ev.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "ev",
+   "demo": true,
+   "prompt_vi": "Ví dụ, bài 1: bảo tàng mở cửa (a mọi ngày, b mọi ngày trừ thứ ba, c mọi ngày trừ cuối tuần)",
+   "answers": [
+    "b"
+   ],
+   "explain": "**b**: *ouvert tous les jours sauf le mardi*."
+  },
+  {
+   "id": "a2.ex.l24.ev.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "ev",
+   "prompt_vi": "Giờ mở cửa? (a 9h-12h / 14h-18h, b 10h-12h30 / 14h-18h, c 10h-13h / 14h-20h)",
+   "answers": [
+    "b"
+   ],
+   "explain": "**b**: *de 10 h à 12 h 30 et de 14 h à 18 h*."
+  },
+  {
+   "id": "a2.ex.l24.ev.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "ev",
+   "prompt_vi": "Đặt vé cho đoàn thì bấm số mấy?",
+   "answers": [
+    "2",
+    "deux"
+   ],
+   "explain": "*réserver une visite pour un groupe, tapez* **2**."
+  },
+  {
+   "id": "a2.ex.l24.ev.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "ev",
+   "prompt_vi": "Bài 2: Office du tourisme tìm mấy nhân viên lễ tân? (a một, b hai, c ba)",
+   "answers": [
+    "c"
+   ],
+   "explain": "**c**: *trois hôtesses d'accueil*."
+  },
+  {
+   "id": "a2.ex.l24.ev.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "ev",
+   "prompt_vi": "Công việc vào lúc nào? (a tháng 7 và 8, b cả mùa hè, c cả năm)",
+   "answers": [
+    "a"
+   ],
+   "explain": "**a**: *pour les mois de juillet et août*."
+  },
+  {
+   "id": "a2.ex.l24.ev.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "ev",
+   "prompt_vi": "Cần gì? Chọn 2 (a nói ba thứ tiếng, b có xe, c có kinh nghiệm lễ tân, d có kinh nghiệm ở nước ngoài). Viết hai chữ, ví dụ: a c",
+   "answers": [
+    "a c",
+    "ac",
+    "a, c",
+    "c a",
+    "a et c"
+   ],
+   "explain": "**a và c**: *au moins deux langues étrangères* (cộng tiếng mẹ đẻ là ba thứ tiếng) và *une expérience de l'accueil*."
+  },
+  {
+   "id": "a2.ex.l24.ev.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "ev",
+   "prompt_vi": "Địa chỉ Office du tourisme? (a 5 rue de la Radio, b 15 place de La Rochelle, c 15 rue de la Gare)",
+   "answers": [
+    "c"
+   ],
+   "explain": "**c**: *15 rue de la Gare, 17000 La Rochelle*."
+  },
+  {
+   "id": "a2.ex.l24.ev.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "ev",
+   "prompt_vi": "Hồ sơ phải đến (a trước 15/4, b từ 15/4, c từ 15/4 đến 15/5)",
+   "answers": [
+    "a"
+   ],
+   "explain": "**a**: *avant le 15 avril*."
+  },
+  {
+   "id": "a2.ex.l24.ev.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "ev",
+   "prompt_vi": "Muốn ứng tuyển phải (a viết cho đài, b viết cho Office du tourisme, c gọi điện cho Office du tourisme)",
+   "answers": [
+    "b"
+   ],
+   "explain": "**b**: *envoyez votre candidature à l'Office du tourisme*."
+  },
+  {
+   "id": "a2.ex.l24.ev.09",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "ev",
+   "prompt_vi": "Đọc hiểu: tài liệu Skyair là gì? (a trang thông tin, b thư quảng cáo, c tin nhắn xác nhận)",
+   "answers": [
+    "c"
+   ],
+   "explain": "**c**: *Votre numéro de confirmation est S691GP*."
+  },
+  {
+   "id": "a2.ex.l24.ev.10",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "ev",
+   "prompt_vi": "Hai thứ phải xuất trình khi làm thủ tục: numéro de confirmation và …",
+   "answers": [
+    "une pièce d'identité avec photo",
+    "pièce d'identité avec photo",
+    "une pièce d'identité",
+    "pièce d'identité"
+   ],
+   "explain": "*votre numéro de confirmation et* **une pièce d'identité avec photo**."
+  },
+  {
+   "id": "a2.ex.l24.ev.11",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "ev",
+   "prompt_vi": "Chuyến khứ hồi nào? (a La Rochelle-Londres, b Londres-La Rochelle, c Londres-Santander)",
+   "answers": [
+    "a"
+   ],
+   "explain": "**a**: đi từ La Rochelle sang London rồi về."
+  },
+  {
+   "id": "a2.ex.l24.ev.12",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "ev",
+   "prompt_vi": "Số hiệu chuyến về?",
+   "answers": [
+    "8746",
+    "vol 8746"
+   ],
+   "explain": "*Vendredi 17/10/2008, vol* **8746**."
+  },
+  {
+   "id": "a2.ex.l24.ev.13",
+   "topic": "verbs",
+   "lesson": "a2.lesson.24",
+   "set": "ev",
+   "prompt_vi": "Giờ đến La Rochelle của chuyến về?",
+   "answers": [
+    "17:50",
+    "17h50",
+    "17 h 50",
+    "17h 50"
+   ],
+   "explain": "*arrivée La Rochelle à* **17:50**."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.association",
+   "fr": "association",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "hội, hiệp hội",
+   "example": {
+    "fr": "l'association Immeubles en fête",
+    "vi": "hội Immeubles en fête"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L24"
+  },
+  {
+   "id": "a2.vocab.manifestation",
+   "fr": "manifestation",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "sự kiện, ngày hội",
+   "example": {
+    "fr": "une manifestation particulière",
+    "vi": "một ngày hội đặc biệt"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L24"
+  },
+  {
+   "id": "a2.vocab.participant",
+   "fr": "participant",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "người tham gia",
+   "example": {
+    "fr": "attirer autant de participants",
+    "vi": "thu hút ngần ấy người tham gia"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L24"
+  },
+  {
+   "id": "a2.vocab.convivialite",
+   "fr": "convivialité",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "không khí thân mật",
+   "example": {
+    "fr": "la convivialité d'autrefois",
+    "vi": "không khí thân mật ngày xưa"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L24"
+  },
+  {
+   "id": "a2.vocab.indifference",
+   "fr": "indifférence",
+   "article": "l'",
+   "gender": "f",
+   "pos": "n",
+   "vi": "sự thờ ơ",
+   "example": {
+    "fr": "réagir face à l'indifférence",
+    "vi": "phản ứng trước sự thờ ơ"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L24"
+  },
+  {
+   "id": "a2.vocab.solitude",
+   "fr": "solitude",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "sự cô đơn",
+   "example": {
+    "fr": "lutter contre la solitude",
+    "vi": "chống lại cô đơn"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L24"
+  },
+  {
+   "id": "a2.vocab.piquenique",
+   "fr": "pique-nique",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "bữa ăn ngoài trời",
+   "example": {
+    "fr": "organiser un pique-nique",
+    "vi": "tổ chức bữa picnic"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L24"
+  },
+  {
+   "id": "a2.vocab.autrefois",
+   "fr": "autrefois",
+   "pos": "adv",
+   "vi": "ngày xưa",
+   "example": {
+    "fr": "Autrefois, les voisins se connaissaient.",
+    "vi": "Ngày xưa hàng xóm quen nhau."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L24"
+  },
+  {
+   "id": "a2.vocab.enbas",
+   "fr": "en bas",
+   "pos": "adv",
+   "vi": "ở dưới",
+   "example": {
+    "fr": "en bas de leur immeuble",
+    "vi": "dưới chân tòa nhà của họ"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L24"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.attirer",
+   "inf": "attirer",
+   "vi": "thu hút",
+   "examples": {
+    "present": {
+     "fr": "Cette fête attire beaucoup de monde.",
+     "vi": "Ngày hội này thu hút rất đông người."
+    },
+    "futur_proche": {
+     "fr": "On va attirer les jeunes.",
+     "vi": "Mình sẽ thu hút người trẻ."
+    },
+    "passe_compose": {
+     "fr": "L'affiche a attiré mon attention.",
+     "vi": "Áp phích đã thu hút sự chú ý của tôi."
+    },
+    "imparfait": {
+     "fr": "Ce quartier attirait les artistes.",
+     "vi": "Khu này từng thu hút nghệ sĩ."
+    },
+    "futur_simple": {
+     "fr": "Nous attirerons cinq millions de personnes.",
+     "vi": "Chúng tôi sẽ thu hút năm triệu người."
+    }
+   }
+  },
+  {
+   "id": "a2.verb.réagir",
+   "inf": "réagir",
+   "vi": "phản ứng",
+   "examples": {
+    "present": {
+     "fr": "Il faut réagir face à la solitude.",
+     "vi": "Phải phản ứng trước sự cô đơn."
+    },
+    "futur_proche": {
+     "fr": "Comment vas-tu réagir ?",
+     "vi": "Bạn sẽ phản ứng thế nào?"
+    },
+    "passe_compose": {
+     "fr": "Elle a bien réagi.",
+     "vi": "Cô ấy đã phản ứng tốt."
+    },
+    "imparfait": {
+     "fr": "Personne ne réagissait.",
+     "vi": "Không ai phản ứng."
+    },
+    "futur_simple": {
+     "fr": "Les voisins réagiront vite.",
+     "vi": "Hàng xóm sẽ phản ứng nhanh."
+    }
+   }
+  },
+  {
+   "id": "a2.verb.regrouper",
+   "inf": "regrouper",
+   "vi": "tập hợp",
+   "examples": {
+    "present": {
+     "fr": "L'association regroupe des voisins.",
+     "vi": "Hội tập hợp những người hàng xóm."
+    },
+    "futur_proche": {
+     "fr": "On va regrouper les tables.",
+     "vi": "Mình sẽ gom các bàn lại."
+    },
+    "passe_compose": {
+     "fr": "La fête a regroupé cinq millions de personnes.",
+     "vi": "Ngày hội đã tập hợp năm triệu người."
+    },
+    "imparfait": {
+     "fr": "Le club regroupait trente membres.",
+     "vi": "Câu lạc bộ từng có ba mươi thành viên."
+    },
+    "futur_simple": {
+     "fr": "Nous regrouperons les idées.",
+     "vi": "Chúng ta sẽ gom các ý tưởng lại."
+    }
+   }
+  },
+  {
+   "id": "a2.verb.seréunir",
+   "inf": "se réunir",
+   "vi": "tụ họp",
+   "examples": {
+    "present": {
+     "fr": "Les habitants se réunissent en bas.",
+     "vi": "Cư dân tụ họp dưới nhà."
+    },
+    "futur_proche": {
+     "fr": "On va se réunir dans le jardin.",
+     "vi": "Mình sẽ tụ họp trong vườn."
+    },
+    "passe_compose": {
+     "fr": "Nous nous sommes réunis à 19 heures.",
+     "vi": "Chúng tôi đã tụ họp lúc 19 giờ."
+    },
+    "imparfait": {
+     "fr": "Ils se réunissaient chaque dimanche.",
+     "vi": "Họ từng tụ họp mỗi chủ nhật."
+    },
+    "futur_simple": {
+     "fr": "Vous vous réunirez où ?",
+     "vi": "Các bạn sẽ tụ họp ở đâu?"
+    }
+   }
+  }
+ ]
+}

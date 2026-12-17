@@ -19,6 +19,10 @@ targets:
         type: folder
         buildPhase: resources
         optional: true
+      # Mục 8. Tiếng Pháp: nguyên app học french-a1 (trang web chạy trong app), giữ cấu trúc thư mục
+      - path: FrenchA1
+        type: folder
+        buildPhase: resources
     dependencies:
       # Thư viện tĩnh cho giọng Piper chạy trên máy (scripts/fetch-sherpa.sh tải về)
       - framework: Vendor/sherpa-onnx.xcframework

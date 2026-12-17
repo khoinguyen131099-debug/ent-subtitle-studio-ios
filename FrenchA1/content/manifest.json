@@ -1,0 +1,10 @@
+{
+  "contentVersion": "0.2.0",
+  "packs": [
+    { "id": "a1-vocab", "level": "A1", "type": "vocab", "file": "a1/vocab.json" },
+    { "id": "a1-grammar", "level": "A1", "type": "grammar", "file": "a1/grammar.json" },
+    { "id": "a1-verbs", "level": "A1", "type": "verbs", "file": "a1/verbs.json" },
+    { "id": "a1-exercises", "level": "A1", "type": "exercises", "file": "a1/exercises.json" },
+    { "id": "a1-lessons", "level": "A1", "type": "lessons", "file": "a1/lessons.json" }
+  ]
+}

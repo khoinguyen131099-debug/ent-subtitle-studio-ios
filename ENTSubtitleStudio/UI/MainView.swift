@@ -2,7 +2,7 @@
 import SwiftUI
 
 enum AppStep: Int, CaseIterable, Identifiable {
-    case capture = 1, translate, voice, video, books, preview, videos
+    case capture = 1, translate, voice, video, books, preview, videos, french
     var id: Int { rawValue }
 
     var title: String {
@@ -14,6 +14,7 @@ enum AppStep: Int, CaseIterable, Identifiable {
         case .books: return "5. Sách"
         case .preview: return "6. Xem thử"
         case .videos: return "7. Video"
+        case .french: return "8. Tiếng Pháp"
         }
     }
 
@@ -26,6 +27,7 @@ enum AppStep: Int, CaseIterable, Identifiable {
         case .books: return "Nghe sách .txt, .epub bằng giọng Piper"
         case .preview: return "Xem video kèm phụ đề và giọng đọc, chưa cần xuất"
         case .videos: return "Thư viện video của bạn, xem kèm phụ đề SRT"
+        case .french: return "Học tiếng Pháp A1: Leçon, từ vựng, động từ, bài tập"
         }
     }
 
@@ -38,6 +40,7 @@ enum AppStep: Int, CaseIterable, Identifiable {
         case .books: return "books.vertical"
         case .preview: return "play.rectangle.on.rectangle"
         case .videos: return "play.tv"
+        case .french: return "text.book.closed"
         }
     }
 
@@ -50,6 +53,7 @@ enum AppStep: Int, CaseIterable, Identifiable {
         case .books: return Color(hex: 0x8A6A2E)
         case .preview: return Color(hex: 0x6A4FA0)
         case .videos: return Color(hex: 0xD0262E)
+        case .french: return Color(hex: 0x254A9E)
         }
     }
 }
@@ -376,6 +380,7 @@ struct MainView: View {
         case .books: BookView()
         case .preview: PreviewView(active: step == .preview)
         case .videos: VideoView()
+        case .french: FrenchView()
         }
     }
 

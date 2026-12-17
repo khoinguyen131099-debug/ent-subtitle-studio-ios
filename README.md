@@ -136,6 +136,13 @@ Giữ app mở khi đang chạy việc dài (dịch, lấy phụ đề, tạo gi
 3. Khung **Phụ đề trên hình**: bật in phụ đề, chỉnh cỡ chữ, màu, viền hoặc nền hộp, vị trí. Khung xem trước hiện gần đúng như khi xuất.
 4. **Xuất video**. Tệp `<tên video>_vi.mp4` (và `_vi.srt`) nằm ở thư mục `Xuất video`; bấm **Chia sẻ video** để gửi hoặc lưu đi nơi khác.
 
+### 8. Tiếng Pháp
+App học tiếng Pháp A1 (cùng nội dung với bản web french-a1) chạy ngay trong app, không cần mạng: **Leçon** 1 đến 19 kèm bản thu của sách, từ vựng, động từ, ngữ pháp, bài tập, sổ lỗi, tìm kiếm. Tiến độ lưu trên máy và giữ nguyên khi tắt app.
+1. Lần đầu, bấm **Tải giọng** ở khung trên cùng để tải giọng Piper tiếng Pháp Siwis (khoảng 63 MB, cần mạng một lần). Sau đó nút **Nghe** đọc bằng giọng này; chưa tải thì dùng giọng tiếng Pháp của máy.
+2. Đổi giọng hoặc tốc độ ở **Cài đặt** của trang học.
+3. **Sao lưu** tiến độ ra tệp: tệp nằm ở **Tệp → ENT Subtitle Studio → Tiếng Pháp**.
+4. Cập nhật nội dung từ kho french-a1: `bash scripts/lay-tieng-phap.sh <bản sao french-a1>` rồi dựng lại.
+
 Bản dịch y khoa cần người có chuyên môn rà soát.
 
 ---

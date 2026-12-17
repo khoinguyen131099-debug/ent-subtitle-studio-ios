@@ -1,0 +1,1 @@
+nguon: khoinguyen131099-debug/french-a1, nhanh claude/check-french-a1-repo-p1gt0j, commit 93a90dc

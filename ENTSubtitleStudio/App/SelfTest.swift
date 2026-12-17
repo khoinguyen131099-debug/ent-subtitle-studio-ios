@@ -20,6 +20,10 @@ enum SelfTest {
             Task.detached { () -> Void in await bookResume() }
             return
         }
+        if ProcessInfo.processInfo.arguments.contains("-frenchtest") {
+            Task { @MainActor in await frenchTest() }
+            return
+        }
         guard ProcessInfo.processInfo.arguments.contains("-selftest") else { return }
         Task.detached { () -> Void in
             await run()
@@ -431,6 +435,57 @@ enum SelfTest {
             $0.withMemoryRebound(to: integer_t.self, capacity: Int(count)) { task_info(mach_task_self_, task_flavor_t(MACH_TASK_BASIC_INFO), $0, &count) }
         }
         return kr == KERN_SUCCESS ? Double(info.resident_size) / 1_048_576 : -1
+    }
+
+    /// Mục 8. Tiếng Pháp: trang học chạy trong app, nội dung, lưu tiến độ, bản thu, giọng Piper tiếng Pháp.
+    @MainActor private static func frenchTest() async {
+        log("PHAP bắt đầu")
+        let web = FrenchWeb.shared
+        for _ in 0..<60 where !web.loaded { try? await Task.sleep(nanoseconds: 500_000_000) }
+        log("PHAP trang đã mở: \(web.loaded)")
+        try? await Task.sleep(nanoseconds: 4_000_000_000)
+        let js = """
+        (async () => {
+          const out = [];
+          for (const f of ['vocab','verbs','grammar','exercises','lessons']) {
+            try { const r = await fetch('content/a1/' + f + '.json'); const j = await r.json();
+              const n = Array.isArray(j) ? j.length : (j.items || j.lessons || j.topics || Object.keys(j)).length;
+              out.push(f + '=' + n); } catch (e) { out.push(f + '=LỖI ' + e.message); }
+          }
+          try { const db = await new Promise((ok, no) => { const q = indexedDB.open('french-a1-user'); q.onsuccess = () => ok(q.result); q.onerror = () => no(q.error); });
+            out.push('db=' + Array.from(db.objectStoreNames).join(',')); db.close(); } catch (e) { out.push('db=LỖI ' + e.message); }
+          try { const r = await fetch('audio/' + (await (await fetch('content/a1/lessons.json')).text()).match(/a1\\/[\\w\\/-]+\\.mp3/)[0], { headers: { Range: 'bytes=0-99' } });
+            out.push('audio=' + r.status + ' ' + (r.headers.get('Content-Range') || '')); } catch (e) { out.push('audio=LỖI ' + e.message); }
+          out.push('voices=' + speechSynthesis.getVoices().filter(v => /^fr/i.test(v.lang)).map(v => v.name).join('|'));
+          out.push('view=' + (document.getElementById('view')?.innerText || '').slice(0, 80).replace(/\\s+/g, ' '));
+          return out.join('; ');
+        })()
+        """
+        // evaluateJavaScript không chờ Promise: gắn kết quả vào window rồi đọc lại.
+        _ = await web.evaluate("window.__frTest = 'đang chạy'; (\(js)).then(r => window.__frTest = r, e => window.__frTest = 'LỖI ' + e); 0")
+        var result = ""
+        for _ in 0..<40 {
+            try? await Task.sleep(nanoseconds: 500_000_000)
+            result = (await web.evaluate("window.__frTest") as? String) ?? ""
+            if result != "đang chạy" { break }
+        }
+        log("PHAP trang: " + result)
+        let speech = FrenchSpeech.shared
+        log("PHAP Piper hỗ trợ: \(speech.supported), đã có giọng: \(speech.installed)")
+        if speech.supported && !speech.installed {
+            speech.download()
+            for _ in 0..<600 where speech.downloading { try? await Task.sleep(nanoseconds: 500_000_000) }
+            log("PHAP tải giọng: \(speech.installed ? "ok" : "lỗi " + (speech.errorText ?? ""))")
+        }
+        if speech.installed {
+            try? await Task.sleep(nanoseconds: 6_000_000_000)
+            let v = (await web.evaluate("speechSynthesis.getVoices().map(v => v.name).join('|')") as? String) ?? ""
+            log("PHAP giọng trong trang: " + v)
+            _ = await web.evaluate("(() => { const u = new SpeechSynthesisUtterance('Je m\\'appelle Nguyên. J\\'habite à Hanoï.'); u.lang = 'fr-FR'; u.voice = speechSynthesis.getVoices().find(v => v.name.startsWith('Piper')); speechSynthesis.speak(u); return 1 })()")
+            try? await Task.sleep(nanoseconds: 8_000_000_000)
+            log("PHAP đã đọc thử: \(speech.lastSpokenSamples) mẫu")
+        }
+        log("PHAP DONE")
     }
 
     private static func run() async {

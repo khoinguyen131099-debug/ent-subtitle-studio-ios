@@ -1,0 +1,1270 @@
+{
+ "lesson": {
+  "id": "a2.lesson.34",
+  "tag": "Leçon 34 (Taxi 2!)",
+  "title_vi": "Leçon 34 (Taxi 2!): Đã bỏ phiếu!",
+  "title_fr": "Leçon 34 : A voté !",
+  "minutes": 80,
+  "summary": "Trang web về **đăng ký danh sách cử tri** ở Pháp, phỏng vấn trên phố về chuyện đi bầu. Ngữ pháp: **đối lập và nhượng bộ** (contrairement à, même si, mais, pourtant), **ce qui, ce que**. Phát âm: ngữ điệu thể hiện cảm xúc.",
+  "goals": [
+   "Đọc hiểu trang thông tin về bầu cử",
+   "Hiểu ý kiến của người được phỏng vấn",
+   "Diễn đạt sự đối lập",
+   "Dùng ce qui, ce que",
+   "Nói về chuyện đi bầu"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Đọc: Đăng ký danh sách cử tri",
+    "say": [
+     "Áp phích kêu gọi người Pháp **đi bầu tổng thống**. Trang web trả lời các câu hỏi về **đăng ký danh sách cử tri**: chủ đề **b**.",
+     "Bài 3, đáp án sách: **a vrai, b faux, c faux, d vrai, e faux, f vrai, g faux**."
+    ],
+    "lines": [
+     {
+      "who": "Hỏi",
+      "fr": "Où et quand dois-je m'inscrire sur les listes électorales ?",
+      "vi": "Tôi phải đăng ký danh sách cử tri ở đâu, khi nào?"
+     },
+     {
+      "who": "Đáp",
+      "fr": "Vous pouvez déposer votre demande d'inscription en mairie à tout moment de l'année.",
+      "vi": "Bạn nộp đơn ở tòa thị chính vào bất kỳ lúc nào trong năm."
+     },
+     {
+      "who": "Hỏi",
+      "fr": "À partir de quand puis-je voter lorsque je me suis inscrit(e) ?",
+      "vi": "Đăng ký rồi thì từ khi nào tôi được bầu?"
+     },
+     {
+      "who": "Đáp",
+      "fr": "Si vous faites votre demande d'inscription avant le 31 décembre d'une année, vous pouvez voter l'année suivante.",
+      "vi": "Nếu đăng ký trước 31 tháng 12, bạn được bầu vào năm sau."
+     },
+     {
+      "who": "Hỏi",
+      "fr": "Quelles sont les conditions à remplir ?",
+      "vi": "Cần đáp ứng điều kiện gì?"
+     },
+     {
+      "who": "Đáp",
+      "fr": "Il faut être majeur, de nationalité française et habiter dans la commune au moins six mois par an de façon continue.",
+      "vi": "Phải đủ tuổi thành niên, có quốc tịch Pháp và sống ở xã ít nhất sáu tháng liên tục mỗi năm."
+     },
+     {
+      "who": "Hỏi",
+      "fr": "Faut-il se réinscrire chaque année ?",
+      "vi": "Có phải đăng ký lại mỗi năm không?"
+     },
+     {
+      "who": "Đáp",
+      "fr": "Non. Ce n'est pas nécessaire.",
+      "vi": "Không. Không cần."
+     },
+     {
+      "who": "Hỏi",
+      "fr": "Dois-je me réinscrire si je déménage ?",
+      "vi": "Chuyển nhà có phải đăng ký lại không?"
+     },
+     {
+      "who": "Đáp",
+      "fr": "Oui. Même si vous restez dans la même ville, vous changez peut-être de bureau de vote. Si vous ne le faites pas, les courriers de la mairie vous seront envoyés à votre ancienne adresse. Mais la Poste ne les fait pas suivre et les retourne à la mairie.",
+      "vi": "Có. Dù vẫn ở cùng thành phố, có thể bạn đổi điểm bỏ phiếu. Nếu không đăng ký lại, thư của tòa thị chính gửi về địa chỉ cũ, Bưu điện không chuyển tiếp mà trả lại."
+     },
+     {
+      "who": "Hỏi",
+      "fr": "L'inscription est-elle obligatoire ?",
+      "vi": "Đăng ký có bắt buộc không?"
+     },
+     {
+      "who": "Đáp",
+      "fr": "Le vote n'est pas obligatoire en France contrairement à d'autres pays.",
+      "vi": "Ở Pháp đi bầu không bắt buộc, khác với một số nước."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.34",
+     "set": "r1"
+    }
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: Réactions",
+    "say": [
+     "Phỏng vấn trên phố. Đáp án sách: người **1, 3, 5** đã đăng ký; người **2, 4, 6** chưa.",
+     "Bài 3a: **1d, 2b, 3c, 4a**."
+    ],
+    "audios": [
+     {
+      "label": "Micro-trottoir",
+      "audio": "a2/l34/c2-31.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Phóng viên",
+      "fr": "Vous êtes inscrite sur les listes électorales de votre commune ?",
+      "vi": "Chị có trong danh sách cử tri của xã không?"
+     },
+     {
+      "who": "Người 1",
+      "fr": "Oui. Je suis inscrite depuis l'âge de 18 ans. Et j'ai toujours voté pour exprimer mes choix politiques. Pourtant, je trouve que le monde politique va mal depuis plusieurs années.",
+      "vi": "Có. Tôi đăng ký từ năm 18 tuổi và luôn đi bầu để bày tỏ lựa chọn chính trị. Vậy mà tôi thấy chính trường tệ đi mấy năm nay."
+     },
+     {
+      "who": "Người 2",
+      "fr": "Ah non ! Les hommes politiques de gauche et de droite sont tous les mêmes. Il y a toujours une différence entre ce qu'ils disent et ce qu'ils font. Ils ne pensent qu'à leur carrière. D'ailleurs, c'est pour ça que je ne suis plus inscrite sur les listes électorales.",
+      "vi": "Không! Chính khách tả hay hữu đều như nhau. Luôn có khoảng cách giữa điều họ nói và điều họ làm. Họ chỉ nghĩ đến sự nghiệp. Vì thế tôi không còn trong danh sách cử tri."
+     },
+     {
+      "who": "Người 3",
+      "fr": "Bon d'accord, c'est vrai que la politique m'énerve très souvent. Mais, selon moi, c'est vraiment important de s'exprimer en votant. Alors, je vote régulièrement.",
+      "vi": "Thôi được, đúng là chính trị hay làm tôi bực. Nhưng theo tôi, bày tỏ bằng lá phiếu là rất quan trọng. Nên tôi đi bầu đều."
+     },
+     {
+      "who": "Người 4",
+      "fr": "Écoutez, j'ai déménagé l'année dernière et j'ai oublié de m'inscrire à la mairie, là où j'habite maintenant. Ce qui m'a empêché de voter cette année. Mais je vais le faire avant fin décembre.",
+      "vi": "Năm ngoái tôi chuyển nhà và quên đăng ký ở tòa thị chính nơi ở mới. Vì thế năm nay tôi không bầu được. Nhưng tôi sẽ đăng ký trước cuối tháng 12."
+     },
+     {
+      "who": "Người 5",
+      "fr": "Les gouvernements changent mais les problèmes restent les mêmes. C'est toujours pareil ! Même si je suis toujours inscrit sur les listes, je ne vote plus. Ça ne sert à rien.",
+      "vi": "Chính phủ thay đổi nhưng vấn đề vẫn y nguyên. Lúc nào cũng thế! Dù vẫn có tên trong danh sách, tôi không đi bầu nữa. Chẳng ích gì."
+     },
+     {
+      "who": "Người 6",
+      "fr": "Ah, j'aimerais bien ! J'habite en France depuis dix ans mais je ne peux toujours pas le faire. Contrairement à mes amis, j'ai gardé la nationalité brésilienne.",
+      "vi": "Ước gì tôi được bầu! Tôi sống ở Pháp mười năm mà vẫn không bầu được. Khác với bạn bè, tôi giữ quốc tịch Brazil."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.34",
+     "set": "b2"
+    }
+   },
+   {
+    "id": "s2",
+    "title": "Ngữ pháp: đối lập và nhượng bộ",
+    "say": [
+     "**contrairement à** + danh từ, **même si** + mệnh đề, **mais**, **pourtant**.",
+     "Bài 3b, đáp án sách: **pourtant, mais, même si, contrairement**. Bài 3 (ghép): **1e, 2a, 3c, 4b, 5d**."
+    ],
+    "grammar": "a2.grammar.opposition",
+    "practice": {
+     "grammar": "a2.grammar.opposition"
+    }
+   },
+   {
+    "id": "s3",
+    "title": "Ngữ pháp: ce qui, ce que",
+    "say": [
+     "**ce qui** (chủ ngữ, theo sau là động từ), **ce que / ce qu'** (bổ ngữ, theo sau là chủ ngữ).",
+     "Bài 4, đáp án sách: **Ce qui, ce qu', ce qu', ce qu', ce que, Ce qui**."
+    ],
+    "grammar": "a2.grammar.cequi_ceque",
+    "practice": {
+     "grammar": "a2.grammar.cequi_ceque"
+    }
+   },
+   {
+    "id": "s4",
+    "title": "Nói: À vous !",
+    "say": [
+     "**Bài 5**, trả lời cùng bạn: 1 Bạn có đi bầu không? Vì sao? 2 Mọi cuộc bầu cử có quan trọng như nhau không? 3 Chính trị có ảnh hưởng đến đời sống hằng ngày của bạn không? 4 Ở nước bạn đi bầu có bắt buộc không? Có nên bắt buộc không?"
+    ],
+    "lines": [
+     {
+      "who": "Trả lời mẫu",
+      "fr": "Oui, je vote toujours. Même si la politique m'énerve, c'est important de s'exprimer.",
+      "vi": "Có, tôi luôn đi bầu. Dù chính trị làm tôi bực, bày tỏ ý kiến vẫn quan trọng."
+     },
+     {
+      "who": "Trả lời mẫu",
+      "fr": "Contrairement à la France, dans mon pays, le vote est obligatoire.",
+      "vi": "Khác với Pháp, ở nước tôi đi bầu là bắt buộc."
+     }
+    ],
+    "checklist": [
+     "Mình nói được vì sao mình đi bầu hay không",
+     "Mình dùng được même si, pourtant, contrairement à"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Phát âm: Au contraire !",
+    "say": [
+     "Cùng một câu, **ngữ điệu** khác thì nghĩa khác (bực, chắc chắn, ngạc nhiên, khích lệ…).",
+     "Đáp án sách: **1a, 2a, 3b, 4a, 5a**."
+    ],
+    "audios": [
+     {
+      "label": "Au contraire !",
+      "audio": "a2/l34/c2-32.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Câu 1",
+      "fr": "Oui, même si c'est difficile !",
+      "vi": "Nghĩa a: Même si c'est difficile, il faut le faire ! (khuyến khích)"
+     },
+     {
+      "who": "Câu 2",
+      "fr": "Non !",
+      "vi": "Nghĩa a: Je ne suis pas d'accord ! (không đồng ý)"
+     },
+     {
+      "who": "Câu 3",
+      "fr": "Au contraire !",
+      "vi": "Nghĩa b: Ça ne me dérange pas, ça me fait plaisir ! (vui lòng)"
+     },
+     {
+      "who": "Câu 4",
+      "fr": "Mais non !",
+      "vi": "Nghĩa a: Je te rassure, il n'y a pas de problème. (trấn an)"
+     },
+     {
+      "who": "Câu 5",
+      "fr": "Pourtant on est nombreux !",
+      "vi": "Nghĩa a: On devrait arriver à changer les choses. (khích lệ)"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.34",
+     "set": "p1"
+    }
+   },
+   {
+    "id": "s5",
+    "title": "Tổng kết",
+    "say": [
+     "Bài này: **đăng ký danh sách cử tri** và ý kiến về đi bầu; **đối lập, nhượng bộ** (contrairement à, même si, mais, pourtant); **ce qui, ce que**; ngữ điệu cảm xúc."
+    ],
+    "checklist": [
+     "Mình hiểu trang web về đăng ký cử tri",
+     "Mình hiểu vì sao từng người đi bầu hay không",
+     "Mình nối hai ý ngược nhau",
+     "Mình chọn đúng ce qui hay ce que"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.opposition",
+   "title_vi": "Đối lập và nhượng bộ",
+   "title_fr": "L'opposition et la concession",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Các từ nối",
+     "p": [
+      "Dùng để đặt hai ý **ngược nhau** cạnh nhau."
+     ],
+     "table": {
+      "head": [
+       "Từ",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "**contrairement à** + danh từ",
+        "**Contrairement à** mes amis, j'ai gardé ma nationalité."
+       ],
+       [
+        "**même si** + mệnh đề",
+        "**Même si** je suis inscrit sur les listes, je ne vote plus."
+       ],
+       [
+        "**mais**",
+        "Je m'intéresse à la politique **mais** je ne vote pas."
+       ],
+       [
+        "**pourtant**",
+        "Je m'intéresse à la politique, **pourtant** je ne vote pas."
+       ]
+      ]
+     }
+    },
+    {
+     "h": "2. Ghi nhớ",
+     "p": [
+      "**même si** = dù cho, đi với thì chỉ định (không dùng subjonctif).",
+      "**pourtant** = vậy mà, thế nhưng; thường đứng đầu vế thứ hai.",
+      ":idea: **contrairement à** + le/les → **contrairement au / aux**: *contrairement aux autres pays*."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2.grammar.cequi_ceque",
+   "title_vi": "Ce qui, ce que",
+   "title_fr": "Ce qui, ce que",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Nghĩa",
+     "p": [
+      "**ce qui / ce que** = **la chose qui / que** (điều mà, cái mà). **ce** là đại từ trung tính."
+     ],
+     "table": {
+      "head": [
+       "",
+       "Vai trò của ce",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "**ce qui**",
+        "chủ ngữ của động từ sau",
+        "**Ce qui** m'énerve, c'est le bruit."
+       ],
+       [
+        "**ce que / ce qu'**",
+        "bổ ngữ (COD) của động từ sau",
+        "Il y a une différence entre **ce qu'**ils disent et **ce qu'**ils font."
+       ]
+      ]
+     }
+    },
+    {
+     "h": "2. Ce thay cho một ý, một câu",
+     "p": [
+      "*J'ai oublié de m'inscrire à la mairie,* **ce qui** *m'a empêché de voter.* (ce = việc tôi quên đăng ký)",
+      ":idea: Mẹo: theo sau là **động từ** → ce qui; theo sau là **chủ ngữ** (il, on, je…) → ce que."
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.opposition.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.opposition",
+   "demo": true,
+   "prompt_vi": "Ví dụ: … à mes amis, j'ai gardé la nationalité brésilienne.",
+   "answers": [
+    "Contrairement",
+    "contrairement"
+   ],
+   "explain": "**Contrairement à** + danh từ: trái với."
+  },
+  {
+   "id": "a2.ex.opposition.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.opposition",
+   "demo": true,
+   "prompt_vi": "Ví dụ: … si je suis toujours inscrit sur les listes, je ne vote plus.",
+   "answers": [
+    "Même",
+    "même"
+   ],
+   "explain": "**Même si** + mệnh đề: dù cho."
+  },
+  {
+   "id": "a2.ex.opposition.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.opposition",
+   "prompt_vi": "Bài 3a (ghép, đáp án sách 1d): J'ai toujours voté pour exprimer mes choix politiques. …, je trouve que le monde politique va mal.",
+   "answers": [
+    "Pourtant",
+    "pourtant"
+   ],
+   "explain": "Đáp án sách: *1d*: **Pourtant**, *je trouve que le monde politique va mal depuis plusieurs années.*"
+  },
+  {
+   "id": "a2.ex.opposition.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.opposition",
+   "prompt_vi": "Bài 3a (2b): C'est vrai que la politique m'énerve très souvent. …, selon moi, c'est vraiment important de s'exprimer en votant.",
+   "answers": [
+    "Mais",
+    "mais"
+   ],
+   "explain": "Đáp án sách: *2b*: **Mais**, *selon moi…*"
+  },
+  {
+   "id": "a2.ex.opposition.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.opposition",
+   "prompt_vi": "Bài 3 (1e): Contrairement à son mari, elle … la politique.",
+   "answers": [
+    "adore"
+   ],
+   "explain": "Đáp án sách: *1e*: *Contrairement à son mari,* **elle adore** *la politique*."
+  },
+  {
+   "id": "a2.ex.opposition.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.opposition",
+   "prompt_vi": "Bài 3 (2a): Les gens pensent que la politique a des conséquences sur leur vie ; …, beaucoup ne votent pas.",
+   "answers": [
+    "pourtant"
+   ],
+   "wrong": {
+    "même si": {
+     "kind": "grammar",
+     "why": "Đứng đầu vế thứ hai để nói « vậy mà » dùng pourtant."
+    }
+   },
+   "explain": "Đáp án sách: *2a*: **pourtant**, *beaucoup ne votent pas*."
+  },
+  {
+   "id": "a2.ex.opposition.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.opposition",
+   "prompt_vi": "Bài 3 (3c): Elles ont voulu s'inscrire sur les listes électorales, … c'était trop tard.",
+   "answers": [
+    "mais"
+   ],
+   "explain": "Đáp án sách: *3c*: **mais** *c'était trop tard*."
+  },
+  {
+   "id": "a2.ex.opposition.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.opposition",
+   "prompt_vi": "Bài 3 (4b): … je vote régulièrement, il y a selon moi un vrai problème de politique en France.",
+   "answers": [
+    "Même si",
+    "même si"
+   ],
+   "wrong": {
+    "contrairement à": {
+     "kind": "grammar",
+     "why": "Trước một mệnh đề (je vote…) dùng même si, không dùng contrairement à."
+    }
+   },
+   "explain": "Đáp án sách: *4b*: **Même si** *je vote régulièrement…*"
+  },
+  {
+   "id": "a2.ex.opposition.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.opposition",
+   "prompt_vi": "Bài 3 (5d): Nous habitons au moins six mois par an ici ; …, nous ne pouvons toujours pas nous inscrire.",
+   "answers": [
+    "pourtant"
+   ],
+   "explain": "Đáp án sách: *5d*: **pourtant**, *nous ne pouvons toujours pas nous inscrire*."
+  },
+  {
+   "id": "a2.ex.opposition.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.opposition",
+   "prompt_vi": "Trang web: … à d'autres pays, le vote n'est pas obligatoire en France. (contrairement à + d'autres)",
+   "answers": [
+    "Contrairement",
+    "contrairement"
+   ],
+   "explain": "Trang web: *Le vote n'est pas obligatoire en France* **contrairement** *à d'autres pays.*"
+  },
+  {
+   "id": "a2.ex.opposition.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.opposition",
+   "prompt_vi": "Micro-trottoir: Les gouvernements changent … les problèmes restent les mêmes.",
+   "answers": [
+    "mais"
+   ],
+   "explain": "Lời người thứ năm: *Les gouvernements changent* **mais** *les problèmes restent les mêmes.*"
+  },
+  {
+   "id": "a2.ex.opposition.10",
+   "topic": "verbs",
+   "grammar": "a2.grammar.opposition",
+   "prompt_vi": "Bài 3b: liệt kê bốn từ chỉ đối lập trong bài 3a (cách nhau bằng dấu phẩy)",
+   "answers": [
+    "pourtant, mais, même si, contrairement",
+    "pourtant mais même si contrairement",
+    "pourtant, mais, même si, contrairement à"
+   ],
+   "explain": "Đáp án sách: **pourtant, mais, même si, contrairement**."
+  },
+  {
+   "id": "a2.ex.cequi_ceque.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cequi_ceque",
+   "demo": true,
+   "prompt_vi": "Ví dụ: Il y a une différence entre … ils disent et … ils font.",
+   "answers": [
+    "ce qu', ce qu'",
+    "ce qu' ce qu'"
+   ],
+   "wrong": {
+    "ce qui, ce qui": {
+     "kind": "grammar",
+     "why": "Sau là chủ ngữ ils nên dùng ce que (ce qu')."
+    }
+   },
+   "explain": "Sau là chủ ngữ **ils** → **ce que**, trước nguyên âm → **ce qu'**."
+  },
+  {
+   "id": "a2.ex.cequi_ceque.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cequi_ceque",
+   "demo": true,
+   "prompt_vi": "Ví dụ: J'ai oublié de m'inscrire, … m'a empêché de voter.",
+   "answers": [
+    "ce qui"
+   ],
+   "wrong": {
+    "ce que": {
+     "kind": "grammar",
+     "why": "Sau là động từ (m'a empêché) nên dùng ce qui."
+    }
+   },
+   "explain": "**ce** = việc quên đăng ký, là chủ ngữ của *a empêché* → **ce qui**."
+  },
+  {
+   "id": "a2.ex.cequi_ceque.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cequi_ceque",
+   "prompt_vi": "Bài 4: … est terrible avec les hommes politiques, c'est qu'il y a toujours une différence…",
+   "answers": [
+    "Ce qui",
+    "ce qui"
+   ],
+   "wrong": {
+    "ce que": {
+     "kind": "grammar",
+     "why": "Theo sau là động từ est, cần ce qui."
+    }
+   },
+   "explain": "Đáp án sách: **Ce qui** *est terrible* (chủ ngữ của est)."
+  },
+  {
+   "id": "a2.ex.cequi_ceque.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cequi_ceque",
+   "prompt_vi": "Bài 4: … une différence entre … ils disent",
+   "answers": [
+    "ce qu'"
+   ],
+   "wrong": {
+    "ce que": {
+     "kind": "spelling",
+     "why": "que thành qu' trước nguyên âm i."
+    }
+   },
+   "explain": "Đáp án sách: **ce qu'***ils disent*."
+  },
+  {
+   "id": "a2.ex.cequi_ceque.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cequi_ceque",
+   "prompt_vi": "Bài 4: … et … ils font.",
+   "answers": [
+    "ce qu'"
+   ],
+   "explain": "Đáp án sách: **ce qu'***ils font*."
+  },
+  {
+   "id": "a2.ex.cequi_ceque.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cequi_ceque",
+   "prompt_vi": "Bài 4: Avant les élections, tout … ils écrivent sur leur programme est magnifique.",
+   "answers": [
+    "ce qu'"
+   ],
+   "explain": "Đáp án sách: *tout* **ce qu'***ils écrivent*."
+  },
+  {
+   "id": "a2.ex.cequi_ceque.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cequi_ceque",
+   "prompt_vi": "Bài 4: Tout … je sais en tout cas maintenant, c'est que je n'irai plus voter.",
+   "answers": [
+    "ce que"
+   ],
+   "wrong": {
+    "ce qui": {
+     "kind": "grammar",
+     "why": "Sau là chủ ngữ je, cần ce que."
+    }
+   },
+   "explain": "Đáp án sách: *Tout* **ce que** *je sais*."
+  },
+  {
+   "id": "a2.ex.cequi_ceque.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cequi_ceque",
+   "prompt_vi": "Bài 4: … ne changera rien, de toute façon.",
+   "answers": [
+    "Ce qui",
+    "ce qui"
+   ],
+   "explain": "Đáp án sách: **Ce qui** *ne changera rien* (ce = việc không đi bầu nữa)."
+  },
+  {
+   "id": "a2.ex.cequi_ceque.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cequi_ceque",
+   "prompt_vi": "Bảng ngữ pháp: ce qui / ce que nghĩa là la chose … / la chose …",
+   "answers": [
+    "qui, que",
+    "qui que",
+    "qui / que"
+   ],
+   "explain": "Bảng ngữ pháp: *Ce qui/ce que signifient* **la chose qui/que**."
+  },
+  {
+   "id": "a2.ex.cequi_ceque.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cequi_ceque",
+   "prompt_vi": "Điền ce qui hoặc ce que: Dis-moi … tu penses.",
+   "answers": [
+    "ce que"
+   ],
+   "explain": "Sau là chủ ngữ **tu** → **ce que**."
+  },
+  {
+   "id": "a2.ex.cequi_ceque.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cequi_ceque",
+   "prompt_vi": "Điền ce qui hoặc ce que: … m'intéresse, c'est la politique locale.",
+   "answers": [
+    "Ce qui",
+    "ce qui"
+   ],
+   "explain": "Sau là động từ **m'intéresse** → **ce qui**."
+  },
+  {
+   "id": "a2.ex.cequi_ceque.10",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cequi_ceque",
+   "prompt_vi": "Leçon 35 (sách giáo viên): Vous ne pensez pas que c'est un peu excessif … vous dites là ?",
+   "answers": [
+    "ce que"
+   ],
+   "explain": "*c'est un peu excessif* **ce que** *vous dites là* (sau là chủ ngữ vous)."
+  },
+  {
+   "id": "a2.ex.cequi_ceque.11",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cequi_ceque",
+   "prompt_vi": "Điền: Elle vote régulièrement, … me fait plaisir.",
+   "answers": [
+    "ce qui"
+   ],
+   "explain": "**ce** = việc cô ấy đi bầu đều, chủ ngữ của *fait* → **ce qui**."
+  },
+  {
+   "id": "a2.ex.l34.r1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "r1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: chủ đề của trang web là gì? (a bầu cử của người nước ngoài, b đăng ký danh sách cử tri, c đổi địa chỉ)",
+   "answers": [
+    "b"
+   ],
+   "explain": "Đáp án sách: **b** l'inscription sur les listes électorales."
+  },
+  {
+   "id": "a2.ex.l34.r1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "r1",
+   "prompt_vi": "a. Đăng ký danh sách cử tri làm ở tòa thị chính. (vrai / faux)",
+   "answers": [
+    "vrai"
+   ],
+   "explain": "Đáp án sách: **vrai**: *déposer votre demande en mairie*."
+  },
+  {
+   "id": "a2.ex.l34.r1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "r1",
+   "prompt_vi": "b. Phải đăng ký vào tháng Mười hai.",
+   "answers": [
+    "faux"
+   ],
+   "explain": "Đáp án sách: **faux**: *à tout moment de l'année*."
+  },
+  {
+   "id": "a2.ex.l34.r1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "r1",
+   "prompt_vi": "c. Có thể bầu ngay sau khi đăng ký.",
+   "answers": [
+    "faux"
+   ],
+   "explain": "Đáp án sách: **faux**: đăng ký trước 31/12 thì bầu được **năm sau**."
+  },
+  {
+   "id": "a2.ex.l34.r1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "r1",
+   "prompt_vi": "d. Người dưới 18 tuổi không được đăng ký.",
+   "answers": [
+    "vrai"
+   ],
+   "explain": "Đáp án sách: **vrai**: *Il faut être majeur*."
+  },
+  {
+   "id": "a2.ex.l34.r1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "r1",
+   "prompt_vi": "e. Người nước ngoài được bầu.",
+   "answers": [
+    "faux"
+   ],
+   "explain": "Đáp án sách: **faux**: *de nationalité française*."
+  },
+  {
+   "id": "a2.ex.l34.r1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "r1",
+   "prompt_vi": "f. Chỉ phải đăng ký lại khi chuyển nhà.",
+   "answers": [
+    "vrai"
+   ],
+   "explain": "Đáp án sách: **vrai**: không cần đăng ký lại mỗi năm, nhưng chuyển nhà thì phải."
+  },
+  {
+   "id": "a2.ex.l34.r1.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "r1",
+   "prompt_vi": "g. Ở Pháp, đi bầu là bắt buộc.",
+   "answers": [
+    "faux"
+   ],
+   "explain": "Đáp án sách: **faux**: *Le vote n'est pas obligatoire en France*."
+  },
+  {
+   "id": "a2.ex.l34.r1.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "r1",
+   "prompt_vi": "Phải sống ở xã ít nhất bao nhiêu tháng mỗi năm?",
+   "answers": [
+    "six",
+    "6",
+    "six mois",
+    "6 mois"
+   ],
+   "explain": "*habiter dans la commune au moins* **six mois** *par an*."
+  },
+  {
+   "id": "a2.ex.l34.b2.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "b2",
+   "demo": true,
+   "prompt_vi": "Ví dụ: những người nào đã đăng ký danh sách cử tri? (ghi số người, ví dụ 1 2)",
+   "answers": [
+    "1 3 5",
+    "1, 3, 5",
+    "1,3,5",
+    "135"
+   ],
+   "explain": "Đáp án sách: **người 1, 3, 5**."
+  },
+  {
+   "id": "a2.ex.l34.b2.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "b2",
+   "prompt_vi": "Vì sao người 1 luôn đi bầu? pour exprimer mes choix …",
+   "answers": [
+    "politiques"
+   ],
+   "explain": "Đáp án sách: *pour exprimer mes choix* **politiques**."
+  },
+  {
+   "id": "a2.ex.l34.b2.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "b2",
+   "prompt_vi": "Người 3 nghĩ gì? c'est vraiment important de s'exprimer en …",
+   "answers": [
+    "votant"
+   ],
+   "explain": "Đáp án sách: *c'est vraiment important de s'exprimer en* **votant**."
+  },
+  {
+   "id": "a2.ex.l34.b2.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "b2",
+   "prompt_vi": "Vì sao người 4 chưa đăng ký? Cô ấy đã … năm ngoái và quên đăng ký.",
+   "answers": [
+    "déménagé",
+    "chuyển nhà"
+   ],
+   "explain": "Đáp án sách: *J'ai* **déménagé** *l'année dernière et j'ai oublié de m'inscrire*."
+  },
+  {
+   "id": "a2.ex.l34.b2.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "b2",
+   "prompt_vi": "Vì sao người 6 không bầu được? Cô ấy vẫn giữ quốc tịch …",
+   "answers": [
+    "brésilienne",
+    "Brésil",
+    "Brazil"
+   ],
+   "explain": "Đáp án sách: *J'ai gardé la nationalité* **brésilienne**."
+  },
+  {
+   "id": "a2.ex.l34.b2.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "b2",
+   "prompt_vi": "Người 2 nói chính khách cánh tả và cánh hữu ra sao? Ils sont tous les …",
+   "answers": [
+    "mêmes",
+    "même"
+   ],
+   "explain": "Đáp án sách: *ils sont tous les* **mêmes**… *Ils ne pensent qu'à leur carrière*."
+  },
+  {
+   "id": "a2.ex.l34.b2.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "b2",
+   "prompt_vi": "Vì sao người 5 không đi bầu nữa? Les gouvernements changent mais les … restent les mêmes.",
+   "answers": [
+    "problèmes"
+   ],
+   "explain": "Đáp án sách: *les* **problèmes** *restent les mêmes*."
+  },
+  {
+   "id": "a2.ex.l34.b2.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "b2",
+   "prompt_vi": "Bài 3a: ghép 3 « Même si je suis toujours inscrit sur les listes, » với a, b, c hay d?",
+   "answers": [
+    "c"
+   ],
+   "explain": "Đáp án sách: **1d, 2b, 3c, 4a**: *3c je ne vote plus*."
+  },
+  {
+   "id": "a2.ex.l34.p1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "p1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: « Au contraire ! » trong ví dụ của sách nghĩa là gì? (a Ce n'est pas du tout ça, vous vous trompez ! b Je suis d'accord.)",
+   "answers": [
+    "a"
+   ],
+   "explain": "Sách: *Au contraire !* → *Ce n'est pas du tout ça, vous vous trompez !*"
+  },
+  {
+   "id": "a2.ex.l34.p1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "p1",
+   "prompt_vi": "Nghe câu 1 « Oui, même si c'est difficile ! »: chọn nghĩa a hay b",
+   "answers": [
+    "a"
+   ],
+   "explain": "Đáp án sách: **1a**: Même si c'est difficile, il faut le faire ! (khuyến khích)"
+  },
+  {
+   "id": "a2.ex.l34.p1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "p1",
+   "prompt_vi": "Nghe câu 2 « Non ! »: chọn nghĩa a hay b",
+   "answers": [
+    "a"
+   ],
+   "explain": "Đáp án sách: **2a**: Je ne suis pas d'accord ! (không đồng ý)"
+  },
+  {
+   "id": "a2.ex.l34.p1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "p1",
+   "prompt_vi": "Nghe câu 3 « Au contraire ! »: chọn nghĩa a hay b",
+   "answers": [
+    "b"
+   ],
+   "explain": "Đáp án sách: **3b**: Ça ne me dérange pas, ça me fait plaisir ! (vui lòng)"
+  },
+  {
+   "id": "a2.ex.l34.p1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "p1",
+   "prompt_vi": "Nghe câu 4 « Mais non ! »: chọn nghĩa a hay b",
+   "answers": [
+    "a"
+   ],
+   "explain": "Đáp án sách: **4a**: Je te rassure, il n'y a pas de problème. (trấn an)"
+  },
+  {
+   "id": "a2.ex.l34.p1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.34",
+   "set": "p1",
+   "prompt_vi": "Nghe câu 5 « Pourtant on est nombreux ! »: chọn nghĩa a hay b",
+   "answers": [
+    "a"
+   ],
+   "explain": "Đáp án sách: **5a**: On devrait arriver à changer les choses. (khích lệ)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.election",
+   "fr": "élection",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "cuộc bầu cử",
+   "example": {
+    "fr": "avant les élections",
+    "vi": "trước bầu cử"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L34"
+  },
+  {
+   "id": "a2.vocab.electoral",
+   "fr": "électoral",
+   "pos": "adj",
+   "vi": "thuộc bầu cử",
+   "example": {
+    "fr": "les listes électorales",
+    "vi": "danh sách cử tri"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L34"
+  },
+  {
+   "id": "a2.vocab.inscription",
+   "fr": "inscription",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "sự đăng ký",
+   "example": {
+    "fr": "une demande d'inscription",
+    "vi": "đơn đăng ký"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L34"
+  },
+  {
+   "id": "a2.vocab.vote",
+   "fr": "vote",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "việc bỏ phiếu",
+   "example": {
+    "fr": "Le vote n'est pas obligatoire.",
+    "vi": "Đi bầu không bắt buộc."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L34"
+  },
+  {
+   "id": "a2.vocab.commune",
+   "fr": "commune",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "xã, đơn vị hành chính",
+   "example": {
+    "fr": "habiter dans la commune",
+    "vi": "sống ở xã"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L34"
+  },
+  {
+   "id": "a2.vocab.condition",
+   "fr": "condition",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "điều kiện",
+   "example": {
+    "fr": "les conditions à remplir",
+    "vi": "các điều kiện cần đáp ứng"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L34"
+  },
+  {
+   "id": "a2.vocab.majeur",
+   "fr": "majeur",
+   "pos": "adj",
+   "vi": "đủ tuổi thành niên",
+   "example": {
+    "fr": "Il faut être majeur.",
+    "vi": "Phải đủ tuổi thành niên."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L34"
+  },
+  {
+   "id": "a2.vocab.courrier",
+   "fr": "courrier",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "thư từ",
+   "example": {
+    "fr": "les courriers de la mairie",
+    "vi": "thư của tòa thị chính"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L34"
+  },
+  {
+   "id": "a2.vocab.pourtant",
+   "fr": "pourtant",
+   "pos": "adv",
+   "vi": "vậy mà, thế nhưng",
+   "example": {
+    "fr": "Pourtant, je ne vote pas.",
+    "vi": "Thế nhưng tôi không đi bầu."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L34"
+  },
+  {
+   "id": "a2.vocab.contrairement",
+   "fr": "contrairement à",
+   "pos": "prep",
+   "vi": "trái với, khác với",
+   "example": {
+    "fr": "contrairement à mes amis",
+    "vi": "khác với bạn bè tôi"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L34"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.voter",
+   "inf": "voter",
+   "vi": "bỏ phiếu",
+   "examples": {
+    "present": {
+     "fr": "Je vote régulièrement.",
+     "vi": "Tôi đi bầu đều."
+    },
+    "futur_proche": {
+     "fr": "Tu vas voter dimanche ?",
+     "vi": "Chủ nhật bạn đi bầu chứ?"
+    },
+    "passe_compose": {
+     "fr": "J'ai toujours voté.",
+     "vi": "Tôi luôn đi bầu."
+    },
+    "imparfait": {
+     "fr": "Il votait à chaque élection.",
+     "vi": "Ông ấy từng bầu mọi kỳ."
+    },
+    "futur_simple": {
+     "fr": "Nous voterons l'année prochaine.",
+     "vi": "Năm sau chúng tôi sẽ bầu."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "vote",
+     "tu": "votes",
+     "il": "vote",
+     "nous": "votons",
+     "vous": "votez",
+     "ils": "votent"
+    },
+    "passe_compose": {
+     "je": "ai voté",
+     "tu": "as voté",
+     "il": "a voté",
+     "nous": "avons voté",
+     "vous": "avez voté",
+     "ils": "ont voté"
+    },
+    "imparfait": {
+     "je": "votais",
+     "tu": "votais",
+     "il": "votait",
+     "nous": "votions",
+     "vous": "votiez",
+     "ils": "votaient"
+    },
+    "futur_simple": {
+     "je": "voterai",
+     "tu": "voteras",
+     "il": "votera",
+     "nous": "voterons",
+     "vous": "voterez",
+     "ils": "voteront"
+    },
+    "futur_proche": {
+     "je": "vais voter",
+     "tu": "vas voter",
+     "il": "va voter",
+     "nous": "allons voter",
+     "vous": "allez voter",
+     "ils": "vont voter"
+    }
+   },
+   "pp": "voté",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.sinscrire",
+   "inf": "s'inscrire",
+   "vi": "đăng ký",
+   "examples": {
+    "present": {
+     "fr": "Je m'inscris à la mairie.",
+     "vi": "Tôi đăng ký ở tòa thị chính."
+    },
+    "futur_proche": {
+     "fr": "Elle va s'inscrire avant fin décembre.",
+     "vi": "Cô ấy sẽ đăng ký trước cuối tháng 12."
+    },
+    "passe_compose": {
+     "fr": "J'ai oublié de m'inscrire.",
+     "vi": "Tôi quên đăng ký."
+    },
+    "imparfait": {
+     "fr": "Ils s'inscrivaient chaque année.",
+     "vi": "Họ từng đăng ký mỗi năm."
+    },
+    "futur_simple": {
+     "fr": "Vous vous inscrirez en ligne.",
+     "vi": "Bạn sẽ đăng ký trên mạng."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "m'inscris",
+     "tu": "t'inscris",
+     "il": "s'inscrit",
+     "nous": "nous inscrivons",
+     "vous": "vous inscrivez",
+     "ils": "s'inscrivent"
+    },
+    "passe_compose": {
+     "je": "me suis inscrit",
+     "tu": "t'es inscrit",
+     "il": "s'est inscrit",
+     "nous": "nous sommes inscrits",
+     "vous": "vous êtes inscrits",
+     "ils": "se sont inscrits"
+    },
+    "imparfait": {
+     "je": "m'inscrivais",
+     "tu": "t'inscrivais",
+     "il": "s'inscrivait",
+     "nous": "nous inscrivions",
+     "vous": "vous inscriviez",
+     "ils": "s'inscrivaient"
+    },
+    "futur_simple": {
+     "je": "m'inscrirai",
+     "tu": "t'inscriras",
+     "il": "s'inscrira",
+     "nous": "nous inscrirons",
+     "vous": "vous inscrirez",
+     "ils": "s'inscriront"
+    },
+    "futur_proche": {
+     "je": "vais m'inscrire",
+     "tu": "vas t'inscrire",
+     "il": "va s'inscrire",
+     "nous": "allons nous inscrire",
+     "vous": "allez vous inscrire",
+     "ils": "vont s'inscrire"
+    }
+   },
+   "pp": "inscrit",
+   "aux": "etre",
+   "reflexive": true,
+   "sort": "inscrire"
+  },
+  {
+   "id": "a2.verb.déménager",
+   "inf": "déménager",
+   "vi": "chuyển nhà",
+   "examples": {
+    "present": {
+     "fr": "Nous déménageons en mai.",
+     "vi": "Tháng Năm chúng tôi chuyển nhà."
+    },
+    "futur_proche": {
+     "fr": "Ils vont déménager à Lyon.",
+     "vi": "Họ sắp chuyển đến Lyon."
+    },
+    "passe_compose": {
+     "fr": "J'ai déménagé l'année dernière.",
+     "vi": "Năm ngoái tôi chuyển nhà."
+    },
+    "imparfait": {
+     "fr": "On déménageait souvent.",
+     "vi": "Hồi đó nhà tôi hay chuyển."
+    },
+    "futur_simple": {
+     "fr": "Tu déménageras quand ?",
+     "vi": "Khi nào bạn chuyển nhà?"
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "déménage",
+     "tu": "déménages",
+     "il": "déménage",
+     "nous": "déménageons",
+     "vous": "déménagez",
+     "ils": "déménagent"
+    },
+    "passe_compose": {
+     "je": "ai déménagé",
+     "tu": "as déménagé",
+     "il": "a déménagé",
+     "nous": "avons déménagé",
+     "vous": "avez déménagé",
+     "ils": "ont déménagé"
+    },
+    "imparfait": {
+     "je": "déménageais",
+     "tu": "déménageais",
+     "il": "déménageait",
+     "nous": "déménagions",
+     "vous": "déménagiez",
+     "ils": "déménageaient"
+    },
+    "futur_simple": {
+     "je": "déménagerai",
+     "tu": "déménageras",
+     "il": "déménagera",
+     "nous": "déménagerons",
+     "vous": "déménagerez",
+     "ils": "déménageront"
+    },
+    "futur_proche": {
+     "je": "vais déménager",
+     "tu": "vas déménager",
+     "il": "va déménager",
+     "nous": "allons déménager",
+     "vous": "allez déménager",
+     "ils": "vont déménager"
+    }
+   },
+   "pp": "déménagé",
+   "aux": "avoir"
+  }
+ ]
+}

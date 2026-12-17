@@ -1,0 +1,1078 @@
+{
+ "lesson": {
+  "id": "a2.lesson.33",
+  "tag": "Leçon 33 (Taxi 2!)",
+  "title_vi": "Leçon 33 (Taxi 2!): Hạnh phúc là gì?",
+  "title_fr": "Leçon 33 : C'est quoi le bonheur ?",
+  "minutes": 80,
+  "summary": "Cuộc điều tra **Réussir sa vie** của tạp chí Capital: với người Pháp, gia đình hạnh phúc và bạn thật quan trọng nhất. E-mail của Marina từ Ấn Độ, phỏng vấn Zidane. Ngữ pháp: **lời nói gián tiếp ở hiện tại**. Phát âm: **nhóm nhịp**.",
+  "goals": [
+   "Hiểu kết quả một cuộc điều tra",
+   "Thuật lại lời người khác",
+   "Đổi đại từ khi thuật lại",
+   "Nói về điều quan trọng trong đời",
+   "Chia câu thành nhóm nhịp"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Khởi động: các nhân vật nổi tiếng",
+    "say": [
+     "**Bài 1b**, đáp án sách: **1d** Jamel Debbouze (giải trí), **2e** Nicolas Sarkozy (chính trị), **3b** Nicolas Hulot (môi trường), **4c** Zinedine Zidane (thể thao), **5a** Sœur Emmanuelle (tôn giáo).",
+     "Cuộc điều tra CSA cho tạp chí Capital (tháng 6/2007): *Theo bạn, điều gì quan trọng nhất để có một cuộc đời thành công?*"
+    ],
+    "lines": [
+     {
+      "who": "Điều tra",
+      "fr": "Vivre en conformité avec des principes moraux : 32",
+      "vi": "Sống đúng với các nguyên tắc đạo đức: 32"
+     },
+     {
+      "who": "Điều tra",
+      "fr": "Avoir du temps libre pour pouvoir profiter de la vie : 31",
+      "vi": "Có thời gian rảnh để tận hưởng cuộc sống: 31"
+     },
+     {
+      "who": "Điều tra",
+      "fr": "Faire une belle carrière professionnelle : 25",
+      "vi": "Có sự nghiệp đẹp: 25"
+     },
+     {
+      "who": "Điều tra",
+      "fr": "Être amoureux : 21. Avoir de l'argent : 21. Devenir célèbre : 1",
+      "vi": "Đang yêu: 21. Có tiền: 21. Trở nên nổi tiếng: 1"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.33",
+     "set": "b1"
+    }
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: Réussir sa vie",
+    "say": [
+     "Chuyên mục radio của **Antoine** về cuộc điều tra *Réussir sa vie*. Đáp án sách bài 3: (a) **avoir une famille heureuse**, (b) **avoir de vrais amis**, (c) **Sœur Emmanuelle**, (d) **Nicolas Sarkozy**, (e) **Zinedine Zidane**.",
+     "Bài 4: radio nói thêm **sống đúng nguyên tắc đạo đức** và **có thời gian rảnh**. Zidane ở top 5 vì *il a une famille, des amis, de l'argent et une belle carrière*."
+    ],
+    "audios": [
+     {
+      "label": "Réussir sa vie",
+      "audio": "a2/l33/c2-29.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Người dẫn",
+      "fr": "Alors Antoine, de quoi allez-vous nous parler ce matin ?",
+      "vi": "Antoine này, sáng nay anh nói với chúng tôi về chuyện gì?"
+     },
+     {
+      "who": "Antoine",
+      "fr": "De réussite… Le magazine Capital publie cette semaine les résultats d'une enquête intitulée « Réussir sa vie ».",
+      "vi": "Về thành công… Tuần này tạp chí Capital đăng kết quả cuộc điều tra mang tên « Thành công trong cuộc đời »."
+     },
+     {
+      "who": "Người dẫn",
+      "fr": "Et alors, qu'est-ce qu'il faut faire pour ça ?",
+      "vi": "Vậy phải làm gì để được như thế?"
+     },
+     {
+      "who": "Antoine",
+      "fr": "Eh bien, si on demande aux Français ce qui est le plus important selon eux pour avoir une vie réussie, ils répondent que c'est d'abord d'avoir une famille heureuse et ensuite de vrais amis.",
+      "vi": "Nếu hỏi người Pháp điều gì quan trọng nhất để có cuộc đời thành công, họ trả lời trước hết là có gia đình hạnh phúc, sau đó là có bạn thật."
+     },
+     {
+      "who": "Antoine",
+      "fr": "Parmi les autres réponses, il y a aussi deux choses importantes : vivre en conformité avec ses principes moraux et avoir du temps libre pour profiter de la vie.",
+      "vi": "Trong các câu trả lời khác còn có hai điều quan trọng: sống đúng nguyên tắc đạo đức và có thời gian rảnh để tận hưởng cuộc sống."
+     },
+     {
+      "who": "Người dẫn",
+      "fr": "Je crois qu'on demande également aux Français de citer des personnalités, c'est ça ?",
+      "vi": "Hình như người ta cũng nhờ người Pháp kể tên vài nhân vật, đúng không?"
+     },
+     {
+      "who": "Antoine",
+      "fr": "Oui, exactement, dans cette enquête, on leur demande quelles sont les personnalités qui symbolisent le mieux la réussite, selon eux. C'est très intéressant parce que les deux premiers sont très différents : Sœur Emmanuelle et Nicolas Sarkozy. Une religieuse et un homme politique.",
+      "vi": "Đúng vậy, người ta hỏi họ nhân vật nào tượng trưng rõ nhất cho thành công. Thú vị ở chỗ hai người đầu rất khác nhau: Sœur Emmanuelle và Nicolas Sarkozy. Một nữ tu và một chính khách."
+     },
+     {
+      "who": "Antoine",
+      "fr": "Les Français citent aussi Zidane parmi les cinq premières personnalités. C'est normal, il a une famille, des amis, les Bleus, il a de l'argent et il a fait une belle carrière professionnelle.",
+      "vi": "Người Pháp cũng kể Zidane trong năm người đầu. Cũng phải thôi, anh ấy có gia đình, bạn bè (đội tuyển Les Bleus), có tiền và có sự nghiệp đẹp."
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Ngữ pháp: lời nói gián tiếp",
+    "say": [
+     "**Bài 2**, đáp án sách: câu hỏi được thuật lại bằng *on demande* **ce qui**…, *on demande* **de** *citer*…, *on leur demande* **quelles sont**…; câu trả lời bằng *ils* **répondent que**…, *les Français* **citent**…",
+     "Khẳng định → **dire que**; hỏi có/không → **demander si**; qu'est-ce que → **ce que**; mệnh lệnh → **demander de** + nguyên mẫu. Đổi đại từ, giữ nguyên thì."
+    ],
+    "grammar": "a2.grammar.discours_indirect",
+    "practice": {
+     "grammar": "a2.grammar.discours_indirect"
+    }
+   },
+   {
+    "id": "s3",
+    "title": "Viết: Aide humanitaire",
+    "say": [
+     "**Bài 3**: đọc e-mail của **Marina** gửi bố mẹ từ Ấn Độ, rồi viết thư ông **Vincent** kể lại cho em gái. Dùng *dire, raconter, préciser, indiquer, demander*."
+    ],
+    "lines": [
+     {
+      "who": "Marina",
+      "fr": "Chère maman, cher papa, après le Pakistan, je suis arrivée en Inde où j'ai déjà commencé à travailler avec les religieuses. C'est difficile mais passionnant !",
+      "vi": "Mẹ, bố thân yêu, sau Pakistan con đã đến Ấn Độ và đã bắt đầu làm việc với các nữ tu. Khó nhưng rất say mê!"
+     },
+     {
+      "who": "Marina",
+      "fr": "Je vous ai envoyé une carte du Pakistan il y a une semaine. Est-ce que vous l'avez reçue ? Et vous alors ? Qu'est-ce que vous faites en ce moment ? Vous avez des vacances bientôt ? J'attends de vos nouvelles. Grosses bises. Marina",
+      "vi": "Con đã gửi bố mẹ một tấm thiếp từ Pakistan cách đây một tuần. Bố mẹ nhận được chưa? Còn bố mẹ thì sao? Dạo này bố mẹ làm gì? Sắp được nghỉ chưa? Con chờ tin bố mẹ. Hôn thật nhiều. Marina"
+     },
+     {
+      "who": "Bài mẫu",
+      "fr": "Chère Anita, nous avons eu des nouvelles de Marina aujourd'hui. Elle nous dit qu'elle est arrivée en Inde et nous raconte qu'elle a déjà commencé à travailler avec les religieuses. Elle précise que c'est difficile mais passionnant.",
+      "vi": "Anita thân, hôm nay anh chị có tin của Marina. Nó nói đã đến Ấn Độ và kể đã bắt đầu làm việc với các nữ tu. Nó nói rõ là khó nhưng say mê."
+     },
+     {
+      "who": "Bài mẫu",
+      "fr": "Elle nous indique qu'elle nous a envoyé une carte du Pakistan la semaine dernière et nous demande si nous l'avons reçue. Elle nous demande aussi ce que nous faisons en ce moment et si nous avons bientôt des vacances. Elle nous dit qu'elle attend de nos nouvelles. Jean-Luc",
+      "vi": "Nó cho biết đã gửi anh chị một tấm thiếp từ Pakistan tuần trước và hỏi anh chị đã nhận chưa. Nó còn hỏi dạo này anh chị làm gì và có sắp được nghỉ không. Nó nói đang chờ tin anh chị. Jean-Luc"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Viết: Interview de Zidane",
+    "say": [
+     "**Bài 4**: tóm tắt bài phỏng vấn Zidane bằng lời nói gián tiếp. Bài mẫu dưới đây là đáp án của sách giáo viên."
+    ],
+    "lines": [
+     {
+      "who": "Nhà báo",
+      "fr": "Zinedine Zidane, savez-vous que vous faites partie des cinq personnalités qui ont le mieux réussi leur vie, selon les Français ?",
+      "vi": "Zinedine Zidane, anh có biết theo người Pháp, anh nằm trong năm nhân vật thành công nhất không?"
+     },
+     {
+      "who": "Zidane",
+      "fr": "Oui. Je suis très surpris !",
+      "vi": "Có. Tôi rất bất ngờ!"
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Et alors ? Qu'est-ce que cela vous fait d'être cité à côté de Sœur Emmanuelle et de Nicolas Sarkozy ?",
+      "vi": "Vậy anh thấy thế nào khi được nêu tên cạnh Sœur Emmanuelle và Nicolas Sarkozy?"
+     },
+     {
+      "who": "Zidane",
+      "fr": "Ça me fait très plaisir, bien sûr. Et, en même temps, je me sens tout petit à côté d'eux.",
+      "vi": "Tất nhiên tôi rất vui. Đồng thời tôi thấy mình thật nhỏ bé bên cạnh họ."
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Vous-même, avez-vous le sentiment que vous avez réussi ?",
+      "vi": "Chính anh có cảm thấy mình đã thành công không?"
+     },
+     {
+      "who": "Zidane",
+      "fr": "J'ai une femme et des enfants qui m'aiment. C'est une belle réussite, pour moi.",
+      "vi": "Tôi có vợ và các con yêu thương tôi. Với tôi, đó là một thành công đẹp."
+     },
+     {
+      "who": "Bài mẫu",
+      "fr": "Le journaliste demande à Zinedine Zidane s'il sait que, selon les Français, il est parmi les cinq personnalités qui ont le mieux réussi leur vie. Zidane répond que oui et précise qu'il est très surpris.",
+      "vi": "Nhà báo hỏi Zidane có biết theo người Pháp, anh nằm trong năm người thành công nhất không. Zidane trả lời có và nói rõ anh rất bất ngờ."
+     },
+     {
+      "who": "Bài mẫu",
+      "fr": "Le journaliste lui demande ce que ça lui fait d'être cité à côté de Sœur Emmanuelle et de Nicolas Sarkozy. Zidane dit que ça lui fait très plaisir et qu'en même temps il se sent tout petit à côté d'eux.",
+      "vi": "Nhà báo hỏi anh thấy thế nào khi được nêu tên cạnh Sœur Emmanuelle và Sarkozy. Zidane nói anh rất vui và đồng thời thấy mình nhỏ bé bên họ."
+     },
+     {
+      "who": "Bài mẫu",
+      "fr": "Le journaliste lui demande s'il a le sentiment d'avoir réussi. Zidane répond qu'il a une femme et des enfants qui l'aiment. Il précise que, pour lui, c'est une belle réussite.",
+      "vi": "Nhà báo hỏi anh có cảm thấy đã thành công không. Zidane trả lời anh có vợ con yêu thương mình. Anh nói rõ, với anh, đó là một thành công đẹp."
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "title": "Nói: Et vous, qu'en pensez-vous ?",
+    "say": [
+     "**Bài 5**: theo bạn, ba điều quan trọng nhất để có cuộc đời thành công là gì? Giải thích. Sau đó kể lại câu trả lời của bạn mình bằng lời gián tiếp."
+    ],
+    "lines": [
+     {
+      "who": "Trả lời mẫu",
+      "fr": "Pour moi, le plus important, c'est d'abord d'avoir une famille heureuse, ensuite d'avoir du temps libre et enfin de faire un métier intéressant.",
+      "vi": "Với tôi, quan trọng nhất trước hết là gia đình hạnh phúc, rồi có thời gian rảnh, cuối cùng là làm một nghề thú vị."
+     },
+     {
+      "who": "Kể lại",
+      "fr": "Mon voisin dit que, pour lui, le plus important, c'est d'avoir de vrais amis.",
+      "vi": "Bạn bên cạnh tôi nói với anh ấy, điều quan trọng nhất là có bạn thật."
+     }
+    ],
+    "checklist": [
+     "Mình nêu được ba điều quan trọng với mình",
+     "Mình kể lại được câu trả lời của bạn bằng dire que"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Phát âm: Question de rythme !",
+    "say": [
+     "Tiếng Pháp chia câu thành **nhóm nhịp**, nhấn **âm tiết cuối** mỗi nhóm. Giữa câu giọng **lên** (↗), cuối câu giọng **xuống** (//).",
+     "Đáp án sách: Si on demande aux Français / ce que réussir sa vie / signifie, / selon eux, / ils vous répondent / que le plus important, / c'est d'abord / d'avoir une famille heureuse, / des amis / et ensuite, / de pouvoir profiter de la vie… //"
+    ],
+    "audios": [
+     {
+      "label": "Question de rythme",
+      "audio": "a2/l33/c2-30.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Câu đọc",
+      "fr": "Si on demande aux Français ce que réussir sa vie signifie, selon eux, ils vous répondent que le plus important, c'est d'abord d'avoir une famille heureuse, des amis et, ensuite, de pouvoir profiter de la vie.",
+      "vi": "Nếu hỏi người Pháp thành công trong đời nghĩa là gì, họ trả lời quan trọng nhất trước hết là có gia đình hạnh phúc, bạn bè, rồi được tận hưởng cuộc sống."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.33",
+     "set": "p1"
+    }
+   },
+   {
+    "id": "s6",
+    "title": "Tổng kết",
+    "say": [
+     "Bài này: cuộc điều tra **Réussir sa vie** và các nhân vật nổi tiếng của Pháp; **lời nói gián tiếp ở hiện tại** (dire que, demander si, ce que, ce qui, demander de); **nhóm nhịp** khi nói."
+    ],
+    "checklist": [
+     "Mình hiểu chuyên mục radio về cuộc điều tra",
+     "Mình thuật lại được câu khẳng định, câu hỏi, mệnh lệnh",
+     "Mình đổi đúng đại từ và tính từ sở hữu",
+     "Mình chia câu dài thành nhóm nhịp"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.discours_indirect",
+   "title_vi": "Lời nói gián tiếp ở hiện tại",
+   "title_fr": "Le discours indirect au présent",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Thuật lại một câu khẳng định",
+     "p": [
+      "**dire que / répondre que / préciser que / raconter que** + mệnh đề."
+     ],
+     "table": {
+      "head": [
+       "Trực tiếp",
+       "Gián tiếp"
+      ],
+      "rows": [
+       [
+        "« Je suis très surpris. »",
+        "Il **dit qu'**il est très surpris."
+       ],
+       [
+        "« Le plus important, c'est la famille. »",
+        "Ils **répondent que** le plus important, c'est la famille."
+       ]
+      ]
+     }
+    },
+    {
+     "h": "2. Thuật lại một câu hỏi",
+     "p": [
+      "Câu hỏi có/không → **demander si** (si + il thành **s'il**). Câu hỏi có từ để hỏi → giữ từ để hỏi. **Qu'est-ce que** → **ce que**; **qu'est-ce qui** → **ce qui**."
+     ],
+     "table": {
+      "head": [
+       "Trực tiếp",
+       "Gián tiếp"
+      ],
+      "rows": [
+       [
+        "« Vous l'avez reçue ? »",
+        "Elle demande **si** nous l'avons reçue."
+       ],
+       [
+        "« Quelles personnalités symbolisent la réussite ? »",
+        "On leur demande **quelles** personnalités symbolisent la réussite."
+       ],
+       [
+        "« Qu'est-ce que vous faites ? »",
+        "Elle demande **ce que** nous faisons."
+       ],
+       [
+        "« Qu'est-ce qui est important ? »",
+        "On demande **ce qui** est important."
+       ]
+      ]
+     }
+    },
+    {
+     "h": "3. Thuật lại một yêu cầu, mệnh lệnh",
+     "p": [
+      "**dire de / demander de** + động từ nguyên mẫu: « Donnez des exemples ! » → *Il lui* **demande de donner** *des exemples.*"
+     ]
+    },
+    {
+     "h": "4. Đổi đại từ và tính từ sở hữu",
+     "p": [
+      "Đổi theo người nói: « **J'**ai pris **mon** passeport. » → *Il dit qu'***il** *a pris* **son** *passeport.* « **Vous** avez des vacances ? » → *Elle demande si* **nous** *avons des vacances.*",
+      ":idea: Ở hiện tại, thì của động từ **không đổi**."
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.discours_indirect.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.discours_indirect",
+   "demo": true,
+   "prompt_vi": "Ví dụ: « Je suis très surpris. » → Zidane dit … il est très surpris.",
+   "answers": [
+    "qu'"
+   ],
+   "wrong": {
+    "que": {
+     "kind": "spelling",
+     "why": "que thành qu' trước nguyên âm i của il."
+    }
+   },
+   "explain": "Câu khẳng định: **dire que**; que + il → **qu'il**."
+  },
+  {
+   "id": "a2.ex.discours_indirect.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.discours_indirect",
+   "demo": true,
+   "prompt_vi": "Ví dụ: « Vous avez des vacances bientôt ? » (Marina hỏi bố mẹ) → Elle nous demande … nous avons bientôt des vacances.",
+   "answers": [
+    "si"
+   ],
+   "wrong": {
+    "que": {
+     "kind": "grammar",
+     "why": "Câu hỏi có/không thuật lại bằng si, không dùng que."
+    }
+   },
+   "explain": "Câu hỏi có/không: **demander si**."
+  },
+  {
+   "id": "a2.ex.discours_indirect.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.discours_indirect",
+   "prompt_vi": "Bài 3 (sách giáo viên): « Je suis arrivée en Inde. » → Elle nous dit qu'elle … arrivée en Inde.",
+   "answers": [
+    "est"
+   ],
+   "explain": "Đáp án mẫu: *Elle nous dit qu'elle* **est** *arrivée en Inde* (thì giữ nguyên)."
+  },
+  {
+   "id": "a2.ex.discours_indirect.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.discours_indirect",
+   "prompt_vi": "Bài 3: « Je vous ai envoyé une carte du Pakistan. » → Elle nous indique qu'elle … a envoyé une carte.",
+   "answers": [
+    "nous"
+   ],
+   "wrong": {
+    "vous": {
+     "kind": "grammar",
+     "why": "Người kể lại là bố mẹ, nên vous đổi thành nous."
+    }
+   },
+   "explain": "Đáp án mẫu: *qu'elle* **nous** *a envoyé une carte*: vous (bố mẹ) → **nous** khi bố kể lại."
+  },
+  {
+   "id": "a2.ex.discours_indirect.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.discours_indirect",
+   "prompt_vi": "Bài 3: « Est-ce que vous l'avez reçue ? » → Elle nous demande … nous l'avons reçue.",
+   "answers": [
+    "si"
+   ],
+   "wrong": {
+    "ce que": {
+     "kind": "grammar",
+     "why": "Est-ce que (hỏi có/không) thuật lại bằng si."
+    }
+   },
+   "explain": "Đáp án mẫu: *et nous demande* **si** *nous l'avons reçue*."
+  },
+  {
+   "id": "a2.ex.discours_indirect.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.discours_indirect",
+   "prompt_vi": "Bài 3: « Qu'est-ce que vous faites en ce moment ? » → Elle nous demande … nous faisons en ce moment.",
+   "answers": [
+    "ce que"
+   ],
+   "wrong": {
+    "qu'est-ce que": {
+     "kind": "grammar",
+     "why": "Trong câu gián tiếp, qu'est-ce que thành ce que."
+    }
+   },
+   "explain": "Đáp án mẫu: *Elle nous demande aussi* **ce que** *nous faisons en ce moment*."
+  },
+  {
+   "id": "a2.ex.discours_indirect.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.discours_indirect",
+   "prompt_vi": "Bài 3: « J'attends de vos nouvelles. » → Elle nous dit qu'elle attend de … nouvelles.",
+   "answers": [
+    "nos"
+   ],
+   "explain": "Đáp án mẫu: *qu'elle attend de* **nos** *nouvelles* (vos → nos)."
+  },
+  {
+   "id": "a2.ex.discours_indirect.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.discours_indirect",
+   "prompt_vi": "Bài 4: « Zinedine Zidane, savez-vous que vous faites partie des cinq personnalités… ? » → Le journaliste demande à Zidane … sait que…",
+   "answers": [
+    "s'il"
+   ],
+   "wrong": {
+    "si il": {
+     "kind": "spelling",
+     "why": "si il viết thành s'il."
+    }
+   },
+   "explain": "Đáp án sách: *Le journaliste demande à Zinedine Zidane* **s'il** *sait que…* (si + il → s'il)."
+  },
+  {
+   "id": "a2.ex.discours_indirect.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.discours_indirect",
+   "prompt_vi": "Bài 4: « Qu'est-ce que cela vous fait d'être cité à côté de Sœur Emmanuelle ? » → Le journaliste lui demande … ça lui fait d'être cité…",
+   "answers": [
+    "ce que"
+   ],
+   "explain": "Đáp án sách: *Le journaliste lui demande* **ce que** *ça lui fait…*"
+  },
+  {
+   "id": "a2.ex.discours_indirect.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.discours_indirect",
+   "prompt_vi": "Bài 4: « Ça me fait très plaisir. » → Zidane dit que ça … fait très plaisir.",
+   "answers": [
+    "lui"
+   ],
+   "explain": "Đáp án sách: *Zidane dit que ça* **lui** *fait très plaisir* (me → lui)."
+  },
+  {
+   "id": "a2.ex.discours_indirect.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.discours_indirect",
+   "prompt_vi": "Bài 4: « Avez-vous le sentiment que vous avez réussi ? » → Le journaliste lui demande s'il a le sentiment … réussi. (dùng nguyên mẫu quá khứ)",
+   "answers": [
+    "d'avoir"
+   ],
+   "explain": "Đáp án sách: *s'il a le sentiment* **d'avoir** *réussi*."
+  },
+  {
+   "id": "a2.ex.discours_indirect.10",
+   "topic": "verbs",
+   "grammar": "a2.grammar.discours_indirect",
+   "prompt_vi": "Bài 4: « J'ai une femme et des enfants qui m'aiment. » → Zidane répond qu'il a une femme et des enfants qui … aiment.",
+   "answers": [
+    "l'"
+   ],
+   "explain": "Đáp án sách: *qui* **l'***aiment* (m' → l')."
+  },
+  {
+   "id": "a2.ex.discours_indirect.11",
+   "topic": "verbs",
+   "grammar": "a2.grammar.discours_indirect",
+   "prompt_vi": "Thuật lại mệnh lệnh: « Donnez des exemples ! » → Il lui demande … donner des exemples.",
+   "answers": [
+    "de"
+   ],
+   "wrong": {
+    "que": {
+     "kind": "grammar",
+     "why": "Mệnh lệnh thuật lại bằng demander de + nguyên mẫu."
+    }
+   },
+   "explain": "Bảng ngữ pháp: **demander de** + nguyên mẫu."
+  },
+  {
+   "id": "a2.ex.discours_indirect.12",
+   "topic": "verbs",
+   "grammar": "a2.grammar.discours_indirect",
+   "prompt_vi": "Transcription: « Qu'est-ce qui est le plus important pour avoir une vie réussie ? » → On demande aux Français … est le plus important.",
+   "answers": [
+    "ce qui"
+   ],
+   "wrong": {
+    "ce que": {
+     "kind": "grammar",
+     "why": "qu'est-ce qui (chủ ngữ) thành ce qui."
+    }
+   },
+   "explain": "Đáp án sách: *Si on demande aux Français* **ce qui** *est le plus important…*"
+  },
+  {
+   "id": "a2.ex.discours_indirect.13",
+   "topic": "verbs",
+   "grammar": "a2.grammar.discours_indirect",
+   "prompt_vi": "Bảng ngữ pháp: « J'ai pris mon passeport. » → Il dit qu'il a pris … passeport.",
+   "answers": [
+    "son"
+   ],
+   "explain": "Bảng ngữ pháp: *Il dit qu'il a pris* **son** *passeport* (mon → son)."
+  },
+  {
+   "id": "a2.ex.l33.b1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.33",
+   "set": "b1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: Nicolas Sarkozy thuộc lĩnh vực nào? (la religion, l'environnement, le sport, le monde du spectacle, la politique)",
+   "answers": [
+    "la politique",
+    "politique"
+   ],
+   "explain": "Đáp án sách: 2e, **la politique**."
+  },
+  {
+   "id": "a2.ex.l33.b1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.33",
+   "set": "b1",
+   "prompt_vi": "Jamel Debbouze thuộc lĩnh vực nào?",
+   "answers": [
+    "le monde du spectacle",
+    "monde du spectacle",
+    "le spectacle",
+    "spectacle"
+   ],
+   "explain": "Đáp án sách: 1d, **le monde du spectacle**."
+  },
+  {
+   "id": "a2.ex.l33.b1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.33",
+   "set": "b1",
+   "prompt_vi": "Nicolas Hulot thuộc lĩnh vực nào?",
+   "answers": [
+    "l'environnement",
+    "environnement"
+   ],
+   "explain": "Đáp án sách: 3b, **l'environnement**."
+  },
+  {
+   "id": "a2.ex.l33.b1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.33",
+   "set": "b1",
+   "prompt_vi": "Zinedine Zidane thuộc lĩnh vực nào?",
+   "answers": [
+    "le sport",
+    "sport"
+   ],
+   "explain": "Đáp án sách: 4c, **le sport**."
+  },
+  {
+   "id": "a2.ex.l33.b1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.33",
+   "set": "b1",
+   "prompt_vi": "Sœur Emmanuelle thuộc lĩnh vực nào?",
+   "answers": [
+    "la religion",
+    "religion"
+   ],
+   "explain": "Đáp án sách: 5a, **la religion**."
+  },
+  {
+   "id": "a2.ex.l33.b1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.33",
+   "set": "b1",
+   "prompt_vi": "Nghe và điền câu (a) của cuộc điều tra (78 %): avoir une … heureuse",
+   "answers": [
+    "famille"
+   ],
+   "explain": "Đáp án sách: (a) **avoir une famille heureuse**."
+  },
+  {
+   "id": "a2.ex.l33.b1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.33",
+   "set": "b1",
+   "prompt_vi": "Câu (b) (38 %): avoir de vrais …",
+   "answers": [
+    "amis"
+   ],
+   "explain": "Đáp án sách: (b) **avoir de vrais amis**."
+  },
+  {
+   "id": "a2.ex.l33.b1.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.33",
+   "set": "b1",
+   "prompt_vi": "Hai nhân vật đứng đầu (c) và (d), cùng 35 %, là Sœur Emmanuelle và …",
+   "answers": [
+    "Nicolas Sarkozy",
+    "Sarkozy"
+   ],
+   "explain": "Đáp án sách: (c) **Sœur Emmanuelle**, (d) **Nicolas Sarkozy**."
+  },
+  {
+   "id": "a2.ex.l33.b1.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.33",
+   "set": "b1",
+   "prompt_vi": "Nhân vật (e) (33 %) là ai?",
+   "answers": [
+    "Zinedine Zidane",
+    "Zidane"
+   ],
+   "explain": "Đáp án sách: (e) **Zinedine Zidane**."
+  },
+  {
+   "id": "a2.ex.l33.b1.09",
+   "topic": "verbs",
+   "lesson": "a2.lesson.33",
+   "set": "b1",
+   "prompt_vi": "Theo nhà báo, vì sao Zidane có trong năm người đầu? Ông ấy có gia đình, bạn bè (les Bleus), tiền và một … nghề nghiệp đẹp.",
+   "answers": [
+    "carrière",
+    "belle carrière"
+   ],
+   "explain": "Đáp án sách: *il a fait une belle* **carrière** *professionnelle*."
+  },
+  {
+   "id": "a2.ex.l33.p1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.33",
+   "set": "p1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: câu này được chia thành mấy nhóm nhịp? (đếm dấu /)",
+   "answers": [
+    "11",
+    "mười một"
+   ],
+   "explain": "Đáp án sách: Si on demande aux Français / ce que réussir sa vie / signifie, / selon eux, / ils vous répondent / que le plus important, / c'est d'abord / d'avoir une famille heureuse, / des amis / et ensuite, / de pouvoir profiter de la vie… // → **11** nhóm."
+  },
+  {
+   "id": "a2.ex.l33.p1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.33",
+   "set": "p1",
+   "prompt_vi": "Nhóm thứ hai là gì? Si on demande aux Français / …",
+   "answers": [
+    "ce que réussir sa vie"
+   ],
+   "explain": "Đáp án sách: *Si on demande aux Français /* **ce que réussir sa vie** */ signifie*."
+  },
+  {
+   "id": "a2.ex.l33.p1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.33",
+   "set": "p1",
+   "prompt_vi": "Trong một nhóm nhịp, âm tiết nào được nhấn? (âm tiết đầu / âm tiết cuối)",
+   "answers": [
+    "âm tiết cuối",
+    "cuối",
+    "la dernière",
+    "dernière"
+   ],
+   "explain": "Tiếng Pháp nhấn **âm tiết cuối** của mỗi nhóm: *aux Fran***çais**, *si***gnifie**."
+  },
+  {
+   "id": "a2.ex.l33.p1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.33",
+   "set": "p1",
+   "prompt_vi": "Cuối câu, giọng lên hay xuống? (lên / xuống)",
+   "answers": [
+    "xuống",
+    "descend",
+    "la voix descend"
+   ],
+   "explain": "Sách giáo viên: cuối câu **giọng xuống**, đánh hai vạch //."
+  },
+  {
+   "id": "a2.ex.l33.p1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.33",
+   "set": "p1",
+   "prompt_vi": "Giữa câu, trước dấu /, giọng thường lên hay xuống?",
+   "answers": [
+    "lên",
+    "monte",
+    "montante"
+   ],
+   "explain": "Ký hiệu ↗ trong sách: **giọng lên** để báo câu còn tiếp."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.reussite",
+   "fr": "réussite",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "sự thành công",
+   "example": {
+    "fr": "symboliser la réussite",
+    "vi": "tượng trưng cho thành công"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L33"
+  },
+  {
+   "id": "a2.vocab.carriere",
+   "fr": "carrière",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "sự nghiệp",
+   "example": {
+    "fr": "une belle carrière professionnelle",
+    "vi": "sự nghiệp đẹp"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L33"
+  },
+  {
+   "id": "a2.vocab.principe",
+   "fr": "principe",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "nguyên tắc",
+   "example": {
+    "fr": "des principes moraux",
+    "vi": "nguyên tắc đạo đức"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L33"
+  },
+  {
+   "id": "a2.vocab.conformite",
+   "fr": "conformité",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "sự phù hợp",
+   "example": {
+    "fr": "vivre en conformité avec ses principes",
+    "vi": "sống đúng nguyên tắc của mình"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L33"
+  },
+  {
+   "id": "a2.vocab.moral",
+   "fr": "moral",
+   "pos": "adj",
+   "vi": "đạo đức",
+   "example": {
+    "fr": "des principes moraux",
+    "vi": "nguyên tắc đạo đức"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L33"
+  },
+  {
+   "id": "a2.vocab.resultat",
+   "fr": "résultat",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "kết quả",
+   "example": {
+    "fr": "les résultats d'une enquête",
+    "vi": "kết quả cuộc điều tra"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L33"
+  },
+  {
+   "id": "a2.vocab.religion",
+   "fr": "religion",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "tôn giáo",
+   "example": {
+    "fr": "le domaine de la religion",
+    "vi": "lĩnh vực tôn giáo"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L33"
+  },
+  {
+   "id": "a2.vocab.religieuse",
+   "fr": "religieuse",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "nữ tu",
+   "example": {
+    "fr": "une religieuse et un homme politique",
+    "vi": "một nữ tu và một chính khách"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L33"
+  },
+  {
+   "id": "a2.vocab.parmi",
+   "fr": "parmi",
+   "pos": "prep",
+   "vi": "trong số",
+   "example": {
+    "fr": "parmi les cinq premières personnalités",
+    "vi": "trong năm nhân vật đầu"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L33"
+  },
+  {
+   "id": "a2.vocab.normal",
+   "fr": "normal",
+   "pos": "adj",
+   "vi": "bình thường, đương nhiên",
+   "example": {
+    "fr": "C'est normal.",
+    "vi": "Cũng phải thôi."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L33"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.publier",
+   "inf": "publier",
+   "vi": "đăng, xuất bản",
+   "examples": {
+    "present": {
+     "fr": "Le magazine publie une enquête.",
+     "vi": "Tạp chí đăng một cuộc điều tra."
+    },
+    "futur_proche": {
+     "fr": "Ils vont publier les résultats.",
+     "vi": "Họ sắp đăng kết quả."
+    },
+    "passe_compose": {
+     "fr": "Capital a publié cette enquête en 2007.",
+     "vi": "Capital đã đăng cuộc điều tra này năm 2007."
+    },
+    "imparfait": {
+     "fr": "Le journal publiait des sondages.",
+     "vi": "Tờ báo từng đăng các cuộc thăm dò."
+    },
+    "futur_simple": {
+     "fr": "Nous publierons l'article demain.",
+     "vi": "Ngày mai chúng tôi sẽ đăng bài."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "publie",
+     "tu": "publies",
+     "il": "publie",
+     "nous": "publions",
+     "vous": "publiez",
+     "ils": "publient"
+    },
+    "passe_compose": {
+     "je": "ai publié",
+     "tu": "as publié",
+     "il": "a publié",
+     "nous": "avons publié",
+     "vous": "avez publié",
+     "ils": "ont publié"
+    },
+    "imparfait": {
+     "je": "publiais",
+     "tu": "publiais",
+     "il": "publiait",
+     "nous": "publiions",
+     "vous": "publiiez",
+     "ils": "publiaient"
+    },
+    "futur_simple": {
+     "je": "publierai",
+     "tu": "publieras",
+     "il": "publiera",
+     "nous": "publierons",
+     "vous": "publierez",
+     "ils": "publieront"
+    },
+    "futur_proche": {
+     "je": "vais publier",
+     "tu": "vas publier",
+     "il": "va publier",
+     "nous": "allons publier",
+     "vous": "allez publier",
+     "ils": "vont publier"
+    }
+   },
+   "pp": "publié",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.symboliser",
+   "inf": "symboliser",
+   "vi": "tượng trưng",
+   "examples": {
+    "present": {
+     "fr": "Elle symbolise la réussite.",
+     "vi": "Bà ấy tượng trưng cho thành công."
+    },
+    "futur_proche": {
+     "fr": "Ce logo va symboliser notre projet.",
+     "vi": "Logo này sẽ tượng trưng cho dự án."
+    },
+    "passe_compose": {
+     "fr": "Il a symbolisé une époque.",
+     "vi": "Ông ấy đã tượng trưng cho một thời."
+    },
+    "imparfait": {
+     "fr": "Cette ville symbolisait la liberté.",
+     "vi": "Thành phố này từng tượng trưng cho tự do."
+    },
+    "futur_simple": {
+     "fr": "Cette photo symbolisera l'année.",
+     "vi": "Bức ảnh này sẽ tượng trưng cho cả năm."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "symbolise",
+     "tu": "symbolises",
+     "il": "symbolise",
+     "nous": "symbolisons",
+     "vous": "symbolisez",
+     "ils": "symbolisent"
+    },
+    "passe_compose": {
+     "je": "ai symbolisé",
+     "tu": "as symbolisé",
+     "il": "a symbolisé",
+     "nous": "avons symbolisé",
+     "vous": "avez symbolisé",
+     "ils": "ont symbolisé"
+    },
+    "imparfait": {
+     "je": "symbolisais",
+     "tu": "symbolisais",
+     "il": "symbolisait",
+     "nous": "symbolisions",
+     "vous": "symbolisiez",
+     "ils": "symbolisaient"
+    },
+    "futur_simple": {
+     "je": "symboliserai",
+     "tu": "symboliseras",
+     "il": "symbolisera",
+     "nous": "symboliserons",
+     "vous": "symboliserez",
+     "ils": "symboliseront"
+    },
+    "futur_proche": {
+     "je": "vais symboliser",
+     "tu": "vas symboliser",
+     "il": "va symboliser",
+     "nous": "allons symboliser",
+     "vous": "allez symboliser",
+     "ils": "vont symboliser"
+    }
+   },
+   "pp": "symbolisé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.profiter",
+   "inf": "profiter",
+   "vi": "tận hưởng",
+   "examples": {
+    "present": {
+     "fr": "Je profite de la vie.",
+     "vi": "Tôi tận hưởng cuộc sống."
+    },
+    "futur_proche": {
+     "fr": "On va profiter du soleil.",
+     "vi": "Mình sẽ tận hưởng nắng."
+    },
+    "passe_compose": {
+     "fr": "Nous avons bien profité des vacances.",
+     "vi": "Chúng tôi đã tận hưởng kỳ nghỉ."
+    },
+    "imparfait": {
+     "fr": "Il profitait de son temps libre.",
+     "vi": "Anh ấy tận dụng thời gian rảnh."
+    },
+    "futur_simple": {
+     "fr": "Vous profiterez de la plage.",
+     "vi": "Các bạn sẽ được tận hưởng bãi biển."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "profite",
+     "tu": "profites",
+     "il": "profite",
+     "nous": "profitons",
+     "vous": "profitez",
+     "ils": "profitent"
+    },
+    "passe_compose": {
+     "je": "ai profité",
+     "tu": "as profité",
+     "il": "a profité",
+     "nous": "avons profité",
+     "vous": "avez profité",
+     "ils": "ont profité"
+    },
+    "imparfait": {
+     "je": "profitais",
+     "tu": "profitais",
+     "il": "profitait",
+     "nous": "profitions",
+     "vous": "profitiez",
+     "ils": "profitaient"
+    },
+    "futur_simple": {
+     "je": "profiterai",
+     "tu": "profiteras",
+     "il": "profitera",
+     "nous": "profiterons",
+     "vous": "profiterez",
+     "ils": "profiteront"
+    },
+    "futur_proche": {
+     "je": "vais profiter",
+     "tu": "vas profiter",
+     "il": "va profiter",
+     "nous": "allons profiter",
+     "vous": "allez profiter",
+     "ils": "vont profiter"
+    }
+   },
+   "pp": "profité",
+   "aux": "avoir"
+  }
+ ]
+}

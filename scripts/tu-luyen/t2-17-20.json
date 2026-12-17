@@ -1,0 +1,619 @@
+[
+ {
+  "lesson": "a2.lesson.17",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Quand j'___ petit, je voulais être pilote.",
+    "o": [
+     "ai été",
+     "étais",
+     "suis",
+     "serai"
+    ],
+    "a": 1,
+    "fr": "Quand j'étais petit, je voulais être pilote.",
+    "vi": "Hồi nhỏ tôi muốn làm phi công.",
+    "why": "Mô tả hoàn cảnh, tuổi tác trong quá khứ dùng imparfait: j'étais."
+   },
+   {
+    "t": "chon",
+    "q": "Hier, je ___ au cinéma avec Max.",
+    "o": [
+     "allais",
+     "suis allé",
+     "vais",
+     "irais"
+    ],
+    "a": 1,
+    "fr": "Hier, je suis allé au cinéma avec Max.",
+    "vi": "Hôm qua tôi đi xem phim với Max.",
+    "why": "Một hành động đã xong, có mốc thời gian rõ (hier): passé composé. aller đi với être."
+   },
+   {
+    "t": "chon",
+    "q": "Je regardais la télé quand le téléphone ___.",
+    "o": [
+     "sonnait",
+     "a sonné",
+     "sonne",
+     "sonnera"
+    ],
+    "a": 1,
+    "fr": "Je regardais la télé quand le téléphone a sonné.",
+    "vi": "Tôi đang xem ti vi thì điện thoại reo.",
+    "why": "Hành động đang diễn ra (imparfait) bị một sự việc đột ngột cắt ngang (passé composé)."
+   },
+   {
+    "t": "chon",
+    "q": "Il ___ beau et il faisait chaud ce jour-là.",
+    "o": [
+     "a fait",
+     "faisait",
+     "fait",
+     "fera"
+    ],
+    "a": 1,
+    "fr": "Il faisait beau et il faisait chaud ce jour-là.",
+    "vi": "Hôm ấy trời đẹp và nóng.",
+    "why": "Thời tiết là bối cảnh: imparfait."
+   },
+   {
+    "t": "chon",
+    "q": "L'année dernière, l'entreprise ___ 200 personnes.",
+    "o": [
+     "licenciait",
+     "a licencié",
+     "licencie",
+     "licenciera"
+    ],
+    "a": 1,
+    "fr": "L'année dernière, l'entreprise a licencié 200 personnes.",
+    "vi": "Năm ngoái công ty đã sa thải 200 người.",
+    "why": "Sự kiện đã xảy ra và kết thúc: passé composé."
+   },
+   {
+    "t": "chon",
+    "q": "À cette époque, nous ___ à la campagne.",
+    "o": [
+     "avons habité",
+     "habitions",
+     "habitons",
+     "habiterons"
+    ],
+    "a": 1,
+    "fr": "À cette époque, nous habitions à la campagne.",
+    "vi": "Hồi đó chúng tôi sống ở quê.",
+    "why": "À cette époque gợi thói quen, tình trạng kéo dài: imparfait."
+   },
+   {
+    "t": "viet",
+    "q": "Chia động từ: Quand j'(être) jeune, je (faire) du piano. Viết hai động từ, cách nhau dấu phẩy.",
+    "a": [
+     "étais, faisais",
+     "étais,faisais",
+     "étais faisais"
+    ],
+    "fr": "Quand j'étais jeune, je faisais du piano.",
+    "vi": "Hồi trẻ tôi chơi piano.",
+    "why": "Thói quen trong quá khứ: cả hai ở imparfait."
+   },
+   {
+    "t": "viet",
+    "q": "Chia động từ ở passé composé: Elle (créer) son entreprise en 2005.",
+    "a": [
+     "a créé"
+    ],
+    "fr": "Elle a créé son entreprise en 2005.",
+    "vi": "Cô ấy lập công ty năm 2005.",
+    "why": "créer + avoir, phân từ créé (hai chữ e, chữ sau có dấu)."
+   },
+   {
+    "t": "viet",
+    "q": "Chia động từ: Je m'(ennuyer) beaucoup dans mon travail, alors j'ai démissionné.",
+    "a": [
+     "ennuyais"
+    ],
+    "fr": "Je m'ennuyais beaucoup dans mon travail, alors j'ai démissionné.",
+    "vi": "Tôi rất chán công việc, nên tôi đã nghỉ việc.",
+    "why": "Tâm trạng kéo dài: imparfait je m'ennuyais. Việc nghỉ là sự kiện: passé composé."
+   },
+   {
+    "t": "viet",
+    "q": "Từ tiếng Pháp chỉ « thất nghiệp » (être au …)?",
+    "a": [
+     "chômage",
+     "au chômage"
+    ],
+    "fr": "Il est au chômage depuis six mois.",
+    "vi": "Anh ấy thất nghiệp sáu tháng nay.",
+    "why": "être au chômage = thất nghiệp; un chômeur = người thất nghiệp."
+   },
+   {
+    "t": "chon",
+    "q": "Từ nào nghĩa là « thư xin việc »?",
+    "o": [
+     "un CV",
+     "une lettre de candidature",
+     "une annonce",
+     "un entretien"
+    ],
+    "a": 1,
+    "fr": "J'ai envoyé une lettre de candidature.",
+    "vi": "Tôi đã gửi thư xin việc.",
+    "why": "CV là sơ yếu lý lịch; entretien là phỏng vấn; annonce là quảng cáo tuyển dụng."
+   },
+   {
+    "t": "viet",
+    "q": "Chia động từ: Lucinda (retrouver) du travail la semaine dernière.",
+    "a": [
+     "a retrouvé"
+    ],
+    "fr": "Lucinda a retrouvé du travail la semaine dernière.",
+    "vi": "Tuần trước Lucinda đã tìm lại được việc làm.",
+    "why": "Sự kiện xong, có mốc thời gian: passé composé, retrouver + avoir."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.18",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Il parle ___ (lent).",
+    "o": [
+     "lent",
+     "lentement",
+     "lentment",
+     "lente"
+    ],
+    "a": 1,
+    "fr": "Il parle lentement.",
+    "vi": "Anh ấy nói chậm.",
+    "why": "Trạng từ = giống cái của tính từ + -ment: lente → lentement."
+   },
+   {
+    "t": "chon",
+    "q": "Elle conduit ___ (prudent).",
+    "o": [
+     "prudentment",
+     "prudemment",
+     "prudamment",
+     "prudente"
+    ],
+    "a": 1,
+    "fr": "Elle conduit prudemment.",
+    "vi": "Cô ấy lái xe cẩn thận.",
+    "why": "Tính từ tận cùng -ent → -emment: prudent → prudemment."
+   },
+   {
+    "t": "chon",
+    "q": "Il répond ___ (gentil).",
+    "o": [
+     "gentilment",
+     "gentiment",
+     "gentillement",
+     "gentil"
+    ],
+    "a": 1,
+    "fr": "Il répond gentiment.",
+    "vi": "Anh ấy trả lời nhã nhặn.",
+    "why": "Trường hợp đặc biệt: gentil → gentiment."
+   },
+   {
+    "t": "viet",
+    "q": "Trạng từ của « rapide »?",
+    "a": [
+     "rapidement"
+    ],
+    "fr": "Il a rapidement trouvé un emploi.",
+    "vi": "Anh ấy nhanh chóng tìm được việc.",
+    "why": "Tính từ tận cùng -e: thêm -ment luôn: rapide → rapidement."
+   },
+   {
+    "t": "viet",
+    "q": "Trạng từ của « constant »?",
+    "a": [
+     "constamment"
+    ],
+    "fr": "Il pense constamment à son travail.",
+    "vi": "Anh ấy luôn nghĩ đến công việc.",
+    "why": "-ant → -amment: constant → constamment."
+   },
+   {
+    "t": "viet",
+    "q": "Trạng từ của « vrai »?",
+    "a": [
+     "vraiment"
+    ],
+    "fr": "C'est vraiment intéressant.",
+    "vi": "Thật sự thú vị.",
+    "why": "Tính từ tận cùng nguyên âm (-ai, -i, -é, -u): thêm -ment vào giống đực: vrai → vraiment."
+   },
+   {
+    "t": "chon",
+    "q": "Je travaille seulement le matin. = Je ___ travaille ___ le matin.",
+    "o": [
+     "ne… pas",
+     "ne… que",
+     "ne… plus",
+     "ne… jamais"
+    ],
+    "a": 1,
+    "fr": "Je ne travaille que le matin.",
+    "vi": "Tôi chỉ làm buổi sáng.",
+    "why": "ne… que = seulement (chỉ). Câu không mang nghĩa phủ định."
+   },
+   {
+    "t": "chon",
+    "q": "Il n'a que deux enfants. Câu này nghĩa là gì?",
+    "o": [
+     "Anh ấy không có con",
+     "Anh ấy chỉ có hai con",
+     "Anh ấy có hơn hai con",
+     "Anh ấy không còn con"
+    ],
+    "a": 1,
+    "fr": "Il n'a que deux enfants.",
+    "vi": "Anh ấy chỉ có hai con.",
+    "why": "ne… que giới hạn: chỉ có hai, không phải phủ định."
+   },
+   {
+    "t": "viet",
+    "q": "Viết lại với ne… que: Elle mange seulement des légumes.",
+    "a": [
+     "Elle ne mange que des légumes.",
+     "elle ne mange que des légumes"
+    ],
+    "fr": "Elle ne mange que des légumes.",
+    "vi": "Cô ấy chỉ ăn rau.",
+    "why": "Đặt ne trước động từ, que trước phần bị giới hạn. Sau ne… que vẫn giữ des (không đổi thành de)."
+   },
+   {
+    "t": "chon",
+    "q": "Thomas travaille ___ : il travaille trois jours par semaine.",
+    "o": [
+     "à plein temps",
+     "à mi-temps",
+     "au chômage",
+     "en retraite"
+    ],
+    "a": 1,
+    "fr": "Thomas travaille à mi-temps.",
+    "vi": "Thomas làm bán thời gian.",
+    "why": "à mi-temps = bán thời gian; à plein temps = toàn thời gian."
+   },
+   {
+    "t": "viet",
+    "q": "Chia động từ ở passé composé: Après son congé, elle (reprendre) le travail.",
+    "a": [
+     "a repris"
+    ],
+    "fr": "Après son congé, elle a repris le travail.",
+    "vi": "Sau kỳ nghỉ, cô ấy đã đi làm lại.",
+    "why": "reprendre chia như prendre: phân từ repris, đi với avoir."
+   },
+   {
+    "t": "chon",
+    "q": "Quelle surprise ! Câu đáp nào hợp khi gặp bạn cũ bất ngờ?",
+    "o": [
+     "Ça alors ! Toi ici !",
+     "Je ne travaille que le matin.",
+     "Il pleut.",
+     "Bon appétit !"
+    ],
+    "a": 0,
+    "fr": "Ça alors ! Toi ici !",
+    "vi": "Trời ơi! Cậu ở đây à!",
+    "why": "Ça alors ! là câu thốt lên khi ngạc nhiên."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.19",
+  "items": [
+   {
+    "t": "chon",
+    "q": "J'habite à Hanoï ___ dix ans (và vẫn ở đó).",
+    "o": [
+     "il y a",
+     "depuis",
+     "pendant",
+     "dans"
+    ],
+    "a": 1,
+    "fr": "J'habite à Hanoï depuis dix ans.",
+    "vi": "Tôi sống ở Hà Nội mười năm nay.",
+    "why": "Việc bắt đầu trong quá khứ và còn tiếp diễn: depuis + khoảng thời gian, động từ ở présent."
+   },
+   {
+    "t": "chon",
+    "q": "Je suis arrivé à Paris ___ trois ans.",
+    "o": [
+     "depuis",
+     "il y a",
+     "pendant",
+     "en"
+    ],
+    "a": 1,
+    "fr": "Je suis arrivé à Paris il y a trois ans.",
+    "vi": "Tôi đến Paris cách đây ba năm.",
+    "why": "Việc đã xong ở một thời điểm trong quá khứ: il y a + khoảng thời gian, passé composé."
+   },
+   {
+    "t": "chon",
+    "q": "Il travaille comme mécanicien ___ 2015.",
+    "o": [
+     "il y a",
+     "depuis",
+     "pendant",
+     "dans"
+    ],
+    "a": 1,
+    "fr": "Il travaille comme mécanicien depuis 2015.",
+    "vi": "Anh ấy làm thợ máy từ năm 2015.",
+    "why": "depuis + mốc thời gian (2015) cũng được, nghĩa là từ đó đến nay."
+   },
+   {
+    "t": "chon",
+    "q": "Elle a fini ses études ___ deux ans.",
+    "o": [
+     "depuis",
+     "il y a",
+     "dans",
+     "pour"
+    ],
+    "a": 1,
+    "fr": "Elle a fini ses études il y a deux ans.",
+    "vi": "Cô ấy học xong cách đây hai năm.",
+    "why": "finir là việc đã xong: il y a."
+   },
+   {
+    "t": "viet",
+    "q": "Điền depuis hay il y a: Je ne l'ai pas vu … l'âge de dix-huit ans.",
+    "a": [
+     "depuis"
+    ],
+    "fr": "Je ne l'ai pas vu depuis l'âge de dix-huit ans.",
+    "vi": "Tôi không gặp anh ấy từ năm mười tám tuổi.",
+    "why": "Tình trạng (không gặp) kéo dài đến nay: depuis."
+   },
+   {
+    "t": "viet",
+    "q": "Điền depuis hay il y a: Nous nous sommes mariés … cinq ans.",
+    "a": [
+     "il y a"
+    ],
+    "fr": "Nous nous sommes mariés il y a cinq ans.",
+    "vi": "Chúng tôi cưới cách đây năm năm.",
+    "why": "Việc cưới đã xong ở một thời điểm: il y a."
+   },
+   {
+    "t": "viet",
+    "q": "Câu hỏi cho « depuis »: … … est-ce que tu apprends le français ? (bao lâu rồi)",
+    "a": [
+     "Depuis quand",
+     "depuis quand",
+     "Depuis combien de temps",
+     "depuis combien de temps"
+    ],
+    "fr": "Depuis quand est-ce que tu apprends le français ?",
+    "vi": "Bạn học tiếng Pháp từ bao giờ?",
+    "why": "Depuis quand / Depuis combien de temps hỏi về việc đang tiếp diễn."
+   },
+   {
+    "t": "chon",
+    "q": "Le Petit Nicolas raconte…",
+    "o": [
+     "la vie d'un adulte",
+     "la vie de l'école",
+     "un voyage",
+     "la guerre"
+    ],
+    "a": 1,
+    "fr": "Le Petit Nicolas raconte la vie de l'école.",
+    "vi": "Nhóc Nicolas kể về cuộc sống ở trường.",
+    "why": "Theo bài đọc: những câu chuyện về lớp học, bạn bè, thầy cô."
+   },
+   {
+    "t": "viet",
+    "q": "Chia động từ ở passé composé: Le Petit Nicolas (paraître) en 1959.",
+    "a": [
+     "a paru",
+     "est paru"
+    ],
+    "fr": "Le Petit Nicolas a paru en 1959.",
+    "vi": "Nhóc Nicolas ra đời năm 1959.",
+    "why": "paraître (xuất bản) có phân từ paru; thường dùng avoir, cũng gặp est paru."
+   },
+   {
+    "t": "viet",
+    "q": "Chia động từ ở présent: Je me (souvenir) de mon premier professeur.",
+    "a": [
+     "souviens"
+    ],
+    "fr": "Je me souviens de mon premier professeur.",
+    "vi": "Tôi nhớ thầy giáo đầu tiên của mình.",
+    "why": "se souvenir chia như venir: je me souviens; luôn đi với de."
+   },
+   {
+    "t": "chon",
+    "q": "Âm [ɥ] có trong từ nào?",
+    "o": [
+     "oui",
+     "aujourd'hui",
+     "fille",
+     "voiture"
+    ],
+    "a": 1,
+    "fr": "aujourd'hui",
+    "vi": "hôm nay",
+    "why": "[ɥ] là âm « u » lướt sang « i » như trong huit, depuis, aujourd'hui. oui có [w]."
+   },
+   {
+    "t": "viet",
+    "q": "Chia động từ ở passé composé: J'(recevoir) une lettre de mon ancien prof.",
+    "a": [
+     "ai reçu"
+    ],
+    "fr": "J'ai reçu une lettre de mon ancien prof.",
+    "vi": "Tôi đã nhận thư của thầy cũ.",
+    "why": "recevoir có phân từ reçu (ç trước u để giữ âm [s])."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.20",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Jérôme: « Chacun a un prof qui le suit pendant toute l'année. » Đó là…",
+    "o": [
+     "le redoublement",
+     "le tutorat",
+     "la licence",
+     "l'examen"
+    ],
+    "a": 1,
+    "fr": "La grande particularité du système britannique, c'est le tutorat.",
+    "vi": "Điểm đặc biệt của hệ thống Anh là chế độ kèm cặp.",
+    "why": "tutorat = mỗi sinh viên có một thầy theo dõi."
+   },
+   {
+    "t": "chon",
+    "q": "Ở Đức, theo Sophie, les cours sont…",
+    "o": [
+     "obligatoires",
+     "à la carte",
+     "très peu nombreux",
+     "le soir"
+    ],
+    "a": 1,
+    "fr": "Les cours sont à la carte.",
+    "vi": "Các môn học là tự chọn.",
+    "why": "à la carte = tự chọn như gọi món."
+   },
+   {
+    "t": "chon",
+    "q": "Benjamin thích học ban đêm. Nên đi đâu?",
+    "o": [
+     "Montréal",
+     "Dublin",
+     "Stuttgart",
+     "York"
+    ],
+    "a": 1,
+    "fr": "La bibliothèque est ouverte 24 heures sur 24.",
+    "vi": "Thư viện mở cửa 24/24.",
+    "why": "Nadège ở Dublin: thư viện mở cả đêm."
+   },
+   {
+    "t": "chon",
+    "q": "Renaud cần việc làm thêm để trả tiền học. Nên đi đâu?",
+    "o": [
+     "l'Allemagne",
+     "l'Irlande",
+     "les États-Unis",
+     "le Québec"
+    ],
+    "a": 0,
+    "fr": "Pour payer ses études, on peut trouver plein de petits jobs.",
+    "vi": "Để trả tiền học, có thể tìm rất nhiều việc làm thêm.",
+    "why": "Sophie nói ở Đức tìm việc làm thêm dễ hơn ở Pháp."
+   },
+   {
+    "t": "viet",
+    "q": "Từ chỉ « sự lưu ban »?",
+    "a": [
+     "le redoublement",
+     "redoublement"
+    ],
+    "fr": "Le redoublement n'existe pas.",
+    "vi": "Không có chuyện lưu ban.",
+    "why": "redoubler une classe = học lại một lớp; danh từ: le redoublement."
+   },
+   {
+    "t": "viet",
+    "q": "Điền: Chaque semaine, il faut … (nộp) un devoir dans chaque matière.",
+    "a": [
+     "rendre"
+    ],
+    "fr": "Chaque semaine, il faut rendre un devoir dans chaque matière.",
+    "vi": "Mỗi tuần phải nộp một bài cho mỗi môn.",
+    "why": "rendre un devoir = nộp bài. Sau il faut là động từ nguyên mẫu."
+   },
+   {
+    "t": "viet",
+    "q": "Điền đại từ sở hữu: Leur système est plus ouvert que … (notre système).",
+    "a": [
+     "le nôtre"
+    ],
+    "fr": "Leur système est beaucoup plus ouvert que le nôtre.",
+    "vi": "Hệ thống của họ cởi mở hơn nhiều so với của chúng ta.",
+    "why": "le nôtre (có dấu mũ) thay notre système, giống đực số ít."
+   },
+   {
+    "t": "chon",
+    "q": "Il n'y a pas que les étudiants qui sont notés. Câu này nghĩa là…",
+    "o": [
+     "Không sinh viên nào bị chấm điểm",
+     "Không chỉ sinh viên mới bị chấm điểm",
+     "Chỉ sinh viên bị chấm điểm",
+     "Sinh viên không chấm điểm"
+    ],
+    "a": 1,
+    "fr": "Il n'y a pas que les étudiants qui sont notés !",
+    "vi": "Không chỉ sinh viên mới bị chấm điểm!",
+    "why": "ne… que = chỉ; thêm pas thành « không chỉ »."
+   },
+   {
+    "t": "chon",
+    "q": "Les profs sont plus ___ pour les notes (dễ dãi).",
+    "o": [
+     "sévères",
+     "tolérants",
+     "obligatoires",
+     "libres"
+    ],
+    "a": 1,
+    "fr": "Les profs sont plus tolérants pour les notes.",
+    "vi": "Thầy cô chấm điểm dễ hơn.",
+    "why": "tolérant = khoan dung, dễ dãi; sévère thì ngược lại."
+   },
+   {
+    "t": "viet",
+    "q": "Chuyển lời nhắn: « J'aimerais revoir Mathilde » → (viết cho Mathilde) Elle aimerait … revoir.",
+    "a": [
+     "te"
+    ],
+    "fr": "Elle aimerait beaucoup te revoir.",
+    "vi": "Bạn ấy rất muốn gặp lại con.",
+    "why": "Khi viết cho Mathilde, Mathilde thành te."
+   },
+   {
+    "t": "viet",
+    "q": "Chia động từ ở passé composé: Nous (recevoir) un message de Magali.",
+    "a": [
+     "avons reçu"
+    ],
+    "fr": "Nous avons reçu un message de Magali.",
+    "vi": "Bố mẹ đã nhận được lời nhắn của Magali.",
+    "why": "recevoir: phân từ reçu, đi với avoir."
+   },
+   {
+    "t": "chon",
+    "q": "Câu nào đúng?",
+    "o": [
+     "Je travaille à Paris il y a plusieurs mois.",
+     "Je travaille à Paris depuis plusieurs mois.",
+     "J'ai travaillé à Paris depuis hier.",
+     "Je suis partie depuis dix ans."
+    ],
+    "a": 1,
+    "fr": "Je travaille maintenant à Paris depuis plusieurs mois.",
+    "vi": "Giờ tôi làm ở Paris được mấy tháng rồi.",
+    "why": "Việc còn tiếp diễn ở présent đi với depuis; il y a đi với việc đã xong."
+   }
+  ]
+ }
+]

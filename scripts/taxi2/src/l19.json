@@ -1,0 +1,1194 @@
+{
+ "lesson": {
+  "id": "a2.lesson.19",
+  "tag": "Leçon 19 (Taxi 2!)",
+  "title_vi": "Leçon 19 (Taxi 2!): Kỷ niệm trường học",
+  "title_fr": "Leçon 19 : Souvenirs d'école",
+  "minutes": 70,
+  "summary": "Trang web kỷ niệm 50 năm **Le Petit Nicolas** của Goscinny và Sempé, rồi sáu người kể **kỷ niệm đi học** và **công việc đầu tiên**. Học hai mốc thời gian: **il y a** (việc đã xong, cách đây) và **depuis** (việc còn kéo dài đến giờ). Tập ba bán nguyên âm **[j], [ɥ], [w]**.",
+  "goals": [
+   "Đọc hiểu một trang giới thiệu Le Petit Nicolas",
+   "Hiểu người khác kể kỷ niệm đi học và việc làm đầu tiên",
+   "Phân biệt **il y a** và **depuis**",
+   "Kể lại một CV bằng il y a và depuis",
+   "Kể kỷ niệm đi học của mình",
+   "Phát âm [j] (travail), [ɥ] (nuit), [w] (moi)"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "C'est qui ce Petit Nicolas ?",
+    "say": [
+     "**Bài 1.1**, theo sách giáo viên: tranh thứ nhất là cậu bé chạy đến trường, mặt hớn hở; tranh thứ hai là lớp học đầy trẻ con đều nhìn một cậu bé ở giữa. Cả hai gợi **thế giới trường học**. Hai ảnh là nhà văn và họa sĩ.",
+     "**Bài 1.2**, đáp án của sách: **a** năm 1959; **b** Goscinny; **c** cuộc sống ở trường; **d** vì đó là một thế giới lý tưởng, tuổi thơ ai cũng mơ; **e** sau 50 năm vẫn được đọc và in; **f** không, bố mẹ cũng mê."
+    ],
+    "lines": [
+     {
+      "who": "Tiêu đề",
+      "fr": "1959-2009 : le Petit Nicolas nous fait rire depuis 50 ans",
+      "vi": "1959-2009: Nhóc Nicolas làm chúng ta cười đã 50 năm"
+     },
+     {
+      "who": "Trang web",
+      "fr": "Le Petit Nicolas a été créé il y a 50 ans par deux hommes : René Goscinny, qui a écrit les textes, et Jean-Jacques Sempé, qui a réalisé les dessins.",
+      "vi": "Nhóc Nicolas ra đời cách đây 50 năm nhờ hai người: René Goscinny viết truyện và Jean-Jacques Sempé vẽ tranh."
+     },
+     {
+      "who": "29/3/1959",
+      "fr": "La première histoire du Petit Nicolas paraît dans Sud-Ouest Dimanche. C'est un succès immédiat.",
+      "vi": "Truyện Nhóc Nicolas đầu tiên đăng trên báo Sud-Ouest Dimanche. Thành công ngay lập tức."
+     },
+     {
+      "who": "Sempé nhớ lại",
+      "fr": "René Goscinny est arrivé avec un texte dans lequel un enfant, Nicolas, racontait sa vie avec ses copains d'école qui avaient tous des noms bizarres : Rufus, Alceste, Maixent, Agnan, Clotaire…",
+      "vi": "René Goscinny mang đến một truyện trong đó cậu bé Nicolas kể về cuộc sống với đám bạn cùng trường, đứa nào cũng có cái tên kỳ cục: Rufus, Alceste, Maixent, Agnan, Clotaire…"
+     },
+     {
+      "who": "1963",
+      "fr": "Le Petit Nicolas et les copains reçoit le prix Alphonse Allais (prix du livre le plus drôle de l'année).",
+      "vi": "Cuốn Nhóc Nicolas và các bạn nhận giải Alphonse Allais (giải sách hài hước nhất năm)."
+     },
+     {
+      "who": "2004",
+      "fr": "Parution des Histoires inédites du Petit Nicolas. 650 000 livres vendus.",
+      "vi": "Ra mắt Những câu chuyện chưa từng công bố về Nhóc Nicolas. Bán được 650 000 cuốn."
+     },
+     {
+      "who": "2009",
+      "fr": "50e anniversaire de la création du Petit Nicolas. Pour Sempé, « l'univers du Petit Nicolas est un monde idéal. C'est l'enfance dont tout le monde rêve ».",
+      "vi": "Kỷ niệm 50 năm Nhóc Nicolas ra đời. Với Sempé, « thế giới của Nhóc Nicolas là một thế giới lý tưởng. Đó là tuổi thơ mà ai cũng mơ »."
+     },
+     {
+      "who": "Kết",
+      "fr": "Les enfants se retrouvent dans ces histoires, les parents se souviennent.",
+      "vi": "Trẻ con thấy mình trong những câu chuyện này, còn bố mẹ thì nhớ lại."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.19",
+     "set": "b1"
+    }
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: kỷ niệm và sách",
+    "say": [
+     "Từ mới theo sách giáo viên: **l'animateur** (người hoạt náo), **l'anniversaire** (kỷ niệm năm), **bizarre** (kỳ lạ), **la création**, **le dessin** (tranh vẽ), **drôle** (buồn cười), **idéal**, **immédiat** (ngay lập tức), **inédit** (chưa công bố), **la matière** (môn học), **paraître** (ra mắt), **la parution** (sự ra mắt), **recevoir** (nhận), **rire** (cười), **le texte**, **l'univers** (thế giới)."
+    ],
+    "words": [
+     {
+      "fr": "se souvenir de",
+      "vi": "nhớ lại",
+      "note": "je me souviens"
+     },
+     {
+      "fr": "un souvenir",
+      "vi": "kỷ niệm"
+     },
+     {
+      "fr": "l'instituteur, l'institutrice",
+      "vi": "thầy, cô giáo tiểu học"
+     },
+     {
+      "fr": "un, une élève",
+      "vi": "học sinh"
+     },
+     {
+      "fr": "un copain, une copine",
+      "vi": "bạn"
+     },
+     {
+      "fr": "une matière",
+      "vi": "môn học"
+     },
+     {
+      "fr": "avoir de bons résultats",
+      "vi": "học giỏi, điểm tốt"
+     },
+     {
+      "fr": "un animateur, une animatrice",
+      "vi": "người hoạt náo"
+     },
+     {
+      "fr": "paraître",
+      "vi": "ra mắt, được xuất bản"
+     },
+     {
+      "fr": "une parution",
+      "vi": "sự ra mắt (sách)"
+     },
+     {
+      "fr": "inédit(e)",
+      "vi": "chưa từng công bố"
+     },
+     {
+      "fr": "immédiat(e)",
+      "vi": "ngay lập tức"
+     },
+     {
+      "fr": "bizarre",
+      "vi": "kỳ lạ"
+     },
+     {
+      "fr": "drôle",
+      "vi": "buồn cười"
+     },
+     {
+      "fr": "faire rire",
+      "vi": "làm cười"
+     },
+     {
+      "fr": "l'univers",
+      "vi": "thế giới (của một tác phẩm)"
+     },
+     {
+      "fr": "il y a + durée",
+      "vi": "cách đây"
+     },
+     {
+      "fr": "depuis + durée",
+      "vi": "từ … đến giờ, đã … rồi"
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: Témoignages, tài liệu 1",
+    "say": [
+     "**Bài 2.1**, đáp án của sách: tài liệu 1 trả lời câu **b** (Bạn có kỷ niệm đẹp về trường không?).",
+     "**Bài 2.2**: người thứ nhất **tiêu cực** (ghét trường, điểm kém); người phụ nữ **tích cực** (trường làng chỉ một lớp, cô giáo rất tuyệt); người thứ ba **cả hai** (không thích học nhưng mê chơi với bạn)."
+    ],
+    "audios": [
+     {
+      "label": "Document 1",
+      "audio": "a2/l19/c1-49.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Người 1",
+      "fr": "Oh non, je détestais l'école ! J'avais toujours de mauvais résultats en classe. C'était terrible ! Le jour où j'ai arrêté l'école pour travailler, ça a changé ma vie.",
+      "vi": "Ôi không, tôi ghét trường lắm! Lúc nào tôi cũng điểm kém. Kinh khủng! Ngày tôi nghỉ học để đi làm, đời tôi đã thay đổi."
+     },
+     {
+      "who": "Người 2",
+      "fr": "Ah oui, j'ai de très bons souvenirs de mon école. C'était une école de campagne avec une seule classe. Vous imaginez ! Tout le monde se connaissait bien sûr. Notre institutrice s'appelait Madame Maréchal. Elle était super !",
+      "vi": "À có, tôi có những kỷ niệm rất đẹp về trường. Đó là trường làng chỉ có một lớp. Anh tưởng tượng xem! Dĩ nhiên ai cũng biết nhau. Cô giáo chúng tôi là cô Maréchal. Cô tuyệt lắm!"
+     },
+     {
+      "who": "Người 3",
+      "fr": "Alors moi, je n'aimais pas beaucoup l'école parce que je n'étais pas un bon élève. Mais j'adorais jouer avec mes copains. Je me souviens… mon meilleur copain s'appelait Rufus, comme dans Le Petit Nicolas. Oui, oui. C'est drôle, non ?",
+      "vi": "Còn tôi, tôi không thích đi học lắm vì tôi không phải học sinh giỏi. Nhưng tôi mê chơi với bạn bè. Tôi nhớ… bạn thân nhất của tôi tên Rufus, giống trong Nhóc Nicolas. Thật đấy. Buồn cười nhỉ?"
+     }
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Nghe: Témoignages, tài liệu 2",
+    "say": [
+     "**Bài 2.1**: tài liệu 2 trả lời câu **d** (Công việc đầu tiên của bạn là gì?).",
+     "**Bài 2.3**, đáp án của sách: người đàn ông thứ nhất làm **thợ máy gần Strasbourg**; người phụ nữ **bán rau quả ở chợ**; người đàn ông thứ hai làm **hoạt náo viên ở câu lạc bộ trẻ em tại Biarritz**.",
+     "**Bài 2.4**: **1** *J'ai trouvé un travail de mécanicien… il y a 20 ans exactement* → việc **đã xong**; **2** *Je travaille depuis 20 ans déjà !* → việc **vẫn tiếp tục**."
+    ],
+    "audios": [
+     {
+      "label": "Document 2",
+      "audio": "a2/l19/c1-50.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Người 1",
+      "fr": "J'ai trouvé un travail de mécanicien dans un garage à côté de Strasbourg, il y a 20 ans exactement. J'y suis resté deux ans et après j'ai changé pour venir dans le garage où je travaille encore aujourd'hui. Eh oui ! Je travaille depuis 20 ans déjà !",
+      "vi": "Tôi tìm được việc thợ máy ở một gara gần Strasbourg, cách đây đúng 20 năm. Tôi làm ở đó hai năm rồi chuyển sang gara nơi tôi vẫn làm đến hôm nay. Đúng thế! Tôi đi làm đã 20 năm rồi!"
+     },
+     {
+      "who": "Người 2",
+      "fr": "J'avais 17 ans et, pour gagner un peu d'argent, je travaillais le week-end sur le marché avec mon oncle. Je vendais des fruits et légumes.",
+      "vi": "Hồi đó tôi 17 tuổi và để kiếm chút tiền, cuối tuần tôi làm ở chợ với chú tôi. Tôi bán rau quả."
+     },
+     {
+      "who": "Người 3",
+      "fr": "Mon premier travail, c'était dans un club pour enfants sur la plage, l'été, à Biarritz. J'étais animateur. C'était vraiment un travail sympa mais le salaire n'était pas très intéressant.",
+      "vi": "Công việc đầu tiên của tôi là ở một câu lạc bộ trẻ em trên bãi biển, mùa hè, ở Biarritz. Tôi là hoạt náo viên. Công việc thật sự dễ chịu nhưng lương không cao lắm."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.19",
+     "set": "b2"
+    }
+   },
+   {
+    "id": "s3",
+    "title": "Ngữ pháp: il y a và depuis",
+    "say": [
+     "**il y a + khoảng thời gian** = cách đây, đi với việc **đã xong** (thường ở passé composé): *La première histoire a été créée* **il y a** *50 ans.*",
+     "**depuis + khoảng thời gian / mốc** = việc **vẫn còn tiếp diễn**, động từ thường ở **présent**: *Le Petit Nicolas nous fait rire* **depuis** *50 ans.*"
+    ],
+    "grammar": "a2.grammar.depuisilya"
+   },
+   {
+    "id": "s4",
+    "title": "Luyện tập: il y a và depuis",
+    "practice": {
+     "grammar": "a2.grammar.depuisilya"
+    },
+    "say": [
+     "Hỏi mình: việc này **còn tiếp diễn** không? Còn → depuis. Xong rồi → il y a."
+    ]
+   },
+   {
+    "id": "s5",
+    "title": "Bài 3 và 4 của sách",
+    "say": [
+     "**Bài 3, Ah ! l'école…**: đáp án của sách: **1** depuis, **2** il y a, **3** depuis, **4** depuis, **5** il y a.",
+     "**Bài 4, Curriculum vitæ**: kể lại CV của Samuel Viala (sinh 02/12/1973 ở Nantes; bac 1991; phục vụ ở Banana Bar, Rennes 1991-1992; bán hàng ở BHV, Paris 1992-1994; bán hàng ở FNAC, Paris từ 1994). Gợi ý của sách giáo viên, tính ở năm 2009, ở dưới."
+    ],
+    "lines": [
+     {
+      "who": "CV",
+      "fr": "Samuel Viala est né il y a trente-six ans. Il a eu son bac il y a dix-huit ans.",
+      "vi": "Samuel Viala sinh cách đây 36 năm. Anh ấy đỗ bac cách đây 18 năm."
+     },
+     {
+      "who": "CV",
+      "fr": "Il a travaillé comme serveur au Banana Bar de Rennes il y a dix-huit ans.",
+      "vi": "Anh ấy làm phục vụ ở Banana Bar tại Rennes cách đây 18 năm."
+     },
+     {
+      "who": "CV",
+      "fr": "Il habite à Paris depuis dix-sept ans. Il y a dix-sept ans, il a travaillé au BHV.",
+      "vi": "Anh ấy sống ở Paris đã 17 năm. Cách đây 17 năm anh làm ở BHV."
+     },
+     {
+      "who": "CV",
+      "fr": "Il a quitté le BHV il y a quinze ans. Il est vendeur à la FNAC depuis 1994.",
+      "vi": "Anh ấy rời BHV cách đây 15 năm. Anh làm nhân viên bán hàng ở FNAC từ năm 1994."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.19",
+     "set": "b3"
+    }
+   },
+   {
+    "id": "s6",
+    "title": "Nói: Souvenirs d'école",
+    "say": [
+     "**Bài 5**: trả lời tám câu hỏi về trường cũ. Dùng **imparfait** để tả (*nous étions une vingtaine*), **passé composé** cho sự việc (*j'ai commencé à cinq ans*). Mẫu theo gợi ý của sách giáo viên, phỏng theo một người học ở Hà Nội."
+    ],
+    "lines": [
+     {
+      "who": "Câu 1",
+      "fr": "À quel âge avez-vous commencé à aller à l'école ? J'ai commencé à six ans.",
+      "vi": "Bạn bắt đầu đi học lúc mấy tuổi? Tôi đi học lúc sáu tuổi."
+     },
+     {
+      "who": "Câu 2",
+      "fr": "Vous souvenez-vous de votre premier jour d'école ? Oui, j'étais très content, mais j'avais un peu peur.",
+      "vi": "Bạn có nhớ ngày đầu đi học không? Có, tôi rất vui nhưng hơi sợ."
+     },
+     {
+      "who": "Câu 3",
+      "fr": "Avez-vous de bons souvenirs de votre école ? Oui, c'était une petite école près du lac et c'était fantastique.",
+      "vi": "Bạn có kỷ niệm đẹp về trường không? Có, đó là một trường nhỏ gần hồ và rất tuyệt."
+     },
+     {
+      "who": "Câu 4",
+      "fr": "Étiez-vous nombreux par classe ? Oui, nous étions une cinquantaine !",
+      "vi": "Lớp bạn có đông không? Có, chúng tôi khoảng năm mươi đứa!"
+     },
+     {
+      "who": "Câu 5",
+      "fr": "Les filles et les garçons étaient-ils ensemble ? Oui, dans la même classe.",
+      "vi": "Con trai con gái có học chung không? Có, chung một lớp."
+     },
+     {
+      "who": "Câu 6",
+      "fr": "Quelles étaient vos matières préférées ? J'adorais la biologie et le dessin.",
+      "vi": "Môn bạn thích nhất là gì? Tôi mê sinh học và vẽ."
+     },
+     {
+      "who": "Câu 7",
+      "fr": "Aviez-vous de bons résultats ? Oui, j'étais un assez bon élève.",
+      "vi": "Bạn có học giỏi không? Có, tôi học khá."
+     },
+     {
+      "who": "Câu 8",
+      "fr": "Quelle profession vouliez-vous faire plus tard ? Je voulais être médecin parce que je voulais aider les gens.",
+      "vi": "Lớn lên bạn muốn làm nghề gì? Tôi muốn làm bác sĩ vì muốn giúp mọi người."
+     }
+    ],
+    "checklist": [
+     "Mình kể được kỷ niệm đi học bằng imparfait",
+     "Mình nói được mình làm nghề này depuis bao lâu"
+    ]
+   },
+   {
+    "id": "au3",
+    "title": "Nghe: Gégé est yéyé depuis huit mois ?",
+    "say": [
+     "**Bài 1**: giống hay khác? Các cặp: a âgé – âgé, b paille – page, c fille – fille, d bouillie – bougie, e feuille – feuille, f mage – maille, g rouille – rouge, h âgé – aillé. Đáp án của sách: **giống** a, c, e; **khác** b, d, f, g, h. Đây là cặp **[j]** (paille, maille) với **[ʒ]** (page, mage).",
+     "**Bài 2**, đáp án của sách: **[j]**: immédiat, création, premier, profession, travailler, mécanicien, il y a, expérience, matière, vous alliez, vous étiez, il se souvient. **[ɥ]**: depuis, j'y suis resté, aujourd'hui, fruits. **[w]**: histoire, ouest."
+    ],
+    "audios": [
+     {
+      "label": "Identiques ou différents",
+      "audio": "a2/l19/c1-51.mp3"
+     },
+     {
+      "label": "[j], [ɥ] ou [w]",
+      "audio": "a2/l19/c1-52.mp3"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.19",
+     "set": "p1"
+    }
+   },
+   {
+    "id": "s7",
+    "title": "Tổng kết",
+    "say": [
+     "Bạn đã học: Le Petit Nicolas, kể kỷ niệm đi học, **il y a / depuis**, âm **[j] [ɥ] [w]**.",
+     "Bấm **Bắt đầu tự luyện** ở trang tổng quan của bài để kiểm tra lại."
+    ],
+    "checklist": [
+     "Mình biết ai sáng tác Le Petit Nicolas, năm nào",
+     "Mình chọn đúng il y a hay depuis",
+     "Mình kể được CV của Samuel Viala",
+     "Mình đọc đúng depuis [dəpɥi] và travailler [tʀavaje]"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.depuisilya",
+   "title_vi": "Mốc thời gian: il y a và depuis",
+   "title_fr": "Les indicateurs de temps : il y a, depuis",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. il y a: cách đây (việc đã xong)",
+     "p": [
+      "**il y a + khoảng thời gian**: mốc trong quá khứ, tính lùi từ bây giờ. Động từ thường ở **passé composé**: *La première histoire a été créée* **il y a** *50 ans.* *J'ai trouvé ce travail* **il y a** *20 ans.*"
+     ]
+    },
+    {
+     "h": "2. depuis: từ đó đến giờ (việc vẫn tiếp diễn)",
+     "p": [
+      "**depuis + khoảng thời gian**: *Je travaille* **depuis** *20 ans.* **depuis + mốc**: *Il est vendeur à la FNAC* **depuis 1994**.",
+      ":warn: Động từ ở **présent**, vì việc vẫn đang diễn ra. Tiếng Việt nói *đã làm 20 năm*, nhưng tiếng Pháp **không** dùng passé composé: ~~J'ai travaillé depuis 20 ans~~ → *Je travaille depuis 20 ans.*"
+     ]
+    },
+    {
+     "h": "3. So sánh",
+     "table": {
+      "head": [
+       "",
+       "Câu",
+       "Ý nghĩa"
+      ],
+      "rows": [
+       [
+        "il y a",
+        "Il a quitté le BHV il y a quinze ans.",
+        "Việc rời đi đã xong, cách đây 15 năm"
+       ],
+       [
+        "depuis",
+        "Il habite à Paris depuis dix-sept ans.",
+        "Vẫn đang sống ở Paris"
+       ],
+       [
+        "phủ định + depuis",
+        "Il n'y travaille plus depuis 1994.",
+        "Không còn làm ở đó từ 1994"
+       ]
+      ]
+     },
+     "p": [
+      ":idea: Hỏi: **Depuis quand** ? (từ khi nào), **Depuis combien de temps** ? (bao lâu rồi), **Il y a combien de temps** ? (cách đây bao lâu)."
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.depuisilya.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.depuisilya",
+   "demo": true,
+   "prompt_vi": "Điền il y a hoặc depuis: J'ai trouvé un travail de mécanicien ___ 20 ans.",
+   "answers": [
+    "il y a"
+   ],
+   "explain": "Việc tìm được việc đã xong → **il y a**."
+  },
+  {
+   "id": "a2.ex.depuisilya.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.depuisilya",
+   "demo": true,
+   "prompt_vi": "Điền il y a hoặc depuis: Je travaille ___ 20 ans.",
+   "answers": [
+    "depuis"
+   ],
+   "explain": "Vẫn đang làm → **depuis** + présent."
+  },
+  {
+   "id": "a2.ex.depuisilya.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.depuisilya",
+   "prompt_vi": "Điền: Le Petit Nicolas nous fait rire ___ 50 ans.",
+   "answers": [
+    "depuis"
+   ],
+   "explain": "Vẫn làm cười → **depuis**."
+  },
+  {
+   "id": "a2.ex.depuisilya.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.depuisilya",
+   "prompt_vi": "Điền: Le Petit Nicolas a été créé ___ 50 ans.",
+   "answers": [
+    "il y a"
+   ],
+   "explain": "Việc tạo ra đã xong → **il y a**."
+  },
+  {
+   "id": "a2.ex.depuisilya.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.depuisilya",
+   "prompt_vi": "Điền: J'habite à Hanoï ___ 2015.",
+   "answers": [
+    "depuis"
+   ],
+   "explain": "Mốc + vẫn đang sống → **depuis 2015**."
+  },
+  {
+   "id": "a2.ex.depuisilya.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.depuisilya",
+   "prompt_vi": "Điền: Il est parti ___ dix minutes.",
+   "answers": [
+    "il y a"
+   ],
+   "explain": "Đã đi rồi → **il y a**."
+  },
+  {
+   "id": "a2.ex.depuisilya.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.depuisilya",
+   "prompt_vi": "Dịch: Tôi học tiếng Pháp được một năm rồi.",
+   "answers": [
+    "J'apprends le français depuis un an.",
+    "J'étudie le français depuis un an."
+   ],
+   "wrong": {
+    "J'ai appris le français depuis un an.": {
+     "kind": "grammar",
+     "why": "Việc vẫn tiếp diễn với depuis thì động từ ở présent: j'apprends."
+    }
+   },
+   "explain": "Vẫn đang học → **présent + depuis**."
+  },
+  {
+   "id": "a2.ex.depuisilya.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.depuisilya",
+   "prompt_vi": "Dịch: Tôi gặp cô ấy cách đây ba năm.",
+   "answers": [
+    "Je l'ai rencontrée il y a trois ans.",
+    "Je l'ai rencontré il y a trois ans."
+   ],
+   "explain": "Passé composé + **il y a**."
+  },
+  {
+   "id": "a2.ex.depuisilya.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.depuisilya",
+   "prompt_vi": "Đặt câu hỏi cho: « J'habite ici depuis cinq ans. » (bao lâu rồi?)",
+   "answers": [
+    "Depuis combien de temps habitez-vous ici ?",
+    "Depuis combien de temps tu habites ici ?",
+    "Depuis combien de temps est-ce que tu habites ici ?",
+    "Depuis quand habitez-vous ici ?"
+   ],
+   "explain": "**Depuis combien de temps** + présent."
+  },
+  {
+   "id": "a2.ex.depuisilya.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.depuisilya",
+   "prompt_vi": "Viết lại bằng depuis: Il ne travaille plus au BHV. Il est parti en 1994.",
+   "answers": [
+    "Il ne travaille plus au BHV depuis 1994.",
+    "Il n'y travaille plus depuis 1994."
+   ],
+   "explain": "Phủ định + **depuis** + mốc."
+  },
+  {
+   "id": "a2.ex.depuisilya.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.depuisilya",
+   "prompt_vi": "Chia: Elle (être) infirmière depuis dix ans.",
+   "answers": [
+    "est",
+    "Elle est infirmière depuis dix ans."
+   ],
+   "explain": "depuis → présent **est**."
+  },
+  {
+   "id": "a2.ex.l19.b1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.19",
+   "set": "b1",
+   "demo": true,
+   "prompt_vi": "Le Petit Nicolas ra đời năm nào?",
+   "answers": [
+    "1959",
+    "en 1959"
+   ],
+   "explain": "Đáp án a: **1959**."
+  },
+  {
+   "id": "a2.ex.l19.b1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.19",
+   "set": "b1",
+   "prompt_vi": "Ai có ý tưởng Petit Nicolas đầu tiên: Goscinny hay Sempé?",
+   "answers": [
+    "Goscinny",
+    "René Goscinny"
+   ],
+   "explain": "Sempé kể Goscinny mang đến truyện đầu tiên."
+  },
+  {
+   "id": "a2.ex.l19.b1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.19",
+   "set": "b1",
+   "prompt_vi": "Ai vẽ tranh Le Petit Nicolas?",
+   "answers": [
+    "Sempé",
+    "Jean-Jacques Sempé"
+   ],
+   "explain": "*Jean-Jacques Sempé, qui a réalisé les dessins.*"
+  },
+  {
+   "id": "a2.ex.l19.b1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.19",
+   "set": "b1",
+   "prompt_vi": "Sách chỉ dành cho trẻ em? (oui / non)",
+   "answers": [
+    "non"
+   ],
+   "explain": "*les parents se souviennent*: bố mẹ cũng mê."
+  },
+  {
+   "id": "a2.ex.l19.b2.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.19",
+   "set": "b2",
+   "demo": true,
+   "prompt_vi": "Tài liệu 1 trả lời câu hỏi nào? (a, b, c, d)",
+   "answers": [
+    "b"
+   ],
+   "explain": "**b**: kỷ niệm về trường."
+  },
+  {
+   "id": "a2.ex.l19.b2.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.19",
+   "set": "b2",
+   "prompt_vi": "Tài liệu 2 trả lời câu hỏi nào?",
+   "answers": [
+    "d"
+   ],
+   "explain": "**d**: công việc đầu tiên."
+  },
+  {
+   "id": "a2.ex.l19.b2.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.19",
+   "set": "b2",
+   "prompt_vi": "Người đàn ông thứ hai ở tài liệu 2 làm gì, ở đâu?",
+   "answers": [
+    "animateur à Biarritz",
+    "Il était animateur dans un club pour enfants à Biarritz.",
+    "animateur dans un club pour enfants à Biarritz"
+   ],
+   "explain": "Hoạt náo viên ở câu lạc bộ trẻ em, Biarritz."
+  },
+  {
+   "id": "a2.ex.l19.b2.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.19",
+   "set": "b2",
+   "prompt_vi": "Cô giáo của người phụ nữ ở tài liệu 1 tên gì?",
+   "answers": [
+    "Madame Maréchal",
+    "Mme Maréchal",
+    "Maréchal"
+   ],
+   "explain": "*Notre institutrice s'appelait Madame Maréchal.*"
+  },
+  {
+   "id": "a2.ex.l19.b3.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.19",
+   "set": "b3",
+   "demo": true,
+   "prompt_vi": "Je suis à l'école ___ seulement un mois et j'attends déjà les vacances.",
+   "answers": [
+    "depuis"
+   ],
+   "explain": "Đáp án 1: **depuis**."
+  },
+  {
+   "id": "a2.ex.l19.b3.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.19",
+   "set": "b3",
+   "prompt_vi": "Elle a passé son bac ___ une semaine ; on attend les résultats.",
+   "answers": [
+    "il y a"
+   ],
+   "explain": "2: **il y a**."
+  },
+  {
+   "id": "a2.ex.l19.b3.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.19",
+   "set": "b3",
+   "prompt_vi": "On a un nouveau prof de maths ___ deux jours : il est vraiment sympa !",
+   "answers": [
+    "depuis"
+   ],
+   "explain": "3: **depuis**."
+  },
+  {
+   "id": "a2.ex.l19.b3.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.19",
+   "set": "b3",
+   "prompt_vi": "Vous êtes dans cette école ___ deux ans, c'est ça ?",
+   "answers": [
+    "depuis"
+   ],
+   "explain": "4: **depuis**."
+  },
+  {
+   "id": "a2.ex.l19.b3.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.19",
+   "set": "b3",
+   "prompt_vi": "Et ton entretien à la fac de droit ___ une semaine, ça s'est bien passé ?",
+   "answers": [
+    "il y a"
+   ],
+   "explain": "5: **il y a**."
+  },
+  {
+   "id": "a2.ex.l19.p1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.19",
+   "set": "p1",
+   "demo": true,
+   "prompt_vi": "« paille – page »: giống hay khác? (identiques / différents)",
+   "answers": [
+    "différents"
+   ],
+   "explain": "paille [paj] có [j], page [paʒ] có [ʒ]."
+  },
+  {
+   "id": "a2.ex.l19.p1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.19",
+   "set": "p1",
+   "prompt_vi": "« depuis »: nghe [j], [ɥ] hay [w]?",
+   "answers": [
+    "[ɥ]",
+    "ɥ"
+   ],
+   "explain": "depuis [dəpɥi]: **[ɥ]** như trong nuit."
+  },
+  {
+   "id": "a2.ex.l19.p1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.19",
+   "set": "p1",
+   "prompt_vi": "« histoire »: nghe [j], [ɥ] hay [w]?",
+   "answers": [
+    "[w]",
+    "w"
+   ],
+   "explain": "histoire [istwaʀ]: **[w]** như trong moi."
+  },
+  {
+   "id": "a2.ex.l19.p1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.19",
+   "set": "p1",
+   "prompt_vi": "« travailler »: nghe [j], [ɥ] hay [w]?",
+   "answers": [
+    "[j]",
+    "j"
+   ],
+   "explain": "travailler [tʀavaje]: **[j]**."
+  },
+  {
+   "id": "a2.ex.l19.p1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.19",
+   "set": "p1",
+   "prompt_vi": "« aujourd'hui »: nghe [j], [ɥ] hay [w]?",
+   "answers": [
+    "[ɥ]",
+    "ɥ"
+   ],
+   "explain": "aujourd'hui [oʒuʀdɥi]: **[ɥ]**."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.souvenir",
+   "fr": "souvenir",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "kỷ niệm",
+   "example": {
+    "fr": "J'ai de très bons souvenirs de mon école.",
+    "vi": "Tôi có những kỷ niệm rất đẹp về trường."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L19"
+  },
+  {
+   "id": "a2.vocab.institutrice",
+   "fr": "institutrice",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "cô giáo tiểu học",
+   "example": {
+    "fr": "Notre institutrice était super.",
+    "vi": "Cô giáo chúng tôi rất tuyệt."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L19"
+  },
+  {
+   "id": "a2.vocab.animateur",
+   "fr": "animateur",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "người hoạt náo",
+   "example": {
+    "fr": "J'étais animateur dans un club.",
+    "vi": "Tôi là hoạt náo viên ở một câu lạc bộ."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L19"
+  },
+  {
+   "id": "a2.vocab.matiere",
+   "fr": "matière",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "môn học",
+   "example": {
+    "fr": "ma matière préférée",
+    "vi": "môn tôi thích nhất"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L19"
+  },
+  {
+   "id": "a2.vocab.dessin",
+   "fr": "dessin",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "tranh vẽ; môn vẽ",
+   "example": {
+    "fr": "les dessins de Sempé",
+    "vi": "tranh của Sempé"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L19"
+  },
+  {
+   "id": "a2.vocab.parution",
+   "fr": "parution",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "sự ra mắt (sách, báo)",
+   "example": {
+    "fr": "la parution d'un livre",
+    "vi": "sự ra mắt một cuốn sách"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L19"
+  },
+  {
+   "id": "a2.vocab.univers",
+   "fr": "univers",
+   "article": "l'",
+   "gender": "m",
+   "pos": "n",
+   "vi": "thế giới (của tác phẩm)",
+   "example": {
+    "fr": "l'univers du Petit Nicolas",
+    "vi": "thế giới của Nhóc Nicolas"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L19"
+  },
+  {
+   "id": "a2.vocab.bizarre",
+   "fr": "bizarre",
+   "pos": "adj",
+   "vi": "kỳ lạ",
+   "example": {
+    "fr": "des noms bizarres",
+    "vi": "những cái tên kỳ lạ"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L19"
+  },
+  {
+   "id": "a2.vocab.inedit",
+   "fr": "inédit",
+   "pos": "adj",
+   "vi": "chưa từng công bố",
+   "example": {
+    "fr": "des histoires inédites",
+    "vi": "những câu chuyện chưa từng công bố"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L19"
+  },
+  {
+   "id": "a2.vocab.immediat",
+   "fr": "immédiat",
+   "pos": "adj",
+   "vi": "ngay lập tức",
+   "example": {
+    "fr": "un succès immédiat",
+    "vi": "thành công ngay lập tức"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L19"
+  },
+  {
+   "id": "a2.vocab.ideal",
+   "fr": "idéal",
+   "pos": "adj",
+   "vi": "lý tưởng",
+   "example": {
+    "fr": "un monde idéal",
+    "vi": "một thế giới lý tưởng"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L19"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.paraitre",
+   "inf": "paraître",
+   "vi": "ra mắt; có vẻ",
+   "examples": {
+    "present": {
+     "fr": "Le livre paraît en mars.",
+     "vi": "Cuốn sách ra mắt vào tháng Ba."
+    },
+    "futur_proche": {
+     "fr": "Son roman va paraître bientôt.",
+     "vi": "Tiểu thuyết của cô ấy sắp ra mắt."
+    },
+    "passe_compose": {
+     "fr": "La première histoire a paru en 1959.",
+     "vi": "Truyện đầu tiên ra mắt năm 1959."
+    },
+    "imparfait": {
+     "fr": "Il paraissait fatigué.",
+     "vi": "Anh ấy có vẻ mệt."
+    },
+    "futur_simple": {
+     "fr": "Le journal paraîtra demain.",
+     "vi": "Mai báo sẽ ra."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "parais",
+     "tu": "parais",
+     "il": "paraît",
+     "nous": "paraissons",
+     "vous": "paraissez",
+     "ils": "paraissent"
+    },
+    "passe_compose": {
+     "je": "ai paru",
+     "tu": "as paru",
+     "il": "a paru",
+     "nous": "avons paru",
+     "vous": "avez paru",
+     "ils": "ont paru"
+    },
+    "imparfait": {
+     "je": "paraissais",
+     "tu": "paraissais",
+     "il": "paraissait",
+     "nous": "paraissions",
+     "vous": "paraissiez",
+     "ils": "paraissaient"
+    },
+    "futur_simple": {
+     "je": "paraîtrai",
+     "tu": "paraîtras",
+     "il": "paraîtra",
+     "nous": "paraîtrons",
+     "vous": "paraîtrez",
+     "ils": "paraîtront"
+    },
+    "futur_proche": {
+     "je": "vais paraître",
+     "tu": "vas paraître",
+     "il": "va paraître",
+     "nous": "allons paraître",
+     "vous": "allez paraître",
+     "ils": "vont paraître"
+    }
+   },
+   "pp": "paru",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.recevoir",
+   "inf": "recevoir",
+   "vi": "nhận",
+   "examples": {
+    "present": {
+     "fr": "Le livre reçoit un prix.",
+     "vi": "Cuốn sách nhận một giải thưởng."
+    },
+    "futur_proche": {
+     "fr": "Tu vas recevoir une lettre.",
+     "vi": "Bạn sẽ nhận được một lá thư."
+    },
+    "passe_compose": {
+     "fr": "J'ai reçu ton message.",
+     "vi": "Tôi đã nhận tin nhắn của bạn."
+    },
+    "imparfait": {
+     "fr": "Nous recevions beaucoup d'amis.",
+     "vi": "Chúng tôi từng tiếp nhiều bạn bè."
+    },
+    "futur_simple": {
+     "fr": "Vous recevrez la réponse lundi.",
+     "vi": "Thứ Hai bạn sẽ nhận được câu trả lời."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "reçois",
+     "tu": "reçois",
+     "il": "reçoit",
+     "nous": "recevons",
+     "vous": "recevez",
+     "ils": "reçoivent"
+    },
+    "passe_compose": {
+     "je": "ai reçu",
+     "tu": "as reçu",
+     "il": "a reçu",
+     "nous": "avons reçu",
+     "vous": "avez reçu",
+     "ils": "ont reçu"
+    },
+    "imparfait": {
+     "je": "recevais",
+     "tu": "recevais",
+     "il": "recevait",
+     "nous": "recevions",
+     "vous": "receviez",
+     "ils": "recevaient"
+    },
+    "futur_simple": {
+     "je": "recevrai",
+     "tu": "recevras",
+     "il": "recevra",
+     "nous": "recevrons",
+     "vous": "recevrez",
+     "ils": "recevront"
+    },
+    "futur_proche": {
+     "je": "vais recevoir",
+     "tu": "vas recevoir",
+     "il": "va recevoir",
+     "nous": "allons recevoir",
+     "vous": "allez recevoir",
+     "ils": "vont recevoir"
+    }
+   },
+   "pp": "reçu",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.rire",
+   "inf": "rire",
+   "vi": "cười",
+   "examples": {
+    "present": {
+     "fr": "Les enfants rient beaucoup.",
+     "vi": "Bọn trẻ cười nhiều."
+    },
+    "futur_proche": {
+     "fr": "Tu vas rire !",
+     "vi": "Bạn sẽ bật cười đấy!"
+    },
+    "passe_compose": {
+     "fr": "Nous avons ri toute la soirée.",
+     "vi": "Chúng tôi cười suốt buổi tối."
+    },
+    "imparfait": {
+     "fr": "Il riait toujours en classe.",
+     "vi": "Cậu ấy lúc nào cũng cười trong lớp."
+    },
+    "futur_simple": {
+     "fr": "Vous rirez en lisant ce livre.",
+     "vi": "Bạn sẽ cười khi đọc cuốn này."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "ris",
+     "tu": "ris",
+     "il": "rit",
+     "nous": "rions",
+     "vous": "riez",
+     "ils": "rient"
+    },
+    "passe_compose": {
+     "je": "ai ri",
+     "tu": "as ri",
+     "il": "a ri",
+     "nous": "avons ri",
+     "vous": "avez ri",
+     "ils": "ont ri"
+    },
+    "imparfait": {
+     "je": "riais",
+     "tu": "riais",
+     "il": "riait",
+     "nous": "riions",
+     "vous": "riiez",
+     "ils": "riaient"
+    },
+    "futur_simple": {
+     "je": "rirai",
+     "tu": "riras",
+     "il": "rira",
+     "nous": "rirons",
+     "vous": "rirez",
+     "ils": "riront"
+    },
+    "futur_proche": {
+     "je": "vais rire",
+     "tu": "vas rire",
+     "il": "va rire",
+     "nous": "allons rire",
+     "vous": "allez rire",
+     "ils": "vont rire"
+    }
+   },
+   "pp": "ri",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.sesouvenir",
+   "inf": "se souvenir",
+   "vi": "nhớ lại",
+   "examples": {
+    "present": {
+     "fr": "Je me souviens de mon premier jour d'école.",
+     "vi": "Tôi nhớ ngày đầu đi học."
+    },
+    "futur_proche": {
+     "fr": "Tu vas t'en souvenir !",
+     "vi": "Bạn sẽ nhớ chuyện này đấy!"
+    },
+    "passe_compose": {
+     "fr": "Elle s'est souvenue de son nom.",
+     "vi": "Cô ấy đã nhớ ra tên anh ấy."
+    },
+    "imparfait": {
+     "fr": "Il se souvenait de tout.",
+     "vi": "Ông ấy nhớ hết mọi thứ."
+    },
+    "futur_simple": {
+     "fr": "Nous nous souviendrons de ce voyage.",
+     "vi": "Chúng ta sẽ nhớ chuyến đi này."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "me souviens",
+     "tu": "te souviens",
+     "il": "se souvient",
+     "nous": "nous souvenons",
+     "vous": "vous souvenez",
+     "ils": "se souviennent"
+    },
+    "passe_compose": {
+     "je": "me suis souvenu",
+     "tu": "t'es souvenu",
+     "il": "s'est souvenu",
+     "nous": "nous sommes souvenus",
+     "vous": "vous êtes souvenus",
+     "ils": "se sont souvenus"
+    },
+    "imparfait": {
+     "je": "me souvenais",
+     "tu": "te souvenais",
+     "il": "se souvenait",
+     "nous": "nous souvenions",
+     "vous": "vous souveniez",
+     "ils": "se souvenaient"
+    },
+    "futur_simple": {
+     "je": "me souviendrai",
+     "tu": "te souviendras",
+     "il": "se souviendra",
+     "nous": "nous souviendrons",
+     "vous": "vous souviendrez",
+     "ils": "se souviendront"
+    },
+    "futur_proche": {
+     "je": "vais me souvenir",
+     "tu": "vas te souvenir",
+     "il": "va se souvenir",
+     "nous": "allons nous souvenir",
+     "vous": "allez vous souvenir",
+     "ils": "vont se souvenir"
+    }
+   },
+   "pp": "souvenu",
+   "aux": "etre",
+   "reflexive": true,
+   "sort": "souvenir"
+  }
+ ]
+}

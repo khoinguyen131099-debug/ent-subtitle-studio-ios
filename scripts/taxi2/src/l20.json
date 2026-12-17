@@ -1,0 +1,1338 @@
+{
+ "lesson": {
+  "id": "a2.lesson.20",
+  "tag": "Leçon 20 (Taxi 2!)",
+  "title_vi": "Leçon 20 (Taxi 2!): Du học, một cách học khác",
+  "title_fr": "Leçon 20 : Les études à l'étranger",
+  "minutes": 75,
+  "summary": "Bài **Arrêt sur…** cuối Unité 5: năm sinh viên Pháp kể về hệ thống đại học ở **Anh, Ireland, Đức, Québec và Mỹ** (tutorat, cách chấm điểm, môn tự chọn, lưu ban, việc làm thêm). Bạn khuyên tám sinh viên nên du học nước nào, suy ra hệ thống của Pháp, nói về hệ thống ở nước mình và trả lời thư hỏi thông tin. Cuối bài là **Savoir-faire Unité 5**: kể kỳ nghỉ đầu tiên, gặp lại bạn cũ, chuyển lời nhắn qua e-mail, phỏng vấn xin việc.",
+  "goals": [
+   "Hiểu năm lời kể về du học",
+   "Khuyên ai đó nên học ở nước nào",
+   "So sánh hệ thống đại học của Pháp, các nước khác và Việt Nam",
+   "Trả lời một lá thư hỏi thông tin",
+   "Savoir-faire: kể chuyện, chuyển lời nhắn, phỏng vấn"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen: du học, một cách học khác",
+    "say": [
+     "Bài này là **Arrêt sur…** cuối Unité 5: tài liệu **Les études à l'étranger, une autre manière d'apprendre…** gồm năm lời kể của sinh viên Pháp từng du học ở Anh, Ireland, Đức, Québec và Mỹ.",
+     "Mỗi người nói về một **điểm đặc biệt** (*la particularité*) của hệ thống đại học nơi họ học: kèm cặp riêng, cách chấm điểm, thư viện, chọn môn, bài tập, việc làm thêm.",
+     "Đọc lần đầu chỉ để trả lời: ai học ở đâu, học ngành gì? Ví dụ: **Jérôme, maîtrise de physique, York (Angleterre)** = Jérôme, thạc sĩ vật lý, học ở York (Anh)."
+    ],
+    "checklist": [
+     "Mình biết bài có năm sinh viên và năm nước",
+     "Mình đọc được licence, maîtrise trong tên từng người"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: đại học và thi cử",
+    "say": [
+     "Từ mới theo sách: **à la carte** (tự chọn), **le devoir** (bài tập về nhà), **la discussion** (trao đổi), **l'examen** (kỳ thi), **le job** (việc làm thêm), **la licence** (bằng cử nhân), **la maîtrise** (bằng thạc sĩ cũ), **la manière** (cách), **la note** (điểm), **noter** (chấm điểm), **obligatoire** (bắt buộc), **la particularité** (điểm đặc biệt), **le redoublement** (lưu ban), **rendre** (nộp), **le système** (hệ thống), **tolérant** (dễ dãi, khoan dung), **le tutorat** (chế độ kèm cặp).",
+     ":idea: **noter** có hai nghĩa: *noter un numéro* = ghi lại; *noter les étudiants* = chấm điểm sinh viên. Ở bài này là nghĩa thứ hai."
+    ],
+    "words": [
+     {
+      "fr": "la particularité",
+      "vi": "điểm đặc biệt"
+     },
+     {
+      "fr": "le système éducatif",
+      "vi": "hệ thống giáo dục"
+     },
+     {
+      "fr": "le tutorat",
+      "vi": "chế độ kèm cặp (mỗi sinh viên có một thầy theo dõi)"
+     },
+     {
+      "fr": "la note",
+      "vi": "điểm số",
+      "note": "le système de notes / de notation = cách chấm điểm"
+     },
+     {
+      "fr": "noter",
+      "vi": "chấm điểm",
+      "note": "cũng có nghĩa ghi lại"
+     },
+     {
+      "fr": "la licence",
+      "vi": "bằng cử nhân (3 năm)"
+     },
+     {
+      "fr": "la maîtrise",
+      "vi": "bằng thạc sĩ (hệ cũ, năm thứ 4)"
+     },
+     {
+      "fr": "les cours à la carte",
+      "vi": "môn học tự chọn"
+     },
+     {
+      "fr": "obligatoire",
+      "vi": "bắt buộc"
+     },
+     {
+      "fr": "le redoublement",
+      "vi": "sự lưu ban",
+      "note": "redoubler une classe = học lại một lớp"
+     },
+     {
+      "fr": "le travail personnel",
+      "vi": "tự học"
+     },
+     {
+      "fr": "le devoir",
+      "vi": "bài tập về nhà"
+     },
+     {
+      "fr": "rendre un devoir",
+      "vi": "nộp bài"
+     },
+     {
+      "fr": "la matière",
+      "vi": "môn học"
+     },
+     {
+      "fr": "un petit job",
+      "vi": "việc làm thêm"
+     },
+     {
+      "fr": "la discussion",
+      "vi": "cuộc trao đổi"
+     },
+     {
+      "fr": "tolérant(e)",
+      "vi": "dễ dãi, khoan dung"
+     },
+     {
+      "fr": "l'examen",
+      "vi": "kỳ thi"
+     },
+     {
+      "fr": "la manière",
+      "vi": "cách",
+      "note": "de manière positive = theo hướng tích cực"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Đọc: năm lời kể",
+    "say": [
+     "Đọc từng lời kể. Gạch dưới ý chính của mỗi người, vì bài 1 và bài 2 dựa hết vào đó.",
+     ":idea: Để ý cấu trúc **il n'y a pas que… qui…** (không chỉ có… mới…) trong lời Jérôme: *il n'y a pas que les étudiants qui sont notés* = không chỉ sinh viên mới bị chấm điểm. Đây là **ne… que** của Leçon 18 ở thể phủ định.",
+     ":idea: **Le nôtre** trong lời Julie = *notre système* (của chúng ta), đại từ sở hữu để khỏi lặp danh từ."
+    ],
+    "lines": [
+     {
+      "who": "Jérôme, maîtrise de physique, York (Angleterre)",
+      "fr": "La grande particularité du système britannique, c'est le tutorat. Chacun a un prof qui le suit pendant toute l'année. On va le voir régulièrement, chaque fois qu'on a un problème.",
+      "vi": "Điểm đặc biệt lớn của hệ thống Anh là chế độ kèm cặp. Mỗi người có một thầy theo dõi mình suốt cả năm. Mình đến gặp thầy thường xuyên, mỗi khi có vấn đề."
+     },
+     {
+      "who": "Jérôme",
+      "fr": "Et puis il n'y a pas que les étudiants qui sont notés ! Les étudiants notent aussi leurs professeurs.",
+      "vi": "Hơn nữa không chỉ sinh viên mới bị chấm điểm! Sinh viên cũng chấm điểm giảng viên của mình."
+     },
+     {
+      "who": "Nadège, licence d'anglais, Dublin (Irlande)",
+      "fr": "Dans l'université où j'étais, en Irlande, le système de notes est particulier : A1, A2, A3, B1, B2, B3…",
+      "vi": "Ở trường đại học tôi từng học tại Ireland, cách cho điểm rất riêng: A1, A2, A3, B1, B2, B3…"
+     },
+     {
+      "who": "Nadège",
+      "fr": "La bibliothèque est ouverte 24 heures sur 24 et il y a de nombreux ordinateurs avec Internet.",
+      "vi": "Thư viện mở cửa 24 giờ mỗi ngày và có rất nhiều máy tính nối mạng."
+     },
+     {
+      "who": "Sophie, licence d'allemand, Stuttgart (Allemagne)",
+      "fr": "Le système universitaire est très différent en Allemagne. Les cours sont à la carte. Le redoublement n'existe pas.",
+      "vi": "Hệ thống đại học ở Đức rất khác. Các môn học là tự chọn. Không có chuyện lưu ban."
+     },
+     {
+      "who": "Sophie",
+      "fr": "Mais il y a beaucoup de travail personnel obligatoire. Pour payer ses études, on peut trouver plein de petits jobs, c'est plus facile qu'en France.",
+      "vi": "Nhưng có rất nhiều phần tự học bắt buộc. Để trả tiền học, người ta có thể tìm được vô số việc làm thêm, dễ hơn ở Pháp."
+     },
+     {
+      "who": "Raphaël, licence de maths, Montréal (Québec)",
+      "fr": "Là-bas, il y a très peu de cours et beaucoup de travail personnel. Chaque semaine, il faut rendre un devoir dans chaque matière.",
+      "vi": "Ở đó có rất ít giờ lên lớp và rất nhiều tự học. Mỗi tuần phải nộp một bài tập cho mỗi môn."
+     },
+     {
+      "who": "Julie, maîtrise d'anglais, Chicago (États-Unis)",
+      "fr": "Leur système est beaucoup plus ouvert que le nôtre. Le choix des cours est plus libre. Il y a plus de discussions avec les professeurs.",
+      "vi": "Hệ thống của họ cởi mở hơn nhiều so với của chúng ta. Việc chọn môn tự do hơn. Có nhiều trao đổi với giảng viên hơn."
+     },
+     {
+      "who": "Julie",
+      "fr": "Là-bas, les profs sont plus tolérants pour les notes. Ils sont là pour aider les élèves. Mais il y a plus de travail personnel et plus d'examens.",
+      "vi": "Ở đó thầy cô chấm điểm dễ hơn. Họ ở đó để giúp học trò. Nhưng phải tự học nhiều hơn và thi nhiều hơn."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Bài 1: Partir, d'accord… mais où ?",
+    "say": [
+     "Bạn làm ở một trung tâm thông tin cho thanh niên. Đọc lại năm lời kể rồi **khuyên tám sinh viên Pháp** nên đi học nước nào.",
+     "Đáp án theo sách giáo viên: **1** Yann và Émilie → **Montréal** (ít giờ học, nhiều bài tập); **2** Farida → **Mỹ hoặc Anh** (trao đổi với thầy); **3** Renaud → **Đức** (dễ tìm việc làm thêm); **4** Erika → **Mỹ** (nhiều kỳ thi); **5** Greg và David → **Đức** (môn tự chọn; Mỹ cũng được vì chọn môn tự do); **6** Birane → **Anh** (tutorat); **7** Victor → **Mỹ** (chấm điểm dễ); **8** Benjamin → **Ireland, Dublin** (thư viện mở 24/24).",
+     "Khi khuyên, dùng lại cách nói của Unité 4: *Vous devriez aller à Montréal.* *Il faudrait que tu ailles en Allemagne.* *Si j'étais toi, je partirais aux États-Unis.*"
+    ],
+    "lines": [
+     {
+      "who": "Yann et Émilie",
+      "fr": "Nous, on préfère avoir moins de cours et plus de devoirs pour s'organiser comme on veut.",
+      "vi": "Bọn mình thích ít giờ học và nhiều bài tập hơn để tự sắp xếp theo ý mình."
+     },
+     {
+      "who": "Farida",
+      "fr": "Ce serait super de pouvoir discuter avec les profs après les cours.",
+      "vi": "Được trao đổi với thầy cô sau giờ học thì tuyệt quá."
+     },
+     {
+      "who": "Renaud",
+      "fr": "Je n'ai pas beaucoup d'argent pour étudier à l'étranger. Il faudrait que je trouve un travail.",
+      "vi": "Tôi không có nhiều tiền để du học. Tôi cần tìm được việc làm."
+     },
+     {
+      "who": "Erika",
+      "fr": "Je préfère quand il y a plus d'examens. C'est plus sérieux.",
+      "vi": "Tôi thích khi có nhiều kỳ thi hơn. Như thế nghiêm túc hơn."
+     },
+     {
+      "who": "Greg et David",
+      "fr": "Nous, on aimerait pouvoir choisir les cours qu'on a envie de suivre.",
+      "vi": "Bọn mình muốn được chọn môn mình thích học."
+     },
+     {
+      "who": "Birane",
+      "fr": "Je voudrais trouver une université où un prof s'occupe de moi quand j'ai des difficultés.",
+      "vi": "Tôi muốn tìm một trường có thầy lo cho mình khi gặp khó khăn."
+     },
+     {
+      "who": "Victor",
+      "fr": "Moi, j'aimerais bien trouver une fac où les profs notent les étudiants de manière positive.",
+      "vi": "Tôi muốn tìm một trường đại học nơi thầy cô chấm điểm sinh viên theo hướng tích cực."
+     },
+     {
+      "who": "Benjamin",
+      "fr": "J'aime bien travailler la nuit, mais en France tout est fermé ! Il faut travailler chez soi.",
+      "vi": "Tôi thích học ban đêm, nhưng ở Pháp chỗ nào cũng đóng cửa! Phải học ở nhà."
+     },
+     {
+      "who": "Lời khuyên mẫu",
+      "fr": "Renaud, vous devriez aller étudier en Allemagne : on peut y trouver plein de petits jobs.",
+      "vi": "Renaud, bạn nên sang Đức học: ở đó tìm được rất nhiều việc làm thêm."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.20",
+     "set": "b1"
+    }
+   },
+   {
+    "id": "s5",
+    "title": "Bài 2: Et en France, comment ça se passe ?",
+    "say": [
+     "Đọc lại tài liệu và suy ra hệ thống Pháp **theo lời các sinh viên** (mỗi điều họ khen ở nước ngoài là điều họ thấy thiếu ở Pháp). Câu mẫu của sách: *En France, il n'y a que les étudiants qui reçoivent une note, pas les profs.*",
+     "Gợi ý đáp án (suy từ năm lời kể): ở Pháp **không có tutorat**, chỉ gặp thầy trên lớp; thư viện **đóng cửa ban đêm** và ít máy tính; **không được chọn môn**; **có lưu ban**; khó tìm việc làm thêm; **nhiều giờ lên lớp**, không phải nộp bài mỗi tuần; thầy cô **ít trao đổi** và **chấm điểm khắt khe**.",
+     "Dùng **ne… que** và **il n'y a pas de** để viết gọn: *En France, on ne voit les profs que pendant les cours.* *Il n'y a pas de cours à la carte.*"
+    ],
+    "lines": [
+     {
+      "who": "Mẫu của sách",
+      "fr": "En France, il n'y a que les étudiants qui reçoivent une note, pas les profs.",
+      "vi": "Ở Pháp chỉ sinh viên mới nhận điểm, thầy cô thì không."
+     },
+     {
+      "who": "Từ lời Jérôme",
+      "fr": "En France, il n'y a pas de tutorat : on ne voit les profs que pendant les cours.",
+      "vi": "Ở Pháp không có chế độ kèm cặp: chỉ gặp thầy cô trong giờ học."
+     },
+     {
+      "who": "Từ lời Nadège",
+      "fr": "Les bibliothèques ferment la nuit et il n'y a pas beaucoup d'ordinateurs.",
+      "vi": "Thư viện đóng cửa ban đêm và không có nhiều máy tính."
+     },
+     {
+      "who": "Từ lời Sophie",
+      "fr": "Les cours ne sont pas à la carte et le redoublement existe. C'est difficile de trouver un petit job.",
+      "vi": "Các môn không được tự chọn và có lưu ban. Khó tìm việc làm thêm."
+     },
+     {
+      "who": "Từ lời Raphaël",
+      "fr": "Il y a beaucoup de cours et on ne rend pas un devoir chaque semaine.",
+      "vi": "Có nhiều giờ lên lớp và không phải nộp bài mỗi tuần."
+     },
+     {
+      "who": "Từ lời Julie",
+      "fr": "Le système est moins ouvert et les profs sont plus sévères pour les notes.",
+      "vi": "Hệ thống kém cởi mở hơn và thầy cô chấm điểm khắt khe hơn."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.20",
+     "set": "b2"
+    }
+   },
+   {
+    "id": "s6",
+    "title": "Bài 3: À vous ! Hệ thống ở nước bạn",
+    "say": [
+     "Trả lời bảy câu hỏi với bạn bên cạnh: *En général, dans votre pays…* Dưới đây là câu trả lời mẫu về **Việt Nam** (tự soạn, bạn sửa theo trải nghiệm của mình).",
+     "Mẹo: dùng **on** để nói chung (*on peut…, on doit…*) và **il y a / il n'y a pas de** để nói có hay không."
+    ],
+    "lines": [
+     {
+      "who": "1. Les cours sont-ils tous obligatoires ?",
+      "fr": "Non, il y a des cours obligatoires et des cours au choix. Après les cours, on a souvent beaucoup de travail personnel.",
+      "vi": "Không, có môn bắt buộc và môn tự chọn. Sau giờ học thường phải tự học nhiều."
+     },
+     {
+      "who": "2. Quel est le système de notation ?",
+      "fr": "Au Viêt Nam, on note de 0 à 10. À l'université, il faut avoir au moins 5 ou 4 pour réussir.",
+      "vi": "Ở Việt Nam chấm theo thang 0 đến 10. Ở đại học phải được ít nhất 5 hay 4 mới qua."
+     },
+     {
+      "who": "3. Est-il possible de redoubler une classe ?",
+      "fr": "Oui, c'est possible, mais à l'université on repasse surtout les examens ratés.",
+      "vi": "Có, nhưng ở đại học chủ yếu là thi lại những môn trượt."
+     },
+     {
+      "who": "4. Peut-on facilement rencontrer les profs ?",
+      "fr": "Ça dépend des profs. Il n'y a pas vraiment de tutorat, mais on peut leur écrire un e-mail.",
+      "vi": "Tùy thầy cô. Không hẳn có chế độ kèm cặp, nhưng có thể viết thư cho thầy."
+     },
+     {
+      "who": "5. Est-ce que les étudiants notent leurs professeurs ?",
+      "fr": "Dans certaines universités, oui : on remplit un questionnaire à la fin du semestre.",
+      "vi": "Ở một số trường thì có: sinh viên điền phiếu đánh giá cuối học kỳ."
+     },
+     {
+      "who": "6. Y a-t-il un ou plusieurs examens par an ?",
+      "fr": "Il y a des examens à la fin de chaque semestre, donc deux fois par an, et parfois un examen au milieu du semestre.",
+      "vi": "Có thi cuối mỗi học kỳ, tức hai lần một năm, đôi khi có thi giữa kỳ."
+     },
+     {
+      "who": "7. Les étudiants ont-ils souvent un petit job ?",
+      "fr": "Oui, beaucoup d'étudiants donnent des cours particuliers ou travaillent dans un café pour payer leurs études.",
+      "vi": "Có, nhiều sinh viên dạy kèm hay làm ở quán cà phê để trang trải việc học."
+     }
+    ],
+    "checklist": [
+     "Mình trả lời được bảy câu bằng tiếng Pháp",
+     "Mình dùng được on, il y a, il n'y a pas de"
+    ]
+   },
+   {
+    "id": "s7",
+    "title": "Bài 4: Besoin d'aide, trả lời thư Simon",
+    "say": [
+     "Simon viết thư cho bạn là **Elena**: con gái Anaïs vừa thi xong, muốn học ngoại ngữ ở nước của Elena và tìm việc làm thêm. Hãy đóng vai Elena trả lời (ở đây là thư mẫu về Việt Nam, tự soạn).",
+     "Bố cục một lá thư thân mật: nơi và ngày (*Hanoï, le 10 juillet*), lời chào (*Cher Simon,*), cảm ơn hay chúc mừng, trả lời từng câu hỏi, lời khuyên, lời kết (*Je t'embrasse, À bientôt*), tên."
+    ],
+    "lines": [
+     {
+      "who": "Thư của Simon",
+      "fr": "Ma fille Anaïs a eu son examen il y a quelques jours et elle voudrait continuer ses études de langues à l'étranger. Nous avons tous les deux pensé à ton pays.",
+      "vi": "Con gái tôi Anaïs vừa đỗ kỳ thi mấy hôm trước và muốn học tiếp ngoại ngữ ở nước ngoài. Cả hai bố con đều nghĩ đến nước của bạn."
+     },
+     {
+      "who": "Thư của Simon",
+      "fr": "Mais Anaïs ne connaît pas très bien votre système éducatif. Elle aimerait aussi trouver un petit job après les cours, pour pouvoir gagner un peu d'argent. Pourrais-tu, s'il te plaît, me donner quelques informations ?",
+      "vi": "Nhưng Anaïs chưa hiểu rõ hệ thống giáo dục của các bạn. Nó cũng muốn tìm việc làm thêm sau giờ học để kiếm chút tiền. Bạn có thể cho tôi ít thông tin được không?"
+     },
+     {
+      "who": "Thư mẫu",
+      "fr": "Hanoï, le 10 juillet. Cher Simon, félicitations à Anaïs pour son examen !",
+      "vi": "Hà Nội, ngày 10 tháng 7. Simon thân mến, chúc mừng Anaïs đã thi đỗ!"
+     },
+     {
+      "who": "Thư mẫu",
+      "fr": "Ici, à l'université, il y a des cours obligatoires et des cours au choix. Les notes vont de 0 à 10 et il y a des examens à la fin de chaque semestre.",
+      "vi": "Ở đây, đại học có môn bắt buộc và môn tự chọn. Điểm từ 0 đến 10, và có thi cuối mỗi học kỳ."
+     },
+     {
+      "who": "Thư mẫu",
+      "fr": "Pour le petit job, c'est assez facile : beaucoup d'étudiants donnent des cours de langue. Anaïs pourrait donner des cours de français !",
+      "vi": "Về việc làm thêm thì khá dễ: nhiều sinh viên dạy ngoại ngữ. Anaïs có thể dạy tiếng Pháp!"
+     },
+     {
+      "who": "Thư mẫu",
+      "fr": "Si elle vient, je pourrai l'aider à trouver un logement. Je t'embrasse. Elena",
+      "vi": "Nếu cháu sang, tôi có thể giúp cháu tìm chỗ ở. Thân mến. Elena"
+     }
+    ],
+    "checklist": [
+     "Mình viết được một lá thư thân mật đủ bố cục",
+     "Mình trả lời được ba ý: hệ thống học, việc làm thêm, lời khuyên"
+    ]
+   },
+   {
+    "id": "s8",
+    "title": "Savoir-faire 1, 2: Vacances, Rencontre",
+    "say": [
+     "**Savoir-faire 1, Le temps des vacances**: tạp chí *Paris-Flash* mời độc giả kể **kỳ nghỉ đầu tiên không có bố mẹ**: lúc đó bao nhiêu tuổi, đi đâu, với ai, đi bằng gì, còn nhớ gì, có chuyện gì đặc biệt. Đây là bài tổng hợp **passé composé + imparfait** của Leçon 17 và **il y a** của Leçon 19. Sách giáo viên không có đáp án; các câu dưới là bài mẫu.",
+     "**Savoir-faire 2, Rencontre**: bạn gặp lại một người bạn thời thơ ấu, không gặp **từ năm 18 tuổi**. Hai người kể cho nhau những gì đã làm từ lần gặp cuối. Dùng **depuis** cho việc còn đang tiếp diễn và **il y a** cho việc đã xong."
+    ],
+    "lines": [
+     {
+      "who": "Đề Paris-Flash",
+      "fr": "Les premières vacances sans ses parents, c'est toujours important dans une vie. Racontez-nous cette première expérience.",
+      "vi": "Kỳ nghỉ đầu tiên không có bố mẹ luôn là điều quan trọng trong đời. Hãy kể cho chúng tôi trải nghiệm đầu tiên ấy."
+     },
+     {
+      "who": "Bài mẫu SF1",
+      "fr": "J'avais seize ans. Je suis parti à Sapa avec trois amis du lycée. Nous avons pris le train de nuit.",
+      "vi": "Năm ấy tôi mười sáu tuổi. Tôi đi Sapa với ba bạn cấp ba. Chúng tôi đi tàu đêm."
+     },
+     {
+      "who": "Bài mẫu SF1",
+      "fr": "Il faisait très froid et il pleuvait, mais nous étions libres ! Un soir, nous nous sommes perdus dans la montagne et un vieil homme nous a aidés.",
+      "vi": "Trời rất lạnh và mưa, nhưng chúng tôi được tự do! Một tối chúng tôi bị lạc trên núi và một cụ già đã giúp chúng tôi."
+     },
+     {
+      "who": "Bài mẫu SF1",
+      "fr": "C'était il y a vingt ans, mais je m'en souviens comme si c'était hier.",
+      "vi": "Chuyện đã cách đây hai mươi năm, nhưng tôi nhớ như mới hôm qua."
+     },
+     {
+      "who": "Bài mẫu SF2, A",
+      "fr": "Lan ! Ça alors ! Je ne t'ai pas vue depuis l'âge de dix-huit ans ! Qu'est-ce que tu deviens ?",
+      "vi": "Lan! Trời ơi! Mình không gặp cậu từ năm mười tám tuổi! Dạo này cậu thế nào?"
+     },
+     {
+      "who": "Bài mẫu SF2, B",
+      "fr": "Après le lycée, je suis partie étudier en France. Je suis rentrée il y a trois ans et je travaille à l'hôpital depuis deux ans. Et toi ?",
+      "vi": "Học xong cấp ba mình sang Pháp học. Mình về nước cách đây ba năm và làm ở bệnh viện được hai năm rồi. Còn cậu?"
+     },
+     {
+      "who": "Bài mẫu SF2, A",
+      "fr": "Moi, je me suis marié il y a cinq ans et j'habite à Hô Chi Minh-Ville depuis 2020.",
+      "vi": "Mình lấy vợ cách đây năm năm và sống ở thành phố Hồ Chí Minh từ năm 2020."
+     }
+    ],
+    "checklist": [
+     "Mình kể được kỳ nghỉ bằng passé composé và imparfait",
+     "Mình phân biệt được depuis và il y a khi kể chuyện"
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Savoir-faire 3: lời nhắn của Magali",
+    "say": [
+     "Bạn là bố hay mẹ của **Mathilde**. Nghe lời nhắn của **Magali** trên máy trả lời tự động rồi **viết e-mail cho con gái** để chuyển lời. Địa chỉ người gửi trên khung e-mail của sách là của Anne-Lise và Bernard, gửi cho Mathilde, chủ đề *Message de Magali*.",
+     "E-mail mẫu (tự soạn từ bản ghi): *Ma chérie, nous avons reçu un message de Magali. Elle était dans ta classe au lycée Victor Hugo il y a dix ans. Elle est partie à l'étranger après le lycée, mais elle travaille à Paris depuis plusieurs mois et elle aimerait beaucoup te revoir. Tu peux l'appeler au 06 15 26 15 00. Bisous, maman.*",
+     ":idea: Khi chuyển lời, đổi ngôi: *votre fille* → *toi*; *j'aimerais revoir Mathilde* → *elle aimerait te revoir*; *Est-ce que vous pouvez lui demander de me contacter* → *elle te demande de l'appeler*."
+    ],
+    "audios": [
+     {
+      "label": "Lời nhắn của Magali",
+      "audio": "a2/l20/c1-53.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Máy trả lời",
+      "fr": "Bonjour, vous êtes bien chez Anne-Lise et Bernard. Nous ne sommes pas là pour le moment mais laissez-nous un message. À bientôt.",
+      "vi": "Xin chào, đây là nhà Anne-Lise và Bernard. Hiện chúng tôi không có nhà, xin để lại lời nhắn. Hẹn gặp lại."
+     },
+     {
+      "who": "Magali",
+      "fr": "Bonjour, je m'appelle Magali et je suis allée à l'école avec votre fille Mathilde il y a 10 ans, au lycée Victor Hugo. Nous étions dans la même classe.",
+      "vi": "Chào cô chú, cháu là Magali, cháu học cùng trường với Mathilde cách đây 10 năm, ở trường Victor Hugo. Chúng cháu học cùng lớp."
+     },
+     {
+      "who": "Magali",
+      "fr": "Je suis partie à l'étranger après le lycée mais je travaille maintenant à Paris depuis plusieurs mois et j'aimerais beaucoup revoir Mathilde.",
+      "vi": "Học xong cấp ba cháu ra nước ngoài, nhưng giờ cháu làm ở Paris được mấy tháng rồi và rất muốn gặp lại Mathilde."
+     },
+     {
+      "who": "Magali",
+      "fr": "Est-ce que vous pouvez lui demander de me contacter au 06 15 26 15 00 ? Je répète : 06 15 26 15 00. Merci beaucoup. Au revoir.",
+      "vi": "Cô chú nhắn bạn ấy liên lạc với cháu số 06 15 26 15 00 được không ạ? Cháu nhắc lại: 06 15 26 15 00. Cảm ơn cô chú nhiều. Chào cô chú."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.20",
+     "set": "sf3"
+    }
+   },
+   {
+    "id": "s9",
+    "title": "Savoir-faire 4: Entretien ở Office de tourisme",
+    "say": [
+     "Đóng vai với bạn bên cạnh. **Người tuyển dụng**: bạn làm ở một **Office de tourisme** (văn phòng du lịch) và tìm người làm **quầy tiếp đón** (*l'accueil*). Hỏi ứng viên về **học vấn** (*formation*) và **kinh nghiệm làm việc**. **Ứng viên**: trả lời, nói về ngoại ngữ và lý do muốn làm việc này.",
+     "Dùng lại Leçon 17 (passé composé và imparfait khi kể kinh nghiệm) và Leçon 19 (*depuis, il y a*). Hội thoại dưới là bài mẫu."
+    ],
+    "lines": [
+     {
+      "who": "Người tuyển dụng",
+      "fr": "Bonjour, asseyez-vous. Quelle est votre formation ?",
+      "vi": "Chào anh chị, mời ngồi. Anh chị đã học gì?"
+     },
+     {
+      "who": "Ứng viên",
+      "fr": "J'ai une licence de tourisme. J'ai fini mes études il y a deux ans.",
+      "vi": "Tôi có bằng cử nhân du lịch. Tôi học xong cách đây hai năm."
+     },
+     {
+      "who": "Người tuyển dụng",
+      "fr": "Est-ce que vous avez déjà travaillé à l'accueil ?",
+      "vi": "Anh chị đã từng làm tiếp đón chưa?"
+     },
+     {
+      "who": "Ứng viên",
+      "fr": "Oui, j'ai travaillé six mois dans un hôtel à Hoi An. Je travaille dans une agence de voyages depuis un an.",
+      "vi": "Rồi, tôi đã làm sáu tháng ở một khách sạn tại Hội An. Tôi làm ở một công ty du lịch được một năm."
+     },
+     {
+      "who": "Người tuyển dụng",
+      "fr": "Quelles langues parlez-vous ?",
+      "vi": "Anh chị nói được những thứ tiếng nào?"
+     },
+     {
+      "who": "Ứng viên",
+      "fr": "Je parle anglais couramment et j'apprends le français depuis un an.",
+      "vi": "Tôi nói tiếng Anh thành thạo và học tiếng Pháp được một năm."
+     },
+     {
+      "who": "Người tuyển dụng",
+      "fr": "Pourquoi voulez-vous travailler chez nous ?",
+      "vi": "Vì sao anh chị muốn làm ở chỗ chúng tôi?"
+     },
+     {
+      "who": "Ứng viên",
+      "fr": "J'aime le contact avec les touristes et je connais très bien la région.",
+      "vi": "Tôi thích tiếp xúc với khách du lịch và tôi rất thông thạo vùng này."
+     }
+    ],
+    "checklist": [
+     "Mình hỏi được về học vấn và kinh nghiệm",
+     "Mình trả lời phỏng vấn với depuis và il y a"
+    ]
+   },
+   {
+    "id": "s10",
+    "title": "Tổng kết Unité 5",
+    "say": [
+     "Unité 5 (Leçon 17 đến 20) về **học tập và việc làm**: phối hợp **passé composé và imparfait** khi kể chuyện, trạng từ đuôi **-ment**, **ne… que**, **depuis và il y a**, đọc hồ sơ xin việc và quảng cáo tuyển dụng.",
+     "Bấm **Bắt đầu tự luyện** ở trang tổng quan của bài để kiểm tra lại."
+    ],
+    "checklist": [
+     "Mình kể được một kỷ niệm bằng passé composé và imparfait",
+     "Mình dùng được ne… que và trạng từ -ment",
+     "Mình phân biệt được depuis và il y a",
+     "Mình so sánh được hệ thống đại học của hai nước",
+     "Mình viết được e-mail chuyển lời nhắn"
+    ]
+   }
+  ]
+ },
+ "grammar": [],
+ "exercises": [
+  {
+   "id": "a2.ex.l20.b1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "b1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: sinh viên muốn mỗi người có một thầy theo dõi cả năm. Hệ thống này gọi là gì (từ của Jérôme)?",
+   "answers": [
+    "le tutorat",
+    "tutorat"
+   ],
+   "explain": "*La grande particularité du système britannique, c'est* **le tutorat**."
+  },
+  {
+   "id": "a2.ex.l20.b1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "b1",
+   "prompt_vi": "Yann et Émilie : moins de cours et plus de devoirs. Nên đi học ở thành phố nào?",
+   "answers": [
+    "Montréal",
+    "à Montréal",
+    "au Québec",
+    "Québec"
+   ],
+   "explain": "Raphaël: *très peu de cours… il faut rendre un devoir dans chaque matière*."
+  },
+  {
+   "id": "a2.ex.l20.b1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "b1",
+   "prompt_vi": "Farida muốn trao đổi với thầy sau giờ học. Nước nào? (ghi một nước)",
+   "answers": [
+    "les États-Unis",
+    "aux États-Unis",
+    "États-Unis",
+    "l'Angleterre",
+    "en Angleterre",
+    "Angleterre",
+    "la Grande-Bretagne"
+   ],
+   "explain": "Julie (Mỹ): *plus de discussions avec les professeurs*; Jérôme (Anh): *on va le voir régulièrement*. Sách chấp nhận cả hai."
+  },
+  {
+   "id": "a2.ex.l20.b1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "b1",
+   "prompt_vi": "Renaud cần tìm việc làm thêm. Nước nào?",
+   "answers": [
+    "l'Allemagne",
+    "en Allemagne",
+    "Allemagne"
+   ],
+   "explain": "Sophie: *on peut trouver plein de petits jobs, c'est plus facile qu'en France*."
+  },
+  {
+   "id": "a2.ex.l20.b1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "b1",
+   "prompt_vi": "Erika thích có nhiều kỳ thi. Nước nào?",
+   "answers": [
+    "les États-Unis",
+    "aux États-Unis",
+    "États-Unis"
+   ],
+   "explain": "Julie: *il y a plus de travail personnel et plus d'examens*."
+  },
+  {
+   "id": "a2.ex.l20.b1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "b1",
+   "prompt_vi": "Greg et David muốn tự chọn môn học. Nước nào?",
+   "answers": [
+    "l'Allemagne",
+    "en Allemagne",
+    "Allemagne",
+    "les États-Unis",
+    "aux États-Unis"
+   ],
+   "explain": "Sophie: *les cours sont à la carte*. Julie cũng nói *le choix des cours est plus libre*."
+  },
+  {
+   "id": "a2.ex.l20.b1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "b1",
+   "prompt_vi": "Birane muốn có thầy lo cho mình khi gặp khó khăn. Nước nào?",
+   "answers": [
+    "l'Angleterre",
+    "en Angleterre",
+    "Angleterre",
+    "la Grande-Bretagne"
+   ],
+   "explain": "Jérôme: *c'est le tutorat. Chacun a un prof qui le suit pendant toute l'année*."
+  },
+  {
+   "id": "a2.ex.l20.b1.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "b1",
+   "prompt_vi": "Victor muốn thầy chấm điểm theo hướng tích cực. Nước nào?",
+   "answers": [
+    "les États-Unis",
+    "aux États-Unis",
+    "États-Unis"
+   ],
+   "explain": "Julie: *les profs sont plus tolérants pour les notes*."
+  },
+  {
+   "id": "a2.ex.l20.b1.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "b1",
+   "prompt_vi": "Benjamin thích học ban đêm. Thành phố nào?",
+   "answers": [
+    "Dublin",
+    "à Dublin",
+    "l'Irlande",
+    "en Irlande",
+    "Irlande"
+   ],
+   "explain": "Nadège: *La bibliothèque est ouverte 24 heures sur 24*."
+  },
+  {
+   "id": "a2.ex.l20.b2.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "b2",
+   "demo": true,
+   "prompt_vi": "Ví dụ: hoàn thành câu mẫu của sách. *En France, il n'y a … les étudiants qui reçoivent une note.*",
+   "answers": [
+    "que"
+   ],
+   "explain": "**il n'y a que** = chỉ có. *Il n'y a que les étudiants qui reçoivent une note, pas les profs.*"
+  },
+  {
+   "id": "a2.ex.l20.b2.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "b2",
+   "prompt_vi": "Viết lại với ne… que: *On voit les profs seulement pendant les cours.* → On … voit les profs … pendant les cours.",
+   "answers": [
+    "On ne voit les profs que pendant les cours.",
+    "on ne voit les profs que pendant les cours",
+    "ne… que",
+    "ne que"
+   ],
+   "explain": "**ne + động từ + que** = chỉ. Bỏ *seulement* khi đã dùng *ne… que*."
+  },
+  {
+   "id": "a2.ex.l20.b2.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "b2",
+   "prompt_vi": "Ở Pháp, theo lời Sophie, có lưu ban không? Viết danh từ tiếng Pháp chỉ « sự lưu ban ».",
+   "answers": [
+    "le redoublement",
+    "redoublement"
+   ],
+   "explain": "Sophie nói ở Đức *le redoublement n'existe pas*, nghĩa là ở Pháp thì có."
+  },
+  {
+   "id": "a2.ex.l20.b2.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "b2",
+   "prompt_vi": "Ở Pháp các môn có được tự chọn không? Viết: Les cours ne sont pas …",
+   "answers": [
+    "à la carte"
+   ],
+   "wrong": {
+    "a la carte": {
+     "kind": "accent",
+     "why": "*à* là giới từ, có dấu huyền; *a* (không dấu) là động từ avoir."
+    }
+   },
+   "explain": "Sophie: ở Đức *les cours sont à la carte*. Ở Pháp thì không."
+  },
+  {
+   "id": "a2.ex.l20.b2.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "b2",
+   "prompt_vi": "Điền: Raphaël phải … (nộp) một bài tập mỗi tuần. Viết động từ nguyên mẫu.",
+   "answers": [
+    "rendre"
+   ],
+   "explain": "**rendre un devoir** = nộp bài. *Chaque semaine, il faut rendre un devoir dans chaque matière.*"
+  },
+  {
+   "id": "a2.ex.l20.b2.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "b2",
+   "prompt_vi": "Từ tiếng Pháp chỉ « điểm đặc biệt » mà Jérôme dùng?",
+   "answers": [
+    "la particularité",
+    "particularité"
+   ],
+   "explain": "*La grande* **particularité** *du système britannique*."
+  },
+  {
+   "id": "a2.ex.l20.b2.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "b2",
+   "prompt_vi": "Julie nói thầy cô ở Mỹ « dễ dãi hơn » trong chấm điểm: les profs sont plus …",
+   "answers": [
+    "tolérants"
+   ],
+   "wrong": {
+    "tolérant": {
+     "kind": "grammar",
+     "why": "*les profs* số nhiều, tính từ phải thêm *-s*: tolérants."
+    },
+    "tolerants": {
+     "kind": "accent",
+     "why": "Cần dấu sắc: tolérants."
+    }
+   },
+   "explain": "**tolérant** thêm *-s* vì *les profs* số nhiều giống đực."
+  },
+  {
+   "id": "a2.ex.l20.b2.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "b2",
+   "prompt_vi": "Điền đại từ sở hữu: *Leur système est beaucoup plus ouvert que … (notre système).*",
+   "answers": [
+    "le nôtre"
+   ],
+   "wrong": {
+    "le notre": {
+     "kind": "accent",
+     "why": "Đại từ sở hữu *le nôtre* có dấu mũ; *notre* (tính từ) thì không."
+    }
+   },
+   "explain": "**le nôtre** thay cho *notre système* (giống đực số ít). Có dấu mũ ở *ô*."
+  },
+  {
+   "id": "a2.ex.l20.sf3.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "sf3",
+   "demo": true,
+   "prompt_vi": "Ví dụ: Magali học cùng Mathilde ở trường nào?",
+   "answers": [
+    "le lycée Victor Hugo",
+    "lycée Victor Hugo",
+    "Victor Hugo"
+   ],
+   "explain": "*je suis allée à l'école avec votre fille Mathilde il y a 10 ans, au* **lycée Victor Hugo**."
+  },
+  {
+   "id": "a2.ex.l20.sf3.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "sf3",
+   "prompt_vi": "Magali học cùng Mathilde cách đây bao nhiêu năm? Viết: il y a … ans (bằng số).",
+   "answers": [
+    "10",
+    "dix",
+    "il y a 10 ans",
+    "il y a dix ans"
+   ],
+   "explain": "*il y a* **10** *ans* (việc đã xong nên dùng *il y a*)."
+  },
+  {
+   "id": "a2.ex.l20.sf3.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "sf3",
+   "prompt_vi": "Magali làm việc ở thành phố nào?",
+   "answers": [
+    "Paris",
+    "à Paris"
+   ],
+   "explain": "*je travaille maintenant à* **Paris** *depuis plusieurs mois*."
+  },
+  {
+   "id": "a2.ex.l20.sf3.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "sf3",
+   "prompt_vi": "Magali làm ở Paris từ bao lâu? Viết cụm tiếng Pháp.",
+   "answers": [
+    "depuis plusieurs mois",
+    "plusieurs mois"
+   ],
+   "explain": "**depuis plusieurs mois** vì việc vẫn đang tiếp diễn."
+  },
+  {
+   "id": "a2.ex.l20.sf3.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "sf3",
+   "prompt_vi": "Số điện thoại của Magali?",
+   "answers": [
+    "06 15 26 15 00",
+    "0615261500",
+    "06.15.26.15.00"
+   ],
+   "explain": "*au* **06 15 26 15 00**. Magali nhắc lại hai lần."
+  },
+  {
+   "id": "a2.ex.l20.sf3.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "sf3",
+   "prompt_vi": "Chuyển lời trong e-mail: *J'aimerais beaucoup revoir Mathilde* → Elle aimerait beaucoup … revoir.",
+   "answers": [
+    "te"
+   ],
+   "explain": "Bố mẹ viết cho Mathilde nên *Mathilde* thành **te**: *elle aimerait beaucoup te revoir*."
+  },
+  {
+   "id": "a2.ex.l20.sf3.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.20",
+   "set": "sf3",
+   "prompt_vi": "Chuyển lời: *Je suis partie à l'étranger après le lycée* → Elle … partie à l'étranger après le lycée.",
+   "answers": [
+    "est"
+   ],
+   "wrong": {
+    "a": {
+     "kind": "grammar",
+     "why": "*partir* đi với être: elle est partie."
+    }
+   },
+   "explain": "Đổi ngôi *je suis* → **elle est**; *partir* dùng trợ động từ *être*."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.particularite",
+   "fr": "particularité",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "điểm đặc biệt",
+   "example": {
+    "fr": "la grande particularité du système",
+    "vi": "điểm đặc biệt lớn của hệ thống"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L20"
+  },
+  {
+   "id": "a2.vocab.tutorat",
+   "fr": "tutorat",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "chế độ kèm cặp",
+   "example": {
+    "fr": "C'est le tutorat.",
+    "vi": "Đó là chế độ kèm cặp."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L20"
+  },
+  {
+   "id": "a2.vocab.licence",
+   "fr": "licence",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "bằng cử nhân",
+   "example": {
+    "fr": "une licence d'anglais",
+    "vi": "bằng cử nhân tiếng Anh"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L20"
+  },
+  {
+   "id": "a2.vocab.maitrise",
+   "fr": "maîtrise",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "bằng thạc sĩ (hệ cũ)",
+   "example": {
+    "fr": "une maîtrise de physique",
+    "vi": "bằng thạc sĩ vật lý"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L20"
+  },
+  {
+   "id": "a2.vocab.redoublement",
+   "fr": "redoublement",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "sự lưu ban",
+   "example": {
+    "fr": "Le redoublement n'existe pas.",
+    "vi": "Không có lưu ban."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L20"
+  },
+  {
+   "id": "a2.vocab.devoir",
+   "fr": "devoir",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "bài tập về nhà",
+   "example": {
+    "fr": "rendre un devoir chaque semaine",
+    "vi": "nộp bài mỗi tuần"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L20"
+  },
+  {
+   "id": "a2.vocab.job",
+   "fr": "job",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "việc làm thêm",
+   "example": {
+    "fr": "trouver un petit job",
+    "vi": "tìm việc làm thêm"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L20"
+  },
+  {
+   "id": "a2.vocab.discussion",
+   "fr": "discussion",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "cuộc trao đổi",
+   "example": {
+    "fr": "des discussions avec les professeurs",
+    "vi": "những cuộc trao đổi với giảng viên"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L20"
+  },
+  {
+   "id": "a2.vocab.manierealacarte",
+   "fr": "à la carte",
+   "pos": "adv",
+   "vi": "tự chọn",
+   "example": {
+    "fr": "Les cours sont à la carte.",
+    "vi": "Các môn học là tự chọn."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L20"
+  },
+  {
+   "id": "a2.vocab.obligatoire",
+   "fr": "obligatoire",
+   "pos": "adj",
+   "vi": "bắt buộc",
+   "example": {
+    "fr": "un travail personnel obligatoire",
+    "vi": "phần tự học bắt buộc"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L20"
+  },
+  {
+   "id": "a2.vocab.tolerant",
+   "fr": "tolérant",
+   "pos": "adj",
+   "vi": "dễ dãi, khoan dung",
+   "example": {
+    "fr": "Les profs sont plus tolérants.",
+    "vi": "Thầy cô dễ dãi hơn."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L20"
+  },
+  {
+   "id": "a2.vocab.maniere",
+   "fr": "manière",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "cách",
+   "example": {
+    "fr": "une autre manière d'apprendre",
+    "vi": "một cách học khác"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L20"
+  },
+  {
+   "id": "a2.vocab.systeme",
+   "fr": "système",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "hệ thống",
+   "example": {
+    "fr": "le système éducatif",
+    "vi": "hệ thống giáo dục"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L20"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.noter",
+   "inf": "noter",
+   "vi": "chấm điểm; ghi lại",
+   "examples": {
+    "present": {
+     "fr": "Les étudiants notent leurs professeurs.",
+     "vi": "Sinh viên chấm điểm giảng viên."
+    },
+    "futur_proche": {
+     "fr": "Le prof va noter les devoirs.",
+     "vi": "Thầy sẽ chấm bài."
+    },
+    "passe_compose": {
+     "fr": "J'ai noté son numéro.",
+     "vi": "Tôi đã ghi số của cô ấy."
+    },
+    "imparfait": {
+     "fr": "Il notait toujours sévèrement.",
+     "vi": "Ông ấy luôn chấm khắt khe."
+    },
+    "futur_simple": {
+     "fr": "Je noterai ton adresse.",
+     "vi": "Tôi sẽ ghi địa chỉ của bạn."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "note",
+     "tu": "notes",
+     "il": "note",
+     "nous": "notons",
+     "vous": "notez",
+     "ils": "notent"
+    },
+    "passe_compose": {
+     "je": "ai noté",
+     "tu": "as noté",
+     "il": "a noté",
+     "nous": "avons noté",
+     "vous": "avez noté",
+     "ils": "ont noté"
+    },
+    "imparfait": {
+     "je": "notais",
+     "tu": "notais",
+     "il": "notait",
+     "nous": "notions",
+     "vous": "notiez",
+     "ils": "notaient"
+    },
+    "futur_simple": {
+     "je": "noterai",
+     "tu": "noteras",
+     "il": "notera",
+     "nous": "noterons",
+     "vous": "noterez",
+     "ils": "noteront"
+    },
+    "futur_proche": {
+     "je": "vais noter",
+     "tu": "vas noter",
+     "il": "va noter",
+     "nous": "allons noter",
+     "vous": "allez noter",
+     "ils": "vont noter"
+    }
+   },
+   "pp": "noté",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.rendre",
+   "inf": "rendre",
+   "vi": "nộp, trả lại",
+   "examples": {
+    "present": {
+     "fr": "Je rends un devoir chaque semaine.",
+     "vi": "Tuần nào tôi cũng nộp một bài."
+    },
+    "futur_proche": {
+     "fr": "Tu vas rendre ce livre ?",
+     "vi": "Bạn sẽ trả cuốn sách này chứ?"
+    },
+    "passe_compose": {
+     "fr": "Elle a rendu son devoir hier.",
+     "vi": "Hôm qua cô ấy đã nộp bài."
+    },
+    "imparfait": {
+     "fr": "Nous rendions nos devoirs le lundi.",
+     "vi": "Chúng tôi nộp bài vào thứ hai."
+    },
+    "futur_simple": {
+     "fr": "Je te rendrai ton stylo demain.",
+     "vi": "Mai tôi trả bút cho bạn."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "rends",
+     "tu": "rends",
+     "il": "rend",
+     "nous": "rendons",
+     "vous": "rendez",
+     "ils": "rendent"
+    },
+    "passe_compose": {
+     "je": "ai rendu",
+     "tu": "as rendu",
+     "il": "a rendu",
+     "nous": "avons rendu",
+     "vous": "avez rendu",
+     "ils": "ont rendu"
+    },
+    "imparfait": {
+     "je": "rendais",
+     "tu": "rendais",
+     "il": "rendait",
+     "nous": "rendions",
+     "vous": "rendiez",
+     "ils": "rendaient"
+    },
+    "futur_simple": {
+     "je": "rendrai",
+     "tu": "rendras",
+     "il": "rendra",
+     "nous": "rendrons",
+     "vous": "rendrez",
+     "ils": "rendront"
+    },
+    "futur_proche": {
+     "je": "vais rendre",
+     "tu": "vas rendre",
+     "il": "va rendre",
+     "nous": "allons rendre",
+     "vous": "allez rendre",
+     "ils": "vont rendre"
+    }
+   },
+   "pp": "rendu",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.redoubler",
+   "inf": "redoubler",
+   "vi": "học lại, lưu ban",
+   "examples": {
+    "present": {
+     "fr": "En Allemagne, on ne redouble pas.",
+     "vi": "Ở Đức không ai lưu ban."
+    },
+    "futur_proche": {
+     "fr": "Il va redoubler sa première année.",
+     "vi": "Cậu ấy sẽ học lại năm nhất."
+    },
+    "passe_compose": {
+     "fr": "J'ai redoublé une classe au lycée.",
+     "vi": "Tôi đã lưu ban một lớp hồi cấp ba."
+    },
+    "imparfait": {
+     "fr": "Peu d'élèves redoublaient.",
+     "vi": "Ít học sinh lưu ban."
+    },
+    "futur_simple": {
+     "fr": "Si tu ne travailles pas, tu redoubleras.",
+     "vi": "Nếu không học, bạn sẽ lưu ban."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "redouble",
+     "tu": "redoubles",
+     "il": "redouble",
+     "nous": "redoublons",
+     "vous": "redoublez",
+     "ils": "redoublent"
+    },
+    "passe_compose": {
+     "je": "ai redoublé",
+     "tu": "as redoublé",
+     "il": "a redoublé",
+     "nous": "avons redoublé",
+     "vous": "avez redoublé",
+     "ils": "ont redoublé"
+    },
+    "imparfait": {
+     "je": "redoublais",
+     "tu": "redoublais",
+     "il": "redoublait",
+     "nous": "redoublions",
+     "vous": "redoubliez",
+     "ils": "redoublaient"
+    },
+    "futur_simple": {
+     "je": "redoublerai",
+     "tu": "redoubleras",
+     "il": "redoublera",
+     "nous": "redoublerons",
+     "vous": "redoublerez",
+     "ils": "redoubleront"
+    },
+    "futur_proche": {
+     "je": "vais redoubler",
+     "tu": "vas redoubler",
+     "il": "va redoubler",
+     "nous": "allons redoubler",
+     "vous": "allez redoubler",
+     "ils": "vont redoubler"
+    }
+   },
+   "pp": "redoublé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.transmettre",
+   "inf": "transmettre",
+   "vi": "chuyển (lời nhắn)",
+   "examples": {
+    "present": {
+     "fr": "Je transmets le message à ma fille.",
+     "vi": "Tôi chuyển lời nhắn cho con gái."
+    },
+    "futur_proche": {
+     "fr": "Je vais lui transmettre ton message.",
+     "vi": "Tôi sẽ chuyển lời nhắn của bạn cho cô ấy."
+    },
+    "passe_compose": {
+     "fr": "Elle a transmis l'information.",
+     "vi": "Cô ấy đã chuyển thông tin."
+    },
+    "imparfait": {
+     "fr": "Il transmettait toujours les messages.",
+     "vi": "Anh ấy luôn chuyển lời nhắn."
+    },
+    "futur_simple": {
+     "fr": "Nous transmettrons votre demande.",
+     "vi": "Chúng tôi sẽ chuyển yêu cầu của anh chị."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "transmets",
+     "tu": "transmets",
+     "il": "transmet",
+     "nous": "transmettons",
+     "vous": "transmettez",
+     "ils": "transmettent"
+    },
+    "passe_compose": {
+     "je": "ai transmis",
+     "tu": "as transmis",
+     "il": "a transmis",
+     "nous": "avons transmis",
+     "vous": "avez transmis",
+     "ils": "ont transmis"
+    },
+    "imparfait": {
+     "je": "transmettais",
+     "tu": "transmettais",
+     "il": "transmettait",
+     "nous": "transmettions",
+     "vous": "transmettiez",
+     "ils": "transmettaient"
+    },
+    "futur_simple": {
+     "je": "transmettrai",
+     "tu": "transmettras",
+     "il": "transmettra",
+     "nous": "transmettrons",
+     "vous": "transmettrez",
+     "ils": "transmettront"
+    },
+    "futur_proche": {
+     "je": "vais transmettre",
+     "tu": "vas transmettre",
+     "il": "va transmettre",
+     "nous": "allons transmettre",
+     "vous": "allez transmettre",
+     "ils": "vont transmettre"
+    }
+   },
+   "pp": "transmis",
+   "aux": "avoir"
+  }
+ ]
+}

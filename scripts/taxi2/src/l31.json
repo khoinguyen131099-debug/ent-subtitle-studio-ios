@@ -1,0 +1,1042 @@
+{
+ "lesson": {
+  "id": "a2.lesson.31",
+  "tag": "Leçon 31 (Taxi 2!)",
+  "title_vi": "Leçon 31 (Taxi 2!): Album ảnh",
+  "title_fr": "Leçon 31 : Album photos",
+  "minutes": 80,
+  "summary": "Chuyên mục radio về **Petite Planète** của Martin Parr: khách du lịch đi theo đoàn, chụp ảnh và được chụp ảnh. Bưu thiếp mẹ gửi **Tanguy** từ Pise. Ngữ pháp: **đại từ COD và COI**. Phát âm: bỏ **e câm** liên tiếp.",
+  "goals": [
+   "Hiểu chuyên mục về cuốn sách ảnh",
+   "Đọc hiểu bưu thiếp",
+   "Dùng le, la, les và lui, leur",
+   "Đặt đại từ đúng chỗ, cả ở mệnh lệnh",
+   "Bỏ e câm khi nói"
+  ],
+  "steps": [
+   {
+    "id": "au1",
+    "title": "Nghe: Photo-souvenir",
+    "say": [
+     "Chuyên mục radio về cuốn sách ảnh **Petite Planète** của nhiếp ảnh gia **người Anh Martin Parr**: khách du lịch **đi theo đoàn**, **chụp ảnh** và **được chụp ảnh** trước di tích.",
+     "Đáp án sách: **a faux, b vrai, c faux, d không nói**. Bài 3a: **c, f, h**."
+    ],
+    "audios": [
+     {
+      "label": "Petite Planète",
+      "audio": "a2/l31/c2-26.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Nhà báo",
+      "fr": "Les touristes adorent voyager en groupe et se faire prendre en photo devant les monuments. C'est en tout cas évident sur la couverture du dernier album de l'Anglais Martin Parr.",
+      "vi": "Khách du lịch mê đi theo đoàn và được chụp ảnh trước di tích. Điều đó hiện rõ trên bìa cuốn album mới nhất của nhiếp ảnh gia người Anh Martin Parr."
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "On y voit autour du Parthénon deux groupes : d'un côté des Européens, tous en short et en tee-shirt, de l'autre des Coréens, regroupés pour une photo.",
+      "vi": "Trên bìa, quanh đền Parthénon có hai đoàn: một bên người châu Âu, ai cũng quần short áo phông, bên kia người Hàn Quốc túm tụm chụp ảnh."
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Petite Planète, c'est le titre de ce livre, est un tour du monde en photos souvent surprenant. On voit que le touriste ne peut pas s'empêcher d'aller là où vont tous les autres et qu'il n'a qu'une idée quand il voyage : prendre des photos et se faire prendre en photos.",
+      "vi": "Petite Planète, tựa của cuốn sách, là một chuyến vòng quanh thế giới bằng ảnh nhiều bất ngờ. Ta thấy khách du lịch không cưỡng được việc đến chỗ mọi người đều đến, và khi đi chỉ nghĩ một điều: chụp ảnh và được chụp ảnh."
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Ce qu'il faut surtout, c'est montrer qu'« on y était ». Si vous voulez découvrir le regard plein d'humour mais jamais méchant de Martin Parr, lisez vite Petite Planète aux éditions Hoëbeke.",
+      "vi": "Điều quan trọng nhất là cho thấy « mình đã ở đó ». Nếu muốn khám phá cái nhìn đầy hài hước nhưng không bao giờ ác ý của Martin Parr, hãy đọc ngay Petite Planète, nhà xuất bản Hoëbeke."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.31",
+     "set": "b2"
+    }
+   },
+   {
+    "id": "s1",
+    "title": "Đọc: Carte postale",
+    "say": [
+     "Mẹ của **Tanguy** viết từ **Pise**. Sách giáo viên chỉ ra các đại từ: *les voir* (= vos photos, COD), *lui a téléphoné* (= à Francesca, COI), *la voyons* (= Francesca, COD), *Téléphone-leur* (= à Elsa et Thomas, COI), *les revoir* (= Francesca et Claudio), *ça leur fera plaisir* (= à Elsa et Thomas)."
+    ],
+    "lines": [
+     {
+      "who": "Maman",
+      "fr": "Mon cher Tanguy, après Venise et Florence, nous sommes arrivés à Pise où nous allons rester pendant deux jours. Nous avons pris beaucoup de photos depuis une semaine. Si ça t'intéresse, tu peux déjà les voir sur notre site.",
+      "vi": "Tanguy thân yêu, sau Venise và Florence, bố mẹ đã đến Pise và sẽ ở đây hai ngày. Một tuần nay bố mẹ chụp nhiều ảnh lắm. Nếu con thích, con xem được ngay trên trang của bố mẹ."
+     },
+     {
+      "who": "Maman",
+      "fr": "Francesca est dans sa famille à Pise, cette semaine. Papa lui a téléphoné et nous la voyons ce soir. Elle sera avec son frère, Claudio. Je suis vraiment très contente de les revoir ! Ça me rappelle ma jeunesse.",
+      "vi": "Tuần này Francesca về nhà ở Pise. Bố đã gọi cho cô ấy và tối nay bố mẹ gặp cô ấy. Cô ấy đi cùng anh trai Claudio. Mẹ rất vui được gặp lại họ! Nhớ thời trẻ quá."
+     },
+     {
+      "who": "Maman",
+      "fr": "J'espère que pour toi, tout va bien à la maison. Je t'appellerai quand nous serons à Rome. Je t'embrasse. Maman",
+      "vi": "Mong ở nhà mọi việc đều ổn. Khi đến Rome mẹ sẽ gọi con. Hôn con. Mẹ"
+     },
+     {
+      "who": "Maman",
+      "fr": "PS : C'est l'anniversaire de mariage d'Elsa et Thomas, le 15. Téléphone-leur. Ça leur fera plaisir.",
+      "vi": "T.B.: Ngày 15 là kỷ niệm ngày cưới của Elsa và Thomas. Con gọi cho họ nhé. Họ sẽ vui lắm."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.31",
+     "set": "r1"
+    }
+   },
+   {
+    "id": "s2",
+    "title": "Ngữ pháp: đại từ COD và COI",
+    "say": [
+     "**COD** (không giới từ): me, te, le, la, nous, vous, les. **COI** (sau à + người): me, te, lui, nous, vous, leur. Đứng **trước động từ**; ở **mệnh lệnh khẳng định** thì đứng sau: *Parle-lui ! Lève-toi !*",
+     "Bài 3, đáp án sách: **l'** (COD), **lui**, **lui**, **leur**, **le**. Bài 4: **les, les, les, lui, leur, nous, le, m', la, lui, toi**."
+    ],
+    "grammar": "a2.grammar.pronoms_cod_coi",
+    "practice": {
+     "grammar": "a2.grammar.pronoms_cod_coi"
+    }
+   },
+   {
+    "id": "s3",
+    "title": "Nói: Qu'en pensez-vous ?",
+    "say": [
+     "**Bài 5**: cách cư xử nào của khách du lịch làm bạn buồn cười, bực mình, sốc? Kể một vài chuyện bạn gặp."
+    ],
+    "lines": [
+     {
+      "who": "Trả lời mẫu",
+      "fr": "Les touristes qui se font prendre en photo devant chaque monument, ça m'amuse. Mais ceux qui parlent très fort dans les musées, ils m'énervent !",
+      "vi": "Khách chụp ảnh trước mọi di tích làm tôi buồn cười. Nhưng người nói to trong bảo tàng thì làm tôi bực!"
+     }
+    ],
+    "checklist": [
+     "Mình nói được điều làm mình buồn cười, bực mình",
+     "Mình kể được một chuyện về khách du lịch"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Phát âm: Si tu n'le donnes pas…",
+    "say": [
+     "Khi có **nhiều e liên tiếp**, thường **bỏ một giữ một**. Có nhóm cố định: **c(e) que**, **je n(e)**.",
+     "Đáp án sách: a *Je n(e) les ai pas encore envoyés mais quand j(e) les aurai j(e) les enverrai.* b *Je l(e) donn(e)rai ou je l(e) donn(e)rai pas, on verra, mais tu n(e) le prends pas.* c *Si tu n(e) me donnes pas ton numéro, je n(e) pourrai jamais t(e) prévenir !* d *C(e) que je n(e) veux pas t(e) dire c'est qu(e) ça fait des années qu(e) je n(e) m'en occupe plus.*"
+    ],
+    "audios": [
+     {
+      "label": "Si tu n'le donnes pas",
+      "audio": "a2/l31/c2-27.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Câu a",
+      "fr": "Je ne les ai pas encore envoyés mais quand je les aurai je les enverrai.",
+      "vi": "Đọc: Je n(e) les ai pas encore envoyés mais quand j(e) les aurai j(e) les enverrai."
+     },
+     {
+      "who": "Câu b",
+      "fr": "Je le donnerai ou je le donnerai pas, on verra, mais tu ne le prends pas.",
+      "vi": "Đọc: Je l(e) donn(e)rai ou je l(e) donn(e)rai pas, on verra, mais tu n(e) le prends pas."
+     },
+     {
+      "who": "Câu c",
+      "fr": "Si tu ne me donnes pas ton numéro, je ne pourrai jamais te prévenir !",
+      "vi": "Đọc: Si tu n(e) me donnes pas ton numéro, je n(e) pourrai jamais t(e) prévenir !"
+     },
+     {
+      "who": "Câu d",
+      "fr": "Ce que je ne veux pas te dire c'est que ça fait des années que je ne m'en occupe plus.",
+      "vi": "Đọc: C(e) que je n(e) veux pas t(e) dire c'est qu(e) ça fait des années qu(e) je n(e) m'en occupe plus."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.31",
+     "set": "p1"
+    }
+   },
+   {
+    "id": "s4",
+    "title": "Tổng kết",
+    "say": [
+     "Bài này: cuốn sách ảnh về **khách du lịch**, bưu thiếp từ Pise; **đại từ COD, COI** và vị trí của chúng; bỏ **e câm** liên tiếp."
+    ],
+    "checklist": [
+     "Mình hiểu chuyên mục về Petite Planète",
+     "Mình phân biệt le, la, les với lui, leur",
+     "Mình đặt đúng đại từ ở mệnh lệnh",
+     "Mình bỏ được e câm khi nói nhanh"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.pronoms_cod_coi",
+   "title_vi": "Đại từ bổ ngữ trực tiếp (COD) và gián tiếp (COI)",
+   "title_fr": "Les pronoms compléments d'objet direct et indirect",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Đại từ COD: thay người hoặc vật",
+     "p": [
+      "Không có giới từ đứng trước danh từ được thay."
+     ],
+     "table": {
+      "head": [
+       "Ngôi",
+       "Số ít",
+       "Số nhiều"
+      ],
+      "rows": [
+       [
+        "1",
+        "Il **me** connaît.",
+        "Elle **nous** a appelés."
+       ],
+       [
+        "2",
+        "On **te** retrouve où ?",
+        "Elle **vous** écrira."
+       ],
+       [
+        "3",
+        "Ils **la** voient ce soir. / Je **le** vois.",
+        "On peut **les** voir ?"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "2. Đại từ COI: thay người đi sau giới từ à",
+     "p": [
+      "*téléphoner* **à** *qqn*, *parler* **à**, *écrire* **à**, *donner qqch* **à**…"
+     ],
+     "table": {
+      "head": [
+       "Ngôi",
+       "Số ít",
+       "Số nhiều"
+      ],
+      "rows": [
+       [
+        "1",
+        "Tu peux **me** parler.",
+        "Tu **nous** as écrit ?"
+       ],
+       [
+        "2",
+        "Je **te** dirai où c'est.",
+        "Je **vous** téléphone ce soir."
+       ],
+       [
+        "3",
+        "On **lui** expliquera.",
+        "Ça **leur** fera plaisir."
+       ]
+      ]
+     }
+    },
+    {
+     "h": "3. Vị trí",
+     "p": [
+      "Thường đứng **trước động từ**: *Je* **te** *comprends. Tu ne* **la** *connais pas. Ne* **me** *parle pas.*",
+      "Ở **mệnh lệnh khẳng định**, đứng **sau động từ** với gạch nối: *Parle-***lui** *! Écoute-***les** *!* **me, te** thành **moi, toi**: *Lève-***toi** *!*",
+      ":idea: **me, te, le, la** thành **m', t', l'** trước nguyên âm hoặc h câm: *Il* **m'***aime bien.*",
+      ":idea: *penser à* + đại từ nhấn mạnh: *il pense* **à moi**."
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.pronoms_cod_coi.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronoms_cod_coi",
+   "demo": true,
+   "prompt_vi": "Ví dụ bài 3: Tu as envoyé une carte à tes parents ? → Oui, je … ai envoyé une carte.",
+   "answers": [
+    "leur"
+   ],
+   "wrong": {
+    "les": {
+     "kind": "grammar",
+     "why": "à tes parents là COI, dùng leur, không dùng les."
+    }
+   },
+   "explain": "*à tes parents* (người, có à) → COI **leur**."
+  },
+  {
+   "id": "a2.ex.pronoms_cod_coi.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronoms_cod_coi",
+   "demo": true,
+   "prompt_vi": "Tu peux voir nos photos ? → Oui, je peux … voir.",
+   "answers": [
+    "les"
+   ],
+   "explain": "*nos photos* là COD số nhiều → **les**."
+  },
+  {
+   "id": "a2.ex.pronoms_cod_coi.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronoms_cod_coi",
+   "prompt_vi": "Bài 3: Vous avez noté le nom du club ? → Oui, je … ai noté.",
+   "answers": [
+    "l'"
+   ],
+   "wrong": {
+    "le": {
+     "kind": "spelling",
+     "why": "le thành l' trước nguyên âm a."
+    }
+   },
+   "explain": "Đáp án sách: *Oui, je* **l'***ai noté* (COD, trước nguyên âm)."
+  },
+  {
+   "id": "a2.ex.pronoms_cod_coi.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronoms_cod_coi",
+   "prompt_vi": "Bài 3: Tu as donné la carte de l'agence à Sophie ? → Non, je ne … ai pas donné la carte.",
+   "answers": [
+    "lui"
+   ],
+   "explain": "Đáp án sách: *Non, je ne* **lui** *ai pas donné la carte* (COI)."
+  },
+  {
+   "id": "a2.ex.pronoms_cod_coi.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronoms_cod_coi",
+   "prompt_vi": "Bài 3: Il a écrit à sa mère pendant les vacances ? → Non, il ne … a pas écrit.",
+   "answers": [
+    "lui"
+   ],
+   "explain": "Đáp án sách: **lui** (écrire à qqn)."
+  },
+  {
+   "id": "a2.ex.pronoms_cod_coi.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronoms_cod_coi",
+   "prompt_vi": "Bài 3: Elle va montrer ses photos à ses collègues ? → Oui, elle va … montrer.",
+   "answers": [
+    "leur"
+   ],
+   "explain": "Đáp án sách: *Oui, elle va* **leur** *montrer* (COI)."
+  },
+  {
+   "id": "a2.ex.pronoms_cod_coi.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronoms_cod_coi",
+   "prompt_vi": "Bài 3: Ils peuvent voir notre hôtel sur ce site ? → Non, ils ne peuvent pas … voir.",
+   "answers": [
+    "le"
+   ],
+   "explain": "Đáp án sách: **le** (COD)."
+  },
+  {
+   "id": "a2.ex.pronoms_cod_coi.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronoms_cod_coi",
+   "prompt_vi": "Bài 4: C'est toi qui as les billets ? → Mais non, je ne … ai pas !",
+   "answers": [
+    "les"
+   ],
+   "explain": "Đáp án sách: **les**."
+  },
+  {
+   "id": "a2.ex.pronoms_cod_coi.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronoms_cod_coi",
+   "prompt_vi": "Bài 4: Et les clés de la maison, tu … as données à la voisine ?",
+   "answers": [
+    "les"
+   ],
+   "explain": "Đáp án sách: **les** (*données* hợp với *les clés*)."
+  },
+  {
+   "id": "a2.ex.pronoms_cod_coi.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronoms_cod_coi",
+   "prompt_vi": "Bài 4: Non, c'est toi qui les as. Donne-… vite. (đưa cho bà hàng xóm)",
+   "answers": [
+    "lui"
+   ],
+   "explain": "Đáp án sách: *Donne-***lui** *vite*."
+  },
+  {
+   "id": "a2.ex.pronoms_cod_coi.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronoms_cod_coi",
+   "prompt_vi": "Bài 4: Tu as appelé les gens de l'hôtel ? → Oui, je … ai téléphoné. Ils … attendront à l'aéroport.",
+   "answers": [
+    "leur, nous",
+    "leur nous"
+   ],
+   "explain": "Đáp án sách: *je* **leur** *ai téléphoné. Ils* **nous** *attendront*."
+  },
+  {
+   "id": "a2.ex.pronoms_cod_coi.10",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronoms_cod_coi",
+   "prompt_vi": "Bài 4: Le numéro de l'hôtel ! Maman … connaît ? → Oh, écoute ! Tu … énerves !",
+   "answers": [
+    "le, m'",
+    "le m'"
+   ],
+   "explain": "Đáp án sách: *Maman* **le** *connaît ? Tu* **m'***énerves !*"
+  },
+  {
+   "id": "a2.ex.pronoms_cod_coi.11",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronoms_cod_coi",
+   "prompt_vi": "Bài 4: Appelle-… pour … donner le numéro ! (gọi mẹ)",
+   "answers": [
+    "la, lui",
+    "la lui"
+   ],
+   "explain": "Đáp án sách: *Appelle-***la** *pour* **lui** *donner le numéro !* (appeler qqn: COD; donner à qqn: COI)."
+  },
+  {
+   "id": "a2.ex.pronoms_cod_coi.12",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronoms_cod_coi",
+   "prompt_vi": "Bài 4: Mais calme-… un peu ! C'est les vacances, non ?",
+   "answers": [
+    "toi"
+   ],
+   "explain": "Đáp án sách: *calme-***toi** (mệnh lệnh khẳng định: te → toi)."
+  },
+  {
+   "id": "a2.ex.pronoms_cod_coi.13",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronoms_cod_coi",
+   "prompt_vi": "Ghép: « Tu as vu mes photos de la Martinique ? » (a Oui, je le leur ai montré. b Non, tu ne me les as pas encore montrées. c Oui, je lui en ai parlé. d Ils nous le laissent. e On leur en a donné une.)",
+   "answers": [
+    "b"
+   ],
+   "explain": "Đáp án sách: **1b**. Cả bài: 1b, 2c, 3e, 4d, 5a."
+  },
+  {
+   "id": "a2.ex.pronoms_cod_coi.14",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronoms_cod_coi",
+   "prompt_vi": "Ghép: « Tes parents ont vu notre nouveau bateau ? » → a, b, c, d hay e?",
+   "answers": [
+    "a"
+   ],
+   "explain": "Đáp án sách: **5a**: *je* **le leur** *ai montré en photo*."
+  },
+  {
+   "id": "a2.ex.l31.b2.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "b2",
+   "demo": true,
+   "prompt_vi": "Ví dụ: Martin Parr là nhiếp ảnh gia người Pháp. (vrai / faux / pas dit)",
+   "answers": [
+    "faux"
+   ],
+   "explain": "Đáp án sách: **faux**: *l'Anglais Martin Parr*."
+  },
+  {
+   "id": "a2.ex.l31.b2.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "b2",
+   "prompt_vi": "Trong sách, ông quan tâm đến cách cư xử của khách du lịch.",
+   "answers": [
+    "vrai"
+   ],
+   "explain": "Đáp án sách: **vrai**."
+  },
+  {
+   "id": "a2.ex.l31.b2.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "b2",
+   "prompt_vi": "Nhà báo thấy cuốn sách khá ác ý.",
+   "answers": [
+    "faux"
+   ],
+   "explain": "Đáp án sách: **faux**: *un regard plein d'humour mais jamais méchant*."
+  },
+  {
+   "id": "a2.ex.l31.b2.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "b2",
+   "prompt_vi": "Cuốn sách rất thành công ở các nước châu Âu.",
+   "answers": [
+    "pas dit",
+    "cela n'est pas dit",
+    "n'est pas dit"
+   ],
+   "explain": "Đáp án sách: **cela n'est pas dit**."
+  },
+  {
+   "id": "a2.ex.l31.b2.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "b2",
+   "prompt_vi": "Khách du lịch thích gì? (a mua quà lưu niệm, b thăm di tích, c chụp ảnh, d khám phá ẩm thực, e nói tiếng khác, f đi theo đoàn, g mặc quần short, h được chụp ảnh) Viết các chữ",
+   "answers": [
+    "c f h",
+    "cfh",
+    "c, f, h",
+    "c,f,h"
+   ],
+   "explain": "Đáp án sách: **c, f, h**."
+  },
+  {
+   "id": "a2.ex.l31.b2.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "b2",
+   "prompt_vi": "Tựa cuốn sách là gì?",
+   "answers": [
+    "Petite Planète",
+    "Petite planète",
+    "petite planète"
+   ],
+   "explain": "*Petite Planète, c'est le titre de ce livre*."
+  },
+  {
+   "id": "a2.ex.l31.b2.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "b2",
+   "prompt_vi": "Ảnh bìa chụp ở di tích nào?",
+   "answers": [
+    "le Parthénon",
+    "Parthénon",
+    "Parthenon"
+   ],
+   "explain": "*autour du* **Parthénon** *deux groupes*."
+  },
+  {
+   "id": "a2.ex.l31.b2.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "b2",
+   "prompt_vi": "« Ce qu'il faut surtout, c'est montrer qu'on y était » nghĩa là: điều quan trọng nhất là có … mình đã ở đó. (một từ: preuve / photo)",
+   "answers": [
+    "preuve",
+    "la preuve",
+    "bằng chứng"
+   ],
+   "explain": "Sách giáo viên: mục đích chính của chuyến đi là cho bạn bè, gia đình thấy **bằng chứng** mình đã đứng trước di tích nổi tiếng."
+  },
+  {
+   "id": "a2.ex.l31.r1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "r1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: ai viết tấm bưu thiếp?",
+   "answers": [
+    "la mère de Tanguy",
+    "sa mère",
+    "Maman",
+    "mẹ của Tanguy",
+    "la mère"
+   ],
+   "explain": "Đáp án sách: **mẹ của Tanguy**."
+  },
+  {
+   "id": "a2.ex.l31.r1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "r1",
+   "prompt_vi": "Bưu thiếp gửi cho ai?",
+   "answers": [
+    "Tanguy",
+    "à Tanguy"
+   ],
+   "explain": "Đáp án sách: **Tanguy**."
+  },
+  {
+   "id": "a2.ex.l31.r1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "r1",
+   "prompt_vi": "Người viết đang ở đâu?",
+   "answers": [
+    "Pise",
+    "à Pise"
+   ],
+   "explain": "Đáp án sách: **à Pise**."
+  },
+  {
+   "id": "a2.ex.l31.r1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "r1",
+   "prompt_vi": "Tanguy hỏi « Je pourrai voir vos photos ? ». Câu trả lời trong thiếp: Tu peux déjà … voir sur notre site.",
+   "answers": [
+    "les"
+   ],
+   "explain": "Đáp án sách: *Tu peux déjà* **les** *voir*: **les** = *vos photos* (COD)."
+  },
+  {
+   "id": "a2.ex.l31.r1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "r1",
+   "prompt_vi": "« Est-ce que vous avez téléphoné à Francesca ? » → Papa … a téléphoné.",
+   "answers": [
+    "lui"
+   ],
+   "explain": "Đáp án sách: **lui** = *à Francesca* (COI)."
+  },
+  {
+   "id": "a2.ex.l31.r1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "r1",
+   "prompt_vi": "« Vous voyez bientôt Francesca ? » → Nous … voyons ce soir.",
+   "answers": [
+    "la"
+   ],
+   "explain": "Đáp án sách: **la** = *Francesca* (COD)."
+  },
+  {
+   "id": "a2.ex.l31.r1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "r1",
+   "prompt_vi": "« Tu veux que je téléphone à Elsa et Thomas ? » → Téléphone-…",
+   "answers": [
+    "leur"
+   ],
+   "explain": "Đáp án sách: **leur** = *à Elsa et Thomas* (COI)."
+  },
+  {
+   "id": "a2.ex.l31.r1.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "r1",
+   "prompt_vi": "Trong « Je suis vraiment très content de les revoir », les thay cho ai?",
+   "answers": [
+    "Francesca et Claudio",
+    "Francesca et son frère"
+   ],
+   "explain": "Đáp án sách: **les** = *Francesca et Claudio* (COD)."
+  },
+  {
+   "id": "a2.ex.l31.p1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "p1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: trong « Je ne les ai pas encore envoyés », chữ e của ne có đọc không? (oui / non)",
+   "answers": [
+    "non",
+    "không"
+   ],
+   "explain": "Đáp án sách: *Je n(e) les ai…*: **không** đọc."
+  },
+  {
+   "id": "a2.ex.l31.p1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "p1",
+   "prompt_vi": "Trong « Je le donnerai », chữ e giữa « donn-e-rai » có đọc không?",
+   "answers": [
+    "non",
+    "không"
+   ],
+   "explain": "Đáp án sách: *donn(e)rai*: **không** đọc."
+  },
+  {
+   "id": "a2.ex.l31.p1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "p1",
+   "prompt_vi": "Trong « Si tu ne me donnes pas », chữ e của « me » có đọc không?",
+   "answers": [
+    "oui",
+    "có"
+   ],
+   "explain": "Đáp án sách: *tu n(e)* **me** *donnes*: bỏ e của ne nên **giữ** e của me (bỏ một, giữ một)."
+  },
+  {
+   "id": "a2.ex.l31.p1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "p1",
+   "prompt_vi": "Trong « Ce que je ne veux pas », e nào không đọc: của ce hay của que?",
+   "answers": [
+    "ce"
+   ],
+   "explain": "Đáp án sách: *C(e) que*: bỏ e của **ce**. *c(e) que* và *je n(e)* là nhóm cố định."
+  },
+  {
+   "id": "a2.ex.l31.p1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.31",
+   "set": "p1",
+   "prompt_vi": "Trong « je ne pourrai jamais te prévenir », e của « te » có đọc không?",
+   "answers": [
+    "non",
+    "không"
+   ],
+   "explain": "Đáp án sách: *jamais t(e) prévenir*: **không** đọc."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.touriste",
+   "fr": "touriste",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "khách du lịch",
+   "example": {
+    "fr": "les touristes adorent voyager en groupe",
+    "vi": "khách du lịch mê đi theo đoàn"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L31"
+  },
+  {
+   "id": "a2.vocab.monument",
+   "fr": "monument",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "di tích",
+   "example": {
+    "fr": "devant les monuments",
+    "vi": "trước các di tích"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L31"
+  },
+  {
+   "id": "a2.vocab.planete",
+   "fr": "planète",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "hành tinh",
+   "example": {
+    "fr": "Petite Planète",
+    "vi": "Hành tinh nhỏ"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L31"
+  },
+  {
+   "id": "a2.vocab.regard",
+   "fr": "regard",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "cái nhìn",
+   "example": {
+    "fr": "un regard plein d'humour",
+    "vi": "cái nhìn đầy hài hước"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L31"
+  },
+  {
+   "id": "a2.vocab.humour",
+   "fr": "humour",
+   "article": "l'",
+   "gender": "m",
+   "pos": "n",
+   "vi": "sự hài hước",
+   "example": {
+    "fr": "plein d'humour",
+    "vi": "đầy hài hước"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L31"
+  },
+  {
+   "id": "a2.vocab.edition",
+   "fr": "édition",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "nhà xuất bản, ấn bản",
+   "example": {
+    "fr": "aux éditions Hoëbeke",
+    "vi": "nhà xuất bản Hoëbeke"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L31"
+  },
+  {
+   "id": "a2.vocab.short",
+   "fr": "short",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "quần short",
+   "example": {
+    "fr": "en short et en tee-shirt",
+    "vi": "quần short áo phông"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L31"
+  },
+  {
+   "id": "a2.vocab.mechant",
+   "fr": "méchant",
+   "pos": "adj",
+   "vi": "ác ý",
+   "example": {
+    "fr": "jamais méchant",
+    "vi": "không bao giờ ác ý"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L31"
+  },
+  {
+   "id": "a2.vocab.surprenant",
+   "fr": "surprenant",
+   "pos": "adj",
+   "vi": "bất ngờ",
+   "example": {
+    "fr": "souvent surprenant",
+    "vi": "thường bất ngờ"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L31"
+  },
+  {
+   "id": "a2.vocab.evident",
+   "fr": "évident",
+   "pos": "adj",
+   "vi": "hiển nhiên",
+   "example": {
+    "fr": "C'est évident sur la couverture.",
+    "vi": "Điều đó hiện rõ trên bìa."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L31"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.sempêcher",
+   "inf": "s'empêcher",
+   "vi": "nhịn được, cưỡng được",
+   "examples": {
+    "present": {
+     "fr": "Je ne peux pas m'empêcher de rire.",
+     "vi": "Tôi không nhịn được cười."
+    },
+    "futur_proche": {
+     "fr": "Tu vas t'empêcher de manger ?",
+     "vi": "Bạn sẽ nhịn ăn à?"
+    },
+    "passe_compose": {
+     "fr": "Il ne s'est pas empêché de prendre des photos.",
+     "vi": "Anh ấy đã không cưỡng được việc chụp ảnh."
+    },
+    "imparfait": {
+     "fr": "Elle ne s'empêchait jamais de parler.",
+     "vi": "Cô ấy chẳng bao giờ nhịn nói."
+    },
+    "futur_simple": {
+     "fr": "Nous nous empêcherons de dépenser trop.",
+     "vi": "Chúng tôi sẽ kìm không tiêu quá nhiều."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "m'empêche",
+     "tu": "t'empêches",
+     "il": "s'empêche",
+     "nous": "nous empêchons",
+     "vous": "vous empêchez",
+     "ils": "s'empêchent"
+    },
+    "passe_compose": {
+     "je": "me suis empêché",
+     "tu": "t'es empêché",
+     "il": "s'est empêché",
+     "nous": "nous sommes empêchés",
+     "vous": "vous êtes empêchés",
+     "ils": "se sont empêchés"
+    },
+    "imparfait": {
+     "je": "m'empêchais",
+     "tu": "t'empêchais",
+     "il": "s'empêchait",
+     "nous": "nous empêchions",
+     "vous": "vous empêchiez",
+     "ils": "s'empêchaient"
+    },
+    "futur_simple": {
+     "je": "m'empêcherai",
+     "tu": "t'empêcheras",
+     "il": "s'empêchera",
+     "nous": "nous empêcherons",
+     "vous": "vous empêcherez",
+     "ils": "s'empêcheront"
+    },
+    "futur_proche": {
+     "je": "vais m'empêcher",
+     "tu": "vas t'empêcher",
+     "il": "va s'empêcher",
+     "nous": "allons nous empêcher",
+     "vous": "allez vous empêcher",
+     "ils": "vont s'empêcher"
+    }
+   },
+   "pp": "empêché",
+   "aux": "etre",
+   "reflexive": true,
+   "sort": "empêcher"
+  },
+  {
+   "id": "a2.verb.regrouper",
+   "inf": "regrouper",
+   "vi": "tập hợp",
+   "examples": {
+    "present": {
+     "fr": "Le guide regroupe les touristes.",
+     "vi": "Hướng dẫn viên tập hợp khách."
+    },
+    "futur_proche": {
+     "fr": "On va regrouper les photos.",
+     "vi": "Mình sẽ gom ảnh lại."
+    },
+    "passe_compose": {
+     "fr": "Ils se sont regroupés pour une photo.",
+     "vi": "Họ túm tụm lại chụp ảnh."
+    },
+    "imparfait": {
+     "fr": "Le guide regroupait tout le monde.",
+     "vi": "Hướng dẫn viên gom mọi người lại."
+    },
+    "futur_simple": {
+     "fr": "Nous regrouperons les valises ici.",
+     "vi": "Chúng tôi sẽ gom vali ở đây."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "regroupe",
+     "tu": "regroupes",
+     "il": "regroupe",
+     "nous": "regroupons",
+     "vous": "regroupez",
+     "ils": "regroupent"
+    },
+    "passe_compose": {
+     "je": "ai regroupé",
+     "tu": "as regroupé",
+     "il": "a regroupé",
+     "nous": "avons regroupé",
+     "vous": "avez regroupé",
+     "ils": "ont regroupé"
+    },
+    "imparfait": {
+     "je": "regroupais",
+     "tu": "regroupais",
+     "il": "regroupait",
+     "nous": "regroupions",
+     "vous": "regroupiez",
+     "ils": "regroupaient"
+    },
+    "futur_simple": {
+     "je": "regrouperai",
+     "tu": "regrouperas",
+     "il": "regroupera",
+     "nous": "regrouperons",
+     "vous": "regrouperez",
+     "ils": "regrouperont"
+    },
+    "futur_proche": {
+     "je": "vais regrouper",
+     "tu": "vas regrouper",
+     "il": "va regrouper",
+     "nous": "allons regrouper",
+     "vous": "allez regrouper",
+     "ils": "vont regrouper"
+    }
+   },
+   "pp": "regroupé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.envoyer",
+   "inf": "envoyer",
+   "vi": "gửi",
+   "examples": {
+    "present": {
+     "fr": "J'envoie une carte postale.",
+     "vi": "Tôi gửi một tấm bưu thiếp."
+    },
+    "futur_proche": {
+     "fr": "Je vais t'envoyer les photos.",
+     "vi": "Tôi sẽ gửi ảnh cho bạn."
+    },
+    "passe_compose": {
+     "fr": "Je leur ai envoyé une carte.",
+     "vi": "Tôi đã gửi họ một tấm thiếp."
+    },
+    "imparfait": {
+     "fr": "Elle m'envoyait des lettres.",
+     "vi": "Cô ấy từng gửi thư cho tôi."
+    },
+    "futur_simple": {
+     "fr": "Je les enverrai quand je les aurai.",
+     "vi": "Có rồi tôi sẽ gửi."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "envoie",
+     "tu": "envoies",
+     "il": "envoie",
+     "nous": "envoyons",
+     "vous": "envoyez",
+     "ils": "envoient"
+    },
+    "passe_compose": {
+     "je": "ai envoyé",
+     "tu": "as envoyé",
+     "il": "a envoyé",
+     "nous": "avons envoyé",
+     "vous": "avez envoyé",
+     "ils": "ont envoyé"
+    },
+    "imparfait": {
+     "je": "envoyais",
+     "tu": "envoyais",
+     "il": "envoyait",
+     "nous": "envoyions",
+     "vous": "envoyiez",
+     "ils": "envoyaient"
+    },
+    "futur_simple": {
+     "je": "enverrai",
+     "tu": "enverras",
+     "il": "enverra",
+     "nous": "enverrons",
+     "vous": "enverrez",
+     "ils": "enverront"
+    },
+    "futur_proche": {
+     "je": "vais envoyer",
+     "tu": "vas envoyer",
+     "il": "va envoyer",
+     "nous": "allons envoyer",
+     "vous": "allez envoyer",
+     "ils": "vont envoyer"
+    }
+   },
+   "pp": "envoyé",
+   "aux": "avoir"
+  }
+ ]
+}

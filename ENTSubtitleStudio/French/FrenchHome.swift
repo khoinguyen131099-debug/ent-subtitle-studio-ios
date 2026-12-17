@@ -87,15 +87,24 @@ final class FrenchNav: ObservableObject {
     @Published var onHome = true
     /// id Leçon → các bước đã xong (đọc từ localStorage "french-a1-lessons" của trang học).
     @Published private(set) var done: [String: Set<String>] = [:]
+    /// Leçon đang mở màn hình tự luyện (nil là đóng).
+    @Published var practice: PracticeTarget? = nil
+    /// Tăng mỗi khi làm xong một bài tự luyện, để trang đầu hiện điểm mới.
+    @Published private(set) var practiceVersion = 0
     @Published var lastLesson: String? = UserDefaults.standard.string(forKey: "french.lastLesson") {
         didSet { UserDefaults.standard.set(lastLesson, forKey: "french.lastLesson") }
     }
 
     private init() {
         #if DEBUG
-        if ProcessInfo.processInfo.arguments.contains("-frpage") { onHome = false }
+        let args = ProcessInfo.processInfo.arguments
+        if args.contains("-frpage") { onHome = false }
+        // Máy ảo chụp thử: mở thẳng bài tự luyện, ví dụ -frpractice a1.lesson.1
+        if let i = args.firstIndex(of: "-frpractice"), i + 1 < args.count { practice = PracticeTarget(id: args[i + 1]) }
         #endif
     }
+
+    func practiceChanged() { practiceVersion += 1 }
 
     func open(_ hash: String) {
         FrenchSpeech.shared.stop()
@@ -206,6 +215,7 @@ struct FrenchHome: View {
                     section("Tất cả Leçon", more: "#/lessons") {
                         ForEach(lessons) { poster($0) }
                     }
+                    FrenchPracticeRow(wide: wide)
                     section("Ngữ pháp", more: "#/grammar") {
                         ForEach(Array(FrenchCatalog.grammar.enumerated()), id: \.element.id) { i, t in grammarCard(t, i) }
                     }
@@ -248,6 +258,15 @@ struct FrenchHome: View {
                     chip("Động từ", "#/verbs")
                     chip("Từ vựng", "#/flashcards")
                     chip("Bài tập", "#/practice")
+                    if let f = nav.featured, TuLuyen.items[f.id] != nil {
+                        Button { nav.practice = PracticeTarget(id: f.id) } label: {
+                            Text("Tự luyện").font(.system(size: 14.5, weight: .medium))
+                                .padding(.horizontal, 14).frame(height: 34)
+                                .overlay(Capsule().strokeBorder(Color.white.opacity(0.6), lineWidth: 1))
+                                .contentShape(Capsule())
+                        }
+                        .buttonStyle(.plain)
+                    }
                     chip("Trang học", "#/")
                 }
                 .padding(.horizontal, 16)
@@ -470,6 +489,11 @@ struct FrenchHome: View {
             Text("Luyện nhanh").font(.system(size: 19, weight: .bold))
             LazyVGrid(columns: [GridItem(.adaptive(minimum: wide ? 240 : 150), spacing: 10)], spacing: 10) {
                 tile("Thẻ từ vựng", "\(FrenchCatalog.vocabCount) từ, lật thẻ", "rectangle.on.rectangle.angled", 0, "#/flashcards")
+                if let f = nav.featured, TuLuyen.items[f.id] != nil {
+                    tile("Tự luyện chấm điểm", "Leçon \(f.badge), \(TuLuyen.items[f.id]?.count ?? 0) câu", "pencil.and.list.clipboard", 6, "") {
+                        nav.practice = PracticeTarget(id: f.id)
+                    }
+                }
                 tile("Bài tập", "\(FrenchCatalog.exerciseCount) câu", "checklist", 1, "#/practice")
                 tile("Ôn hôm nay", "Câu đến hạn ôn", "calendar", 2, "#/today")
                 tile("Sổ lỗi", "Câu từng làm sai", "exclamationmark.bubble", 3, "#/mistakes")
@@ -480,8 +504,9 @@ struct FrenchHome: View {
         .padding(.horizontal, 16)
     }
 
-    private func tile(_ title: String, _ sub: String, _ icon: String, _ c: Int, _ hash: String) -> some View {
-        Button { nav.open(hash) } label: {
+    private func tile(_ title: String, _ sub: String, _ icon: String, _ c: Int, _ hash: String,
+                      action: (() -> Void)? = nil) -> some View {
+        Button { if let action { action() } else { nav.open(hash) } } label: {
             HStack(spacing: 12) {
                 Image(systemName: icon).font(.system(size: 16, weight: .semibold))
                     .frame(width: 36, height: 36)

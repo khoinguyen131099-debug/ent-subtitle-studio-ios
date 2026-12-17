@@ -196,6 +196,8 @@ final class FrenchWeb: NSObject, ObservableObject, WKScriptMessageHandler, WKNav
         // Giao diện tối kiểu Netflix cho mọi trang trong mục 8.
         uc.addUserScript(WKUserScript(source: FrenchTheme.early, injectionTime: .atDocumentStart, forMainFrameOnly: true))
         uc.addUserScript(WKUserScript(source: FrenchTheme.late, injectionTime: .atDocumentEnd, forMainFrameOnly: true))
+        // Nút "Bắt đầu tự luyện" trong trang tổng quan và bước cuối của mỗi Leçon.
+        uc.addUserScript(WKUserScript(source: TuLuyen.webScript, injectionTime: .atDocumentEnd, forMainFrameOnly: true))
     }
 
     /// Thay speechSynthesis của trang: thêm giọng "Piper · Siwis" vào danh sách giọng; chọn giọng này
@@ -266,6 +268,11 @@ final class FrenchWeb: NSObject, ObservableObject, WKScriptMessageHandler, WKNav
             FrenchSpeech.shared.stop()
         case "route":
             FrenchNav.shared.routeChanged(body["hash"] as? String ?? "")
+        case "practice":
+            if let id = body["lesson"] as? String, TuLuyen.items[id] != nil {
+                FrenchSpeech.shared.stop()
+                FrenchNav.shared.practice = PracticeTarget(id: id)
+            }
         default:
             break
         }
@@ -447,5 +454,10 @@ struct FrenchView: View {
         .background(Color.black)
         .environment(\.colorScheme, .dark)
         .foregroundColor(.white)
+        .fullScreenCover(item: $nav.practice, onDismiss: { FrenchNav.shared.practiceChanged() }) { t in
+            if let l = FrenchCatalog.lessons.first(where: { $0.id == t.id }) {
+                FrenchPracticeView(lesson: l)
+            }
+        }
     }
 }

@@ -485,6 +485,31 @@ enum SelfTest {
             try? await Task.sleep(nanoseconds: 8_000_000_000)
             log("PHAP đã đọc thử: \(speech.lastSpokenSamples) mẫu")
         }
+        // Bài tự luyện từng Leçon: nội dung, cách chấm, nút trong trang tổng quan Leçon.
+        let tl = TuLuyen.items
+        let missing = FrenchCatalog.lessons.filter { tl[$0.id] == nil }.map(\.id)
+        log("PHAP tu-luyen: \(tl.count) Leçon, \(TuLuyen.total) câu, thiếu: \(missing.isEmpty ? "không" : missing.joined(separator: ","))")
+        let cases: [(String, [String], String)] = [
+            ("je m’appelle nguyên.", ["Je m'appelle Nguyên"], "1"),
+            ("Je m'appelle Nguyen", ["Je m'appelle Nguyên"], "1"),
+            ("allemande", ["allemande"], "1"),
+            ("ecrivons", ["écrivons"], "0.5"),
+            ("Qui est ce ? C'est Pierre il est professeur", ["Qui est-ce ? C'est Pierre, il est professeur"], "0.5"),
+            ("soixante dix", ["soixante-dix"], "0.5"),
+            ("Il faut des oeufs et du lait", ["Il faut des œufs et du lait"], "1"),
+            ("prenent", ["prennent"], "0"),
+        ]
+        var bad = 0
+        for (input, ans, want) in cases {
+            let got: String
+            switch TuLuyen.grade(input, ans) { case .right: got = "1"; case .nearly: got = "0.5"; case .wrong: got = "0" }
+            if got != want { bad += 1; log("PHAP chấm SAI: '\(input)' được \(got), mong \(want)") }
+        }
+        log("PHAP chấm thử: \(cases.count - bad)/\(cases.count) đúng")
+        web.go("#/lessons/a1.lesson.1")
+        try? await Task.sleep(nanoseconds: 3_000_000_000)
+        let btn = (await web.evaluate("(document.getElementById('ent-tl')||{}).innerText||'không có'") as? String) ?? "?"
+        log("PHAP nút tự luyện trong Leçon 1: " + btn.replacingOccurrences(of: "\n", with: " | "))
         log("PHAP DONE")
     }
 

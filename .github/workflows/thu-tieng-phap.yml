@@ -88,6 +88,11 @@ jobs:
               N=$(echo "$P" | tr '/.' '--')
               run "$DEV" -tab 8 -frpage $P; sleep 10; snap "$DEV" "phap-$N-$TAG"
             done
+            # Bài tự luyện chấm điểm: câu đầu, câu chọn đã chấm, câu viết thiếu dấu, trang kết quả.
+            run "$DEV" -tab 8 -frpractice a1.lesson.1; sleep 10; snap "$DEV" "phap-tuluyen-cau-$TAG"
+            for M in chon viet ketqua; do
+              run "$DEV" -tab 8 -frpractice a1.lesson.3 -frpdemo $M; sleep 10; snap "$DEV" "phap-tuluyen-$M-$TAG"
+            done
             run "$DEV" -tab 8 -menu; sleep 8; snap "$DEV" "phap-menu-$TAG"
             xcrun simctl shutdown "$DEV"
           done

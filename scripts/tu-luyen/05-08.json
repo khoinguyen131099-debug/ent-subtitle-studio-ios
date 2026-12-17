@@ -1,0 +1,631 @@
+[
+ {
+  "lesson": "a1.lesson.5",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Chọn số nhiều đúng: un livre → des ___",
+    "o": [
+     "livre",
+     "livres",
+     "livrex",
+     "livrés"
+    ],
+    "a": 1,
+    "fr": "des livres",
+    "vi": "những quyển sách",
+    "why": "Quy tắc chung: thêm -s vào danh từ để thành số nhiều. Chữ -s này không đọc, nên khi nghe ta nhận ra số nhiều nhờ mạo từ: un livre (ân) và des livres (đê)."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn số nhiều đúng: un bateau → des ___",
+    "o": [
+     "bateaus",
+     "bateaux",
+     "bateau",
+     "bateauxs"
+    ],
+    "a": 1,
+    "fr": "des bateaux",
+    "vi": "những chiếc thuyền",
+    "why": "Danh từ tận cùng -eau, -au, -eu thêm -x ở số nhiều: bateau thành bateaux, gâteau thành gâteaux, jeu thành jeux. Chữ -x này cũng không đọc."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn số nhiều đúng: un journal → des ___",
+    "o": [
+     "journals",
+     "journaux",
+     "journales",
+     "journal"
+    ],
+    "a": 1,
+    "fr": "des journaux",
+    "vi": "những tờ báo",
+    "why": "Phần lớn danh từ tận cùng -al đổi thành -aux ở số nhiều: journal thành journaux, animal thành animaux, cheval thành chevaux. Lần này cách đọc cũng thay đổi (al thành ô)."
+   },
+   {
+    "t": "viet",
+    "q": "Điền: ___ des clés sur la table. (Có những chìa khóa trên bàn.)",
+    "a": [
+     "Il y a"
+    ],
+    "fr": "Il y a des clés sur la table.",
+    "vi": "Có những chiếc chìa khóa trên bàn.",
+    "why": "Il y a nghĩa là có (sự tồn tại của cái gì ở đâu), dùng giống nhau cho số ít và số nhiều: il y a un livre, il y a des livres. Không chia il y ont."
+   },
+   {
+    "t": "chon",
+    "q": "Phủ định của 'Il y a un sac' là:",
+    "o": [
+     "Il n'y a pas un sac.",
+     "Il n'y a pas de sac.",
+     "Il y a pas sac.",
+     "Il n'y a pas des sacs."
+    ],
+    "a": 1,
+    "fr": "Il n'y a pas de sac.",
+    "vi": "Không có cái túi nào.",
+    "why": "Phủ định là il n'y a pas. Sau phủ định, mạo từ không xác định un, une, des đổi thành de (hoặc d' trước nguyên âm): il n'y a pas de sac, il n'y a pas d'ordinateur."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn giới từ: Le chat est ___ la table. (ở dưới bàn)",
+    "o": [
+     "sur",
+     "sous",
+     "dans",
+     "devant"
+    ],
+    "a": 1,
+    "fr": "Le chat est sous la table.",
+    "vi": "Con mèo ở dưới bàn.",
+    "why": "Sous là ở dưới, sur là ở trên, dans là ở trong, devant là ở phía trước, derrière là ở phía sau. Mẹo nhớ: sous có chữ ou giống u trong under."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn giới từ: Les clés sont ___ le sac. (ở trong túi)",
+    "o": [
+     "sur",
+     "dans",
+     "sous",
+     "entre"
+    ],
+    "a": 1,
+    "fr": "Les clés sont dans le sac.",
+    "vi": "Chìa khóa ở trong túi.",
+    "why": "Dans là ở bên trong một vật chứa (túi, hộp, phòng). Entre là ở giữa hai vật: entre la lampe et le livre."
+   },
+   {
+    "t": "viet",
+    "q": "Điền giới từ: La lampe est à côté ___ l'ordinateur.",
+    "a": [
+     "de"
+    ],
+    "fr": "La lampe est à côté de l'ordinateur.",
+    "vi": "Cái đèn ở bên cạnh máy tính.",
+    "why": "Các cụm à côté de, en face de, près de, loin de luôn có de. De đứng trước le thì gộp thành du (à côté du lit), trước la và l' thì giữ nguyên (à côté de la table, à côté de l'ordinateur)."
+   },
+   {
+    "t": "chon",
+    "q": "Hỏi về đồ vật 'Cái gì đây?' ta nói:",
+    "o": [
+     "Qui est-ce ?",
+     "Qu'est-ce que c'est ?",
+     "Où est-ce ?",
+     "Combien ?"
+    ],
+    "a": 1,
+    "fr": "Qu'est-ce que c'est ? C'est un portable.",
+    "vi": "Cái gì đây? Đó là một cái điện thoại di động.",
+    "why": "Qu'est-ce que c'est ? hỏi về đồ vật, trả lời C'est un/une + đồ vật, hoặc Ce sont des + đồ vật (số nhiều). Qui est-ce ? chỉ dùng cho người."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch sang tiếng Pháp: Đó là những cái bút.",
+    "a": [
+     "Ce sont des stylos",
+     "C'est des stylos"
+    ],
+    "fr": "Ce sont des stylos.",
+    "vi": "Đó là những cái bút.",
+    "why": "Với danh từ số nhiều, văn chuẩn dùng ce sont: ce sont des stylos. Trong văn nói hàng ngày người Pháp vẫn hay nói c'est des stylos, cách này cũng được chấp nhận."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn số nhiều đúng: un œil → des ___",
+    "o": [
+     "œils",
+     "yeux",
+     "œux",
+     "yeuxs"
+    ],
+    "a": 1,
+    "fr": "des yeux",
+    "vi": "đôi mắt",
+    "why": "Œil là danh từ bất quy tắc: số nhiều là yeux. Cần học thuộc. Thường gặp trong mô tả người: elle a les yeux bleus."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch sang tiếng Pháp: Có một quyển sách ở trên giường.",
+    "a": [
+     "Il y a un livre sur le lit"
+    ],
+    "fr": "Il y a un livre sur le lit.",
+    "vi": "Có một quyển sách ở trên giường.",
+    "why": "Mẫu câu: il y a + mạo từ + đồ vật + giới từ + nơi chốn. Sur là ở trên, lit là danh từ giống đực nên dùng le lit."
+   }
+  ]
+ },
+ {
+  "lesson": "a1.lesson.6",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Trả lời 'C'est à qui ?' (Cái này của ai?) với nghĩa 'Của tôi':",
+    "o": [
+     "C'est à moi.",
+     "C'est à je.",
+     "C'est mon.",
+     "C'est à me."
+    ],
+    "a": 0,
+    "fr": "C'est à moi.",
+    "vi": "Cái này của tôi.",
+    "why": "Sau giới từ (à, chez, avec, pour) phải dùng đại từ nhấn mạnh: moi, toi, lui, elle, nous, vous, eux, elles. Không dùng je, me sau giới từ. Mẫu: c'est à moi, c'est à lui."
+   },
+   {
+    "t": "viet",
+    "q": "Điền đại từ nhấn mạnh: Ce sac est à ___ ? (của anh ấy)",
+    "a": [
+     "lui"
+    ],
+    "fr": "Ce sac est à lui ?",
+    "vi": "Cái túi này của anh ấy à?",
+    "why": "Đại từ nhấn mạnh của il là lui, của elle là elle. Dùng sau à để chỉ sở hữu: à lui (của anh ấy), à elle (của cô ấy)."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn đại từ nhấn mạnh: ___, je suis brune. (Tôi thì...)",
+    "o": [
+     "Moi",
+     "Je",
+     "Me",
+     "Mon"
+    ],
+    "a": 0,
+    "fr": "Moi, je suis brune.",
+    "vi": "Tôi thì tóc nâu.",
+    "why": "Đại từ nhấn mạnh đặt đầu câu để nhấn mạnh hoặc so sánh với người khác: Moi, je suis brune, et toi ?. Sau đó vẫn phải có chủ ngữ je."
+   },
+   {
+    "t": "chon",
+    "q": "Phủ định đúng của 'Je suis grand':",
+    "o": [
+     "Je ne suis pas grand.",
+     "Je suis ne pas grand.",
+     "Je pas suis grand.",
+     "Je ne pas suis grand."
+    ],
+    "a": 0,
+    "fr": "Je ne suis pas grand.",
+    "vi": "Tôi không cao.",
+    "why": "Phủ định bao quanh động từ đã chia: ne + động từ + pas. Ne rút gọn thành n' trước nguyên âm: je n'aime pas, il n'est pas."
+   },
+   {
+    "t": "viet",
+    "q": "Phủ định: Elle aime le rouge. → Elle ___ le rouge.",
+    "a": [
+     "n'aime pas"
+    ],
+    "fr": "Elle n'aime pas le rouge.",
+    "vi": "Cô ấy không thích màu đỏ.",
+    "why": "Ne rút gọn thành n' trước động từ bắt đầu bằng nguyên âm (aime). Le rouge là mạo từ xác định nên giữ nguyên sau phủ định, chỉ un, une, des mới đổi thành de."
+   },
+   {
+    "t": "chon",
+    "q": "Phủ định của 'Il a des lunettes':",
+    "o": [
+     "Il n'a pas des lunettes.",
+     "Il n'a pas de lunettes.",
+     "Il n'a des lunettes pas.",
+     "Il ne a pas de lunettes."
+    ],
+    "a": 1,
+    "fr": "Il n'a pas de lunettes.",
+    "vi": "Anh ấy không đeo kính.",
+    "why": "Hai quy tắc cùng lúc. Một: ne trước nguyên âm thành n' (il n'a). Hai: sau phủ định, un, une, des đổi thành de (pas de lunettes). Câu mô tả ngoại hình rất hay dùng mẫu này."
+   },
+   {
+    "t": "viet",
+    "q": "Viết giống cái của 'blanc': une chemise ___",
+    "a": [
+     "blanche"
+    ],
+    "fr": "une chemise blanche",
+    "vi": "một chiếc áo sơ mi trắng",
+    "why": "Blanc là tính từ bất quy tắc: giống cái là blanche. Tương tự: frais thành fraîche. Tính từ màu sắc thường đứng sau danh từ."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn tính từ đúng: des chaussures ___ (màu đen)",
+    "o": [
+     "noir",
+     "noire",
+     "noirs",
+     "noires"
+    ],
+    "a": 3,
+    "fr": "des chaussures noires",
+    "vi": "những đôi giày đen",
+    "why": "Chaussure là danh từ giống cái, ở đây số nhiều. Tính từ hợp cả giống và số: noir + e (giống cái) + s (số nhiều) = noires."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn tính từ màu đúng: une veste ___ (màu cam)",
+    "o": [
+     "orange",
+     "oranges",
+     "orangée",
+     "orangé"
+    ],
+    "a": 0,
+    "fr": "une veste orange",
+    "vi": "một chiếc áo khoác màu cam",
+    "why": "Màu sắc lấy tên từ đồ vật (orange là quả cam, marron là hạt dẻ) không đổi giống và số: une veste orange, des pulls marron. Ngoại lệ: rose thì vẫn đổi số (des robes roses)."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn tính từ sở hữu: Ce sont ___ lunettes. (của tôi)",
+    "o": [
+     "mon",
+     "ma",
+     "mes",
+     "moi"
+    ],
+    "a": 2,
+    "fr": "Ce sont mes lunettes.",
+    "vi": "Đó là kính của tôi.",
+    "why": "Lunettes luôn ở số nhiều nên dùng mes. Tính từ sở hữu số nhiều: mes, tes, ses, nos, vos, leurs, dùng chung cho cả hai giống."
+   },
+   {
+    "t": "viet",
+    "q": "Điền tính từ sở hữu: Ce sont les enfants de Paul et Marie ? Oui, ce sont ___ enfants.",
+    "a": [
+     "leurs"
+    ],
+    "fr": "Oui, ce sont leurs enfants.",
+    "vi": "Vâng, đó là các con của họ.",
+    "why": "Khi nhiều người sở hữu (ils, elles): leur cho vật số ít, leurs cho vật số nhiều. Enfants số nhiều nên dùng leurs. Không nhầm với leur không có s."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch sang tiếng Pháp: Cô ấy có mắt xanh và tóc vàng.",
+    "a": [
+     "Elle a les yeux bleus et les cheveux blonds"
+    ],
+    "fr": "Elle a les yeux bleus et les cheveux blonds.",
+    "vi": "Cô ấy có mắt xanh và tóc vàng.",
+    "why": "Mô tả bộ phận cơ thể dùng avoir + les + danh từ + tính từ: avoir les yeux bleus. Yeux và cheveux là giống đực số nhiều, nên tính từ thêm -s: bleus, blonds."
+   }
+  ]
+ },
+ {
+  "lesson": "a1.lesson.7",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Chọn từ chỉ định: ___ pull est joli.",
+    "o": [
+     "Ce",
+     "Cet",
+     "Cette",
+     "Ces"
+    ],
+    "a": 0,
+    "fr": "Ce pull est joli.",
+    "vi": "Chiếc áo len này đẹp.",
+    "why": "Tính từ chỉ định (này, kia): ce + danh từ giống đực bắt đầu bằng phụ âm, cet + danh từ giống đực bắt đầu bằng nguyên âm hoặc h câm, cette + giống cái, ces + số nhiều."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn từ chỉ định: ___ anorak coûte 80 euros.",
+    "o": [
+     "Ce",
+     "Cet",
+     "Cette",
+     "Ces"
+    ],
+    "a": 1,
+    "fr": "Cet anorak coûte quatre-vingts euros.",
+    "vi": "Chiếc áo khoác gió này giá 80 euro.",
+    "why": "Anorak là giống đực nhưng bắt đầu bằng nguyên âm a, nên dùng cet để đọc nối (cet_anorak). Tương tự: cet homme, cet hôtel."
+   },
+   {
+    "t": "viet",
+    "q": "Điền từ chỉ định: ___ chaussures sont trop chères.",
+    "a": [
+     "Ces"
+    ],
+    "fr": "Ces chaussures sont trop chères.",
+    "vi": "Những đôi giày này đắt quá.",
+    "why": "Danh từ số nhiều dùng ces cho cả giống đực và giống cái. Chères hợp giống cái số nhiều với chaussures."
+   },
+   {
+    "t": "chon",
+    "q": "Hỏi giá 'Cái này bao nhiêu tiền?':",
+    "o": [
+     "Comment ça coûte ?",
+     "Ça coûte combien ?",
+     "Combien c'est qui ?",
+     "Quel coûte ?"
+    ],
+    "a": 1,
+    "fr": "Ça coûte combien ?",
+    "vi": "Cái này giá bao nhiêu?",
+    "why": "Combien nghĩa là bao nhiêu. Có thể nói Ça coûte combien ?, Combien ça coûte ? hoặc C'est combien ?. Comment dùng để hỏi thế nào (Il est comment ?)."
+   },
+   {
+    "t": "chon",
+    "q": "Muốn hỏi 'Nó như thế nào?' (mô tả):",
+    "o": [
+     "Il est comment ?",
+     "Il est combien ?",
+     "Il est quoi ?",
+     "Comment il coûte ?"
+    ],
+    "a": 0,
+    "fr": "Il est comment, ce manteau ?",
+    "vi": "Chiếc áo choàng đó trông thế nào?",
+    "why": "Comment hỏi về cách thức hoặc đặc điểm: Il est comment ? (nó trông thế nào). Trả lời bằng tính từ: Il est long, il est noir."
+   },
+   {
+    "t": "viet",
+    "q": "Viết bằng chữ số 70:",
+    "a": [
+     "soixante-dix"
+    ],
+    "fr": "soixante-dix",
+    "vi": "70",
+    "why": "Tiếng Pháp chuẩn (ở Pháp) không có từ riêng cho 70, mà nói 60 + 10: soixante-dix. 71 là soixante et onze, 72 là soixante-douze. Ở Bỉ và Thụy Sĩ người ta nói septante."
+   },
+   {
+    "t": "chon",
+    "q": "Số 80 viết là:",
+    "o": [
+     "huitante",
+     "quatre-vingts",
+     "quatre-vingt-dix",
+     "octante"
+    ],
+    "a": 1,
+    "fr": "quatre-vingts",
+    "vi": "80",
+    "why": "80 = 4 × 20: quatre-vingts, có -s vì đứng một mình. Khi có số theo sau thì bỏ -s: quatre-vingt-un (81), quatre-vingt-cinq (85). 90 là quatre-vingt-dix (4 × 20 + 10)."
+   },
+   {
+    "t": "viet",
+    "q": "Viết bằng chữ số 95:",
+    "a": [
+     "quatre-vingt-quinze"
+    ],
+    "fr": "quatre-vingt-quinze",
+    "vi": "95",
+    "why": "95 = 80 + 15: quatre-vingt-quinze. Bỏ -s của vingts vì có số đi sau. Các số 91 đến 99 đều theo mẫu quatre-vingt + 11 đến 19."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn động từ đúng: Nous ___ le rouge. (thích hơn)",
+    "o": [
+     "préférons",
+     "préfèrons",
+     "préférez",
+     "préfèrent"
+    ],
+    "a": 0,
+    "fr": "Nous préférons le rouge.",
+    "vi": "Chúng tôi thích màu đỏ hơn.",
+    "why": "Préférer đổi dấu: é thành è ở các ngôi je, tu, il, ils (je préfère, ils préfèrent), nhưng giữ é ở nous, vous (nous préférons, vous préférez) vì âm cuối không câm."
+   },
+   {
+    "t": "chon",
+    "q": "Câu nào thể hiện mức độ thích mạnh nhất?",
+    "o": [
+     "J'aime bien le jazz.",
+     "J'aime le jazz.",
+     "J'adore le jazz.",
+     "Je n'aime pas le jazz."
+    ],
+    "a": 2,
+    "fr": "J'adore le jazz.",
+    "vi": "Tôi mê nhạc jazz.",
+    "why": "Thang mức độ: je déteste (ghét) < je n'aime pas < j'aime bien (khá thích) < j'aime < j'adore (rất thích, mê). Lưu ý aimer bien nhẹ hơn aimer khi nói về đồ vật, sở thích."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch sang tiếng Pháp: Tôi muốn chiếc váy này, cỡ 38.",
+    "a": [
+     "Je voudrais cette robe, taille 38",
+     "Je voudrais cette robe taille 38",
+     "Je voudrais cette robe, taille trente-huit"
+    ],
+    "fr": "Je voudrais cette robe, taille 38.",
+    "vi": "Tôi muốn chiếc váy này, cỡ 38.",
+    "why": "Je voudrais là cách xin lịch sự (tôi muốn), dùng khi mua hàng. Robe giống cái nên dùng cette. Cỡ quần áo nói taille + số, cỡ giày nói pointure + số."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn từ đúng: Il coûte cher ? Non, il n'est pas ___.",
+    "o": [
+     "cher",
+     "chère",
+     "chers",
+     "chèr"
+    ],
+    "a": 0,
+    "fr": "Non, il n'est pas cher.",
+    "vi": "Không, nó không đắt.",
+    "why": "Il chỉ một vật giống đực số ít nên giữ cher. Giống cái là chère (có dấu huyền), số nhiều là chers, chères. Coûter cher thì cher là trạng từ, không đổi."
+   }
+  ]
+ },
+ {
+  "lesson": "a1.lesson.8",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Mô tả tranh: ___ un homme et une femme.",
+    "o": [
+     "Il y a",
+     "Il est",
+     "C'est",
+     "Ils sont"
+    ],
+    "a": 0,
+    "fr": "Il y a un homme et une femme.",
+    "vi": "Có một người đàn ông và một người phụ nữ.",
+    "why": "Khi giới thiệu những gì có trong ảnh hoặc tranh, ta bắt đầu bằng il y a. Sau đó mới mô tả chi tiết bằng il est, elle porte, il a."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn động từ: L'homme ___ une chemise blanche. (mặc)",
+    "o": [
+     "porte",
+     "a porte",
+     "met",
+     "est"
+    ],
+    "a": 0,
+    "fr": "L'homme porte une chemise blanche.",
+    "vi": "Người đàn ông mặc một chiếc áo sơ mi trắng.",
+    "why": "Porter nghĩa là mặc, đeo (trạng thái đang mặc): il porte une veste, elle porte des lunettes. Mettre là hành động mặc vào."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn giới từ: Le poète est ___ du sculpteur. (bên trái)",
+    "o": [
+     "à gauche",
+     "à droite",
+     "en face",
+     "derrière"
+    ],
+    "a": 0,
+    "fr": "Le poète est à gauche du sculpteur.",
+    "vi": "Nhà thơ ở bên trái nhà điêu khắc.",
+    "why": "À gauche de (bên trái), à droite de (bên phải), en face de (đối diện). De + le gộp thành du: à gauche du sculpteur. Nếu là giống cái thì giữ de la: à gauche de la femme."
+   },
+   {
+    "t": "viet",
+    "q": "Điền: Le peintre est à côté ___ écrivain.",
+    "a": [
+     "de l'"
+    ],
+    "fr": "Le peintre est à côté de l'écrivain.",
+    "vi": "Họa sĩ ở cạnh nhà văn.",
+    "why": "Écrivain bắt đầu bằng nguyên âm nên mạo từ là l'. De + l' không gộp, giữ nguyên de l'. Chỉ de + le gộp thành du, de + les gộp thành des."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn giới từ: Le musicien est ___ le tableau. (ở trong bức tranh)",
+    "o": [
+     "dans",
+     "sur",
+     "sous",
+     "entre"
+    ],
+    "a": 0,
+    "fr": "Le musicien est à droite dans le tableau.",
+    "vi": "Nhạc sĩ ở bên phải trong bức tranh.",
+    "why": "Nói người hay vật xuất hiện trong ảnh, trong tranh dùng dans: dans la photo, dans le tableau."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch sang tiếng Pháp: Một chiếc mũ trên ghế.",
+    "a": [
+     "Un chapeau sur la chaise"
+    ],
+    "fr": "Un chapeau sur la chaise.",
+    "vi": "Một chiếc mũ trên ghế.",
+    "why": "Câu thơ kiểu Prévert chỉ cần danh từ + giới từ + nơi chốn, không cần động từ. Chapeau giống đực (un), chaise giống cái (la)."
+   },
+   {
+    "t": "chon",
+    "q": "Qua điện thoại, hỏi 'Anh trông thế nào?' để nhận ra người ở sân bay:",
+    "o": [
+     "Comment est-ce que vous êtes ?",
+     "Où est-ce que vous êtes ?",
+     "Qui est-ce que vous êtes ?",
+     "Combien vous êtes ?"
+    ],
+    "a": 0,
+    "fr": "Comment est-ce que vous êtes ?",
+    "vi": "Anh trông như thế nào ạ?",
+    "why": "Comment hỏi về đặc điểm. Est-ce que giúp đặt câu hỏi mà không cần đảo ngữ: Comment est-ce que vous êtes ? = Comment êtes-vous ?."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch sang tiếng Pháp: Tôi cao và tóc nâu.",
+    "a": [
+     "Je suis grand et brun",
+     "Je suis grande et brune"
+    ],
+    "fr": "Je suis grand et brun.",
+    "vi": "Tôi cao và tóc nâu.",
+    "why": "Être + tính từ mô tả ngoại hình. Brun nghĩa là tóc nâu sẫm, blond là tóc vàng, roux là tóc đỏ. Nếu người nói là nữ: je suis grande et brune."
+   },
+   {
+    "t": "chon",
+    "q": "Mô tả căn phòng: Elle est grande, ___ et calme. (sáng sủa)",
+    "o": [
+     "claire",
+     "clair",
+     "clairs",
+     "éclairé"
+    ],
+    "a": 0,
+    "fr": "Elle est grande, claire et calme.",
+    "vi": "Phòng lớn, sáng sủa và yên tĩnh.",
+    "why": "Elle thay cho la chambre (giống cái), nên mọi tính từ phải ở giống cái: grande, claire. Calme đã tận cùng bằng -e nên không đổi."
+   },
+   {
+    "t": "chon",
+    "q": "Đặt hàng: 'Bạn có chiếc áo len này màu đen không?'",
+    "o": [
+     "Vous avez ce pull en noir ?",
+     "Vous avez ce pull de noir ?",
+     "Vous avez cette pull noire ?",
+     "Vous êtes ce pull en noir ?"
+    ],
+    "a": 0,
+    "fr": "Vous avez ce pull en noir ?",
+    "vi": "Bạn có chiếc áo len này màu đen không?",
+    "why": "Hỏi một món hàng ở màu khác dùng en + màu: en noir, en rouge. Pull là giống đực nên dùng ce pull."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch sang tiếng Pháp: Nó giá 45 euro. (nó là chiếc váy)",
+    "a": [
+     "Elle coûte 45 euros",
+     "Elle coûte quarante-cinq euros"
+    ],
+    "fr": "Elle coûte quarante-cinq euros.",
+    "vi": "Nó giá 45 euro.",
+    "why": "Elle thay cho la robe. Coûter chia như động từ -er: elle coûte. Euro thêm -s ở số nhiều: euros."
+   },
+   {
+    "t": "chon",
+    "q": "Trong thư gửi mẹ, câu nào đúng?",
+    "o": [
+     "Il y a un lit à gauche de la fenêtre.",
+     "Il y a un lit à gauche du fenêtre.",
+     "Il est un lit à gauche de la fenêtre.",
+     "Il y a un lit gauche la fenêtre."
+    ],
+    "a": 0,
+    "fr": "Il y a un lit à gauche de la fenêtre.",
+    "vi": "Có một cái giường ở bên trái cửa sổ.",
+    "why": "Fenêtre là giống cái nên dùng de la, không gộp thành du. Il y a dùng để nói có cái gì trong phòng."
+   }
+  ]
+ }
+]

@@ -1,0 +1,1275 @@
+{
+ "lesson": {
+  "id": "a2.lesson.26",
+  "tag": "Leçon 26 (Taxi 2!)",
+  "title_vi": "Leçon 26 (Taxi 2!): A lô! Bạn đang ở đâu?",
+  "title_fr": "Leçon 26 : Allô ! Tu es où ?",
+  "minutes": 70,
+  "summary": "Áp phích của **Sécurité routière** và phỏng vấn **Patrick Taillandier**: 50 % tài xế nhấc máy khi đang lái, điện thoại tăng nguy cơ tai nạn khoảng 40 %, bộ rảnh tay chẳng giúp gì. Ngữ pháp: **avant de + nguyên mẫu**, **après + nguyên mẫu quá khứ**. Phát âm: ngữ điệu ra lệnh, cảnh báo, rủ, khuyên.",
+  "goals": [
+   "Hiểu áp phích và phỏng vấn về điện thoại khi lái xe",
+   "Dùng avant de + nguyên mẫu",
+   "Tạo và dùng nguyên mẫu quá khứ",
+   "Khuyên cách dùng điện thoại",
+   "Kể lại một sự việc theo trình tự",
+   "Nghe ra ngữ điệu câu mệnh lệnh"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen: áp phích Comportement à risque",
+    "say": [
+     "**Bài 1**, theo sách giáo viên: a những câu trên ảnh là **một cuộc gọi điện thoại** bị một người **cắt ngang đột ngột**; b hai người khó chào tạm biệt nhau, rồi **một người không trả lời nữa**; c mục đích: **cảnh báo nguy cơ gọi điện khi lái xe**. Trên đường có hình vẽ phấn một người nằm như ở hiện trường tai nạn.",
+     "**Bài 2**: khẩu hiệu *Téléphoner au volant augmente le risque d'accident*; áp phích của **Sécurité routière**, cơ quan an toàn giao thông nhà nước."
+    ],
+    "lines": [
+     {
+      "who": "Áp phích",
+      "fr": "On raccroche. Non toi. Vas-y toi. Non toi. Je raccroche. À samedi. Je t'embrasse. Dis-le moi. Moi aussi. Oui ce week-end. Tu m'entends ? Allô ? Allô ? Allô ?",
+      "vi": "Cúp máy nhé. Không, em cúp đi. Anh cúp đi. Không, em cơ. Anh cúp đây. Hẹn thứ bảy. Hôn em. Nói đi. Anh cũng vậy. Ừ cuối tuần này. Em nghe không? A lô? A lô? A lô?"
+     },
+     {
+      "who": "Khẩu hiệu",
+      "fr": "Téléphoner au volant augmente le risque d'accident.",
+      "vi": "Gọi điện khi lái xe làm tăng nguy cơ tai nạn."
+     }
+    ],
+    "checklist": [
+     "Mình hiểu áp phích và khẩu hiệu"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: lái xe và điện thoại",
+    "say": [
+     "Từ mới theo sách: **l'automobiliste**, **le comportement** (hành vi), **le conducteur** (tài xế), **décrocher** (nhấc máy), **doubler** (vượt xe), **éteindre** (tắt), **le kit**, **la main**, **pareil** (giống hệt), **la priorité**, **raccrocher** (cúp máy), **réduire** (giảm), **routier** (thuộc đường bộ), **la seconde** (giây), **la sécurité**, **servir à** (dùng để), **l'utilisation** (việc sử dụng), **le volant** (vô lăng).",
+     "**Bài 6**, sách giáo viên: từ về **ô tô**: le volant, l'accident, les conducteurs, doubler, la route, les automobilistes, s'arrêter, monter dans une voiture. Về **điện thoại**: raccrocher, téléphoner, Allô, le portable, décrocher, le kit mains libres, répondre, éteindre."
+    ],
+    "words": [
+     {
+      "fr": "au volant",
+      "vi": "khi lái xe (cầm vô lăng)"
+     },
+     {
+      "fr": "un conducteur, un automobiliste",
+      "vi": "tài xế, người lái ô tô"
+     },
+     {
+      "fr": "le comportement",
+      "vi": "hành vi"
+     },
+     {
+      "fr": "décrocher",
+      "vi": "nhấc máy"
+     },
+     {
+      "fr": "raccrocher",
+      "vi": "cúp máy"
+     },
+     {
+      "fr": "doubler",
+      "vi": "vượt xe"
+     },
+     {
+      "fr": "éteindre son portable",
+      "vi": "tắt điện thoại"
+     },
+     {
+      "fr": "un kit mains libres",
+      "vi": "bộ nghe gọi rảnh tay"
+     },
+     {
+      "fr": "donner la priorité à",
+      "vi": "ưu tiên cho"
+     },
+     {
+      "fr": "réduire le risque",
+      "vi": "giảm nguy cơ"
+     },
+     {
+      "fr": "ça ne sert à rien",
+      "vi": "chẳng có tác dụng gì"
+     },
+     {
+      "fr": "c'est pareil",
+      "vi": "cũng y như vậy"
+     },
+     {
+      "fr": "la Sécurité routière",
+      "vi": "cơ quan an toàn giao thông"
+     },
+     {
+      "fr": "il vaut mieux + inf.",
+      "vi": "tốt hơn là"
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: phỏng vấn Sécurité routière",
+    "say": [
+     "**Bài 3**: người được hỏi là **Patrick Taillandier**, Sécurité routière; mục đích: nói về **hành vi nguy hiểm của tài xế gọi điện khi lái**. **Bài 4**: chủ đề **a, c, d**.",
+     "**Bài 5**: a hành vi: 50 % tài xế nhấc máy trong chưa tới 2 giây, kể cả khi đang vượt. c hậu quả: điện thoại tăng nguy cơ tai nạn khoảng 40 %. d lời khuyên: chỉ trả lời **sau khi đã dừng xe**; tốt nhất **tắt máy trước khi lên xe**.",
+     "**Conseils aux automobilistes**: lời khuyên của **nhà báo**: *répondre au téléphone seulement après s'être arrêté*; của **người được hỏi**: *éteindre son portable avant de monter dans sa voiture*. Viết lại: *Il faut d'abord s'arrêter, et ensuite répondre. Il faut d'abord éteindre son téléphone, et ensuite monter dans la voiture.*"
+    ],
+    "audios": [
+     {
+      "label": "Interview",
+      "audio": "a2/l26/c2-16.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Nhà báo",
+      "fr": "Patrick Taillandier, vous travaillez pour la Sécurité routière, pouvez-vous nous dire quel est le comportement des automobilistes avec le téléphone portable ?",
+      "vi": "Patrick Taillandier, ông làm cho Sécurité routière, ông cho biết tài xế cư xử thế nào với điện thoại di động?"
+     },
+     {
+      "who": "Patrick Taillandier",
+      "fr": "Eh bien, 50 % des conducteurs décrochent en moins de deux secondes, même s'ils sont en train de doubler : ils donnent toujours la priorité au téléphone.",
+      "vi": "50 % tài xế nhấc máy trong chưa đến hai giây, kể cả khi đang vượt xe: họ luôn ưu tiên điện thoại."
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Est-ce qu'il y a plus d'accidents de la route à cause des portables ?",
+      "vi": "Điện thoại có làm tăng tai nạn giao thông không?"
+     },
+     {
+      "who": "Patrick Taillandier",
+      "fr": "Plusieurs études ont été faites. La plus sérieuse a été réalisée au Québec, sur 12 000 personnes qui ont eu un accident de voiture. Eh bien, le résultat de cette étude montre que l'utilisation du téléphone portable augmente le risque d'accident de 40 % environ.",
+      "vi": "Có nhiều nghiên cứu. Nghiêm túc nhất làm ở Québec, trên 12 000 người từng bị tai nạn ô tô. Kết quả cho thấy dùng điện thoại làm tăng nguy cơ tai nạn khoảng 40 %."
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Est-ce que l'utilisation du kit « mains libres » réduit les risques d'accident ?",
+      "vi": "Dùng bộ rảnh tay có giảm nguy cơ không?"
+     },
+     {
+      "who": "Patrick Taillandier",
+      "fr": "Les kits « mains libres » ne servent à rien. C'est exactement pareil parce qu'on est moins concentré sur la route.",
+      "vi": "Bộ rảnh tay chẳng có tác dụng gì. Y như nhau vì người lái kém tập trung vào đường."
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Le seul conseil qu'on peut donner aux automobilistes, alors, c'est de répondre au téléphone seulement après s'être arrêté.",
+      "vi": "Vậy lời khuyên duy nhất cho tài xế là chỉ nghe máy sau khi đã dừng xe."
+     },
+     {
+      "who": "Patrick Taillandier",
+      "fr": "Pour le moment, oui. Mais je crois surtout qu'il vaut mieux éteindre son portable avant de monter dans sa voiture.",
+      "vi": "Hiện tại thì đúng. Nhưng tôi nghĩ tốt nhất là tắt điện thoại trước khi lên xe."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.26",
+     "set": "b2"
+    }
+   },
+   {
+    "id": "s3",
+    "title": "Ngữ pháp: trước khi, sau khi",
+    "say": [
+     "**avant de + nguyên mẫu**: việc trước. **après + avoir/être + quá khứ phân từ**: việc sau. Hai động từ cùng chủ ngữ."
+    ],
+    "grammar": "a2.grammar.chronologie"
+   },
+   {
+    "id": "s4",
+    "title": "Luyện tập: L'accident, du bon usage du portable",
+    "say": [
+     "Bài 3 (L'accident) và bài 4 (Du bon usage du téléphone portable) của sách, chấm từng câu.",
+     "Đáp án bài 3: *être allée, traverser, avoir tourné, s'arrêter, me calmer*."
+    ],
+    "practice": {
+     "grammar": "a2.grammar.chronologie"
+    }
+   },
+   {
+    "id": "s5",
+    "title": "Nói: Quelle est votre réaction ? Témoignage",
+    "say": [
+     "**Bài 5**: hành vi nào làm bạn bực hay sốc? Dùng điện thoại nơi công cộng, không dừng xe cho người qua đường, đến muộn, chen hàng, làm ồn ban đêm, không nhường chỗ cho người già. Xếp từ ít đến nhiều bực mình.",
+     "**Bài 6**: bạn chứng kiến vụ tai nạn trên áp phích, kể cho cảnh sát. Câu của nhân chứng và cảnh sát theo sách giáo viên."
+    ],
+    "lines": [
+     {
+      "who": "Cảnh sát",
+      "fr": "Pourriez-vous me raconter comment s'est passé l'accident ? Où étiez-vous ?",
+      "vi": "Anh kể cho tôi vụ tai nạn diễn ra thế nào được không? Lúc đó anh ở đâu?"
+     },
+     {
+      "who": "Nhân chứng",
+      "fr": "Après être sorti du bus, je marchais sur le trottoir de gauche.",
+      "vi": "Sau khi xuống xe buýt, tôi đi trên vỉa hè bên trái."
+     },
+     {
+      "who": "Nhân chứng",
+      "fr": "Juste après avoir tourné le coin, j'ai vu quelqu'un qui traversait la rue, puis une voiture est arrivée.",
+      "vi": "Ngay sau khi rẽ qua góc phố, tôi thấy một người đang qua đường, rồi một chiếc xe lao tới."
+     },
+     {
+      "who": "Cảnh sát",
+      "fr": "La voiture s'est-elle arrêtée tout de suite ?",
+      "vi": "Chiếc xe có dừng ngay không?"
+     },
+     {
+      "who": "Nhân chứng",
+      "fr": "Non. Avant d'avoir fini de traverser, la personne a été heurtée par la voiture. Le conducteur tenait un téléphone à la main.",
+      "vi": "Không. Người đó chưa kịp qua hết đường thì bị xe đâm. Tài xế đang cầm điện thoại trên tay."
+     },
+     {
+      "who": "Nhân chứng",
+      "fr": "J'ai mis deux heures avant de me calmer.",
+      "vi": "Tôi mất hai tiếng mới bình tĩnh lại."
+     }
+    ],
+    "checklist": [
+     "Mình nói được hành vi nào làm mình bực",
+     "Mình kể lại được một vụ tai nạn theo trình tự"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Phát âm: Ordre ou conseil ?",
+    "say": [
+     "Ngữ điệu cho biết câu mệnh lệnh là **ordre** (ra lệnh: giọng xuống rất rõ), **incitation** (rủ, khích lệ: giọng xuống rõ), **mise en garde** (cảnh báo: giọng phẳng) hay **conseil** (khuyên: giọng hơi lên).",
+     "Đáp án sách: a mise en garde, b ordre, c incitation, d conseil, e ordre, f incitation, g conseil, h ordre, i incitation, j mise en garde, k ordre, l incitation. **Bài 2**: nghe lại và nhắc theo."
+    ],
+    "audios": [
+     {
+      "label": "Ordre ou conseil ?",
+      "audio": "a2/l26/c2-17.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Câu a",
+      "fr": "Regarde bien la route !",
+      "vi": "Nhìn đường cho kỹ!"
+     },
+     {
+      "who": "Câu b",
+      "fr": "Regarde ton livre !",
+      "vi": "Nhìn vào sách!"
+     },
+     {
+      "who": "Câu c",
+      "fr": "Regarde ! Tu n'as jamais vu ça !",
+      "vi": "Nhìn kìa! Cậu chưa thấy cái này bao giờ!"
+     },
+     {
+      "who": "Câu d",
+      "fr": "Reprenez votre téléphone ou vous allez l'oublier !",
+      "vi": "Cầm điện thoại theo kẻo quên!"
+     },
+     {
+      "who": "Câu e",
+      "fr": "Reprenez le travail, ça suffit !",
+      "vi": "Làm việc lại đi, đủ rồi!"
+     },
+     {
+      "who": "Câu f",
+      "fr": "Reprenez-en, c'est délicieux !",
+      "vi": "Lấy thêm đi, ngon lắm!"
+     },
+     {
+      "who": "Câu g",
+      "fr": "Écoutez votre frère, il a raison.",
+      "vi": "Nghe anh trai đi, anh ấy nói đúng."
+     },
+     {
+      "who": "Câu h",
+      "fr": "Écoutez avant de critiquer !",
+      "vi": "Nghe đã rồi hãy chê!"
+     },
+     {
+      "who": "Câu i",
+      "fr": "Écoutez cette musique…",
+      "vi": "Nghe bản nhạc này xem…"
+     },
+     {
+      "who": "Câu j",
+      "fr": "Arrêtons-là, on ne voit plus rien !",
+      "vi": "Dừng ở đây thôi, chẳng thấy gì nữa!"
+     },
+     {
+      "who": "Câu k",
+      "fr": "Arrêtons les responsables !",
+      "vi": "Bắt những kẻ chịu trách nhiệm!"
+     },
+     {
+      "who": "Câu l",
+      "fr": "Arrêtons cette conversation, passons à autre chose !",
+      "vi": "Thôi chuyện này, nói chuyện khác đi!"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.26",
+     "set": "p1"
+    }
+   },
+   {
+    "id": "s6",
+    "title": "Tổng kết",
+    "say": [
+     "Bài này: áp phích và phỏng vấn về **điện thoại khi lái xe**; **avant de + nguyên mẫu**, **après + nguyên mẫu quá khứ**; ngữ điệu **ra lệnh, cảnh báo, rủ, khuyên**."
+    ],
+    "checklist": [
+     "Mình dùng được avant de + nguyên mẫu",
+     "Mình tạo được nguyên mẫu quá khứ với avoir, être",
+     "Mình khuyên được cách dùng điện thoại lịch sự",
+     "Mình nghe ra ordre, mise en garde, incitation, conseil"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.chronologie",
+   "title_vi": "Trước khi, sau khi: avant de + inf., après + inf. quá khứ",
+   "title_fr": "La chronologie : avant de / après",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. avant de + nguyên mẫu (hiện tại)",
+     "p": [
+      "Việc xảy ra **trước**: *Il vaut mieux arrêter son véhicule* **avant de répondre** *au téléphone.*"
+     ]
+    },
+    {
+     "h": "2. après + nguyên mẫu quá khứ",
+     "p": [
+      "Việc xảy ra **sau**: *Vous pourrez venir me voir,* **après avoir lu** *ce document ?*",
+      "**Nguyên mẫu quá khứ** = **avoir** hoặc **être** (nguyên mẫu) + quá khứ phân từ: *avoir vu, être allé, s'être endormi*. Chọn avoir/être như passé composé; với être phân từ **hợp giống số** chủ ngữ: *après être allé****e*** *à la poste* (người nói là nữ).",
+      "Phản thân: đại từ theo chủ ngữ: *après* **m'être** *arrêté(e)*, *après* **nous être** *calmés*."
+     ],
+     "table": {
+      "head": [
+       "passé composé",
+       "infinitif passé"
+      ],
+      "rows": [
+       [
+        "j'ai vu",
+        "avoir vu"
+       ],
+       [
+        "je suis allé(e)",
+        "être allé(e)"
+       ],
+       [
+        "je me suis arrêté(e)",
+        "m'être arrêté(e)"
+       ],
+       [
+        "j'ai éteint",
+        "avoir éteint"
+       ],
+       [
+        "je suis sorti(e)",
+        "être sorti(e)"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "3. Điều kiện: cùng chủ ngữ",
+     "p": [
+      "Chỉ dùng khi **hai động từ cùng chủ ngữ**: *Je réponds* (tôi) *après m'être arrêté* (tôi). Khác chủ ngữ thì dùng *avant que / après que* (sẽ học sau).",
+      ":idea: *Il faut d'abord s'arrêter et ensuite répondre* = *Il faut répondre après s'être arrêté* = *Il faut s'arrêter avant de répondre*."
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.chronologie.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chronologie",
+   "demo": true,
+   "prompt_vi": "Điền: Ce matin, après … (aller) à la poste, je suis partie au marché. (người nói là nữ)",
+   "answers": [
+    "être allée"
+   ],
+   "explain": "Đáp án sách: **être allée**: aller đi với être, hợp giống cái."
+  },
+  {
+   "id": "a2.ex.chronologie.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chronologie",
+   "demo": true,
+   "prompt_vi": "Điền: Il vaut mieux éteindre son portable avant de … (monter) dans sa voiture.",
+   "answers": [
+    "monter"
+   ],
+   "explain": "Sau **avant de** dùng nguyên mẫu hiện tại: **monter**."
+  },
+  {
+   "id": "a2.ex.chronologie.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chronologie",
+   "prompt_vi": "Điền: Et là, juste avant de … (traverser) la rue, j'ai vu arriver une voiture.",
+   "answers": [
+    "traverser"
+   ],
+   "explain": "Đáp án sách: **traverser**."
+  },
+  {
+   "id": "a2.ex.chronologie.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chronologie",
+   "prompt_vi": "Điền: Après … (tourner) au coin de la rue, le conducteur a voulu freiner.",
+   "answers": [
+    "avoir tourné"
+   ],
+   "wrong": {
+    "être tourné": {
+     "kind": "grammar",
+     "why": "tourner dùng trợ động từ avoir: avoir tourné."
+    }
+   },
+   "explain": "Đáp án sách: **avoir tourné** (tourner đi với avoir)."
+  },
+  {
+   "id": "a2.ex.chronologie.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chronologie",
+   "prompt_vi": "Điền: il a heurté deux voitures, avant de … (s'arrêter) au milieu de la rue.",
+   "answers": [
+    "s'arrêter"
+   ],
+   "explain": "Đáp án sách: **s'arrêter**."
+  },
+  {
+   "id": "a2.ex.chronologie.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chronologie",
+   "prompt_vi": "Điền: J'ai mis une heure avant de … (se calmer). (người nói: je)",
+   "answers": [
+    "me calmer"
+   ],
+   "wrong": {
+    "se calmer": {
+     "kind": "grammar",
+     "why": "Chủ ngữ là je nên đại từ là me: me calmer."
+    }
+   },
+   "explain": "Đáp án sách: **me calmer**: đại từ theo chủ ngữ je."
+  },
+  {
+   "id": "a2.ex.chronologie.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chronologie",
+   "prompt_vi": "Viết lại: Demandez l'autorisation, puis téléphonez. → Demandez l'autorisation avant …",
+   "answers": [
+    "de téléphoner",
+    "avant de téléphoner"
+   ],
+   "explain": "Đáp án sách: Demandez l'autorisation **avant de téléphoner**."
+  },
+  {
+   "id": "a2.ex.chronologie.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chronologie",
+   "prompt_vi": "Viết lại: Quittez le groupe, puis répondez. → Répondez au téléphone après …",
+   "answers": [
+    "avoir quitté le groupe"
+   ],
+   "explain": "Đáp án sách: … **après avoir quitté le groupe**."
+  },
+  {
+   "id": "a2.ex.chronologie.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chronologie",
+   "prompt_vi": "Viết lại: Sortez du compartiment, puis répondez. → Répondez au téléphone après … (bạn là nam)",
+   "answers": [
+    "être sorti du compartiment",
+    "être sorti"
+   ],
+   "wrong": {
+    "avoir sorti du compartiment": {
+     "kind": "grammar",
+     "why": "sortir (đi ra) dùng être: être sorti."
+    }
+   },
+   "explain": "Đáp án sách: **après être sorti(e) du compartiment** (sortir đi với être)."
+  },
+  {
+   "id": "a2.ex.chronologie.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chronologie",
+   "prompt_vi": "Viết lại: Allez dans une autre pièce, puis répondez. → Répondez au téléphone après … (bạn là nữ)",
+   "answers": [
+    "être allée dans une autre pièce",
+    "être allée"
+   ],
+   "explain": "Đáp án sách: **après être allé(e) dans une autre pièce**."
+  },
+  {
+   "id": "a2.ex.chronologie.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chronologie",
+   "prompt_vi": "Viết lại theo sách: Il faut d'abord s'arrêter et ensuite répondre au téléphone. → Il faut répondre au téléphone après …",
+   "answers": [
+    "s'être arrêté",
+    "s'être arrêté(e)"
+   ],
+   "explain": "Lời nhà báo: *répondre au téléphone seulement* **après s'être arrêté**."
+  },
+  {
+   "id": "a2.ex.chronologie.10",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chronologie",
+   "prompt_vi": "Viết lại: Montez dans la voiture après … (éteindre) votre téléphone.",
+   "answers": [
+    "avoir éteint"
+   ],
+   "explain": "Sách giáo viên: *Monter dans la voiture* **après avoir éteint** *son téléphone*."
+  },
+  {
+   "id": "a2.ex.l26.b2.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "b2",
+   "demo": true,
+   "prompt_vi": "Ví dụ: người được phỏng vấn tên gì?",
+   "answers": [
+    "Patrick Taillandier",
+    "Taillandier"
+   ],
+   "explain": "Đáp án sách: **Patrick Taillandier**."
+  },
+  {
+   "id": "a2.ex.l26.b2.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "b2",
+   "prompt_vi": "Ông làm cho cơ quan nào? (la Sécurité …)",
+   "answers": [
+    "routière",
+    "la Sécurité routière",
+    "Sécurité routière"
+   ],
+   "explain": "Đáp án sách: **la Sécurité routière**, cơ quan nhà nước (có lá cờ ba màu trên áp phích)."
+  },
+  {
+   "id": "a2.ex.l26.b2.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "b2",
+   "prompt_vi": "Bài 4: các chủ đề được nói đến (a hành vi tài xế, b ý kiến tài xế, c hậu quả, d lời khuyên, e nguyên nhân tai nạn). Viết các chữ, ví dụ a b",
+   "answers": [
+    "a c d",
+    "acd",
+    "a, c, d",
+    "a,c,d"
+   ],
+   "explain": "Đáp án sách: **a, c, d**."
+  },
+  {
+   "id": "a2.ex.l26.b2.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "b2",
+   "prompt_vi": "Bao nhiêu phần trăm tài xế nhấc máy trong chưa đến hai giây?",
+   "answers": [
+    "50",
+    "50 %",
+    "50%",
+    "cinquante"
+   ],
+   "explain": "*50 % des conducteurs décrochent en moins de deux secondes*."
+  },
+  {
+   "id": "a2.ex.l26.b2.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "b2",
+   "prompt_vi": "Họ nhấc máy ngay cả khi đang làm gì? (en train de …)",
+   "answers": [
+    "doubler"
+   ],
+   "explain": "*même s'ils sont en train de* **doubler** (vượt xe)."
+  },
+  {
+   "id": "a2.ex.l26.b2.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "b2",
+   "prompt_vi": "Nghiên cứu nghiêm túc nhất làm ở đâu?",
+   "answers": [
+    "au Québec",
+    "Québec",
+    "Quebec"
+   ],
+   "explain": "*réalisée* **au Québec**, *sur 12 000 personnes*."
+  },
+  {
+   "id": "a2.ex.l26.b2.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "b2",
+   "prompt_vi": "Điện thoại làm tăng nguy cơ tai nạn khoảng bao nhiêu phần trăm?",
+   "answers": [
+    "40",
+    "40 %",
+    "40%",
+    "quarante"
+   ],
+   "explain": "*augmente le risque d'accident de* **40 %** *environ*."
+  },
+  {
+   "id": "a2.ex.l26.b2.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "b2",
+   "prompt_vi": "Bộ « mains libres » có giảm nguy cơ không? (oui / non)",
+   "answers": [
+    "non"
+   ],
+   "explain": "**non**: *ne servent à rien… on est moins concentré sur la route*."
+  },
+  {
+   "id": "a2.ex.l26.b2.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "b2",
+   "prompt_vi": "Lời khuyên của ông: tắt điện thoại trước khi làm gì?",
+   "answers": [
+    "monter dans sa voiture",
+    "avant de monter dans sa voiture",
+    "monter dans la voiture"
+   ],
+   "explain": "*il vaut mieux éteindre son portable avant de* **monter dans sa voiture**."
+  },
+  {
+   "id": "a2.ex.l26.p1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "p1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: Câu a: « Regarde bien la route ! » là ordre, mise en garde, incitation hay conseil?",
+   "answers": [
+    "mise en garde",
+    "cảnh báo"
+   ],
+   "explain": "Đáp án sách: **mise en garde** (cảnh báo)."
+  },
+  {
+   "id": "a2.ex.l26.p1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "p1",
+   "prompt_vi": "Câu b: « Regarde ton livre ! » là ordre, mise en garde, incitation hay conseil?",
+   "answers": [
+    "ordre",
+    "ra lệnh"
+   ],
+   "explain": "Đáp án sách: **ordre** (ra lệnh)."
+  },
+  {
+   "id": "a2.ex.l26.p1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "p1",
+   "prompt_vi": "Câu c: « Regarde ! Tu n'as jamais vu ça ! » là ordre, mise en garde, incitation hay conseil?",
+   "answers": [
+    "incitation",
+    "rủ, khích lệ"
+   ],
+   "explain": "Đáp án sách: **incitation** (rủ, khích lệ)."
+  },
+  {
+   "id": "a2.ex.l26.p1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "p1",
+   "prompt_vi": "Câu d: « Reprenez votre téléphone ou vous allez l'oublier ! » là ordre, mise en garde, incitation hay conseil?",
+   "answers": [
+    "conseil",
+    "khuyên"
+   ],
+   "explain": "Đáp án sách: **conseil** (khuyên)."
+  },
+  {
+   "id": "a2.ex.l26.p1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "p1",
+   "prompt_vi": "Câu e: « Reprenez le travail, ça suffit ! » là ordre, mise en garde, incitation hay conseil?",
+   "answers": [
+    "ordre",
+    "ra lệnh"
+   ],
+   "explain": "Đáp án sách: **ordre** (ra lệnh)."
+  },
+  {
+   "id": "a2.ex.l26.p1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "p1",
+   "prompt_vi": "Câu f: « Reprenez-en, c'est délicieux ! » là ordre, mise en garde, incitation hay conseil?",
+   "answers": [
+    "incitation",
+    "rủ, khích lệ"
+   ],
+   "explain": "Đáp án sách: **incitation** (rủ, khích lệ)."
+  },
+  {
+   "id": "a2.ex.l26.p1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "p1",
+   "prompt_vi": "Câu g: « Écoutez votre frère, il a raison. » là ordre, mise en garde, incitation hay conseil?",
+   "answers": [
+    "conseil",
+    "khuyên"
+   ],
+   "explain": "Đáp án sách: **conseil** (khuyên)."
+  },
+  {
+   "id": "a2.ex.l26.p1.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "p1",
+   "prompt_vi": "Câu h: « Écoutez avant de critiquer ! » là ordre, mise en garde, incitation hay conseil?",
+   "answers": [
+    "ordre",
+    "ra lệnh"
+   ],
+   "explain": "Đáp án sách: **ordre** (ra lệnh)."
+  },
+  {
+   "id": "a2.ex.l26.p1.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "p1",
+   "prompt_vi": "Câu i: « Écoutez cette musique… » là ordre, mise en garde, incitation hay conseil?",
+   "answers": [
+    "incitation",
+    "rủ, khích lệ"
+   ],
+   "explain": "Đáp án sách: **incitation** (rủ, khích lệ)."
+  },
+  {
+   "id": "a2.ex.l26.p1.09",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "p1",
+   "prompt_vi": "Câu j: « Arrêtons-là, on ne voit plus rien ! » là ordre, mise en garde, incitation hay conseil?",
+   "answers": [
+    "mise en garde",
+    "cảnh báo"
+   ],
+   "explain": "Đáp án sách: **mise en garde** (cảnh báo)."
+  },
+  {
+   "id": "a2.ex.l26.p1.10",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "p1",
+   "prompt_vi": "Câu k: « Arrêtons les responsables ! » là ordre, mise en garde, incitation hay conseil?",
+   "answers": [
+    "ordre",
+    "ra lệnh"
+   ],
+   "explain": "Đáp án sách: **ordre** (ra lệnh)."
+  },
+  {
+   "id": "a2.ex.l26.p1.11",
+   "topic": "verbs",
+   "lesson": "a2.lesson.26",
+   "set": "p1",
+   "prompt_vi": "Câu l: « Arrêtons cette conversation, passons à autre chose ! » là ordre, mise en garde, incitation hay conseil?",
+   "answers": [
+    "incitation",
+    "rủ, khích lệ"
+   ],
+   "explain": "Đáp án sách: **incitation** (rủ, khích lệ)."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.conducteur",
+   "fr": "conducteur",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "tài xế",
+   "example": {
+    "fr": "50 % des conducteurs",
+    "vi": "50 % tài xế"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L26"
+  },
+  {
+   "id": "a2.vocab.automobiliste",
+   "fr": "automobiliste",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "người lái ô tô",
+   "example": {
+    "fr": "un conseil aux automobilistes",
+    "vi": "lời khuyên cho người lái xe"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L26"
+  },
+  {
+   "id": "a2.vocab.comportement",
+   "fr": "comportement",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "hành vi",
+   "example": {
+    "fr": "un comportement à risque",
+    "vi": "hành vi nguy hiểm"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L26"
+  },
+  {
+   "id": "a2.vocab.volant",
+   "fr": "volant",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "vô lăng",
+   "example": {
+    "fr": "téléphoner au volant",
+    "vi": "gọi điện khi lái xe"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L26"
+  },
+  {
+   "id": "a2.vocab.priorite",
+   "fr": "priorité",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "sự ưu tiên",
+   "example": {
+    "fr": "donner la priorité au téléphone",
+    "vi": "ưu tiên điện thoại"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L26"
+  },
+  {
+   "id": "a2.vocab.utilisation",
+   "fr": "utilisation",
+   "article": "l'",
+   "gender": "f",
+   "pos": "n",
+   "vi": "việc sử dụng",
+   "example": {
+    "fr": "l'utilisation du portable",
+    "vi": "việc dùng điện thoại"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L26"
+  },
+  {
+   "id": "a2.vocab.securite",
+   "fr": "sécurité",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "sự an toàn",
+   "example": {
+    "fr": "la Sécurité routière",
+    "vi": "cơ quan an toàn giao thông"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L26"
+  },
+  {
+   "id": "a2.vocab.kitmainslibres",
+   "fr": "kit mains libres",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "bộ rảnh tay",
+   "example": {
+    "fr": "Les kits mains libres ne servent à rien.",
+    "vi": "Bộ rảnh tay chẳng có tác dụng."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L26"
+  },
+  {
+   "id": "a2.vocab.pareil",
+   "fr": "pareil",
+   "pos": "adj",
+   "vi": "giống hệt",
+   "example": {
+    "fr": "C'est exactement pareil.",
+    "vi": "Y hệt nhau."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L26"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.décrocher",
+   "inf": "décrocher",
+   "vi": "nhấc máy",
+   "examples": {
+    "present": {
+     "fr": "Il décroche en deux secondes.",
+     "vi": "Anh ấy nhấc máy trong hai giây."
+    },
+    "futur_proche": {
+     "fr": "Je vais décrocher.",
+     "vi": "Tôi sẽ nghe máy."
+    },
+    "passe_compose": {
+     "fr": "Elle n'a pas décroché.",
+     "vi": "Cô ấy không nghe máy."
+    },
+    "imparfait": {
+     "fr": "Il décrochait toujours au volant.",
+     "vi": "Anh ấy từng luôn nghe máy khi lái."
+    },
+    "futur_simple": {
+     "fr": "Je décrocherai après m'être arrêté.",
+     "vi": "Tôi sẽ nghe máy sau khi dừng xe."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "décroche",
+     "tu": "décroches",
+     "il": "décroche",
+     "nous": "décrochons",
+     "vous": "décrochez",
+     "ils": "décrochent"
+    },
+    "passe_compose": {
+     "je": "ai décroché",
+     "tu": "as décroché",
+     "il": "a décroché",
+     "nous": "avons décroché",
+     "vous": "avez décroché",
+     "ils": "ont décroché"
+    },
+    "imparfait": {
+     "je": "décrochais",
+     "tu": "décrochais",
+     "il": "décrochait",
+     "nous": "décrochions",
+     "vous": "décrochiez",
+     "ils": "décrochaient"
+    },
+    "futur_simple": {
+     "je": "décrocherai",
+     "tu": "décrocheras",
+     "il": "décrochera",
+     "nous": "décrocherons",
+     "vous": "décrocherez",
+     "ils": "décrocheront"
+    },
+    "futur_proche": {
+     "je": "vais décrocher",
+     "tu": "vas décrocher",
+     "il": "va décrocher",
+     "nous": "allons décrocher",
+     "vous": "allez décrocher",
+     "ils": "vont décrocher"
+    }
+   },
+   "pp": "décroché",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.raccrocher",
+   "inf": "raccrocher",
+   "vi": "cúp máy",
+   "examples": {
+    "present": {
+     "fr": "Je raccroche !",
+     "vi": "Tôi cúp máy đây!"
+    },
+    "futur_proche": {
+     "fr": "Tu vas raccrocher ?",
+     "vi": "Cậu cúp máy nhé?"
+    },
+    "passe_compose": {
+     "fr": "Elle a raccroché.",
+     "vi": "Cô ấy đã cúp máy."
+    },
+    "imparfait": {
+     "fr": "Personne ne raccrochait.",
+     "vi": "Chẳng ai chịu cúp máy."
+    },
+    "futur_simple": {
+     "fr": "Nous raccrocherons à midi.",
+     "vi": "Chúng tôi sẽ cúp máy lúc trưa."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "raccroche",
+     "tu": "raccroches",
+     "il": "raccroche",
+     "nous": "raccrochons",
+     "vous": "raccrochez",
+     "ils": "raccrochent"
+    },
+    "passe_compose": {
+     "je": "ai raccroché",
+     "tu": "as raccroché",
+     "il": "a raccroché",
+     "nous": "avons raccroché",
+     "vous": "avez raccroché",
+     "ils": "ont raccroché"
+    },
+    "imparfait": {
+     "je": "raccrochais",
+     "tu": "raccrochais",
+     "il": "raccrochait",
+     "nous": "raccrochions",
+     "vous": "raccrochiez",
+     "ils": "raccrochaient"
+    },
+    "futur_simple": {
+     "je": "raccrocherai",
+     "tu": "raccrocheras",
+     "il": "raccrochera",
+     "nous": "raccrocherons",
+     "vous": "raccrocherez",
+     "ils": "raccrocheront"
+    },
+    "futur_proche": {
+     "je": "vais raccrocher",
+     "tu": "vas raccrocher",
+     "il": "va raccrocher",
+     "nous": "allons raccrocher",
+     "vous": "allez raccrocher",
+     "ils": "vont raccrocher"
+    }
+   },
+   "pp": "raccroché",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.éteindre",
+   "inf": "éteindre",
+   "vi": "tắt",
+   "examples": {
+    "present": {
+     "fr": "J'éteins mon portable au cinéma.",
+     "vi": "Tôi tắt điện thoại ở rạp."
+    },
+    "futur_proche": {
+     "fr": "Tu vas éteindre la télé ?",
+     "vi": "Bạn tắt TV nhé?"
+    },
+    "passe_compose": {
+     "fr": "Il a éteint son téléphone.",
+     "vi": "Anh ấy đã tắt điện thoại."
+    },
+    "imparfait": {
+     "fr": "On éteignait la lumière à dix heures.",
+     "vi": "Ngày xưa mười giờ là tắt đèn."
+    },
+    "futur_simple": {
+     "fr": "Vous éteindrez avant de partir.",
+     "vi": "Anh chị tắt trước khi đi nhé."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "éteins",
+     "tu": "éteins",
+     "il": "éteint",
+     "nous": "éteignons",
+     "vous": "éteignez",
+     "ils": "éteignent"
+    },
+    "passe_compose": {
+     "je": "ai éteint",
+     "tu": "as éteint",
+     "il": "a éteint",
+     "nous": "avons éteint",
+     "vous": "avez éteint",
+     "ils": "ont éteint"
+    },
+    "imparfait": {
+     "je": "éteignais",
+     "tu": "éteignais",
+     "il": "éteignait",
+     "nous": "éteignions",
+     "vous": "éteigniez",
+     "ils": "éteignaient"
+    },
+    "futur_simple": {
+     "je": "éteindrai",
+     "tu": "éteindras",
+     "il": "éteindra",
+     "nous": "éteindrons",
+     "vous": "éteindrez",
+     "ils": "éteindront"
+    },
+    "futur_proche": {
+     "je": "vais éteindre",
+     "tu": "vas éteindre",
+     "il": "va éteindre",
+     "nous": "allons éteindre",
+     "vous": "allez éteindre",
+     "ils": "vont éteindre"
+    }
+   },
+   "pp": "éteint",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.réduire",
+   "inf": "réduire",
+   "vi": "giảm",
+   "examples": {
+    "present": {
+     "fr": "Le kit ne réduit pas le risque.",
+     "vi": "Bộ rảnh tay không giảm nguy cơ."
+    },
+    "futur_proche": {
+     "fr": "On va réduire la vitesse.",
+     "vi": "Mình sẽ giảm tốc độ."
+    },
+    "passe_compose": {
+     "fr": "Ils ont réduit les accidents.",
+     "vi": "Họ đã giảm được tai nạn."
+    },
+    "imparfait": {
+     "fr": "Cette mesure réduisait le bruit.",
+     "vi": "Biện pháp này từng giảm tiếng ồn."
+    },
+    "futur_simple": {
+     "fr": "Nous réduirons les risques.",
+     "vi": "Chúng ta sẽ giảm nguy cơ."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "réduis",
+     "tu": "réduis",
+     "il": "réduit",
+     "nous": "réduisons",
+     "vous": "réduisez",
+     "ils": "réduisent"
+    },
+    "passe_compose": {
+     "je": "ai réduit",
+     "tu": "as réduit",
+     "il": "a réduit",
+     "nous": "avons réduit",
+     "vous": "avez réduit",
+     "ils": "ont réduit"
+    },
+    "imparfait": {
+     "je": "réduisais",
+     "tu": "réduisais",
+     "il": "réduisait",
+     "nous": "réduisions",
+     "vous": "réduisiez",
+     "ils": "réduisaient"
+    },
+    "futur_simple": {
+     "je": "réduirai",
+     "tu": "réduiras",
+     "il": "réduira",
+     "nous": "réduirons",
+     "vous": "réduirez",
+     "ils": "réduiront"
+    },
+    "futur_proche": {
+     "je": "vais réduire",
+     "tu": "vas réduire",
+     "il": "va réduire",
+     "nous": "allons réduire",
+     "vous": "allez réduire",
+     "ils": "vont réduire"
+    }
+   },
+   "pp": "réduit",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.doubler",
+   "inf": "doubler",
+   "vi": "vượt (xe)",
+   "examples": {
+    "present": {
+     "fr": "Il double un camion.",
+     "vi": "Anh ấy vượt một xe tải."
+    },
+    "futur_proche": {
+     "fr": "Ne va pas doubler ici !",
+     "vi": "Đừng vượt ở đây!"
+    },
+    "passe_compose": {
+     "fr": "Elle a doublé trop vite.",
+     "vi": "Cô ấy đã vượt quá nhanh."
+    },
+    "imparfait": {
+     "fr": "Il doublait toujours à droite.",
+     "vi": "Anh ấy hay vượt bên phải."
+    },
+    "futur_simple": {
+     "fr": "Vous doublerez après le virage.",
+     "vi": "Anh chị vượt sau khúc cua nhé."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "double",
+     "tu": "doubles",
+     "il": "double",
+     "nous": "doublons",
+     "vous": "doublez",
+     "ils": "doublent"
+    },
+    "passe_compose": {
+     "je": "ai doublé",
+     "tu": "as doublé",
+     "il": "a doublé",
+     "nous": "avons doublé",
+     "vous": "avez doublé",
+     "ils": "ont doublé"
+    },
+    "imparfait": {
+     "je": "doublais",
+     "tu": "doublais",
+     "il": "doublait",
+     "nous": "doublions",
+     "vous": "doubliez",
+     "ils": "doublaient"
+    },
+    "futur_simple": {
+     "je": "doublerai",
+     "tu": "doubleras",
+     "il": "doublera",
+     "nous": "doublerons",
+     "vous": "doublerez",
+     "ils": "doubleront"
+    },
+    "futur_proche": {
+     "je": "vais doubler",
+     "tu": "vas doubler",
+     "il": "va doubler",
+     "nous": "allons doubler",
+     "vous": "allez doubler",
+     "ils": "vont doubler"
+    }
+   },
+   "pp": "doublé",
+   "aux": "avoir"
+  }
+ ]
+}

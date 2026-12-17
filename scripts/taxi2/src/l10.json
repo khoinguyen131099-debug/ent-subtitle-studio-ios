@@ -1,0 +1,1479 @@
+{
+ "lesson": {
+  "id": "a2.lesson.10",
+  "tag": "Leçon 10 (Taxi 2!)",
+  "title_vi": "Leçon 10 (Taxi 2!): Đi xe đạp",
+  "title_fr": "Leçon 10 : À bicyclette",
+  "minutes": 75,
+  "summary": "**Vélib'** là hệ thống xe đạp tự thuê ở Paris. Đọc trang giới thiệu (cách dùng, giá vé), nghe bốn người trên phố nói họ nghĩ gì. Học **so sánh hơn, kém, bằng** (plus, moins, aussi, autant, meilleur, mieux), **đại từ sở hữu** (le mien, la tienne, les leurs…), và phân biệt **[o]** (*vélo*) với **[ɔ]** (*pomme*).",
+  "goals": [
+   "Đọc hiểu một trang giới thiệu dịch vụ: cách dùng, giờ mở, giá",
+   "Nghe và nhận ra ý kiến tán thành, phản đối hay trung lập",
+   "So sánh với tính từ: **plus calme que, moins cher que, aussi grand que**",
+   "So sánh với danh từ: **plus de, moins de, autant de … que**",
+   "Dùng **meilleur** và **mieux** đúng chỗ",
+   "Dùng **le mien, la tienne, les siens, le nôtre, le leur…** để khỏi lặp danh từ",
+   "Phân biệt **[o]** (vélo, bateau) và **[ɔ]** (pomme, port)"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen với bài học",
+    "say": [
+     "Từ năm 2007 Paris có **Vélib'**: hàng nghìn xe đạp đặt ở trạm, ai cũng thuê được, đi đâu thì trả ở trạm đó. **Bài 1** của sách: tên *Vélib'* ghép từ hai chữ nào? Đáp án: **vélo + liberté** (xe đạp + tự do).",
+     "Việc nhỏ đầu tiên: nói to **Le vélo est plus pratique que la voiture.** (Xe đạp tiện hơn ô tô.)"
+    ],
+    "checklist": [
+     "Mình biết Vélib' là gì và bài này học so sánh"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: xe đạp và thành phố",
+    "say": [
+     "Từ mới theo sách giáo viên. **Le libre-service** = tự phục vụ. **Déposer** = gửi, trả (xe) lại. **Disponible** = sẵn có. **L'abonnement** = vé tháng, gói thuê bao. **Supplémentaire** = thêm, phụ trội.",
+     "Để nhận xét: **dangereux** (nguy hiểm), **fatigant** (mệt), **la qualité de vie** (chất lượng sống), **la pollution**, **le bruit**, **les transports en commun** (phương tiện công cộng)."
+    ],
+    "words": [
+     {
+      "fr": "une bicyclette / un vélo",
+      "vi": "xe đạp"
+     },
+     {
+      "fr": "la location",
+      "vi": "việc thuê"
+     },
+     {
+      "fr": "le libre-service",
+      "vi": "tự phục vụ"
+     },
+     {
+      "fr": "une station",
+      "vi": "trạm"
+     },
+     {
+      "fr": "déposer",
+      "vi": "đặt, trả lại"
+     },
+     {
+      "fr": "disponible",
+      "vi": "sẵn có"
+     },
+     {
+      "fr": "un abonnement",
+      "vi": "gói thuê bao, vé dài hạn"
+     },
+     {
+      "fr": "un tarif",
+      "vi": "giá, biểu giá"
+     },
+     {
+      "fr": "une demi-heure",
+      "vi": "nửa giờ"
+     },
+     {
+      "fr": "gratuit(e)",
+      "vi": "miễn phí"
+     },
+     {
+      "fr": "supplémentaire",
+      "vi": "thêm, phụ trội"
+     },
+     {
+      "fr": "un millier / des milliers",
+      "vi": "khoảng một nghìn / hàng nghìn"
+     },
+     {
+      "fr": "environ",
+      "vi": "khoảng"
+     },
+     {
+      "fr": "24 h / 24 et 7 j / 7",
+      "vi": "suốt ngày đêm, cả tuần"
+     },
+     {
+      "fr": "la mairie",
+      "vi": "tòa thị chính"
+     },
+     {
+      "fr": "les transports en commun",
+      "vi": "phương tiện công cộng"
+     },
+     {
+      "fr": "la pollution",
+      "vi": "ô nhiễm"
+     },
+     {
+      "fr": "la qualité de vie",
+      "vi": "chất lượng sống"
+     },
+     {
+      "fr": "dangereux / dangereuse",
+      "vi": "nguy hiểm"
+     },
+     {
+      "fr": "fatigant(e)",
+      "vi": "mệt"
+     },
+     {
+      "fr": "une piste cyclable",
+      "vi": "làn xe đạp"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Đọc: Vélib', comment ça marche ?",
+    "say": [
+     "**Bài 1.2**: đúng hay sai? Đáp án: **đúng b, d, e, f**; **sai a, c**.",
+     "**a** Sai: lấy xe ở một trạm và **trả ở trạm khác** cũng được. **b** Đúng: mở **24h/24**. **c** Sai: trạm cách nhau **300 mét**, không phải một cây số. **d** Đúng: có **hàng nghìn** xe. **e** Đúng: có gói **1 ngày giá 1 €**. **f** Đúng: nửa giờ đầu miễn phí, nửa giờ thứ hai **1 €**."
+    ],
+    "lines": [
+     {
+      "who": "Vélib'",
+      "fr": "Vélib' est un système de location en libre-service très simple. Prenez un vélo dans une station et déposez-le dans une autre station.",
+      "vi": "Vélib' là một hệ thống thuê xe tự phục vụ rất đơn giản. Lấy xe ở một trạm và trả ở một trạm khác."
+     },
+     {
+      "who": "Vélib'",
+      "fr": "Ça fonctionne 24 h / 24 et 7 j / 7 ; il y a une station Vélib' tous les 300 mètres environ. Des milliers de vélos sont disponibles dans plus de 1 400 stations.",
+      "vi": "Hoạt động suốt ngày đêm, cả tuần; khoảng 300 mét có một trạm Vélib'. Hàng nghìn xe có sẵn ở hơn 1 400 trạm."
+     },
+     {
+      "who": "Vélib'",
+      "fr": "L'abonnement : 1 an : 29 € – 7 jours : 5 € – 1 jour : 1 €.",
+      "vi": "Gói thuê bao: 1 năm 29 €, 7 ngày 5 €, 1 ngày 1 €."
+     },
+     {
+      "who": "Vélib'",
+      "fr": "1re demi-heure : gratuite – 2e demi-heure : 1 € – 3e demi-heure : 2 €. À partir de 2 heures : 4 € par demi-heure supplémentaire.",
+      "vi": "Nửa giờ đầu miễn phí, nửa giờ thứ hai 1 €, nửa giờ thứ ba 2 €. Từ giờ thứ hai trở đi: 4 € cho mỗi nửa giờ thêm."
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: Que pensez-vous de Vélib' ?",
+    "say": [
+     "**Bài 1.3**: bốn người có ý kiến **tán thành, phản đối** hay **trung lập**? Đáp án: người 1 **tán thành**, người 2 **trung lập**, người 3 **phản đối**, người 4 **tán thành**.",
+     "**Bài 2.1** (người 1): **a** xe đạp gây **ít ô nhiễm hơn** (moins de pollution) ô tô; **b** người đi xe đạp **bình tĩnh hơn** (plus calmes); **c** chất lượng sống **tốt hơn** (meilleure).",
+     "**Bài 2.2** (người 2, lời chính xác): « Moi, je préfère prendre **le mien**. Ça coûte moins cher. Et mon mari, lui, prend **le sien** pour aller travailler. »"
+    ],
+    "audios": [
+     {
+      "label": "Que pensez-vous de Vélib' ?",
+      "audio": "a2/l10/c1-28.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Nhà báo",
+      "fr": "Que pensez-vous de Vélib', à Paris ?",
+      "vi": "Bạn nghĩ gì về Vélib' ở Paris?"
+     },
+     {
+      "who": "Người 1",
+      "fr": "Ah c'est une excellente idée ! C'est vraiment pratique, pas cher… Et puis le vélo, ça fait moins de bruit et moins de pollution que la voiture, non ? Regardez les gens sur leur bicyclette : ils sont plus calmes, plus souriants. Pour la qualité de vie, c'est mieux…",
+      "vi": "À, ý tưởng tuyệt vời! Rất tiện, lại rẻ… Mà xe đạp ít ồn và ít ô nhiễm hơn ô tô, đúng không? Nhìn người ta trên xe đạp mà xem: họ bình tĩnh hơn, tươi cười hơn. Về chất lượng sống thì tốt hơn…"
+     },
+     {
+      "who": "Người 2",
+      "fr": "Ah oui, ces vélos en location. C'est ça ? Ouais, c'est pas mal. Moi, je préfère prendre le mien. Ça coûte moins cher. Et mon mari, lui, prend le sien pour aller travailler.",
+      "vi": "À, mấy chiếc xe cho thuê ấy hả? Ừ, cũng được. Tôi thì thích đi xe của tôi hơn. Rẻ hơn. Còn chồng tôi thì đi xe của anh ấy đi làm."
+     },
+     {
+      "who": "Người 3",
+      "fr": "Qu'est-ce que je pense de tout ça ? Pff ! Je préfère la voiture. C'est moins dangereux et moins fatigant. Vous trouvez ça bien, vous, ces vélos ?",
+      "vi": "Tôi nghĩ gì về chuyện đó à? Hừ! Tôi thích ô tô hơn. Ít nguy hiểm hơn và đỡ mệt hơn. Anh thấy mấy cái xe đạp đó hay à?"
+     },
+     {
+      "who": "Người 4",
+      "fr": "Vélib' ? C'est super ! C'est parfait pour faire du sport. Et on est plus libre que dans les transports en commun.",
+      "vi": "Vélib' à? Tuyệt lắm! Hoàn hảo để tập thể thao. Và ta tự do hơn đi phương tiện công cộng."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Mẫu: so sánh và sở hữu trong bài nghe",
+    "say": [
+     "Gom các câu so sánh và đại từ sở hữu trong bài nghe. Thấy quy luật: **tính từ** đi với **plus / moins / aussi**; **danh từ** đi với **plus de / moins de / autant de**; **bon → meilleur**, **bien → mieux**."
+    ],
+    "table": {
+     "head": [
+      "Câu trong bài",
+      "Loại",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "ça fait **moins de** bruit **que** la voiture",
+       "moins de + danh từ",
+       "ít ồn hơn ô tô"
+      ],
+      [
+       "ils sont **plus** calmes",
+       "plus + tính từ",
+       "bình tĩnh hơn"
+      ],
+      [
+       "c'est **mieux**",
+       "bien → mieux",
+       "tốt hơn"
+      ],
+      [
+       "c'est **moins** dangereux",
+       "moins + tính từ",
+       "ít nguy hiểm hơn"
+      ],
+      [
+       "on est **plus** libre **que** dans les transports",
+       "plus + tính từ",
+       "tự do hơn"
+      ],
+      [
+       "je préfère prendre **le mien**",
+       "đại từ sở hữu",
+       "xe của tôi"
+      ],
+      [
+       "mon mari prend **le sien**",
+       "đại từ sở hữu",
+       "xe của anh ấy"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "s5",
+    "title": "Ngữ pháp: so sánh",
+    "say": [
+     "**plus / moins / aussi** + tính từ hoặc trạng từ + **que**. **plus de / moins de / autant de** + danh từ + **que**.",
+     "Hai dạng bất quy tắc: **bon(ne) → meilleur(e)** (tính từ), **bien → mieux** (trạng từ). Mở chủ đề để xem cách chọn giữa chúng."
+    ],
+    "grammar": "a2.grammar.comparatif"
+   },
+   {
+    "id": "s6",
+    "title": "Luyện tập: so sánh",
+    "practice": {
+     "grammar": "a2.grammar.comparatif"
+    },
+    "say": [
+     "Xem hai ví dụ mẫu rồi làm. Hỏi mình: sau từ so sánh là tính từ hay danh từ?"
+    ]
+   },
+   {
+    "id": "s7",
+    "title": "Ngữ pháp: đại từ sở hữu",
+    "say": [
+     "**Đại từ sở hữu** thay cho **tính từ sở hữu + danh từ**: *ton vélo → le tien*. Nó hợp giống và số với **vật được sở hữu**, không phải với người sở hữu.",
+     "Mở chủ đề để xem cả bảng: le mien, la mienne, les miens, les miennes… le nôtre, le vôtre, le leur."
+    ],
+    "grammar": "a2.grammar.pronomspossessifs"
+   },
+   {
+    "id": "s8",
+    "title": "Luyện tập: đại từ sở hữu",
+    "practice": {
+     "grammar": "a2.grammar.pronomspossessifs"
+    },
+    "say": [
+     "Xem hai ví dụ mẫu rồi làm. Hai câu hỏi: của ai (mien, tien, sien…)? Vật đó giống gì, số mấy (le, la, les)?"
+    ]
+   },
+   {
+    "id": "s9",
+    "title": "Bài 3 và 4 của sách: Qu'est-ce qui a changé ? Sports d'hiver",
+    "say": [
+     "**Bài 3**: nói thành phố của bạn thay đổi thế nào trong ba mươi năm. Gợi ý của sách: *Il y a trente ans, il y avait moins de voitures qu'aujourd'hui. Avant, il y avait plus de magasins dans le centre-ville et moins de supermarchés que maintenant.*",
+     "**Bài 4**: điền đại từ sở hữu vào đoạn hội thoại đi trượt tuyết. Đáp án của sách: **les siens, les miens, les tiens, la sienne**."
+    ],
+    "lines": [
+     {
+      "who": "A",
+      "fr": "Et Lucie ? Elle a acheté ses billets de train ?",
+      "vi": "Còn Lucie? Cô ấy mua vé tàu chưa?"
+     },
+     {
+      "who": "B",
+      "fr": "Oui, elle a acheté les siens hier soir. Et moi, j'ai les miens aussi.",
+      "vi": "Rồi, tối qua cô ấy mua vé của mình rồi. Mình cũng có vé của mình rồi."
+     },
+     {
+      "who": "A",
+      "fr": "Parfait, j'ai des skis, si tu veux.",
+      "vi": "Tuyệt, mình có ván trượt đấy, nếu bạn cần."
+     },
+     {
+      "who": "B",
+      "fr": "Ah oui ! Je veux bien les tiens, je n'en ai pas.",
+      "vi": "Ồ được! Cho mình mượn của bạn nhé, mình không có."
+     },
+     {
+      "who": "A",
+      "fr": "Bon. Et pour aller à la gare ? On fait comment ?",
+      "vi": "Ừ. Thế ra ga thì sao? Đi bằng gì?"
+     },
+     {
+      "who": "B",
+      "fr": "Lucie a une voiture, on peut prendre la sienne, non ?",
+      "vi": "Lucie có ô tô, mình đi xe của cô ấy được mà, nhỉ?"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.10",
+     "set": "b4"
+    }
+   },
+   {
+    "id": "s10",
+    "title": "Bài 5 của sách: Mais non !",
+    "say": [
+     "Phản bác các câu khẳng định, dùng so sánh **khác** và đại từ sở hữu **đổi ngôi** cho đúng người nói. Ví dụ: *Votre cuisine est plus grande que la nôtre. → Non, elle est moins grande que la vôtre.*",
+     "Đáp án của sách: **1** Non, il y a moins / autant d'habitants que dans la tienne. **2** Non, il est moins / plus bruyant que le leur. **3** Non, il a moins / plus de pièces que le mien. **4** Non, il est aussi / plus grand que le nôtre (le mien). **5** Non, elle est moins / aussi lumineuse que la sienne."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.10",
+     "set": "b5"
+    }
+   },
+   {
+    "id": "s11",
+    "title": "Nói: À vous ! Thuê Vélib'",
+    "say": [
+     "**Bài 6**: một người muốn thuê Vélib' hỏi thông tin; một người làm ở tòa thị chính Paris trả lời về cách dùng và lợi ích. Đoạn bên dưới dựa theo gợi ý của sách giáo viên."
+    ],
+    "lines": [
+     {
+      "who": "Khách",
+      "fr": "Bonjour, où peut-on trouver les vélos ? Et où doit-on les déposer ?",
+      "vi": "Chào anh, tìm xe ở đâu ạ? Và trả xe ở đâu?"
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "Il y a des stations Vélib' tous les 300 mètres dans Paris. Vous pouvez déposer le vélo dans n'importe quelle station.",
+      "vi": "Ở Paris cứ 300 mét có một trạm Vélib'. Chị trả xe ở trạm nào cũng được."
+     },
+     {
+      "who": "Khách",
+      "fr": "À quel moment de la journée ? Et combien de temps peut-on les louer ?",
+      "vi": "Vào giờ nào trong ngày? Và thuê được bao lâu?"
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "24 heures sur 24 et 7 jours sur 7. Aussi longtemps que vous voulez, mais après deux heures, les tarifs sont plus élevés.",
+      "vi": "Suốt ngày đêm, cả tuần. Bao lâu tùy chị, nhưng quá hai giờ thì giá cao hơn."
+     },
+     {
+      "who": "Khách",
+      "fr": "Combien coûte l'abonnement ?",
+      "vi": "Gói thuê bao bao nhiêu tiền?"
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "29 € par an, 5 € par semaine ou 1 € par jour. Et c'est mieux pour la ville : il y a moins de pollution, et on est plus libre !",
+      "vi": "29 € một năm, 5 € một tuần hoặc 1 € một ngày. Và tốt hơn cho thành phố: ít ô nhiễm hơn, và mình tự do hơn!"
+     }
+    ],
+    "checklist": [
+     "Mình hỏi và trả lời được về giá, giờ, cách thuê xe",
+     "Mình nói được hai lợi ích bằng so sánh"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Nghe: Prononcez, Transport",
+    "say": [
+     "**Bài 1**: nghe bài thơ và đếm số lần nghe âm **[ɔ]** (o mở, như *pomme*) trong mỗi dòng. Đáp án của sách giáo viên: dòng 1: **3**, dòng 2: **2**, dòng 3: **0**, dòng 4: **2**, dòng 5: **0**, dòng 6: **1**, dòng 7: **1**.",
+     "**Bài 2 và 3**: **[o]** (o đóng): haut, vélo, sac à dos, auto, la vôtre, bateau, bientôt, eaux, Rio. **[ɔ]**: transport, bonhomme, pommes, trésors, poches, s'étonne, klaxonne, port, l'emporte. Quy tắc: từ có [o] **kết thúc bằng nguyên âm** khi đọc (riêng *vôtre* có dấu mũ, phân biệt với *votre*); từ có [ɔ] **kết thúc bằng phụ âm** khi đọc."
+    ],
+    "audios": [
+     {
+      "label": "Transport",
+      "audio": "a2/l10/c1-29.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "1",
+      "fr": "C'est un tout p'tit bonhomme pas plus haut que trois pommes",
+      "vi": "Đó là một chú bé tí hon không cao hơn ba quả táo"
+     },
+     {
+      "who": "2",
+      "fr": "Qui grimpe sur son vélo des trésors plein les poches",
+      "vi": "Leo lên xe đạp, túi đầy kho báu"
+     },
+     {
+      "who": "3",
+      "fr": "Et plein son sac à dos.",
+      "vi": "Và ba lô cũng đầy."
+     },
+     {
+      "who": "4",
+      "fr": "Il dépasse une auto qui s'étonne et klaxonne",
+      "vi": "Chú vượt qua một chiếc ô tô ngạc nhiên bóp còi"
+     },
+     {
+      "who": "5",
+      "fr": "(C'est peut-être la vôtre…).",
+      "vi": "(Có khi là xe của bạn đấy…)."
+     },
+     {
+      "who": "6",
+      "fr": "Puis il arrive au port où l'attend un bateau",
+      "vi": "Rồi chú đến cảng, nơi một con thuyền đang đợi"
+     },
+     {
+      "who": "7",
+      "fr": "Qui l'emporte bientôt vers les eaux de Rio.",
+      "vi": "Sắp đưa chú đến vùng nước Rio."
+     }
+    ],
+    "table": {
+     "head": [
+      "[o] o đóng",
+      "[ɔ] o mở"
+     ],
+     "rows": [
+      [
+       "vélo, auto, Rio",
+       "pomme, poche, port"
+      ],
+      [
+       "haut, dos, bientôt",
+       "bonhomme, trésor, transport"
+      ],
+      [
+       "bateau, eaux, la vôtre",
+       "s'étonne, klaxonne, l'emporte"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "s12",
+    "title": "Tổng kết",
+    "say": [
+     "Bạn đã học: đọc trang dịch vụ Vélib', nhận ra ý kiến tán thành hay phản đối, **so sánh** với tính từ và danh từ, **meilleur / mieux**, **đại từ sở hữu**, và phân biệt [o] / [ɔ].",
+     "Bấm **Bắt đầu tự luyện** ở trang tổng quan của bài để kiểm tra lại."
+    ],
+    "checklist": [
+     "Mình nói được Vélib' hoạt động thế nào và giá bao nhiêu",
+     "Mình so sánh được bằng plus, moins, aussi + tính từ",
+     "Mình so sánh được bằng plus de, moins de, autant de + danh từ",
+     "Mình không nói « plus bon », mà nói meilleur",
+     "Mình dùng đúng le mien, la sienne, les leurs"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.comparatif",
+   "title_vi": "So sánh hơn, kém, bằng",
+   "title_fr": "Le comparatif",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Với tính từ và trạng từ",
+     "p": [
+      "**plus** (hơn), **moins** (kém), **aussi** (bằng) + tính từ / trạng từ + **que** + vế so sánh.",
+      "Tính từ vẫn **hợp giống và số** với chủ ngữ: *Les gens sont plus calm***es***.*"
+     ],
+     "table": {
+      "head": [
+       "Ý",
+       "Cấu trúc",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "hơn",
+        "plus + adj + que",
+        "On est **plus libre que** dans les transports."
+       ],
+       [
+        "kém",
+        "moins + adj + que",
+        "La voiture est **moins fatigante que** le vélo ?"
+       ],
+       [
+        "bằng",
+        "aussi + adj + que",
+        "Ton quartier est **aussi bruyant que** le mien."
+       ]
+      ]
+     },
+     "examples": [
+      {
+       "fr": "Le vélo est plus rapide que le bus en ville.",
+       "vi": "Trong thành phố, xe đạp nhanh hơn xe buýt."
+      },
+      {
+       "fr": "Elle parle moins vite que toi.",
+       "vi": "Cô ấy nói chậm hơn bạn."
+      }
+     ]
+    },
+    {
+     "h": "2. Với danh từ: plus de, moins de, autant de",
+     "p": [
+      "Trước **danh từ** dùng **plus de / moins de / autant de** + danh từ + **que**. Sau **de** không có mạo từ: *moins* **de** *pollution* (không viết *moins de la pollution*).",
+      ":warn: Bằng nhau với danh từ là **autant de**, {đỏ:không phải} *aussi de*."
+     ],
+     "examples": [
+      {
+       "fr": "Ça fait moins de bruit que la voiture.",
+       "vi": "Nó ít ồn hơn ô tô."
+      },
+      {
+       "fr": "Il y a autant d'habitants à Lyon qu'à Marseille ?",
+       "vi": "Lyon có nhiều dân bằng Marseille không?"
+      }
+     ]
+    },
+    {
+     "h": "3. Với động từ: plus que, moins que, autant que",
+     "p": [
+      "Sau **động từ** dùng **plus que / moins que / autant que**: *Il travaille* **plus que** *moi.* *Je lis* **autant que** *toi.*"
+     ]
+    },
+    {
+     "h": "4. Bất quy tắc: meilleur và mieux",
+     "p": [
+      "**bon(ne)** (tính từ, tốt, ngon) → **meilleur(e)(s)**: *La qualité de vie est* **meilleure** *.* {đỏ:Không nói} *plus bonne*.",
+      "**bien** (trạng từ, tốt, giỏi) → **mieux**: *Pour la qualité de vie, c'est* **mieux**. *Il chante* **mieux que** *moi.*",
+      ":idea: Mẹo: nếu thay bằng *bon* được thì dùng **meilleur**; nếu thay bằng *bien* được thì dùng **mieux**. *C'est bien → c'est mieux*; *un bon café → un meilleur café*.",
+      "Kém và bằng vẫn bình thường: *moins bon, aussi bon, moins bien, aussi bien*."
+     ],
+     "examples": [
+      {
+       "fr": "Ce restaurant est meilleur que l'autre.",
+       "vi": "Nhà hàng này ngon hơn nhà hàng kia."
+      },
+      {
+       "fr": "Tu conduis mieux que ton frère.",
+       "vi": "Bạn lái xe giỏi hơn anh bạn."
+      }
+     ]
+    },
+    {
+     "h": "5. Vế sau: que + đại từ nhấn mạnh",
+     "p": [
+      "Sau **que** dùng đại từ nhấn mạnh: **que moi, que toi, que lui, qu'elle, que nous, que vous, qu'eux, qu'elles**.",
+      "*que* rút gọn thành **qu'** trước nguyên âm: *plus grand* **qu'***avant*, *autant d'habitants* **qu'***à Paris*."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2.grammar.pronomspossessifs",
+   "title_vi": "Đại từ sở hữu: le mien, le tien…",
+   "title_fr": "Les pronoms possessifs",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Dùng để làm gì?",
+     "p": [
+      "Đại từ sở hữu thay cho **tính từ sở hữu + danh từ** để khỏi lặp: *Je n'ai pas de vélo, je peux prendre* **le tien** *?* = **ton vélo**.",
+      "Luôn có mạo từ **le, la, les** đi trước."
+     ]
+    },
+    {
+     "h": "2. Bảng đầy đủ",
+     "p": [
+      "Chọn hàng theo **người sở hữu**, chọn cột theo **giống và số của vật**."
+     ],
+     "table": {
+      "head": [
+       "Của",
+       "đực ít",
+       "cái ít",
+       "đực nhiều",
+       "cái nhiều"
+      ],
+      "rows": [
+       [
+        "je",
+        "le mien",
+        "la mienne",
+        "les miens",
+        "les miennes"
+       ],
+       [
+        "tu",
+        "le tien",
+        "la tienne",
+        "les tiens",
+        "les tiennes"
+       ],
+       [
+        "il / elle",
+        "le sien",
+        "la sienne",
+        "les siens",
+        "les siennes"
+       ],
+       [
+        "nous",
+        "le nôtre",
+        "la nôtre",
+        "les nôtres",
+        "les nôtres"
+       ],
+       [
+        "vous",
+        "le vôtre",
+        "la vôtre",
+        "les vôtres",
+        "les vôtres"
+       ],
+       [
+        "ils / elles",
+        "le leur",
+        "la leur",
+        "les leurs",
+        "les leurs"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "3. Hợp với vật, không hợp với người",
+     "p": [
+      "*Mon mari prend* **le sien**: le vélo (đực) → **le sien**, dù người sở hữu là đàn ông.",
+      "*Lucie a une voiture, on prend* **la sienne**: la voiture (cái) → **la sienne**, dù Lucie là nữ hay nam cũng vậy.",
+      ":warn: **sien** có thể là của anh ấy hoặc của cô ấy; tiếng Pháp không phân biệt. Ngữ cảnh cho biết."
+     ],
+     "examples": [
+      {
+       "fr": "C'est ta valise ? — Non, ce n'est pas la mienne.",
+       "vi": "Va li của bạn à? — Không, không phải của mình."
+      },
+      {
+       "fr": "Nos enfants jouent avec les leurs.",
+       "vi": "Con chúng tôi chơi với con họ."
+      }
+     ]
+    },
+    {
+     "h": "4. nôtre / notre, vôtre / votre",
+     "p": [
+      "Đại từ **le nôtre, le vôtre** có **dấu mũ** và đọc **[o]** đóng. Tính từ **notre, votre** không có dấu mũ và đọc **[ɔ]** mở.",
+      "*C'est* **votre** *maison ? — Oui, c'est* **la nôtre**."
+     ]
+    },
+    {
+     "h": "5. Với à và de",
+     "p": [
+      "Mạo từ nhập với à, de như thường: **au mien, aux tiens, du sien, des leurs**.",
+      "*Je pense* **aux miens**. *Il parle* **du sien**."
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.comparatif.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.comparatif",
+   "demo": true,
+   "prompt_vi": "So sánh (hơn): Le vélo est (pratique) que la voiture.",
+   "answers": [
+    "Le vélo est plus pratique que la voiture.",
+    "plus pratique"
+   ],
+   "explain": "Tính từ → **plus** + adj + **que**."
+  },
+  {
+   "id": "a2.ex.comparatif.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.comparatif",
+   "demo": true,
+   "prompt_vi": "So sánh (ít hơn, danh từ): Le vélo fait (pollution) que la voiture.",
+   "answers": [
+    "Le vélo fait moins de pollution que la voiture.",
+    "moins de pollution"
+   ],
+   "explain": "Danh từ → **moins de** + nom (không mạo từ)."
+  },
+  {
+   "id": "a2.ex.comparatif.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.comparatif",
+   "prompt_vi": "So sánh (bằng): Mon appartement est (grand) que le tien.",
+   "answers": [
+    "Mon appartement est aussi grand que le tien.",
+    "aussi grand"
+   ],
+   "explain": "Bằng nhau với tính từ → **aussi** + adj + que."
+  },
+  {
+   "id": "a2.ex.comparatif.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.comparatif",
+   "prompt_vi": "So sánh (bằng, danh từ): Il y a (habitants) ici qu'à Lyon.",
+   "answers": [
+    "Il y a autant d'habitants ici qu'à Lyon.",
+    "autant d'habitants"
+   ],
+   "wrong": {
+    "aussi d'habitants": {
+     "kind": "grammar",
+     "why": "Bằng nhau với danh từ dùng autant de, không dùng aussi."
+    }
+   },
+   "explain": "Danh từ, bằng nhau → **autant de**; de → d' trước h câm."
+  },
+  {
+   "id": "a2.ex.comparatif.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.comparatif",
+   "prompt_vi": "Hơn: Ce gâteau est (bon) que l'autre.",
+   "answers": [
+    "Ce gâteau est meilleur que l'autre.",
+    "meilleur"
+   ],
+   "wrong": {
+    "plus bon": {
+     "kind": "grammar",
+     "why": "Không nói plus bon: bon → meilleur."
+    }
+   },
+   "explain": "**bon → meilleur** (tính từ)."
+  },
+  {
+   "id": "a2.ex.comparatif.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.comparatif",
+   "prompt_vi": "Hơn: Elle chante (bien) que moi.",
+   "answers": [
+    "Elle chante mieux que moi.",
+    "mieux"
+   ],
+   "wrong": {
+    "meilleur": {
+     "kind": "grammar",
+     "why": "chanter bien → trạng từ bien → mieux, không dùng meilleur."
+    }
+   },
+   "explain": "**bien → mieux** (trạng từ, bổ nghĩa cho động từ)."
+  },
+  {
+   "id": "a2.ex.comparatif.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.comparatif",
+   "prompt_vi": "Hơn, hợp giống: La qualité de vie est (bon) à la campagne.",
+   "answers": [
+    "La qualité de vie est meilleure à la campagne.",
+    "meilleure"
+   ],
+   "explain": "qualité giống cái → **meilleure**."
+  },
+  {
+   "id": "a2.ex.comparatif.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.comparatif",
+   "prompt_vi": "Kém, hợp giống: Les rues sont (dangereux) qu'avant.",
+   "answers": [
+    "Les rues sont moins dangereuses qu'avant.",
+    "moins dangereuses"
+   ],
+   "explain": "**moins** + adj hợp giống cái số nhiều: dangereuses; que → qu' trước avant."
+  },
+  {
+   "id": "a2.ex.comparatif.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.comparatif",
+   "prompt_vi": "So sánh với động từ (nhiều hơn): Il travaille ___ moi.",
+   "answers": [
+    "plus que",
+    "Il travaille plus que moi."
+   ],
+   "explain": "Sau động từ: **plus que**."
+  },
+  {
+   "id": "a2.ex.comparatif.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.comparatif",
+   "prompt_vi": "Dịch: Ở đây có nhiều xe hơn trước.",
+   "answers": [
+    "Il y a plus de voitures qu'avant.",
+    "Ici, il y a plus de voitures qu'avant.",
+    "Il y a plus de voitures ici qu'avant."
+   ],
+   "explain": "**plus de** + nom + **que** (qu' trước avant)."
+  },
+  {
+   "id": "a2.ex.comparatif.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.comparatif",
+   "prompt_vi": "Dịch: Bạn nói tiếng Pháp giỏi hơn tôi.",
+   "answers": [
+    "Tu parles mieux français que moi.",
+    "Tu parles français mieux que moi.",
+    "Vous parlez mieux français que moi.",
+    "Vous parlez français mieux que moi."
+   ],
+   "explain": "parler **bien** → **mieux**; que + đại từ nhấn mạnh **moi**."
+  },
+  {
+   "id": "a2.ex.pronomspossessifs.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronomspossessifs",
+   "demo": true,
+   "prompt_vi": "Thay bằng đại từ sở hữu: ton vélo",
+   "answers": [
+    "le tien"
+   ],
+   "explain": "tu + vélo (đực ít) → **le tien**."
+  },
+  {
+   "id": "a2.ex.pronomspossessifs.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronomspossessifs",
+   "demo": true,
+   "prompt_vi": "Thay bằng đại từ sở hữu: sa voiture (của Lucie)",
+   "answers": [
+    "la sienne"
+   ],
+   "explain": "elle + voiture (cái ít) → **la sienne**."
+  },
+  {
+   "id": "a2.ex.pronomspossessifs.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronomspossessifs",
+   "prompt_vi": "Thay: mes clés",
+   "answers": [
+    "les miennes"
+   ],
+   "wrong": {
+    "les miens": {
+     "kind": "grammar",
+     "why": "clé là giống cái: les miennes."
+    }
+   },
+   "explain": "je + clés (cái nhiều) → **les miennes**."
+  },
+  {
+   "id": "a2.ex.pronomspossessifs.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronomspossessifs",
+   "prompt_vi": "Thay: notre maison",
+   "answers": [
+    "la nôtre"
+   ],
+   "wrong": {
+    "la notre": {
+     "kind": "accent",
+     "why": "Đại từ có dấu mũ: la nôtre."
+    }
+   },
+   "explain": "nous + maison (cái ít) → **la nôtre** (có dấu mũ)."
+  },
+  {
+   "id": "a2.ex.pronomspossessifs.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronomspossessifs",
+   "prompt_vi": "Thay: leurs enfants",
+   "answers": [
+    "les leurs"
+   ],
+   "explain": "ils + enfants (nhiều) → **les leurs**."
+  },
+  {
+   "id": "a2.ex.pronomspossessifs.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronomspossessifs",
+   "prompt_vi": "Thay: son livre (của Marie)",
+   "answers": [
+    "le sien"
+   ],
+   "explain": "livre (đực ít) → **le sien**, dù người sở hữu là nữ."
+  },
+  {
+   "id": "a2.ex.pronomspossessifs.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronomspossessifs",
+   "prompt_vi": "Thay: vos billets",
+   "answers": [
+    "les vôtres"
+   ],
+   "explain": "vous + billets (nhiều) → **les vôtres**."
+  },
+  {
+   "id": "a2.ex.pronomspossessifs.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronomspossessifs",
+   "prompt_vi": "Điền: C'est ta valise ? — Non, ce n'est pas ___.",
+   "answers": [
+    "la mienne"
+   ],
+   "explain": "Người trả lời là je, valise giống cái → **la mienne**."
+  },
+  {
+   "id": "a2.ex.pronomspossessifs.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronomspossessifs",
+   "prompt_vi": "Điền: Mon mari, lui, prend ___ pour aller travailler. (son vélo)",
+   "answers": [
+    "le sien"
+   ],
+   "explain": "Câu của người 2 trong bài nghe: prend **le sien**."
+  },
+  {
+   "id": "a2.ex.pronomspossessifs.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.pronomspossessifs",
+   "prompt_vi": "Dịch: Xe của tôi cũ hơn xe của họ.",
+   "answers": [
+    "Ma voiture est plus vieille que la leur.",
+    "Mon vélo est plus vieux que le leur.",
+    "Ma voiture est plus ancienne que la leur."
+   ],
+   "explain": "Vế sau dùng đại từ sở hữu hợp với vật: voiture → **la leur**, vélo → **le leur**."
+  },
+  {
+   "id": "a2.ex.l10.b4.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.10",
+   "set": "b4",
+   "demo": true,
+   "prompt_vi": "Điền: Elle a acheté ses billets ? — Oui, elle a acheté ___ hier soir.",
+   "answers": [
+    "les siens"
+   ],
+   "explain": "ses billets (đực nhiều, của cô ấy) → **les siens**."
+  },
+  {
+   "id": "a2.ex.l10.b4.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.10",
+   "set": "b4",
+   "prompt_vi": "Điền: Et moi, j'ai ___ aussi. (mes billets)",
+   "answers": [
+    "les miens"
+   ],
+   "explain": "je + billets → **les miens**."
+  },
+  {
+   "id": "a2.ex.l10.b4.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.10",
+   "set": "b4",
+   "prompt_vi": "Điền: J'ai des skis, si tu veux. — Ah oui ! Je veux bien ___ .",
+   "answers": [
+    "les tiens"
+   ],
+   "explain": "tes skis (đực nhiều) → **les tiens**."
+  },
+  {
+   "id": "a2.ex.l10.b4.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.10",
+   "set": "b4",
+   "prompt_vi": "Điền: Lucie a une voiture, on peut prendre ___ , non ?",
+   "answers": [
+    "la sienne"
+   ],
+   "explain": "sa voiture → **la sienne**."
+  },
+  {
+   "id": "a2.ex.l10.b4.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.10",
+   "set": "b4",
+   "prompt_vi": "Bài thêm của sách giáo viên: Estelle vient avec ses rollers ? — Oui, elle vient avec ___ .",
+   "answers": [
+    "les siens"
+   ],
+   "explain": "ses rollers (đực nhiều) → **les siens**."
+  },
+  {
+   "id": "a2.ex.l10.b4.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.10",
+   "set": "b4",
+   "prompt_vi": "Bài thêm: Paul et Marc n'y vont pas. Vous voulez ___ ? (leurs vélos)",
+   "answers": [
+    "les leurs"
+   ],
+   "explain": "leurs vélos → **les leurs**."
+  },
+  {
+   "id": "a2.ex.l10.b5.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.10",
+   "set": "b5",
+   "demo": true,
+   "prompt_vi": "Phản bác (kém hơn): Votre cuisine est plus grande que la nôtre.",
+   "answers": [
+    "Non, elle est moins grande que la vôtre."
+   ],
+   "explain": "Đổi plus → **moins**; la nôtre (người nói) → **la vôtre** (người nghe)."
+  },
+  {
+   "id": "a2.ex.l10.b5.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.10",
+   "set": "b5",
+   "prompt_vi": "Phản bác (ít hơn): Il y a plus d'habitants dans ta ville que dans la mienne.",
+   "answers": [
+    "Non, il y a moins d'habitants que dans la tienne.",
+    "Non, il y a moins d'habitants dans ma ville que dans la tienne."
+   ],
+   "explain": "plus de → **moins de**; la mienne → **la tienne**."
+  },
+  {
+   "id": "a2.ex.l10.b5.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.10",
+   "set": "b5",
+   "prompt_vi": "Phản bác (kém hơn): Notre quartier est aussi bruyant que le leur.",
+   "answers": [
+    "Non, il est moins bruyant que le leur."
+   ],
+   "explain": "aussi → **moins**; le leur giữ nguyên (vẫn là của họ)."
+  },
+  {
+   "id": "a2.ex.l10.b5.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.10",
+   "set": "b5",
+   "prompt_vi": "Phản bác (ít hơn): Son appartement a autant de pièces que le tien.",
+   "answers": [
+    "Non, il a moins de pièces que le mien."
+   ],
+   "explain": "autant de → **moins de**; le tien (của người nghe) → **le mien** khi người nghe trả lời."
+  },
+  {
+   "id": "a2.ex.l10.b5.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.10",
+   "set": "b5",
+   "prompt_vi": "Phản bác (bằng): Leur immeuble est moins grand que le vôtre.",
+   "answers": [
+    "Non, il est aussi grand que le nôtre.",
+    "Non, il est aussi grand que le mien."
+   ],
+   "explain": "moins → **aussi**; le vôtre → **le nôtre** (hoặc le mien nếu vous là một người)."
+  },
+  {
+   "id": "a2.ex.l10.b5.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.10",
+   "set": "b5",
+   "prompt_vi": "Phản bác (kém hơn): Votre maison est plus lumineuse que la sienne.",
+   "answers": [
+    "Non, elle est moins lumineuse que la sienne."
+   ],
+   "explain": "plus → **moins**; la sienne giữ nguyên; lumineuse hợp với maison."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.bicyclette",
+   "fr": "bicyclette",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "xe đạp",
+   "example": {
+    "fr": "Les gens sur leur bicyclette sont plus calmes.",
+    "vi": "Người đi xe đạp bình tĩnh hơn."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L10"
+  },
+  {
+   "id": "a2.vocab.abonnement",
+   "fr": "abonnement",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "gói thuê bao",
+   "example": {
+    "fr": "L'abonnement coûte 29 € par an.",
+    "vi": "Gói thuê bao giá 29 € một năm."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L10"
+  },
+  {
+   "id": "a2.vocab.station",
+   "fr": "station",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "trạm",
+   "example": {
+    "fr": "Il y a une station tous les 300 mètres.",
+    "vi": "Cứ 300 mét có một trạm."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L10"
+  },
+  {
+   "id": "a2.vocab.libreservice",
+   "fr": "libre-service",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "tự phục vụ",
+   "example": {
+    "fr": "un système de location en libre-service",
+    "vi": "một hệ thống thuê tự phục vụ"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L10"
+  },
+  {
+   "id": "a2.vocab.demiheure",
+   "fr": "demi-heure",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "nửa giờ",
+   "example": {
+    "fr": "La première demi-heure est gratuite.",
+    "vi": "Nửa giờ đầu miễn phí."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L10"
+  },
+  {
+   "id": "a2.vocab.mairie",
+   "fr": "mairie",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "tòa thị chính",
+   "example": {
+    "fr": "Elle travaille à la Mairie de Paris.",
+    "vi": "Cô ấy làm ở tòa thị chính Paris."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L10"
+  },
+  {
+   "id": "a2.vocab.pollution",
+   "fr": "pollution",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "ô nhiễm",
+   "example": {
+    "fr": "Le vélo fait moins de pollution.",
+    "vi": "Xe đạp ít ô nhiễm hơn."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L10"
+  },
+  {
+   "id": "a2.vocab.qualitedevie",
+   "fr": "qualité de vie",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "chất lượng sống",
+   "example": {
+    "fr": "La qualité de vie est meilleure.",
+    "vi": "Chất lượng sống tốt hơn."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L10"
+  },
+  {
+   "id": "a2.vocab.transportsencommun",
+   "fr": "transports en commun",
+   "article": "les",
+   "gender": "m",
+   "pos": "n",
+   "vi": "phương tiện công cộng",
+   "example": {
+    "fr": "On est plus libre que dans les transports en commun.",
+    "vi": "Tự do hơn đi phương tiện công cộng."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L10"
+  },
+  {
+   "id": "a2.vocab.disponible",
+   "fr": "disponible",
+   "pos": "adj",
+   "vi": "sẵn có",
+   "example": {
+    "fr": "Des milliers de vélos sont disponibles.",
+    "vi": "Hàng nghìn xe có sẵn."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L10"
+  },
+  {
+   "id": "a2.vocab.dangereux",
+   "fr": "dangereux",
+   "pos": "adj",
+   "vi": "nguy hiểm (dangereuse: cái)",
+   "example": {
+    "fr": "La voiture, c'est moins dangereux.",
+    "vi": "Ô tô thì ít nguy hiểm hơn."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L10"
+  },
+  {
+   "id": "a2.vocab.fatigant",
+   "fr": "fatigant",
+   "pos": "adj",
+   "vi": "mệt (fatigante: cái)",
+   "example": {
+    "fr": "Le vélo, c'est fatigant.",
+    "vi": "Đi xe đạp mệt lắm."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L10"
+  },
+  {
+   "id": "a2.vocab.supplementaire",
+   "fr": "supplémentaire",
+   "pos": "adj",
+   "vi": "thêm, phụ trội",
+   "example": {
+    "fr": "4 € par demi-heure supplémentaire",
+    "vi": "4 € mỗi nửa giờ thêm"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L10"
+  },
+  {
+   "id": "a2.vocab.environ",
+   "fr": "environ",
+   "pos": "adv",
+   "vi": "khoảng",
+   "example": {
+    "fr": "Il y a une station tous les 300 mètres environ.",
+    "vi": "Khoảng 300 mét có một trạm."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L10"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.deposer",
+   "inf": "déposer",
+   "vi": "đặt, trả lại, gửi",
+   "examples": {
+    "present": {
+     "fr": "Je dépose le vélo dans une autre station.",
+     "vi": "Tôi trả xe ở một trạm khác."
+    },
+    "futur_proche": {
+     "fr": "Je vais te déposer à la gare.",
+     "vi": "Mình sẽ thả bạn ở ga."
+    },
+    "passe_compose": {
+     "fr": "Il a déposé les enfants à l'école.",
+     "vi": "Anh ấy đã đưa bọn trẻ đến trường."
+    },
+    "imparfait": {
+     "fr": "Elle déposait son vélo devant le bureau.",
+     "vi": "Cô ấy hay để xe đạp trước văn phòng."
+    },
+    "futur_simple": {
+     "fr": "Vous déposerez la clé à l'accueil.",
+     "vi": "Bạn sẽ gửi chìa khóa ở quầy lễ tân."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "dépose",
+     "tu": "déposes",
+     "il": "dépose",
+     "nous": "déposons",
+     "vous": "déposez",
+     "ils": "déposent"
+    },
+    "passe_compose": {
+     "je": "ai déposé",
+     "tu": "as déposé",
+     "il": "a déposé",
+     "nous": "avons déposé",
+     "vous": "avez déposé",
+     "ils": "ont déposé"
+    },
+    "imparfait": {
+     "je": "déposais",
+     "tu": "déposais",
+     "il": "déposait",
+     "nous": "déposions",
+     "vous": "déposiez",
+     "ils": "déposaient"
+    },
+    "futur_simple": {
+     "je": "déposerai",
+     "tu": "déposeras",
+     "il": "déposera",
+     "nous": "déposerons",
+     "vous": "déposerez",
+     "ils": "déposeront"
+    },
+    "futur_proche": {
+     "je": "vais déposer",
+     "tu": "vas déposer",
+     "il": "va déposer",
+     "nous": "allons déposer",
+     "vous": "allez déposer",
+     "ils": "vont déposer"
+    }
+   },
+   "pp": "déposé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.louer",
+   "inf": "louer",
+   "vi": "thuê; cho thuê",
+   "examples": {
+    "present": {
+     "fr": "On peut louer un vélo à 2 heures du matin.",
+     "vi": "Có thể thuê xe lúc 2 giờ sáng."
+    },
+    "futur_proche": {
+     "fr": "Nous allons louer un appartement.",
+     "vi": "Chúng tôi sắp thuê một căn hộ."
+    },
+    "passe_compose": {
+     "fr": "Ils ont loué une maison à la mer.",
+     "vi": "Họ đã thuê một ngôi nhà ở biển."
+    },
+    "imparfait": {
+     "fr": "Il louait une chambre chez une dame.",
+     "vi": "Anh ấy thuê một phòng ở nhà một bà."
+    },
+    "futur_simple": {
+     "fr": "Je louerai une voiture.",
+     "vi": "Tôi sẽ thuê ô tô."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "loue",
+     "tu": "loues",
+     "il": "loue",
+     "nous": "louons",
+     "vous": "louez",
+     "ils": "louent"
+    },
+    "passe_compose": {
+     "je": "ai loué",
+     "tu": "as loué",
+     "il": "a loué",
+     "nous": "avons loué",
+     "vous": "avez loué",
+     "ils": "ont loué"
+    },
+    "imparfait": {
+     "je": "louais",
+     "tu": "louais",
+     "il": "louait",
+     "nous": "louions",
+     "vous": "louiez",
+     "ils": "louaient"
+    },
+    "futur_simple": {
+     "je": "louerai",
+     "tu": "loueras",
+     "il": "louera",
+     "nous": "louerons",
+     "vous": "louerez",
+     "ils": "loueront"
+    },
+    "futur_proche": {
+     "je": "vais louer",
+     "tu": "vas louer",
+     "il": "va louer",
+     "nous": "allons louer",
+     "vous": "allez louer",
+     "ils": "vont louer"
+    }
+   },
+   "pp": "loué",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.fonctionner",
+   "inf": "fonctionner",
+   "vi": "hoạt động, vận hành",
+   "examples": {
+    "present": {
+     "fr": "Ça fonctionne 24 heures sur 24.",
+     "vi": "Nó hoạt động suốt ngày đêm."
+    },
+    "futur_proche": {
+     "fr": "Le système va fonctionner en juillet.",
+     "vi": "Hệ thống sẽ hoạt động vào tháng Bảy."
+    },
+    "passe_compose": {
+     "fr": "L'ascenseur n'a pas fonctionné hier.",
+     "vi": "Hôm qua thang máy không chạy."
+    },
+    "imparfait": {
+     "fr": "La radio fonctionnait bien.",
+     "vi": "Cái đài chạy tốt."
+    },
+    "futur_simple": {
+     "fr": "Ça fonctionnera mieux.",
+     "vi": "Nó sẽ chạy tốt hơn."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "fonctionne",
+     "tu": "fonctionnes",
+     "il": "fonctionne",
+     "nous": "fonctionnons",
+     "vous": "fonctionnez",
+     "ils": "fonctionnent"
+    },
+    "passe_compose": {
+     "je": "ai fonctionné",
+     "tu": "as fonctionné",
+     "il": "a fonctionné",
+     "nous": "avons fonctionné",
+     "vous": "avez fonctionné",
+     "ils": "ont fonctionné"
+    },
+    "imparfait": {
+     "je": "fonctionnais",
+     "tu": "fonctionnais",
+     "il": "fonctionnait",
+     "nous": "fonctionnions",
+     "vous": "fonctionniez",
+     "ils": "fonctionnaient"
+    },
+    "futur_simple": {
+     "je": "fonctionnerai",
+     "tu": "fonctionneras",
+     "il": "fonctionnera",
+     "nous": "fonctionnerons",
+     "vous": "fonctionnerez",
+     "ils": "fonctionneront"
+    },
+    "futur_proche": {
+     "je": "vais fonctionner",
+     "tu": "vas fonctionner",
+     "il": "va fonctionner",
+     "nous": "allons fonctionner",
+     "vous": "allez fonctionner",
+     "ils": "vont fonctionner"
+    }
+   },
+   "pp": "fonctionné",
+   "aux": "avoir"
+  }
+ ]
+}

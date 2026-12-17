@@ -1,0 +1,1295 @@
+{
+ "lesson": {
+  "id": "a2.lesson.9",
+  "tag": "Leçon 9 (Taxi 2!)",
+  "title_vi": "Leçon 9 (Taxi 2!): Nơi ở lý tưởng",
+  "title_fr": "Leçon 9 : Le logement idéal",
+  "minutes": 75,
+  "summary": "Mở đầu **Unité 3, C'est bien, chez vous !** Một cuộc khảo sát về nhà ở: bạn sống ở nhà riêng hay căn hộ, có hài lòng không, cần gì, muốn đổi gì. Học **đại từ quan hệ où và dont**, từ vựng về **nhà ở**, và phân biệt âm **[ɔ̃]** (*maison*) với **[ɔ]** (*personne*).",
+  "goals": [
+   "Nói về nơi ở: maison hay appartement, locataire hay propriétaire, confort, luminosité, calme",
+   "Hiểu các câu trả lời ngắn trong một cuộc phỏng vấn ngoài đường",
+   "Dùng **où** cho nơi chốn và thời gian: **C'est un jour où je reste au lit.**",
+   "Dùng **dont** thay cho cụm có **de**: **les choses dont j'ai besoin**",
+   "Tả ngôi nhà mơ ước của mình",
+   "Phân biệt **-on** [ɔ̃] và **-onne** [ɔ]"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen với bài học",
+    "say": [
+     "**Unité 3** nói về nơi ta sống: nhà, xe đạp trong thành phố, đổi đời về quê. **Leçon 9** là một bảng hỏi *Le logement idéal* (nơi ở lý tưởng) và câu trả lời của bảy người.",
+     "Việc nhỏ đầu tiên: trả lời to câu số 1: **J'habite dans un appartement** hay **J'habite dans une maison**?"
+    ],
+    "checklist": [
+     "Mình biết bài này về nhà ở và hai từ où, dont"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: nhà ở",
+    "say": [
+     "Từ mới theo sách giáo viên. **Le logement** = chỗ ở (nói chung). **Le locataire** = người thuê nhà, **le propriétaire** = chủ nhà. **Être satisfait de** = hài lòng với. **Avoir besoin de** = cần.",
+     "Năm thứ người ta cần trong bảng hỏi: **un jardin ou une terrasse, de l'espace, du confort, de la luminosité, du calme**."
+    ],
+    "words": [
+     {
+      "fr": "le logement",
+      "vi": "chỗ ở, nhà ở"
+     },
+     {
+      "fr": "le / la locataire",
+      "vi": "người thuê nhà"
+     },
+     {
+      "fr": "le / la propriétaire",
+      "vi": "chủ nhà"
+     },
+     {
+      "fr": "être satisfait(e) de",
+      "vi": "hài lòng với"
+     },
+     {
+      "fr": "avoir besoin de",
+      "vi": "cần"
+     },
+     {
+      "fr": "le confort",
+      "vi": "sự tiện nghi"
+     },
+     {
+      "fr": "confortable",
+      "vi": "tiện nghi, thoải mái"
+     },
+     {
+      "fr": "la disposition des pièces",
+      "vi": "cách bố trí các phòng"
+     },
+     {
+      "fr": "la taille",
+      "vi": "kích thước"
+     },
+     {
+      "fr": "l'espace",
+      "vi": "không gian, chỗ rộng",
+      "note": "giống đực: de l'espace"
+     },
+     {
+      "fr": "la luminosité",
+      "vi": "độ sáng"
+     },
+     {
+      "fr": "le calme",
+      "vi": "sự yên tĩnh"
+     },
+     {
+      "fr": "le cadre de vie",
+      "vi": "môi trường sống"
+     },
+     {
+      "fr": "récent ≠ ancien",
+      "vi": "mới xây ≠ lâu đời"
+     },
+     {
+      "fr": "vieux, vieil, vieille",
+      "vi": "cũ, già"
+     },
+     {
+      "fr": "bien situé",
+      "vi": "ở vị trí tốt"
+     },
+     {
+      "fr": "le centre-ville",
+      "vi": "trung tâm thành phố"
+     },
+     {
+      "fr": "un endroit",
+      "vi": "một nơi, chỗ"
+     },
+     {
+      "fr": "agrandir",
+      "vi": "mở rộng"
+     },
+     {
+      "fr": "sombre ≠ clair",
+      "vi": "tối ≠ sáng sủa"
+     },
+     {
+      "fr": "le bruit",
+      "vi": "tiếng ồn"
+     },
+     {
+      "fr": "faire des travaux",
+      "vi": "sửa chữa nhà"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Đọc: bảng hỏi Le logement idéal",
+    "say": [
+     "**Bài 1** của sách: trả lời bảng hỏi cùng người bên cạnh. Đọc bảy câu hỏi; chú ý câu 2 có **où** và câu 5 có **dont**: đó là hai từ của bài này."
+    ],
+    "lines": [
+     {
+      "who": "1",
+      "fr": "Vivez-vous dans une maison ou dans un appartement ?",
+      "vi": "Bạn sống trong nhà riêng hay căn hộ?"
+     },
+     {
+      "who": "2",
+      "fr": "Êtes-vous satisfait(e) de la maison ou de l'appartement où vous habitez ?",
+      "vi": "Bạn có hài lòng với ngôi nhà hay căn hộ bạn đang ở không?"
+     },
+     {
+      "who": "3",
+      "fr": "Dans votre logement actuel, êtes-vous satisfait(e) du confort ? de la disposition des pièces ? de la taille ? du quartier ?",
+      "vi": "Ở chỗ hiện tại, bạn có hài lòng về tiện nghi? cách bố trí phòng? kích thước? khu phố?"
+     },
+     {
+      "who": "4",
+      "fr": "Dans votre logement actuel, quelle est votre pièce préférée ?",
+      "vi": "Ở chỗ hiện tại, bạn thích phòng nào nhất?"
+     },
+     {
+      "who": "5",
+      "fr": "Quelles sont les choses dont vous avez besoin dans un logement ? d'un jardin ou d'une terrasse, d'espace, de confort, de luminosité, de calme",
+      "vi": "Bạn cần những gì ở một chỗ ở? vườn hay sân thượng, không gian, tiện nghi, ánh sáng, yên tĩnh"
+     },
+     {
+      "who": "6",
+      "fr": "Qu'aimeriez-vous changer dans votre logement actuel ?",
+      "vi": "Bạn muốn thay đổi gì ở chỗ hiện tại?"
+     },
+     {
+      "who": "7",
+      "fr": "Dans dix ans, vous aimeriez habiter dans un logement récent ou ancien ? vivre dans un appartement ou dans une maison ? être locataire ou propriétaire ?",
+      "vi": "Mười năm nữa, bạn muốn ở nhà mới hay nhà cũ? căn hộ hay nhà riêng? thuê hay làm chủ?"
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: Enquête, bảy câu trả lời",
+    "say": [
+     "**Bài 2**: nghe và tìm mỗi người (A đến G) trả lời câu hỏi số mấy. Đáp án: **A4, B6, C1, D5, E7, F2, G3**.",
+     "**Bài 3** (Donner des précisions): **a** ngày người A nằm lì trên giường là **chủ nhật**; **b** nơi nhà rất đắt là **trung tâm thành phố**; **c** điều người G không hài lòng là **tiếng ồn** (căn hộ ở ngay trên một quán bar)."
+    ],
+    "audios": [
+     {
+      "label": "Le logement idéal",
+      "audio": "a2/l09/c1-25.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "A (câu 4)",
+      "fr": "Euh… ma chambre parce que j'adore passer mon temps au lit. Le dimanche, par exemple, c'est un jour où je reste souvent toute la journée dans mon lit pour regarder la télé.",
+      "vi": "Ờ… phòng ngủ, vì tôi mê nằm trên giường. Ví dụ chủ nhật là ngày tôi hay nằm lì cả ngày trên giường xem ti vi."
+     },
+     {
+      "who": "B (câu 6)",
+      "fr": "Moi, j'aimerais bien agrandir le salon ; je le trouve trop petit.",
+      "vi": "Tôi thì rất muốn mở rộng phòng khách; tôi thấy nó nhỏ quá."
+     },
+     {
+      "who": "C (câu 1)",
+      "fr": "Eh bien, en ce moment, j'habite dans un appartement dans le centre de Nantes.",
+      "vi": "À, hiện giờ tôi sống trong một căn hộ ở trung tâm Nantes."
+     },
+     {
+      "who": "D (câu 5)",
+      "fr": "Oh, moi j'ai besoin de grandes pièces claires pour être bien chez moi. Je déteste les appartements, les maisons sombres, avec un petit salon, une petite cuisine et tout ça…",
+      "vi": "Ồ, tôi cần những phòng rộng và sáng để thấy dễ chịu ở nhà. Tôi ghét căn hộ, nhà tối tăm, phòng khách nhỏ, bếp nhỏ, đại loại thế…"
+     },
+     {
+      "who": "E (câu 7)",
+      "fr": "En ce moment, je cherche une vieille maison à acheter dans le centre-ville. Mais c'est difficile, c'est un endroit où les maisons sont très chères. Alors, dans dix ans, j'espère bien que je ne serai plus dans mon petit appartement !",
+      "vi": "Hiện tôi đang tìm mua một ngôi nhà cũ ở trung tâm. Nhưng khó lắm, đó là nơi nhà rất đắt. Nên mười năm nữa, tôi mong là mình không còn ở căn hộ nhỏ này!"
+     },
+     {
+      "who": "F (câu 2)",
+      "fr": "Oh ! non, pas du tout, je trouve mon appartement actuel trop petit, beaucoup trop petit.",
+      "vi": "Ôi không, chẳng hài lòng chút nào, tôi thấy căn hộ hiện tại nhỏ quá, nhỏ quá thể."
+     },
+     {
+      "who": "G (câu 3)",
+      "fr": "Oui, c'est un appartement très bien situé, assez confortable mais il y a vraiment une chose dont je ne suis pas très satisfait : c'est le bruit. L'appartement est au-dessus d'un bar. Alors, vous imaginez !",
+      "vi": "Có, căn hộ ở vị trí rất tốt, khá tiện nghi, nhưng thực sự có một điều tôi không mấy hài lòng: tiếng ồn. Căn hộ ở ngay trên một quán bar. Bạn tưởng tượng xem!"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Mẫu: où và dont thay cho gì?",
+    "say": [
+     "**Bài 3.2**: *où* và *dont* trong ba câu trên thay cho gì? Đáp án: ở câu a, **où** thay cho **jour**; ở câu b, **où** thay cho **endroit**; ở câu c, **dont** thay cho **chose**.",
+     "Tách mỗi câu thành hai câu để thấy rõ: **a** Le dimanche est un jour. Je reste au lit **ce jour-là**. **b** Le centre-ville est un endroit. Les maisons sont chères **dans cet endroit**. **c** Il y a une chose. Je ne suis pas satisfait **de cette chose**."
+    ],
+    "table": {
+     "head": [
+      "Câu gộp",
+      "Hai câu tách",
+      "Từ được thay"
+     ],
+     "rows": [
+      [
+       "C'est un jour **où** je reste dans mon lit.",
+       "Je reste dans mon lit **ce jour-là**.",
+       "thời gian → où"
+      ],
+      [
+       "C'est un endroit **où** les maisons sont chères.",
+       "Les maisons sont chères **dans cet endroit**.",
+       "nơi chốn → où"
+      ],
+      [
+       "Une chose **dont** je ne suis pas satisfait.",
+       "Je ne suis pas satisfait **de cette chose**.",
+       "de + … → dont"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "s5",
+    "title": "Ngữ pháp: où và dont",
+    "say": [
+     "**où** thay cho một **bổ ngữ chỉ nơi chốn hoặc thời gian**. **dont** thay cho một **bổ ngữ đi với de** (avoir besoin de, parler de, rêver de, être satisfait de…).",
+     "Mở chủ đề để xem đủ bốn đại từ quan hệ **qui, que, où, dont** và cách chọn nhanh."
+    ],
+    "grammar": "a2.grammar.oudont"
+   },
+   {
+    "id": "s6",
+    "title": "Luyện tập: où và dont",
+    "practice": {
+     "grammar": "a2.grammar.oudont"
+    },
+    "say": [
+     "Xem hai ví dụ mẫu rồi làm. Hỏi mình: động từ phía sau có đi với **de** không? Có thì **dont**; chỉ nơi hay lúc thì **où**."
+    ]
+   },
+   {
+    "id": "s7",
+    "title": "Bài 4 của sách: Devinettes",
+    "say": [
+     "Đặt câu đố với **où**, như *Paris → C'est la ville où il y a la tour Eiffel.* Đáp án gợi ý của sách: **1** Le dimanche : c'est le jour où on se repose. **2** La chambre : c'est un endroit où on dort. **3** Le jardin : c'est un endroit agréable, à côté de la maison, où il y a des arbres et des fleurs. **4** Le 25 décembre : c'est le jour où on célèbre Noël. **5** La plage : c'est un endroit à côté de la mer où les gens portent un maillot de bain."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.9",
+     "set": "b4"
+    }
+   },
+   {
+    "id": "s8",
+    "title": "Bài 5 của sách: Histoires de logement",
+    "say": [
+     "Biến đổi câu, dùng **dont**: *J'ai besoin de ce fauteuil → C'est le fauteuil dont j'ai besoin.* Đáp án của sách: **1** C'est la maison dont ils rêvent vraiment. **2** Oui, c'est le locataire dont nous t'avons parlé. **3** C'est l'immeuble dont je me souviens très bien. **4** C'est le document dont tu as besoin pour vendre l'appartement. **5** C'est le logement dont ils sont propriétaires."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.9",
+     "set": "b5"
+    }
+   },
+   {
+    "id": "s9",
+    "title": "Bài 6 của sách: Visite de l'appartement",
+    "say": [
+     "Điền **où** hoặc **dont** vào đoạn hội thoại đi xem căn hộ mới. Đáp án của sách theo thứ tự: **où, où, dont, dont, où, où**."
+    ],
+    "lines": [
+     {
+      "who": "A",
+      "fr": "Eh bien, voilà ! C'est l'appartement où nous allons bientôt habiter.",
+      "vi": "Đây rồi! Đây là căn hộ chúng mình sắp ở."
+     },
+     {
+      "who": "B",
+      "fr": "Ah oui ? Pas mal !",
+      "vi": "Thế à? Được đấy!"
+     },
+     {
+      "who": "A",
+      "fr": "Ça, c'est la chambre où les deux petits vont dormir. Ici, c'est notre chambre et là, la pièce dont j'ai besoin pour mettre l'ordinateur, le bureau et tous les livres.",
+      "vi": "Đây là phòng hai đứa nhỏ sẽ ngủ. Đây là phòng của bọn mình, còn kia là căn phòng mình cần để đặt máy tính, bàn làm việc và hết đống sách."
+     },
+     {
+      "who": "B",
+      "fr": "Elle est un peu sombre, non ?",
+      "vi": "Nó hơi tối, phải không?"
+     },
+     {
+      "who": "A",
+      "fr": "Oui, c'est la seule chose dont nous ne sommes pas vraiment satisfaits.",
+      "vi": "Ừ, đó là điều duy nhất bọn mình không thật hài lòng."
+     },
+     {
+      "who": "A",
+      "fr": "Je crois que c'est la pièce où nous allons faire des travaux en premier.",
+      "vi": "Mình nghĩ đó là phòng bọn mình sẽ sửa trước tiên."
+     },
+     {
+      "who": "A",
+      "fr": "Le jour où nous aurons les clés, dans deux semaines exactement !",
+      "vi": "Vào ngày bọn mình nhận chìa khóa, đúng hai tuần nữa!"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.9",
+     "set": "b6"
+    }
+   },
+   {
+    "id": "s10",
+    "title": "Nói: Une maison de rêve",
+    "say": [
+     "**Bài 7**: tả ngôi nhà hay căn hộ mơ ước với người bên cạnh. Dùng **où** (nơi, lúc) và **dont** (cần gì, mơ gì), và các tiêu chí trong bảng hỏi: confort, luminosité, calme, espace, jardin. Đoạn mẫu bên dưới là gợi ý của app."
+    ],
+    "lines": [
+     {
+      "who": "Mẫu",
+      "fr": "La maison dont je rêve est une vieille maison à la campagne, près d'une rivière.",
+      "vi": "Ngôi nhà tôi mơ là một ngôi nhà cũ ở nông thôn, gần một con sông."
+     },
+     {
+      "who": "Mẫu",
+      "fr": "Il y aurait un grand jardin où mes enfants pourraient jouer, et une terrasse où on mangerait l'été.",
+      "vi": "Sẽ có một khu vườn rộng cho các con chơi, và một sân thượng nơi cả nhà ăn cơm mùa hè."
+     },
+     {
+      "who": "Mẫu",
+      "fr": "J'ai besoin de calme et de luminosité : ce sont les deux choses dont je ne peux pas me passer.",
+      "vi": "Tôi cần yên tĩnh và ánh sáng: đó là hai thứ tôi không thể thiếu."
+     }
+    ],
+    "checklist": [
+     "Mình tả được ngôi nhà mơ ước, có dùng où và dont"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Nghe: Prononcez, mon salon",
+    "say": [
+     "**Bài 1**: nghe và nói câu nào có âm mũi **[ɔ̃]**. Đáp án của sách: **un salon, il est sombre, une maison, ils sont là, c'est très long, dont j'ai besoin, nous allons là, nous avons ça**.",
+     "Các câu không có [ɔ̃] (chỉ có [ɔ] hoặc âm khác): un moment (âm [ɑ̃] ở cuối), il est sobre, une personne, ça sonne, nous sommes là, un logement, il donne, le document."
+    ],
+    "audios": [
+     {
+      "label": "Bài 1: [ɔ̃] hay không?",
+      "audio": "a2/l09/c1-26.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "[ɔ̃]",
+      "fr": "un salon · il est sombre · une maison · ils sont là · c'est très long · dont j'ai besoin · nous allons là · nous avons ça",
+      "vi": "phòng khách · nó tối · ngôi nhà · họ ở đây · dài lắm · thứ tôi cần · chúng ta đi đó · chúng ta có cái đó"
+     },
+     {
+      "who": "khác",
+      "fr": "un moment · il est sobre · une personne · ça sonne · nous sommes là · un logement · il donne · le document",
+      "vi": "một lúc · anh ấy giản dị · một người · chuông reo · chúng tôi ở đây · chỗ ở · anh ấy cho · tài liệu"
+     }
+    ]
+   },
+   {
+    "id": "au3",
+    "title": "Nghe: Prononcez, quy tắc -on / -onne",
+    "say": [
+     "**Bài 2**: nghe hai nhóm từ. Nhóm 1 **une maison, dont, ils sont, ils font** có âm mũi **[ɔ̃]**. Nhóm 2 **une personne, il donne, nous sommes, il téléphone** có âm **[ɔ]** không mũi.",
+     "Quy tắc: **-on** đứng cuối, hoặc theo sau là chữ câm (-ons, -ont, -ond), đọc **[ɔ̃]**. **-onne, -omme, -one** (có nguyên âm e sau n, m) đọc **[ɔ]**, và n hoặc m được đọc ra."
+    ],
+    "audios": [
+     {
+      "label": "Bài 2: [ɔ̃] hay [ɔ]",
+      "audio": "a2/l09/c1-27.mp3"
+     }
+    ],
+    "table": {
+     "head": [
+      "[ɔ̃] (mũi)",
+      "[ɔ] (không mũi)"
+     ],
+     "rows": [
+      [
+       "une maison",
+       "une personne"
+      ],
+      [
+       "dont",
+       "il donne"
+      ],
+      [
+       "ils sont",
+       "nous sommes"
+      ],
+      [
+       "ils font",
+       "il téléphone"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "s11",
+    "title": "Tổng kết",
+    "say": [
+     "Bạn đã học: từ vựng nhà ở, cách nói hài lòng (**être satisfait de**) và nhu cầu (**avoir besoin de**), đại từ quan hệ **où** và **dont**, phân biệt **-on** và **-onne**.",
+     "Bấm **Bắt đầu tự luyện** ở trang tổng quan của bài để kiểm tra lại."
+    ],
+    "checklist": [
+     "Mình trả lời được bảng hỏi về nơi ở",
+     "Mình hiểu được bảy câu trả lời trong bài nghe",
+     "Mình dùng đúng où cho nơi chốn, thời gian",
+     "Mình dùng đúng dont với avoir besoin de, parler de, rêver de",
+     "Mình đọc đúng maison [ɔ̃] và personne [ɔ]"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.oudont",
+   "title_vi": "Đại từ quan hệ où và dont",
+   "title_fr": "Les pronoms relatifs où et dont",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. où: nơi chốn và thời gian",
+     "p": [
+      "**où** thay cho một **bổ ngữ chỉ nơi** (dans cet endroit, à Paris, chez…) hoặc **chỉ thời gian** (ce jour-là, cette année-là).",
+      "*Êtes-vous satisfait de la maison* **où** *vous habitez ?* (vous habitez **dans cette maison**)",
+      "*C'est un jour* **où** *j'aime bien rester chez moi.* (ce jour-là)",
+      ":warn: Với thời gian, tiếng Việt nói *ngày mà*, *lúc mà*; tiếng Pháp dùng **où**, {đỏ:không dùng} *que*: **le jour où**, **l'année où**, **le moment où**."
+     ],
+     "examples": [
+      {
+       "fr": "C'est la ville où je suis né.",
+       "vi": "Đó là thành phố nơi tôi sinh ra."
+      },
+      {
+       "fr": "Je me souviens de l'année où nous sommes arrivés.",
+       "vi": "Tôi nhớ cái năm chúng tôi đến."
+      }
+     ]
+    },
+    {
+     "h": "2. dont: thay cho de + …",
+     "p": [
+      "**dont** thay cho bổ ngữ **giới thiệu bằng de**. Các động từ và cụm thường gặp: **avoir besoin de, parler de, rêver de, se souvenir de, être satisfait de, être propriétaire de, avoir envie de**.",
+      "*Quelles sont les choses* **dont** *vous avez besoin ?* = *Vous avez besoin* **de ces choses**.",
+      "*C'est la personne* **dont** *je t'ai parlé.* = *Je t'ai parlé* **de cette personne**."
+     ],
+     "examples": [
+      {
+       "fr": "Il y a deux choses dont je ne suis pas très satisfait.",
+       "vi": "Có hai điều tôi không mấy hài lòng."
+      },
+      {
+       "fr": "C'est le fauteuil dont j'ai besoin.",
+       "vi": "Đó là cái ghế bành tôi cần."
+      }
+     ]
+    },
+    {
+     "h": "3. Chọn qui, que, où hay dont",
+     "p": [
+      "Nhìn vào **câu thứ hai** khi tách ra: từ được thay đóng vai trò gì?"
+     ],
+     "table": {
+      "head": [
+       "Vai trò trong câu sau",
+       "Đại từ",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "chủ ngữ của động từ",
+        "**qui**",
+        "la maison **qui** est au coin"
+       ],
+       [
+        "bổ ngữ trực tiếp (không giới từ)",
+        "**que**",
+        "la maison **que** j'ai achetée"
+       ],
+       [
+        "nơi chốn, thời gian",
+        "**où**",
+        "la maison **où** j'habite"
+       ],
+       [
+        "bổ ngữ có **de**",
+        "**dont**",
+        "la maison **dont** je rêve"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "4. Cùng một danh từ, bốn đại từ",
+     "p": [
+      "Cùng **l'appartement**, chọn theo động từ đi sau:",
+      "*l'appartement* **qui** *est au-dessus d'un bar* (est: cần chủ ngữ)",
+      "*l'appartement* **que** *nous visitons* (visiter + bổ ngữ trực tiếp)",
+      "*l'appartement* **où** *nous allons habiter* (habiter **dans** l'appartement)",
+      "*l'appartement* **dont** *nous sommes satisfaits* (satisfait **de** l'appartement)"
+     ]
+    },
+    {
+     "h": "5. Lỗi hay gặp",
+     "p": [
+      ":no: *C'est le livre* {đỏ:que} *j'ai besoin.* → :ok: *C'est le livre* **dont** *j'ai besoin.* (avoir besoin **de**)",
+      ":no: *le jour* {đỏ:que} *je suis arrivé* → :ok: *le jour* **où** *je suis arrivé*",
+      ":no: *la chose dont je* {đỏ:en} *ai besoin* → :ok: *la chose dont j'ai besoin*: **dont** đã thay cho *de…*, không thêm *en* nữa.",
+      ":idea: **habiter** dùng được không giới từ (*habiter Paris*), nhưng sau nơi ở vẫn dùng **où**: *la ville où j'habite*."
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.oudont.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.oudont",
+   "demo": true,
+   "prompt_vi": "Điền où hoặc dont: C'est la maison ___ je rêve.",
+   "answers": [
+    "dont"
+   ],
+   "explain": "**rêver de** la maison → dont."
+  },
+  {
+   "id": "a2.ex.oudont.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.oudont",
+   "demo": true,
+   "prompt_vi": "Điền où hoặc dont: C'est la ville ___ j'habite.",
+   "answers": [
+    "où"
+   ],
+   "explain": "habiter **dans** la ville (nơi chốn) → où."
+  },
+  {
+   "id": "a2.ex.oudont.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.oudont",
+   "prompt_vi": "Điền: Voici les choses ___ j'ai besoin.",
+   "answers": [
+    "dont"
+   ],
+   "wrong": {
+    "que": {
+     "kind": "grammar",
+     "why": "avoir besoin DE quelque chose: dùng dont, không dùng que."
+    }
+   },
+   "explain": "**avoir besoin de** → dont."
+  },
+  {
+   "id": "a2.ex.oudont.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.oudont",
+   "prompt_vi": "Điền: Le dimanche, c'est le jour ___ je me repose.",
+   "answers": [
+    "où"
+   ],
+   "wrong": {
+    "que": {
+     "kind": "grammar",
+     "why": "Sau danh từ chỉ thời gian (le jour) dùng où, không dùng que."
+    }
+   },
+   "explain": "Thời gian (le jour) → **où**."
+  },
+  {
+   "id": "a2.ex.oudont.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.oudont",
+   "prompt_vi": "Điền: C'est la personne ___ je t'ai parlé.",
+   "answers": [
+    "dont"
+   ],
+   "explain": "**parler de** quelqu'un → dont."
+  },
+  {
+   "id": "a2.ex.oudont.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.oudont",
+   "prompt_vi": "Điền: Paris, c'est la ville ___ il y a la tour Eiffel.",
+   "answers": [
+    "où"
+   ],
+   "explain": "Nơi chốn: il y a la tour Eiffel **à Paris** → où."
+  },
+  {
+   "id": "a2.ex.oudont.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.oudont",
+   "prompt_vi": "Điền qui, que, où hoặc dont: C'est un appartement ___ est très bien situé.",
+   "answers": [
+    "qui"
+   ],
+   "explain": "Ngay sau là động từ **est**, cần chủ ngữ → **qui**."
+  },
+  {
+   "id": "a2.ex.oudont.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.oudont",
+   "prompt_vi": "Điền qui, que, où hoặc dont: C'est l'appartement ___ nous avons visité hier.",
+   "answers": [
+    "que"
+   ],
+   "explain": "visiter + bổ ngữ trực tiếp (không giới từ) → **que**."
+  },
+  {
+   "id": "a2.ex.oudont.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.oudont",
+   "prompt_vi": "Nối hai câu bằng dont: C'est un quartier. Je suis très satisfait de ce quartier.",
+   "answers": [
+    "C'est un quartier dont je suis très satisfait."
+   ],
+   "explain": "**satisfait de** ce quartier → dont je suis très satisfait."
+  },
+  {
+   "id": "a2.ex.oudont.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.oudont",
+   "prompt_vi": "Nối hai câu bằng où: Je me souviens de l'année. Nous sommes arrivés à Paris cette année-là.",
+   "answers": [
+    "Je me souviens de l'année où nous sommes arrivés à Paris."
+   ],
+   "explain": "cette année-là (thời gian) → **où**."
+  },
+  {
+   "id": "a2.ex.oudont.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.oudont",
+   "prompt_vi": "Sửa lỗi: C'est le livre que j'ai envie.",
+   "answers": [
+    "C'est le livre dont j'ai envie."
+   ],
+   "explain": "**avoir envie de** → dont, không dùng que."
+  },
+  {
+   "id": "a2.ex.oudont.10",
+   "topic": "verbs",
+   "grammar": "a2.grammar.oudont",
+   "prompt_vi": "Dịch: Đó là căn phòng nơi tôi làm việc.",
+   "answers": [
+    "C'est la pièce où je travaille.",
+    "C'est la chambre où je travaille.",
+    "C'est la salle où je travaille."
+   ],
+   "explain": "Nơi chốn → **où**: la pièce où je travaille."
+  },
+  {
+   "id": "a2.ex.l9.b4.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.9",
+   "set": "b4",
+   "demo": true,
+   "prompt_vi": "Câu đố với où: Paris → C'est la ville…",
+   "answers": [
+    "C'est la ville où il y a la tour Eiffel."
+   ],
+   "explain": "Ví dụ của sách: C'est la ville **où** il y a la tour Eiffel."
+  },
+  {
+   "id": "a2.ex.l9.b4.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.9",
+   "set": "b4",
+   "prompt_vi": "Câu đố với où: le dimanche → C'est le jour… (nghỉ ngơi, dùng on)",
+   "answers": [
+    "C'est le jour où on se repose.",
+    "C'est le jour où on se repose"
+   ],
+   "explain": "Đáp án gợi ý của sách: C'est le jour **où** on se repose."
+  },
+  {
+   "id": "a2.ex.l9.b4.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.9",
+   "set": "b4",
+   "prompt_vi": "Câu đố với où: la chambre → C'est un endroit… (ngủ, dùng on)",
+   "answers": [
+    "C'est un endroit où on dort.",
+    "C'est l'endroit où on dort.",
+    "C'est la pièce où on dort."
+   ],
+   "explain": "Đáp án gợi ý của sách: C'est un endroit **où** on dort."
+  },
+  {
+   "id": "a2.ex.l9.b4.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.9",
+   "set": "b4",
+   "prompt_vi": "Câu đố với où: le 25 décembre → C'est le jour… (đón Noël, dùng on và célébrer)",
+   "answers": [
+    "C'est le jour où on célèbre Noël."
+   ],
+   "explain": "Đáp án gợi ý của sách: C'est le jour **où** on célèbre Noël."
+  },
+  {
+   "id": "a2.ex.l9.b4.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.9",
+   "set": "b4",
+   "prompt_vi": "Câu đố với où: le jardin → C'est un endroit… (có cây và hoa)",
+   "answers": [
+    "C'est un endroit où il y a des arbres et des fleurs.",
+    "C'est un endroit agréable, à côté de la maison, où il y a des arbres et des fleurs."
+   ],
+   "explain": "Đáp án gợi ý của sách: …**où** il y a des arbres et des fleurs."
+  },
+  {
+   "id": "a2.ex.l9.b4.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.9",
+   "set": "b4",
+   "prompt_vi": "Câu đố với où: la plage → C'est un endroit à côté de la mer… (người ta mặc đồ bơi)",
+   "answers": [
+    "C'est un endroit à côté de la mer où les gens portent un maillot de bain.",
+    "C'est un endroit où les gens portent un maillot de bain."
+   ],
+   "explain": "Đáp án gợi ý của sách: …**où** les gens portent un maillot de bain."
+  },
+  {
+   "id": "a2.ex.l9.b5.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.9",
+   "set": "b5",
+   "demo": true,
+   "prompt_vi": "Biến đổi với dont: J'ai besoin de ce fauteuil.",
+   "answers": [
+    "C'est le fauteuil dont j'ai besoin."
+   ],
+   "explain": "Ví dụ của sách: C'est le fauteuil **dont** j'ai besoin."
+  },
+  {
+   "id": "a2.ex.l9.b5.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.9",
+   "set": "b5",
+   "prompt_vi": "Biến đổi với dont: Ils rêvent vraiment de cette maison.",
+   "answers": [
+    "C'est la maison dont ils rêvent vraiment."
+   ],
+   "explain": "**rêver de** → C'est la maison dont ils rêvent vraiment."
+  },
+  {
+   "id": "a2.ex.l9.b5.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.9",
+   "set": "b5",
+   "prompt_vi": "Biến đổi với dont: Oui, nous t'avons parlé de ce locataire.",
+   "answers": [
+    "Oui, c'est le locataire dont nous t'avons parlé.",
+    "C'est le locataire dont nous t'avons parlé."
+   ],
+   "explain": "**parler de** → c'est le locataire dont nous t'avons parlé."
+  },
+  {
+   "id": "a2.ex.l9.b5.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.9",
+   "set": "b5",
+   "prompt_vi": "Biến đổi với dont: Je me souviens très bien de cet immeuble.",
+   "answers": [
+    "C'est l'immeuble dont je me souviens très bien."
+   ],
+   "explain": "**se souvenir de** → C'est l'immeuble dont je me souviens très bien."
+  },
+  {
+   "id": "a2.ex.l9.b5.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.9",
+   "set": "b5",
+   "prompt_vi": "Biến đổi với dont: Tu as besoin de ce document pour vendre l'appartement.",
+   "answers": [
+    "C'est le document dont tu as besoin pour vendre l'appartement."
+   ],
+   "explain": "**avoir besoin de** → C'est le document dont tu as besoin…"
+  },
+  {
+   "id": "a2.ex.l9.b5.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.9",
+   "set": "b5",
+   "prompt_vi": "Biến đổi với dont: Ils sont propriétaires de ce logement.",
+   "answers": [
+    "C'est le logement dont ils sont propriétaires."
+   ],
+   "explain": "**être propriétaire de** → C'est le logement dont ils sont propriétaires."
+  },
+  {
+   "id": "a2.ex.l9.b6.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.9",
+   "set": "b6",
+   "demo": true,
+   "prompt_vi": "Điền où hoặc dont: C'est l'appartement ___ nous allons bientôt habiter.",
+   "answers": [
+    "où"
+   ],
+   "explain": "habiter **dans** l'appartement → où."
+  },
+  {
+   "id": "a2.ex.l9.b6.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.9",
+   "set": "b6",
+   "prompt_vi": "Điền: Ça, c'est la chambre ___ les deux petits vont dormir.",
+   "answers": [
+    "où"
+   ],
+   "explain": "dormir **dans** la chambre → où."
+  },
+  {
+   "id": "a2.ex.l9.b6.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.9",
+   "set": "b6",
+   "prompt_vi": "Điền: Là, c'est la pièce ___ j'ai besoin pour mettre l'ordinateur.",
+   "answers": [
+    "dont"
+   ],
+   "explain": "**avoir besoin de** la pièce → dont."
+  },
+  {
+   "id": "a2.ex.l9.b6.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.9",
+   "set": "b6",
+   "prompt_vi": "Điền: C'est la seule chose ___ nous ne sommes pas vraiment satisfaits.",
+   "answers": [
+    "dont"
+   ],
+   "explain": "**satisfait de** → dont."
+  },
+  {
+   "id": "a2.ex.l9.b6.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.9",
+   "set": "b6",
+   "prompt_vi": "Điền: C'est la pièce ___ nous allons faire des travaux en premier.",
+   "answers": [
+    "où"
+   ],
+   "explain": "faire des travaux **dans** la pièce → où."
+  },
+  {
+   "id": "a2.ex.l9.b6.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.9",
+   "set": "b6",
+   "prompt_vi": "Điền: Le jour ___ nous aurons les clés, dans deux semaines !",
+   "answers": [
+    "où"
+   ],
+   "explain": "Thời gian (le jour) → **où**."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.logement",
+   "fr": "logement",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "chỗ ở, nhà ở",
+   "example": {
+    "fr": "Êtes-vous satisfait de votre logement ?",
+    "vi": "Bạn có hài lòng với chỗ ở của mình không?"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L9"
+  },
+  {
+   "id": "a2.vocab.locataire",
+   "fr": "locataire",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "người thuê nhà",
+   "example": {
+    "fr": "Je suis locataire de mon appartement.",
+    "vi": "Tôi thuê căn hộ của mình."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L9"
+  },
+  {
+   "id": "a2.vocab.proprietaire",
+   "fr": "propriétaire",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "chủ nhà, chủ sở hữu",
+   "example": {
+    "fr": "Dans dix ans, j'aimerais être propriétaire.",
+    "vi": "Mười năm nữa tôi muốn có nhà riêng."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L9"
+  },
+  {
+   "id": "a2.vocab.confort",
+   "fr": "confort",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "sự tiện nghi",
+   "example": {
+    "fr": "J'ai besoin de confort.",
+    "vi": "Tôi cần tiện nghi."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L9"
+  },
+  {
+   "id": "a2.vocab.luminosite",
+   "fr": "luminosité",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "độ sáng",
+   "example": {
+    "fr": "Cet appartement manque de luminosité.",
+    "vi": "Căn hộ này thiếu ánh sáng."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L9"
+  },
+  {
+   "id": "a2.vocab.espace",
+   "fr": "espace",
+   "article": "l'",
+   "gender": "m",
+   "pos": "n",
+   "vi": "không gian",
+   "example": {
+    "fr": "Nous avons besoin d'espace.",
+    "vi": "Chúng tôi cần không gian."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L9"
+  },
+  {
+   "id": "a2.vocab.endroit",
+   "fr": "endroit",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "nơi, chỗ",
+   "example": {
+    "fr": "C'est un endroit où les maisons sont chères.",
+    "vi": "Đó là nơi nhà cửa đắt đỏ."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L9"
+  },
+  {
+   "id": "a2.vocab.centreville",
+   "fr": "centre-ville",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "trung tâm thành phố",
+   "example": {
+    "fr": "Je cherche une maison dans le centre-ville.",
+    "vi": "Tôi tìm một ngôi nhà ở trung tâm."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L9"
+  },
+  {
+   "id": "a2.vocab.disposition",
+   "fr": "disposition",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "cách bố trí",
+   "example": {
+    "fr": "J'aime la disposition des pièces.",
+    "vi": "Tôi thích cách bố trí các phòng."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L9"
+  },
+  {
+   "id": "a2.vocab.bruit",
+   "fr": "bruit",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "tiếng ồn",
+   "example": {
+    "fr": "Le problème, c'est le bruit.",
+    "vi": "Vấn đề là tiếng ồn."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L9"
+  },
+  {
+   "id": "a2.vocab.satisfait",
+   "fr": "satisfait",
+   "pos": "adj",
+   "vi": "hài lòng (satisfaite: cái)",
+   "example": {
+    "fr": "Je suis satisfait de mon quartier.",
+    "vi": "Tôi hài lòng với khu phố của mình."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L9"
+  },
+  {
+   "id": "a2.vocab.sombre",
+   "fr": "sombre",
+   "pos": "adj",
+   "vi": "tối, tối tăm",
+   "example": {
+    "fr": "La salle de bains est un peu sombre.",
+    "vi": "Phòng tắm hơi tối."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L9"
+  },
+  {
+   "id": "a2.vocab.travaux",
+   "fr": "travaux",
+   "article": "des",
+   "gender": "m",
+   "pos": "n",
+   "vi": "việc sửa chữa (nhà)",
+   "example": {
+    "fr": "Nous allons faire des travaux.",
+    "vi": "Chúng tôi sẽ sửa nhà."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L9"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.agrandir",
+   "inf": "agrandir",
+   "vi": "mở rộng",
+   "examples": {
+    "present": {
+     "fr": "Nous agrandissons la cuisine.",
+     "vi": "Chúng tôi đang mở rộng bếp."
+    },
+    "futur_proche": {
+     "fr": "Je vais agrandir le salon.",
+     "vi": "Tôi sẽ mở rộng phòng khách."
+    },
+    "passe_compose": {
+     "fr": "Ils ont agrandi leur maison.",
+     "vi": "Họ đã mở rộng nhà."
+    },
+    "imparfait": {
+     "fr": "Il agrandissait les photos.",
+     "vi": "Anh ấy hay phóng to ảnh."
+    },
+    "futur_simple": {
+     "fr": "On agrandira la terrasse l'été prochain.",
+     "vi": "Hè sau chúng ta sẽ mở rộng sân thượng."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "agrandis",
+     "tu": "agrandis",
+     "il": "agrandit",
+     "nous": "agrandissons",
+     "vous": "agrandissez",
+     "ils": "agrandissent"
+    },
+    "passe_compose": {
+     "je": "ai agrandi",
+     "tu": "as agrandi",
+     "il": "a agrandi",
+     "nous": "avons agrandi",
+     "vous": "avez agrandi",
+     "ils": "ont agrandi"
+    },
+    "imparfait": {
+     "je": "agrandissais",
+     "tu": "agrandissais",
+     "il": "agrandissait",
+     "nous": "agrandissions",
+     "vous": "agrandissiez",
+     "ils": "agrandissaient"
+    },
+    "futur_simple": {
+     "je": "agrandirai",
+     "tu": "agrandiras",
+     "il": "agrandira",
+     "nous": "agrandirons",
+     "vous": "agrandirez",
+     "ils": "agrandiront"
+    },
+    "futur_proche": {
+     "je": "vais agrandir",
+     "tu": "vas agrandir",
+     "il": "va agrandir",
+     "nous": "allons agrandir",
+     "vous": "allez agrandir",
+     "ils": "vont agrandir"
+    }
+   },
+   "pp": "agrandi",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.vivre",
+   "inf": "vivre",
+   "vi": "sống",
+   "examples": {
+    "present": {
+     "fr": "Vivez-vous dans une maison ?",
+     "vi": "Bạn sống trong nhà riêng à?"
+    },
+    "futur_proche": {
+     "fr": "Nous allons vivre à la campagne.",
+     "vi": "Chúng tôi sắp sống ở quê."
+    },
+    "passe_compose": {
+     "fr": "Elle a vécu dix ans à Nantes.",
+     "vi": "Cô ấy đã sống mười năm ở Nantes."
+    },
+    "imparfait": {
+     "fr": "Ils vivaient dans un petit studio.",
+     "vi": "Hồi đó họ sống trong một căn studio nhỏ."
+    },
+    "futur_simple": {
+     "fr": "Je vivrai au soleil.",
+     "vi": "Tôi sẽ sống ở nơi nhiều nắng."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "vis",
+     "tu": "vis",
+     "il": "vit",
+     "nous": "vivons",
+     "vous": "vivez",
+     "ils": "vivent"
+    },
+    "passe_compose": {
+     "je": "ai vécu",
+     "tu": "as vécu",
+     "il": "a vécu",
+     "nous": "avons vécu",
+     "vous": "avez vécu",
+     "ils": "ont vécu"
+    },
+    "imparfait": {
+     "je": "vivais",
+     "tu": "vivais",
+     "il": "vivait",
+     "nous": "vivions",
+     "vous": "viviez",
+     "ils": "vivaient"
+    },
+    "futur_simple": {
+     "je": "vivrai",
+     "tu": "vivras",
+     "il": "vivra",
+     "nous": "vivrons",
+     "vous": "vivrez",
+     "ils": "vivront"
+    },
+    "futur_proche": {
+     "je": "vais vivre",
+     "tu": "vas vivre",
+     "il": "va vivre",
+     "nous": "allons vivre",
+     "vous": "allez vivre",
+     "ils": "vont vivre"
+    }
+   },
+   "pp": "vécu",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.souvenir",
+   "inf": "se souvenir",
+   "vi": "nhớ (lại)",
+   "examples": {
+    "present": {
+     "fr": "Je me souviens très bien de cet immeuble.",
+     "vi": "Tôi nhớ rất rõ tòa nhà này."
+    },
+    "futur_proche": {
+     "fr": "Tu vas te souvenir de ce jour.",
+     "vi": "Bạn sẽ nhớ ngày này."
+    },
+    "passe_compose": {
+     "fr": "Elle s'est souvenue de mon nom.",
+     "vi": "Cô ấy đã nhớ ra tên tôi."
+    },
+    "imparfait": {
+     "fr": "Il se souvenait de tout.",
+     "vi": "Ông ấy nhớ mọi thứ."
+    },
+    "futur_simple": {
+     "fr": "Nous nous souviendrons de ces vacances.",
+     "vi": "Chúng ta sẽ nhớ kỳ nghỉ này."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "me souviens",
+     "tu": "te souviens",
+     "il": "se souvient",
+     "nous": "nous souvenons",
+     "vous": "vous souvenez",
+     "ils": "se souviennent"
+    },
+    "passe_compose": {
+     "je": "me suis souvenu",
+     "tu": "t'es souvenu",
+     "il": "s'est souvenu",
+     "nous": "nous sommes souvenus",
+     "vous": "vous êtes souvenus",
+     "ils": "se sont souvenus"
+    },
+    "imparfait": {
+     "je": "me souvenais",
+     "tu": "te souvenais",
+     "il": "se souvenait",
+     "nous": "nous souvenions",
+     "vous": "vous souveniez",
+     "ils": "se souvenaient"
+    },
+    "futur_simple": {
+     "je": "me souviendrai",
+     "tu": "te souviendras",
+     "il": "se souviendra",
+     "nous": "nous souviendrons",
+     "vous": "vous souviendrez",
+     "ils": "se souviendront"
+    },
+    "futur_proche": {
+     "je": "vais me souvenir",
+     "tu": "vas te souvenir",
+     "il": "va se souvenir",
+     "nous": "allons nous souvenir",
+     "vous": "allez vous souvenir",
+     "ils": "vont se souvenir"
+    }
+   },
+   "pp": "souvenu",
+   "aux": "etre",
+   "reflexive": true,
+   "sort": "souvenir"
+  }
+ ]
+}

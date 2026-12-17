@@ -1,0 +1,644 @@
+[
+ {
+  "lesson": "a2.lesson.9",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Chọn đại từ quan hệ: C'est la maison ___ j'ai grandi.",
+    "o": [
+     "que",
+     "dont",
+     "où",
+     "qui"
+    ],
+    "a": 2,
+    "fr": "C'est la maison où j'ai grandi.",
+    "vi": "Đó là ngôi nhà nơi tôi lớn lên.",
+    "why": "grandir dans la maison: chỗ trống chỉ nơi chốn, nên dùng où. Que cần một bổ ngữ trực tiếp, mà grandir không có bổ ngữ trực tiếp."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn đại từ quan hệ: C'est le livre ___ je t'ai parlé.",
+    "o": [
+     "que",
+     "dont",
+     "où",
+     "qui"
+    ],
+    "a": 1,
+    "fr": "C'est le livre dont je t'ai parlé.",
+    "vi": "Đó là cuốn sách mà tôi đã kể với bạn.",
+    "why": "parler de quelque chose: động từ đi với de, nên thay de + le livre bằng dont."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn đại từ quan hệ: Le jour ___ je suis arrivé, il pleuvait.",
+    "o": [
+     "où",
+     "que",
+     "dont",
+     "quand"
+    ],
+    "a": 0,
+    "fr": "Le jour où je suis arrivé, il pleuvait.",
+    "vi": "Hôm tôi đến, trời đang mưa.",
+    "why": "Où dùng cả cho thời gian sau le jour, l'année, le moment. Tiếng Pháp không dùng quand làm đại từ quan hệ ở đây."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn đại từ quan hệ: C'est un appartement ___ je rêve.",
+    "o": [
+     "que",
+     "où",
+     "dont",
+     "qui"
+    ],
+    "a": 2,
+    "fr": "C'est un appartement dont je rêve.",
+    "vi": "Đó là căn hộ tôi mơ ước.",
+    "why": "rêver de quelque chose → dont."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn đại từ quan hệ: Voilà la chambre ___ ma sœur dort.",
+    "o": [
+     "dont",
+     "où",
+     "que",
+     "qui"
+    ],
+    "a": 1,
+    "fr": "Voilà la chambre où ma sœur dort.",
+    "vi": "Đây là căn phòng em gái tôi ngủ.",
+    "why": "dormir dans la chambre: nơi chốn → où."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn đại từ quan hệ: C'est l'objet ___ j'ai besoin.",
+    "o": [
+     "que",
+     "dont",
+     "où",
+     "qu'"
+    ],
+    "a": 1,
+    "fr": "C'est l'objet dont j'ai besoin.",
+    "vi": "Đó là đồ vật tôi cần.",
+    "why": "avoir besoin de → dont. Lỗi hay gặp là dùng que vì nghĩ besoin là bổ ngữ trực tiếp."
+   },
+   {
+    "t": "chon",
+    "q": "Trong bài nghe Leçon 9, người phụ nữ ghét điều gì nhất ở khu phố?",
+    "o": [
+     "la pollution",
+     "le bruit",
+     "les voisins",
+     "le prix"
+    ],
+    "a": 1,
+    "fr": "Ce que je déteste, c'est le bruit.",
+    "vi": "Điều tôi ghét là tiếng ồn.",
+    "why": "Bài 3c: điều bà ấy không chịu được là le bruit."
+   },
+   {
+    "t": "chon",
+    "q": "Âm nào có trong maison, dont, sont, font?",
+    "o": [
+     "[ɔ]",
+     "[ɔ̃]",
+     "[ɑ̃]",
+     "[o]"
+    ],
+    "a": 1,
+    "fr": "maison, dont, sont, font",
+    "vi": "nhà, mà, là, làm",
+    "why": "-on cuối từ đọc mũi [ɔ̃], n không đọc. Nếu sau on là nguyên âm hoặc -onne (bonne) thì mất âm mũi."
+   },
+   {
+    "t": "viet",
+    "q": "Nối hai câu bằng dont: J'ai un voisin. Je me souviens bien de ce voisin.",
+    "a": [
+     "J'ai un voisin dont je me souviens bien."
+    ],
+    "fr": "J'ai un voisin dont je me souviens bien.",
+    "vi": "Tôi có một người hàng xóm mà tôi nhớ rõ.",
+    "why": "se souvenir de → dont thay cho de ce voisin."
+   },
+   {
+    "t": "viet",
+    "q": "Nối hai câu bằng où: J'habite dans un quartier. Il y a beaucoup de parcs dans ce quartier.",
+    "a": [
+     "J'habite dans un quartier où il y a beaucoup de parcs."
+    ],
+    "fr": "J'habite dans un quartier où il y a beaucoup de parcs.",
+    "vi": "Tôi sống ở một khu có nhiều công viên.",
+    "why": "dans ce quartier là nơi chốn → où."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch: Đó là thành phố nơi tôi sinh ra.",
+    "a": [
+     "C'est la ville où je suis né.",
+     "C'est la ville où je suis née."
+    ],
+    "fr": "C'est la ville où je suis né.",
+    "vi": "Đó là thành phố nơi tôi sinh ra.",
+    "why": "naître dans une ville → où. Naître chia passé composé với être: je suis né(e)."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch: Ngôi nhà tôi mơ ước có một khu vườn.",
+    "a": [
+     "La maison dont je rêve a un jardin."
+    ],
+    "fr": "La maison dont je rêve a un jardin.",
+    "vi": "Ngôi nhà tôi mơ ước có một khu vườn.",
+    "why": "rêver de → dont; mệnh đề quan hệ chen giữa chủ ngữ và động từ a."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.10",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Chọn: Le vélo est ___ rapide ___ la voiture en ville.",
+    "o": [
+     "plus … que",
+     "plus … de",
+     "le plus … que",
+     "autant … de"
+    ],
+    "a": 0,
+    "fr": "Le vélo est plus rapide que la voiture en ville.",
+    "vi": "Trong thành phố, xe đạp nhanh hơn ô tô.",
+    "why": "So sánh hơn với tính từ: plus + adj + que."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn: Il y a ___ pollution avec les vélos.",
+    "o": [
+     "moins",
+     "moins de",
+     "moins que",
+     "le moins"
+    ],
+    "a": 1,
+    "fr": "Il y a moins de pollution avec les vélos.",
+    "vi": "Với xe đạp thì ít ô nhiễm hơn.",
+    "why": "Trước danh từ dùng moins de, không có mạo từ sau de."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn: Ce restaurant est ___ que l'autre.",
+    "o": [
+     "plus bon",
+     "meilleur",
+     "mieux",
+     "plus bien"
+    ],
+    "a": 1,
+    "fr": "Ce restaurant est meilleur que l'autre.",
+    "vi": "Nhà hàng này ngon hơn nhà hàng kia.",
+    "why": "bon (tính từ) → meilleur. Mieux là so sánh của bien (trạng từ)."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn: Elle parle ___ français que moi.",
+    "o": [
+     "meilleur",
+     "mieux",
+     "plus bien",
+     "plus bon"
+    ],
+    "a": 1,
+    "fr": "Elle parle mieux français que moi.",
+    "vi": "Cô ấy nói tiếng Pháp giỏi hơn tôi.",
+    "why": "parler bien: bien là trạng từ → mieux."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn đại từ sở hữu: Ce n'est pas mon vélo, c'est ___ (của bạn, tu).",
+    "o": [
+     "le tien",
+     "la tienne",
+     "le tiens",
+     "ton"
+    ],
+    "a": 0,
+    "fr": "Ce n'est pas mon vélo, c'est le tien.",
+    "vi": "Đây không phải xe đạp của tôi, là của bạn.",
+    "why": "vélo giống đực số ít → le tien."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn đại từ sở hữu: J'ai oublié mes skis. Tu peux me prêter ___ ?",
+    "o": [
+     "le tien",
+     "les tiens",
+     "les tiennes",
+     "tes"
+    ],
+    "a": 1,
+    "fr": "Tu peux me prêter les tiens ?",
+    "vi": "Bạn cho tôi mượn đôi của bạn được không?",
+    "why": "skis giống đực số nhiều → les tiens."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn đại từ sở hữu: C'est la voiture de Paul ? Oui, c'est ___.",
+    "o": [
+     "le sien",
+     "la sienne",
+     "la sien",
+     "sa"
+    ],
+    "a": 1,
+    "fr": "Oui, c'est la sienne.",
+    "vi": "Ừ, là xe của anh ấy.",
+    "why": "Đại từ sở hữu hợp với vật (voiture giống cái), không theo người: la sienne."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn: Nos enfants sont à l'école. Et ___ ? (của họ)",
+    "o": [
+     "les leurs",
+     "les leur",
+     "leurs",
+     "les siens"
+    ],
+    "a": 0,
+    "fr": "Et les leurs ?",
+    "vi": "Còn con của họ?",
+    "why": "Nhiều chủ, nhiều vật → les leurs, có s."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch: Thành phố của tôi yên tĩnh hơn thành phố của bạn.",
+    "a": [
+     "Ma ville est plus calme que la tienne.",
+     "Ma ville est plus calme que la vôtre."
+    ],
+    "fr": "Ma ville est plus calme que la tienne.",
+    "vi": "Thành phố của tôi yên tĩnh hơn thành phố của bạn.",
+    "why": "plus calme que + đại từ sở hữu la tienne (ville giống cái) để khỏi lặp ta ville."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch: Phố này có số xe đạp bằng số ô tô.",
+    "a": [
+     "Il y a autant de vélos que de voitures dans cette rue.",
+     "Dans cette rue, il y a autant de vélos que de voitures."
+    ],
+    "fr": "Il y a autant de vélos que de voitures dans cette rue.",
+    "vi": "Phố này có số xe đạp bằng số ô tô.",
+    "why": "So sánh bằng với danh từ: autant de + nom + que de + nom."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch: Xe đạp tốt cho sức khỏe hơn.",
+    "a": [
+     "Le vélo est meilleur pour la santé."
+    ],
+    "fr": "Le vélo est meilleur pour la santé.",
+    "vi": "Xe đạp tốt cho sức khỏe hơn.",
+    "why": "bon pour la santé → meilleur pour la santé."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch: Đây là vé của tôi, còn đây là vé của anh ấy. (le ticket)",
+    "a": [
+     "Voici mon ticket et voici le sien.",
+     "Voici mon ticket, et voici le sien.",
+     "Voilà mon ticket et voilà le sien."
+    ],
+    "fr": "Voici mon ticket et voici le sien.",
+    "vi": "Đây là vé của tôi, còn đây là vé của anh ấy.",
+    "why": "ticket giống đực số ít, của anh ấy → le sien."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.11",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Chọn: C'est ___ grande qualité de cette ville.",
+    "o": [
+     "la plus",
+     "le plus",
+     "plus",
+     "la plus de"
+    ],
+    "a": 0,
+    "fr": "C'est la plus grande qualité de cette ville.",
+    "vi": "Đó là điểm mạnh lớn nhất của thành phố này.",
+    "why": "qualité giống cái → la plus grande."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn: C'est dans le sud qu'il y a ___ jours de pluie.",
+    "o": [
+     "le moins",
+     "le moins de",
+     "moins que",
+     "la moins de"
+    ],
+    "a": 1,
+    "fr": "C'est dans le sud qu'il y a le moins de jours de pluie.",
+    "vi": "Miền nam là nơi ít ngày mưa nhất.",
+    "why": "Trước danh từ: le moins de, luôn là le, không đổi theo giống."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn: Montpellier fait partie des villes ___ citées.",
+    "o": [
+     "plus",
+     "les plus",
+     "la plus",
+     "le plus"
+    ],
+    "a": 1,
+    "fr": "Montpellier fait partie des villes les plus citées.",
+    "vi": "Montpellier nằm trong số những thành phố được nhắc nhiều nhất.",
+    "why": "Tính từ đứng sau danh từ phải lặp mạo từ: des villes les plus citées."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn: C'est ___ restaurant de la ville.",
+    "o": [
+     "le plus bon",
+     "le meilleur",
+     "le mieux",
+     "la meilleure"
+    ],
+    "a": 1,
+    "fr": "C'est le meilleur restaurant de la ville.",
+    "vi": "Đó là nhà hàng ngon nhất thành phố.",
+    "why": "bon → le meilleur; restaurant giống đực."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn: C'est Léa qui danse ___.",
+    "o": [
+     "la meilleure",
+     "le mieux",
+     "la mieux",
+     "le meilleur"
+    ],
+    "a": 1,
+    "fr": "C'est Léa qui danse le mieux.",
+    "vi": "Léa là người nhảy đẹp nhất.",
+    "why": "Sau động từ danser là trạng từ bien → le mieux, không đổi theo giống."
+   },
+   {
+    "t": "chon",
+    "q": "Plus trong câu « Il faut plus parler » đọc thế nào?",
+    "o": [
+     "[ply]",
+     "[plys]",
+     "[plyz]",
+     "[plu]"
+    ],
+    "a": 1,
+    "fr": "Pour faire des progrès, il faut plus parler.",
+    "vi": "Muốn tiến bộ thì phải nói nhiều hơn.",
+    "why": "Plus nói số lượng nhiều hơn → đọc [plys]."
+   },
+   {
+    "t": "chon",
+    "q": "Plus trong câu « Il est plus âgé que toi » đọc thế nào?",
+    "o": [
+     "[ply]",
+     "[plys]",
+     "[plyz]",
+     "[plyt]"
+    ],
+    "a": 2,
+    "fr": "Il est plus âgé que toi.",
+    "vi": "Anh ấy lớn tuổi hơn bạn.",
+    "why": "So sánh tính chất trước nguyên âm â → nối âm bắt buộc [plyz]."
+   },
+   {
+    "t": "chon",
+    "q": "Benjamin nói điểm mạnh lớn nhất của Montpellier là gì?",
+    "o": [
+     "le soleil",
+     "la mer",
+     "le tramway và ít ô tô ở trung tâm",
+     "les restaurants"
+    ],
+    "a": 2,
+    "fr": "Il y a le tramway. Pour moi ça, c'est la plus grande qualité de cette ville.",
+    "vi": "Có tàu điện. Với tôi đó là điểm mạnh lớn nhất.",
+    "why": "Benjamin kể bãi đỗ xe quanh trung tâm, làn xe đạp, tàu điện rồi nói: c'est la plus grande qualité."
+   },
+   {
+    "t": "viet",
+    "q": "Nhấn mạnh bằng C'est … que: Il y a le plus de soleil à Marseille.",
+    "a": [
+     "C'est à Marseille qu'il y a le plus de soleil."
+    ],
+    "fr": "C'est à Marseille qu'il y a le plus de soleil.",
+    "vi": "Marseille là nơi nhiều nắng nhất.",
+    "why": "Đưa à Marseille vào C'est … qu'; que bỏ e trước il."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch: Đây là khách sạn rẻ nhất vùng.",
+    "a": [
+     "C'est l'hôtel le moins cher de la région.",
+     "Voici l'hôtel le moins cher de la région."
+    ],
+    "fr": "C'est l'hôtel le moins cher de la région.",
+    "vi": "Đây là khách sạn rẻ nhất vùng.",
+    "why": "cher đứng sau danh từ → l'hôtel le moins cher; phạm vi với de."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch: Chúng tôi đã phải lòng Montpellier.",
+    "a": [
+     "Nous sommes tombés amoureux de Montpellier.",
+     "On est tombés amoureux de Montpellier."
+    ],
+    "fr": "Nous sommes tombés amoureux de Montpellier.",
+    "vi": "Chúng tôi đã phải lòng Montpellier.",
+    "why": "tomber chia với être; tomber amoureux de + nơi/người."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch: Đó là món ăn ngon nhất thế giới. (la soupe)",
+    "a": [
+     "C'est la meilleure soupe du monde."
+    ],
+    "fr": "C'est la meilleure soupe du monde.",
+    "vi": "Đó là món súp ngon nhất thế giới.",
+    "why": "bonne → la meilleure; du monde = de + le monde."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.12",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Thành phố nào gần Paris nhất bằng tàu?",
+    "o": [
+     "Lyon",
+     "Toulouse",
+     "Lille",
+     "Marseille"
+    ],
+    "a": 2,
+    "fr": "C'est Lille qui est la plus proche de Paris en train.",
+    "vi": "Lille gần Paris nhất bằng tàu.",
+    "why": "Lille 1 giờ, Lyon 2 giờ, Toulouse 6 giờ."
+   },
+   {
+    "t": "chon",
+    "q": "Thành phố nào được gọi là thủ đô ẩm thực?",
+    "o": [
+     "Lille",
+     "Lyon",
+     "Toulouse",
+     "Montpellier"
+    ],
+    "a": 1,
+    "fr": "Lyon, la capitale de la gastronomie",
+    "vi": "Lyon, thủ đô ẩm thực",
+    "why": "Phiếu Lyon: thành phố Pháp có nhiều đầu bếp lớn nhất."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn: Lille et Toulouse ont ___ étudiants.",
+    "o": [
+     "autant de",
+     "autant d'",
+     "aussi",
+     "autant"
+    ],
+    "a": 1,
+    "fr": "Lille et Toulouse ont autant d'étudiants.",
+    "vi": "Lille và Toulouse có số sinh viên bằng nhau.",
+    "why": "autant de + nguyên âm → autant d'. Aussi chỉ đi với tính từ, trạng từ."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn: Votre ville est moins polluée que ___ où nous habitions avant.",
+    "o": [
+     "celle",
+     "celui",
+     "ceux",
+     "laquelle"
+    ],
+    "a": 0,
+    "fr": "Votre ville est moins polluée que celle où nous habitions avant.",
+    "vi": "Thành phố của ông bà ít ô nhiễm hơn thành phố chúng tôi ở trước đây.",
+    "why": "Thay cho la ville (giống cái số ít) → celle, theo sau là mệnh đề où."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn câu lịch sự để nói mong muốn với công ty bất động sản:",
+    "o": [
+     "Je veux un jardin.",
+     "J'aimerais avoir un jardin.",
+     "Donnez un jardin.",
+     "J'ai aimé un jardin."
+    ],
+    "a": 1,
+    "fr": "J'aimerais avoir un jardin.",
+    "vi": "Tôi muốn có một khu vườn.",
+    "why": "Conditionnel j'aimerais là cách nói mong muốn lịch sự (Leçon 7)."
+   },
+   {
+    "t": "chon",
+    "q": "Bà Durier: căn thứ nhất có vấn đề gì?",
+    "o": [
+     "Phố ồn",
+     "Đắt quá",
+     "Không có thang máy, ở tầng 4",
+     "Tối"
+    ],
+    "a": 2,
+    "fr": "Il n'y a pas d'ascenseur. Au quatrième étage, c'est un peu un problème.",
+    "vi": "Không có thang máy. Ở tầng bốn thì hơi có vấn đề.",
+    "why": "Căn 1 rộng, sáng, yên tĩnh nhưng phòng tắm nhỏ và không có thang máy."
+   },
+   {
+    "t": "chon",
+    "q": "Évaluation 1: cậu bé muốn làm gì khi lớn?",
+    "o": [
+     "diễn viên",
+     "ca sĩ",
+     "phát thanh viên",
+     "bác sĩ"
+    ],
+    "a": 1,
+    "fr": "Je ferai des chansons et je passerai toujours à la radio.",
+    "vi": "Cháu sẽ làm bài hát và lúc nào cũng lên đài.",
+    "why": "Làm bài hát và lên đài là làm ca sĩ, không phải dẫn chương trình."
+   },
+   {
+    "t": "chon",
+    "q": "Dimitri thật sự muốn sống ở đâu?",
+    "o": [
+     "Rome",
+     "Madrid",
+     "Lisbonne",
+     "Amsterdam"
+    ],
+    "a": 2,
+    "fr": "La ville où j'aimerais vraiment habiter, c'est Lisbonne.",
+    "vi": "Nơi tôi thật sự muốn sống là Lisbonne.",
+    "why": "Dimitri thích Rome, Madrid nói chung, nhưng nơi thật sự muốn ở là Lisbonne."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch: Anh chị tìm loại nhà nào?",
+    "a": [
+     "Quel type de logement recherchez-vous ?",
+     "Quel type de logement cherchez-vous ?",
+     "Quel type de logement est-ce que vous cherchez ?"
+    ],
+    "fr": "Quel type de logement recherchez-vous ?",
+    "vi": "Anh chị tìm loại nhà nào?",
+    "why": "Quel + nom, rồi đảo chủ ngữ: recherchez-vous."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch: Có nhiều tuyến tàu điện ngầm không?",
+    "a": [
+     "Y a-t-il beaucoup de lignes de métro ?",
+     "Il y a beaucoup de lignes de métro ?",
+     "Est-ce qu'il y a beaucoup de lignes de métro ?"
+    ],
+    "fr": "Y a-t-il beaucoup de lignes de métro ?",
+    "vi": "Có nhiều tuyến tàu điện ngầm không?",
+    "why": "Đảo il y a → y a-t-il, thêm -t- giữa hai nguyên âm."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch: Nếu là bạn, mình sẽ chọn ngôi nhà.",
+    "a": [
+     "À ta place, je choisirais la maison.",
+     "À ta place je choisirais la maison."
+    ],
+    "fr": "À ta place, je choisirais la maison.",
+    "vi": "Nếu là bạn, mình sẽ chọn ngôi nhà.",
+    "why": "À ta place + conditionnel để khuyên: je choisirais."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch: Tòa nhà mới có thang máy. (immeuble)",
+    "a": [
+     "L'immeuble neuf a un ascenseur.",
+     "C'est un immeuble neuf avec ascenseur.",
+     "Un immeuble neuf avec ascenseur."
+    ],
+    "fr": "C'est un immeuble neuf avec ascenseur.",
+    "vi": "Đó là một tòa nhà mới có thang máy.",
+    "why": "neuf = mới xây; immeuble giống đực → neuf."
+   }
+  ]
+ }
+]

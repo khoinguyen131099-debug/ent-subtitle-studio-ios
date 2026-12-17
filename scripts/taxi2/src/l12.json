@@ -1,0 +1,1231 @@
+{
+ "lesson": {
+  "id": "a2.lesson.12",
+  "tag": "Leçon 12 (Taxi 2!)",
+  "title_vi": "Leçon 12 (Taxi 2!): Chọn nơi sống",
+  "title_fr": "Leçon 12 : Choix de vie",
+  "minutes": 80,
+  "summary": "Ba thành phố lớn **Lille, Lyon, Toulouse** qua các phiếu giới thiệu: dân số, đi lại, khí hậu, kinh tế, sinh viên. Bạn so sánh chúng, vào vai khách thuê nhà ở **công ty bất động sản**, viết thư so sánh hai chỗ ở. Cuối bài là **Savoir-faire Unité 3** (thành phố châu Âu mơ ước, hai căn hộ của bà Durier) và **Évaluation 1** (bài nghe kiểu DELF).",
+  "goals": [
+   "Đọc hiểu phiếu giới thiệu một thành phố",
+   "So sánh ba thành phố bằng **plus, moins, autant, le plus, le moins**",
+   "Nói nhu cầu, mong muốn về chỗ ở: **Je cherche…, J'aimerais…, Je préférerais…**",
+   "Hỏi về một thành phố: **Quel est le climat ? Y a-t-il beaucoup de lignes de métro ?**",
+   "Viết thư so sánh hai chỗ ở",
+   "Ôn cả Unité 3 qua Savoir-faire và Évaluation 1"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen với bài học",
+    "say": [
+     "Bài này là bài **tổng hợp** của Unité 3: không có ngữ pháp mới, bạn dùng lại so sánh (Leçon 10), so sánh nhất (Leçon 11), **où / dont** (Leçon 9) và **conditionnel** (Leçon 7).",
+     "Ba thành phố: **Lille** (*le carrefour de l'Europe*, miền bắc), **Lyon** (*la capitale de la gastronomie*, đông nam), **Toulouse** (*la ville rose*, tây nam). Việc nhỏ đầu tiên: nói to ba biệt danh đó."
+    ],
+    "checklist": [
+     "Mình biết ba thành phố và biệt danh của chúng"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: thành phố",
+    "say": [
+     "Từ mới theo sách giáo viên: **l'accès** (đường đến), **un carrefour** (ngã tư, nơi giao nhau), **un cuisinier** (đầu bếp), **la chimie** (hóa chất), **une destination** (điểm đến), **la gastronomie** (ẩm thực), **l'informatique** (tin học), **une ligne** (tuyến), **la lumière** (ánh sáng), **maximal** (cao nhất), **la recherche** (nghiên cứu), **la santé** (y tế), **spatial** (vũ trụ, hàng không)."
+    ],
+    "words": [
+     {
+      "fr": "l'accès",
+      "vi": "đường đến, cách đến",
+      "note": "giống đực"
+     },
+     {
+      "fr": "un carrefour",
+      "vi": "ngã tư, nơi giao nhau"
+     },
+     {
+      "fr": "un cuisinier",
+      "vi": "đầu bếp"
+     },
+     {
+      "fr": "la chimie",
+      "vi": "hóa học, hóa chất"
+     },
+     {
+      "fr": "une destination",
+      "vi": "điểm đến (chuyến bay)"
+     },
+     {
+      "fr": "la gastronomie",
+      "vi": "ẩm thực"
+     },
+     {
+      "fr": "l'informatique",
+      "vi": "tin học",
+      "note": "giống cái"
+     },
+     {
+      "fr": "une ligne de métro",
+      "vi": "tuyến tàu điện ngầm"
+     },
+     {
+      "fr": "la lumière",
+      "vi": "ánh sáng",
+      "note": "la Fête des Lumières ở Lyon"
+     },
+     {
+      "fr": "maximal, maximale",
+      "vi": "cao nhất, tối đa"
+     },
+     {
+      "fr": "la recherche",
+      "vi": "nghiên cứu",
+      "note": "un institut de recherche"
+     },
+     {
+      "fr": "la santé",
+      "vi": "y tế, sức khỏe"
+     },
+     {
+      "fr": "spatial, spatiale",
+      "vi": "thuộc vũ trụ, hàng không vũ trụ"
+     },
+     {
+      "fr": "une entreprise",
+      "vi": "doanh nghiệp"
+     },
+     {
+      "fr": "une agence immobilière",
+      "vi": "công ty bất động sản"
+     },
+     {
+      "fr": "une salle de spectacles",
+      "vi": "nhà hát, phòng biểu diễn"
+     },
+     {
+      "fr": "autant de",
+      "vi": "nhiều bằng"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Đọc: Trois grandes villes",
+    "say": [
+     "**Bài 1**: tìm Lille, Lyon, Toulouse trên bản đồ nước Pháp (sách trang 10). **Bài 2**: mỗi phiếu có 7 mục đánh số. Đáp án của sách: **1** số dân (c), **2** đường đến (e), **3** đi lại trong thành phố (a), **4** khí hậu (g), **5** kinh tế (d), **6** đào tạo (f), **7** văn hóa (b).",
+     "Bảng dưới tóm các số liệu chính trong phiếu. Đọc kỹ, vì bài kế tiếp hỏi bạn thành phố nào."
+    ],
+    "table": {
+     "head": [
+      "",
+      "Lille",
+      "Lyon",
+      "Toulouse"
+     ],
+     "rows": [
+      [
+       "habitants",
+       "226 000",
+       "467 400",
+       "437 000"
+      ],
+      [
+       "accès",
+       "1 h de Paris en train, 35 min de Bruxelles",
+       "2 h de Paris en train",
+       "6 h de Paris en train, 1 h en avion"
+      ],
+      [
+       "aéroport",
+       "plus de 70 destinations",
+       "plus de 100 destinations",
+       "plus de 90 destinations"
+      ],
+      [
+       "transports",
+       "68 bus, 2 métro, 2 tramway",
+       "120 bus, 4 métro, 3 tramway",
+       "110 bus, 4 métro"
+      ],
+      [
+       "soleil / pluie",
+       "1 600 h / 687 mm",
+       "2 000 h / 825 mm",
+       "2 050 h / 655 mm"
+      ],
+      [
+       "juillet",
+       "22°",
+       "26°",
+       "28°"
+      ],
+      [
+       "économie",
+       "8 340 entreprises",
+       "santé et chimie",
+       "informatique, spatial (Airbus)"
+      ],
+      [
+       "étudiants",
+       "97 000",
+       "124 000",
+       "97 000"
+      ],
+      [
+       "culture",
+       "capitale européenne de la culture 2004",
+       "grands cuisiniers, Fête des Lumières",
+       "16 salles de spectacles, 40 cinémas"
+      ]
+     ]
+    },
+    "practice": {
+     "lesson": "a2.lesson.12",
+     "set": "b1"
+    }
+   },
+   {
+    "id": "s4",
+    "title": "Bài 2 của sách: Qu'avez-vous retenu ?",
+    "say": [
+     "Đọc lại bảng và nói câu đó là thành phố nào. Đáp án của sách: **a** Toulouse, **b** Lyon và Toulouse, **c** Lyon, **d** Lille, **e** Lyon, **f** Lille, **g** Lille và Toulouse, **h** Lille.",
+     "Chú ý cách so sánh bằng: **autant de** + danh từ (*autant d'étudiants, autant de lignes de métro*)."
+    ],
+    "lines": [
+     {
+      "who": "a",
+      "fr": "C'est la ville qui a le moins de pluie par an.",
+      "vi": "Thành phố ít mưa nhất trong năm. → Toulouse (655 mm)"
+     },
+     {
+      "who": "b",
+      "fr": "Ces villes ont autant de lignes de métro.",
+      "vi": "Hai thành phố có số tuyến tàu điện ngầm bằng nhau. → Lyon và Toulouse (4)"
+     },
+     {
+      "who": "c",
+      "fr": "Il y a plus d'habitants dans cette ville que dans les deux autres.",
+      "vi": "Thành phố này đông dân hơn hai thành phố kia. → Lyon"
+     },
+     {
+      "who": "d",
+      "fr": "C'est la ville qui est la plus proche de Paris en train.",
+      "vi": "Gần Paris nhất bằng tàu. → Lille"
+     },
+     {
+      "who": "e",
+      "fr": "C'est ici qu'il y a la meilleure cuisine en France.",
+      "vi": "Ở đây có món ăn ngon nhất nước Pháp. → Lyon"
+     },
+     {
+      "who": "f",
+      "fr": "Son aéroport propose moins de destinations que les deux autres.",
+      "vi": "Sân bay ít điểm đến hơn hai nơi kia. → Lille"
+     },
+     {
+      "who": "g",
+      "fr": "Ces deux villes ont autant d'étudiants.",
+      "vi": "Hai thành phố có số sinh viên bằng nhau. → Lille và Toulouse (97 000)"
+     },
+     {
+      "who": "h",
+      "fr": "Dans cette ville, l'été, il fait moins chaud que dans les deux autres villes.",
+      "vi": "Mùa hè ở đây ít nóng hơn hai nơi kia. → Lille (22°)"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.12",
+     "set": "b2"
+    }
+   },
+   {
+    "id": "s5",
+    "title": "Nói: À vous ! và À l'agence",
+    "say": [
+     "**Bài 3**: ngồi quán cà phê, ba người, mỗi người nói về thành phố của mình, hỏi hai người kia và so sánh.",
+     "**Bài 4**: bạn vừa đến Lyon, gặp giám đốc công ty bất động sản. Người giám đốc hỏi bạn tìm loại nhà nào, ở đâu; bạn hỏi lại về thành phố. Câu mẫu lấy từ sách giáo viên."
+    ],
+    "lines": [
+     {
+      "who": "Giám đốc",
+      "fr": "Quel type de logement recherchez-vous ?",
+      "vi": "Anh/chị tìm loại nhà nào?"
+     },
+     {
+      "who": "Bạn",
+      "fr": "Je cherche une maison. J'aimerais avoir deux salles de bains, un jardin et une terrasse.",
+      "vi": "Tôi tìm một ngôi nhà. Tôi muốn có hai phòng tắm, một khu vườn và một sân hiên."
+     },
+     {
+      "who": "Giám đốc",
+      "fr": "Dans quel quartier souhaiteriez-vous vivre ?",
+      "vi": "Anh/chị muốn sống ở khu nào?"
+     },
+     {
+      "who": "Bạn",
+      "fr": "J'aimerais habiter dans le centre-ville.",
+      "vi": "Tôi muốn ở trung tâm."
+     },
+     {
+      "who": "Giám đốc",
+      "fr": "Préférez-vous une maison ancienne ou neuve ?",
+      "vi": "Anh/chị thích nhà cũ hay nhà mới?"
+     },
+     {
+      "who": "Bạn",
+      "fr": "Je préférerais une maison neuve avec des chambres spacieuses et une grande cuisine.",
+      "vi": "Tôi thích nhà mới hơn, với các phòng ngủ rộng và một bếp lớn."
+     },
+     {
+      "who": "Giám đốc",
+      "fr": "Pourquoi souhaitez-vous quitter l'endroit où vous habitez actuellement ?",
+      "vi": "Vì sao anh/chị muốn rời chỗ đang ở?"
+     },
+     {
+      "who": "Bạn",
+      "fr": "Votre ville est moins polluée que celle où nous habitions avant. Il y a moins d'immeubles et plus d'arbres.",
+      "vi": "Thành phố của ông/bà ít ô nhiễm hơn nơi chúng tôi ở trước đây. Ít chung cư hơn và nhiều cây hơn."
+     },
+     {
+      "who": "Bạn",
+      "fr": "Y a-t-il beaucoup de lignes de métro ? Quel est le climat de Lyon ? Le centre-ville est-il très encombré ?",
+      "vi": "Có nhiều tuyến tàu điện ngầm không? Khí hậu Lyon thế nào? Trung tâm có đông đúc lắm không?"
+     }
+    ],
+    "checklist": [
+     "Mình nói được loại nhà mình tìm",
+     "Mình hỏi được ba câu về một thành phố"
+    ]
+   },
+   {
+    "id": "s6",
+    "title": "Viết: Un choix difficile",
+    "say": [
+     "**Bài 5**: một người bạn nhờ bạn tìm nhà ở Toulouse. Đọc hai rao vặt rồi viết thư so sánh hai chỗ, có thể nói ý kiến của mình. Sách để tự do; dưới đây là thư mẫu dựng từ đúng hai rao vặt.",
+     "**Centre-ville**: căn hộ 45 m², nhà mới, **trên một vũ trường**, tầng 5, phòng khách, phòng ngủ, bếp, phòng tắm, rất sáng, **460 €/tháng**. **Langlade**: cách trung tâm 5 km (xe buýt số 51), nhà cũ 80 m², khu yên tĩnh, phòng khách, salon, 3 phòng ngủ, bếp, phòng tắm, vườn, **345 €/tháng**."
+    ],
+    "lines": [
+     {
+      "who": "Lời chào",
+      "fr": "Salut Paul, j'ai trouvé deux logements pour toi.",
+      "vi": "Chào Paul, mình tìm được hai chỗ ở cho bạn."
+     },
+     {
+      "who": "Căn hộ trung tâm",
+      "fr": "Le premier est un appartement dans le centre-ville. Il est très clair, mais il est plus petit et plus cher que le deuxième, et il est au-dessus d'une discothèque !",
+      "vi": "Chỗ thứ nhất là căn hộ ở trung tâm. Rất sáng, nhưng nhỏ hơn và đắt hơn chỗ thứ hai, và nằm ngay trên một vũ trường!"
+     },
+     {
+      "who": "Nhà ở Langlade",
+      "fr": "Le deuxième est une maison ancienne à Langlade, à 5 km du centre. Elle est plus grande, moins chère, et il y a un jardin. Le quartier est plus calme.",
+      "vi": "Chỗ thứ hai là một ngôi nhà cũ ở Langlade, cách trung tâm 5 km. Rộng hơn, rẻ hơn, có vườn. Khu này yên tĩnh hơn."
+     },
+     {
+      "who": "Lời khuyên",
+      "fr": "À ta place, je choisirais la maison : c'est le logement le moins cher et le plus calme. Il y a un bus pour aller au centre. Bises !",
+      "vi": "Nếu là bạn, mình sẽ chọn ngôi nhà: rẻ nhất và yên tĩnh nhất. Có xe buýt vào trung tâm. Thơm má!"
+     }
+    ],
+    "checklist": [
+     "Mình viết được thư so sánh hai chỗ ở",
+     "Mình dùng được À ta place, je choisirais…"
+    ]
+   },
+   {
+    "id": "s7",
+    "title": "Savoir-faire 1: Londres, Madrid ou Stockholm ?",
+    "say": [
+     "Tạp chí **Voyage** hỏi độc giả: *Dans quelle ville d'Europe aimeriez-vous habiter ?* Đọc hai câu trả lời rồi viết câu của bạn theo mẫu.",
+     "Chú ý cấu trúc: **J'aimerais bien vivre à…** (conditionnel), **C'est plus calme que…** (so sánh), **la qualité de vie est meilleure** (bon → meilleur), **la ville où j'aimerais vraiment habiter, c'est…** (où + mise en relief)."
+    ],
+    "lines": [
+     {
+      "who": "Amsterdam",
+      "fr": "J'aimerais bien vivre à Amsterdam. C'est une ville magnifique et il y a une qualité de vie fantastique. Les habitants circulent beaucoup à vélo, alors c'est plus calme que beaucoup d'autres villes en Europe. Et puis il y a les musées ! J'adore la peinture.",
+      "vi": "Tôi rất muốn sống ở Amsterdam. Thành phố tuyệt đẹp, chất lượng sống tuyệt vời. Người dân đi xe đạp nhiều, nên yên tĩnh hơn nhiều thành phố khác ở châu Âu. Rồi còn các bảo tàng! Tôi mê hội họa."
+     },
+     {
+      "who": "Dimitri",
+      "fr": "Moi, j'adore les villes du sud comme Rome ou Madrid. Il fait plus chaud, la qualité de vie est meilleure en général. Mais la ville où j'aimerais vraiment habiter, c'est Lisbonne. Il y a des quartiers très beaux, très différents, c'est au bord de la mer et j'aime ses vieux tramways.",
+      "vi": "Tôi thì mê các thành phố phương nam như Rome hay Madrid. Ấm hơn, chất lượng sống nói chung tốt hơn. Nhưng nơi tôi thật sự muốn sống là Lisbonne. Có những khu phố rất đẹp, rất khác nhau, nằm bên biển và tôi thích những chiếc tàu điện cũ của nó."
+     },
+     {
+      "who": "Mẫu của bạn",
+      "fr": "J'aimerais bien vivre à Paris. C'est la ville la plus belle du monde ! Il y a plus de musées que dans ma ville et les transports sont meilleurs.",
+      "vi": "Tôi rất muốn sống ở Paris. Đó là thành phố đẹp nhất thế giới! Có nhiều bảo tàng hơn thành phố tôi và giao thông tốt hơn."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.12",
+     "set": "sf1"
+    }
+   },
+   {
+    "id": "s8",
+    "title": "Savoir-faire 2: Bienvenue !",
+    "say": [
+     "Mỗi năm tòa thị chính mời cư dân mới một ly để chào đón. Bạn làm ở tòa thị chính và trả lời câu hỏi của một cư dân mới về thành phố. Ví dụ dưới đây về Hà Nội."
+    ],
+    "lines": [
+     {
+      "who": "Cư dân mới",
+      "fr": "Quel est le quartier le plus agréable pour sortir le soir ?",
+      "vi": "Khu nào dễ chịu nhất để đi chơi buổi tối?"
+     },
+     {
+      "who": "Bạn",
+      "fr": "C'est autour du lac Hoàn Kiếm qu'il y a le plus de cafés et de restaurants.",
+      "vi": "Quanh hồ Hoàn Kiếm là nơi có nhiều quán cà phê và nhà hàng nhất."
+     },
+     {
+      "who": "Cư dân mới",
+      "fr": "Et pour aller au travail, le bus ou le métro ?",
+      "vi": "Còn đi làm thì xe buýt hay tàu điện?"
+     },
+     {
+      "who": "Bạn",
+      "fr": "Le métro est plus rapide, mais il y a moins de lignes que de lignes de bus.",
+      "vi": "Tàu điện nhanh hơn, nhưng ít tuyến hơn xe buýt."
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Savoir-faire 3: Cherche appartement",
+    "say": [
+     "Bà **Durier** vừa xem hai căn hộ ở Angers. Nghe và điền hai phiếu nhận xét của công ty **Agence du Parc**.",
+     "**Căn 1**: rộng, rất sáng, khu yên tĩnh; nhưng phòng tắm rất nhỏ, **không có thang máy**, ở tầng 4. **Căn 2**: nhỏ hơn, kém đẹp hơn, phố khá ồn; nhưng **rẻ hơn**, nhà **mới**, **có thang máy**, và với bà thang máy là quan trọng."
+    ],
+    "audios": [
+     {
+      "label": "Cherche appartement",
+      "audio": "a2/l12/c1-32.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Nhân viên",
+      "fr": "Alors Madame, qu'est-ce que vous pensez de ces deux appartements ?",
+      "vi": "Thưa bà, bà thấy hai căn hộ này thế nào?"
+     },
+     {
+      "who": "Mme Durier",
+      "fr": "Eh bien, euh… J'aime beaucoup le premier. Il est grand, très clair, dans un quartier calme mais la salle de bains est vraiment petite et il n'y a pas d'ascenseur. Au quatrième étage, c'est un peu un problème, non ?",
+      "vi": "À, tôi rất thích căn thứ nhất. Rộng, rất sáng, ở khu yên tĩnh, nhưng phòng tắm nhỏ thật và không có thang máy. Ở tầng bốn, hơi có vấn đề nhỉ?"
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "Et le deuxième ?",
+      "vi": "Còn căn thứ hai?"
+     },
+     {
+      "who": "Mme Durier",
+      "fr": "Ah, le deuxième est moins grand, moins joli et dans une rue assez bruyante. Mais il est moins cher. Et puis il est dans un immeuble neuf avec ascenseur. C'est important pour moi.",
+      "vi": "À, căn thứ hai nhỏ hơn, kém đẹp hơn và ở một con phố khá ồn. Nhưng nó rẻ hơn. Rồi nó ở trong một tòa nhà mới có thang máy. Điều đó quan trọng với tôi."
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "D'accord. Vous voulez les revoir peut-être ?",
+      "vi": "Vâng. Bà có muốn xem lại không?"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.12",
+     "set": "sf3"
+    }
+   },
+   {
+    "id": "au2",
+    "title": "Évaluation 1: nghe hiểu kiểu DELF",
+    "say": [
+     "Một đoạn phỏng vấn thật năm 1967: nhà văn **Marguerite Duras** hỏi một cậu bé về tương lai. Nghe hai lần rồi trả lời 6 câu.",
+     "Đáp án dựa theo lời cậu bé: **1** b (làm bài hát và lên đài: thành ca sĩ). **2** a (sẽ được chơi piano khi thuộc nốt). **3** b sai (đọc và viết quan trọng hơn). **4** a và c (mùa thu và mùa hè). **5** a đúng (*la même vie que maman et papa*). **6** c (bố hay đi xa: *voyager toujours comme mon père*)."
+    ],
+    "audios": [
+     {
+      "label": "Évaluation 1",
+      "audio": "a2/l12/c1-33.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Duras",
+      "fr": "Comment ce sera quand tu seras grand, toi, la vie ?",
+      "vi": "Khi lớn lên, cuộc sống của cháu sẽ thế nào?"
+     },
+     {
+      "who": "Cậu bé",
+      "fr": "Eh ben, je ferai des chansons et je passerai toujours à la radio. Et j'apprendrai à faire du violon.",
+      "vi": "Cháu sẽ làm bài hát và lúc nào cũng lên đài. Và cháu sẽ học chơi violon."
+     },
+     {
+      "who": "Cậu bé",
+      "fr": "Pour l'instant, comme je suis petit, tous les jeudis, je vais au solfège… Quand on saura tout par cœur, on aura le droit de jouer au piano.",
+      "vi": "Bây giờ vì cháu còn nhỏ, thứ Năm nào cháu cũng đi học nhạc lý… Khi thuộc hết, bọn cháu sẽ được chơi piano."
+     },
+     {
+      "who": "Duras",
+      "fr": "Qu'est-ce qui est le plus important : la musique ou bien savoir lire ?",
+      "vi": "Cái gì quan trọng nhất: âm nhạc hay biết đọc?"
+     },
+     {
+      "who": "Cậu bé",
+      "fr": "Savoir lire et écrire. La musique, j'aime beaucoup.",
+      "vi": "Biết đọc và viết. Âm nhạc thì cháu rất thích."
+     },
+     {
+      "who": "Cậu bé",
+      "fr": "C'est Noël. Et l'été. Et aussi j'aime beaucoup quand c'est l'automne parce qu'on mange des châtaignes devant le feu.",
+      "vi": "Là Giáng sinh. Và mùa hè. Cháu cũng rất thích mùa thu vì được ăn hạt dẻ bên bếp lửa."
+     },
+     {
+      "who": "Cậu bé",
+      "fr": "Je tâcherai la même vie que maman et papa… parce que, quand je serai grand, je voudrais voyager toujours comme mon père.",
+      "vi": "Cháu sẽ cố sống giống bố mẹ… vì khi lớn cháu muốn đi khắp nơi như bố."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.12",
+     "set": "ev"
+    }
+   },
+   {
+    "id": "s9",
+    "title": "Évaluation 1: nói và viết",
+    "say": [
+     "**Nói**: tự giới thiệu (gia đình, công việc, sở thích); kể việc thường làm và việc mới muốn làm; đóng vai người rời Paris về sống ở quê và nhà báo phỏng vấn.",
+     "**Viết** (60 đến 80 từ): trả lời thư của Julien hỏi Juan về căn hộ mới ở Grenoble, việc học và bạn bè. Thư mẫu dưới đây có đủ ý."
+    ],
+    "lines": [
+     {
+      "who": "Thư mẫu",
+      "fr": "Salut Julien, tout va bien à Grenoble ! Mon nouvel appartement est petit mais très clair, et il est dans un quartier calme, près de l'université. Les cours sont intéressants, surtout l'informatique. Je me suis déjà fait deux amis : Léa, qui habite au même étage, et Karim, avec qui je fais du ski le week-end. Tu viendrais me voir en février ? Grosses bises, Juan",
+      "vi": "Chào Julien, ở Grenoble mọi chuyện ổn! Căn hộ mới của mình nhỏ nhưng rất sáng, ở khu yên tĩnh gần trường. Các môn học hay, nhất là tin học. Mình đã có hai người bạn: Léa ở cùng tầng, và Karim, người mình đi trượt tuyết cùng cuối tuần. Tháng Hai bạn đến thăm mình chứ? Thơm má, Juan"
+     }
+    ],
+    "checklist": [
+     "Mình tự giới thiệu được trong một phút",
+     "Mình viết được thư 60 đến 80 từ về chỗ ở mới"
+    ]
+   },
+   {
+    "id": "s10",
+    "title": "Tổng kết Unité 3",
+    "say": [
+     "Unité 3 **Changement de vie** cho bạn: **où / dont** (Leçon 9), **so sánh** và **đại từ sở hữu** (Leçon 10), **so sánh nhất** và **C'est … que** (Leçon 11), và cách **nói về chỗ ở và thành phố** (Leçon 12).",
+     "Bấm **Bắt đầu tự luyện** ở trang tổng quan của bài để kiểm tra lại."
+    ],
+    "checklist": [
+     "Mình nói được thành phố nào nhiều nắng nhất, ít mưa nhất",
+     "Mình dùng được autant de, plus de, le moins de",
+     "Mình tả được một chỗ ở: rộng, sáng, yên tĩnh, có thang máy",
+     "Mình làm xong bài nghe Évaluation 1"
+    ]
+   }
+  ]
+ },
+ "grammar": [],
+ "exercises": [
+  {
+   "id": "a2.ex.l12.b1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "b1",
+   "demo": true,
+   "prompt_vi": "Mục số 3 của phiếu (lignes de bus, métro, tramway) thuộc rubrique nào? (viết bằng tiếng Pháp)",
+   "answers": [
+    "transports",
+    "les transports"
+   ],
+   "explain": "Đáp án của sách: **3 → a transports**."
+  },
+  {
+   "id": "a2.ex.l12.b1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "b1",
+   "prompt_vi": "Mục số 2 (à 2 heures de Paris en train, gare TGV, aéroport) là rubrique nào?",
+   "answers": [
+    "accès",
+    "l'accès"
+   ],
+   "explain": "**2 → e accès**: cách đến thành phố."
+  },
+  {
+   "id": "a2.ex.l12.b1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "b1",
+   "prompt_vi": "Mục số 4 (heures de soleil, mm de pluie, températures) là rubrique nào?",
+   "answers": [
+    "climat",
+    "le climat"
+   ],
+   "explain": "**4 → g climat**."
+  },
+  {
+   "id": "a2.ex.l12.b1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "b1",
+   "prompt_vi": "Mục số 6 (97 000 étudiants) là rubrique nào?",
+   "answers": [
+    "enseignement",
+    "l'enseignement"
+   ],
+   "explain": "**6 → f enseignement** (giáo dục, đào tạo)."
+  },
+  {
+   "id": "a2.ex.l12.b1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "b1",
+   "prompt_vi": "Mục số 5 (entreprises, santé et chimie) là rubrique nào?",
+   "answers": [
+    "économie",
+    "l'économie"
+   ],
+   "explain": "**5 → d économie**."
+  },
+  {
+   "id": "a2.ex.l12.b2.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "b2",
+   "demo": true,
+   "prompt_vi": "C'est la ville qui a le moins de pluie par an. Thành phố nào?",
+   "answers": [
+    "Toulouse"
+   ],
+   "explain": "Toulouse 655 mm, Lille 687, Lyon 825 → **Toulouse**."
+  },
+  {
+   "id": "a2.ex.l12.b2.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "b2",
+   "prompt_vi": "C'est la ville qui est la plus proche de Paris en train.",
+   "answers": [
+    "Lille"
+   ],
+   "explain": "Lille 1 giờ, Lyon 2 giờ, Toulouse 6 giờ → **Lille**."
+  },
+  {
+   "id": "a2.ex.l12.b2.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "b2",
+   "prompt_vi": "C'est ici qu'il y a la meilleure cuisine en France.",
+   "answers": [
+    "Lyon"
+   ],
+   "explain": "Lyon, *la capitale de la gastronomie*, nhiều đầu bếp lớn nhất → **Lyon**."
+  },
+  {
+   "id": "a2.ex.l12.b2.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "b2",
+   "prompt_vi": "Il y a plus d'habitants dans cette ville que dans les deux autres.",
+   "answers": [
+    "Lyon"
+   ],
+   "explain": "467 400 dân → **Lyon**."
+  },
+  {
+   "id": "a2.ex.l12.b2.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "b2",
+   "prompt_vi": "Điền: Lille et Toulouse ont ___ étudiants. (bằng nhau)",
+   "answers": [
+    "autant d'"
+   ],
+   "explain": "97 000 mỗi nơi → **autant d'**étudiants (autant de + nguyên âm → d')."
+  },
+  {
+   "id": "a2.ex.l12.b2.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "b2",
+   "prompt_vi": "Điền: L'aéroport de Lille propose ___ destinations que les deux autres.",
+   "answers": [
+    "moins de"
+   ],
+   "explain": "Lille hơn 70, ít hơn → **moins de** destinations."
+  },
+  {
+   "id": "a2.ex.l12.b2.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "b2",
+   "prompt_vi": "Đặt câu với C'est à … que: Toulouse, le plus d'heures de soleil.",
+   "answers": [
+    "C'est à Toulouse qu'il y a le plus d'heures de soleil."
+   ],
+   "explain": "2 050 giờ nắng → **C'est à Toulouse qu'il y a le plus d'heures de soleil.**"
+  },
+  {
+   "id": "a2.ex.l12.sf1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "sf1",
+   "demo": true,
+   "prompt_vi": "Viết theo mẫu: Tôi rất muốn sống ở Amsterdam.",
+   "answers": [
+    "J'aimerais bien vivre à Amsterdam.",
+    "J'aimerais bien habiter à Amsterdam."
+   ],
+   "explain": "**J'aimerais bien** + infinitif: mong muốn lịch sự (conditionnel)."
+  },
+  {
+   "id": "a2.ex.l12.sf1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "sf1",
+   "prompt_vi": "Dịch: Chất lượng sống tốt hơn.",
+   "answers": [
+    "La qualité de vie est meilleure."
+   ],
+   "wrong": {
+    "La qualité de vie est plus bonne.": {
+     "kind": "grammar",
+     "why": "bon so sánh hơn là meilleur, giống cái meilleure."
+    }
+   },
+   "explain": "bonne → **meilleure** (không nói plus bonne)."
+  },
+  {
+   "id": "a2.ex.l12.sf1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "sf1",
+   "prompt_vi": "Dịch: Nơi tôi thật sự muốn sống là Lisbonne.",
+   "answers": [
+    "La ville où j'aimerais vraiment habiter, c'est Lisbonne.",
+    "La ville où j'aimerais vraiment vivre, c'est Lisbonne."
+   ],
+   "explain": "**où** nối mệnh đề chỉ nơi chốn + **c'est** để nhấn mạnh."
+  },
+  {
+   "id": "a2.ex.l12.sf1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "sf1",
+   "prompt_vi": "Dịch: Ở đó yên tĩnh hơn nhiều thành phố khác.",
+   "answers": [
+    "C'est plus calme que beaucoup d'autres villes."
+   ],
+   "explain": "**plus + tính từ + que**."
+  },
+  {
+   "id": "a2.ex.l12.sf3.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "sf3",
+   "demo": true,
+   "prompt_vi": "Phiếu căn 1: Căn hộ ở tầng mấy? (viết bằng tiếng Pháp, dạng số thứ tự)",
+   "answers": [
+    "au quatrième étage",
+    "quatrième",
+    "4e",
+    "4e étage"
+   ],
+   "explain": "*Au quatrième étage, c'est un peu un problème.*"
+  },
+  {
+   "id": "a2.ex.l12.sf3.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "sf3",
+   "prompt_vi": "Căn 1 thiếu gì? Il n'y a pas d'___.",
+   "answers": [
+    "ascenseur"
+   ],
+   "explain": "*il n'y a pas d'ascenseur* (thang máy)."
+  },
+  {
+   "id": "a2.ex.l12.sf3.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "sf3",
+   "prompt_vi": "Căn 1: phòng nào rất nhỏ? La ___ est vraiment petite.",
+   "answers": [
+    "salle de bains"
+   ],
+   "explain": "*la salle de bains est vraiment petite*."
+  },
+  {
+   "id": "a2.ex.l12.sf3.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "sf3",
+   "prompt_vi": "Căn 2 ở con phố thế nào? une rue assez ___",
+   "answers": [
+    "bruyante"
+   ],
+   "explain": "*dans une rue assez bruyante* (khá ồn); rue giống cái → bruyant**e**."
+  },
+  {
+   "id": "a2.ex.l12.sf3.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "sf3",
+   "prompt_vi": "Căn 2 rẻ hơn hay đắt hơn căn 1? Il est ___ cher.",
+   "answers": [
+    "moins"
+   ],
+   "explain": "*Mais il est moins cher.*"
+  },
+  {
+   "id": "a2.ex.l12.sf3.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "sf3",
+   "prompt_vi": "Căn 2 ở trong loại tòa nhà nào? un immeuble ___ avec ascenseur",
+   "answers": [
+    "neuf"
+   ],
+   "explain": "*un immeuble neuf* (mới xây); immeuble giống đực → neuf."
+  },
+  {
+   "id": "a2.ex.l12.ev.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "ev",
+   "demo": true,
+   "prompt_vi": "Câu 1. Que veut faire l'enfant plus tard? a acteur, b chanteur, c animateur à la radio",
+   "answers": [
+    "b"
+   ],
+   "explain": "*je ferai des chansons et je passerai toujours à la radio*: làm bài hát và hát trên đài → **b devenir chanteur**."
+  },
+  {
+   "id": "a2.ex.l12.ev.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "ev",
+   "prompt_vi": "Câu 2. L'enfant: a va jouer du piano, b sait jouer du piano, c ne veut pas jouer du piano",
+   "answers": [
+    "a"
+   ],
+   "explain": "*quand on saura tout par cœur, on aura le droit de jouer au piano*: chưa biết chơi, sau này sẽ chơi → **a**."
+  },
+  {
+   "id": "a2.ex.l12.ev.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "ev",
+   "prompt_vi": "Câu 3. Pour l'enfant, la musique est plus importante que tout. a vrai, b faux, c cela n'est pas dit",
+   "answers": [
+    "b"
+   ],
+   "explain": "Quan trọng nhất là *savoir lire et écrire* → **b faux**."
+  },
+  {
+   "id": "a2.ex.l12.ev.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "ev",
+   "prompt_vi": "Câu 4. L'enfant aime particulièrement (2 réponses): a l'automne, b l'hiver, c l'été. Viết hai chữ cái, cách nhau bởi dấu phẩy.",
+   "answers": [
+    "a, c",
+    "a,c",
+    "a c",
+    "c, a",
+    "ac"
+   ],
+   "explain": "*Et l'été… j'aime beaucoup quand c'est l'automne* → **a và c**."
+  },
+  {
+   "id": "a2.ex.l12.ev.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "ev",
+   "prompt_vi": "Câu 5. L'enfant veut vivre la même vie que ses parents. a vrai, b faux, c cela n'est pas dit",
+   "answers": [
+    "a"
+   ],
+   "explain": "*je tâcherai la même vie que maman et papa* → **a vrai**."
+  },
+  {
+   "id": "a2.ex.l12.ev.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.12",
+   "set": "ev",
+   "prompt_vi": "Câu 6. Le père de l'enfant est: a à l'hôpital, b à la montagne, c souvent en voyage",
+   "answers": [
+    "c"
+   ],
+   "explain": "*je voudrais voyager toujours comme mon père* → **c souvent en voyage**."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.carrefour",
+   "fr": "carrefour",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "ngã tư, nơi giao nhau",
+   "example": {
+    "fr": "Lille, le carrefour de l'Europe",
+    "vi": "Lille, ngã tư của châu Âu"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L12"
+  },
+  {
+   "id": "a2.vocab.acces",
+   "fr": "accès",
+   "article": "l'",
+   "gender": "m",
+   "pos": "n",
+   "vi": "đường đến",
+   "example": {
+    "fr": "L'accès est facile en train.",
+    "vi": "Đi tàu đến rất dễ."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L12"
+  },
+  {
+   "id": "a2.vocab.cuisinier",
+   "fr": "cuisinier",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "đầu bếp",
+   "example": {
+    "fr": "Lyon a beaucoup de grands cuisiniers.",
+    "vi": "Lyon có nhiều đầu bếp lớn."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L12"
+  },
+  {
+   "id": "a2.vocab.gastronomie",
+   "fr": "gastronomie",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "ẩm thực",
+   "example": {
+    "fr": "Lyon, capitale de la gastronomie",
+    "vi": "Lyon, thủ đô ẩm thực"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L12"
+  },
+  {
+   "id": "a2.vocab.destination",
+   "fr": "destination",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "điểm đến",
+   "example": {
+    "fr": "L'aéroport propose plus de 90 destinations.",
+    "vi": "Sân bay có hơn 90 điểm đến."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L12"
+  },
+  {
+   "id": "a2.vocab.informatique",
+   "fr": "informatique",
+   "article": "l'",
+   "gender": "f",
+   "pos": "n",
+   "vi": "tin học",
+   "example": {
+    "fr": "des entreprises d'informatique",
+    "vi": "các công ty tin học"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L12"
+  },
+  {
+   "id": "a2.vocab.recherche",
+   "fr": "recherche",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "nghiên cứu",
+   "example": {
+    "fr": "un institut de recherche",
+    "vi": "một viện nghiên cứu"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L12"
+  },
+  {
+   "id": "a2.vocab.sante",
+   "fr": "santé",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "sức khỏe, y tế",
+   "example": {
+    "fr": "La santé est une activité importante à Lyon.",
+    "vi": "Y tế là một ngành quan trọng ở Lyon."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L12"
+  },
+  {
+   "id": "a2.vocab.lumiere",
+   "fr": "lumière",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "ánh sáng",
+   "example": {
+    "fr": "la Fête des Lumières",
+    "vi": "Lễ hội Ánh sáng"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L12"
+  },
+  {
+   "id": "a2.vocab.ascenseur",
+   "fr": "ascenseur",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "thang máy",
+   "example": {
+    "fr": "un immeuble neuf avec ascenseur",
+    "vi": "một tòa nhà mới có thang máy"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L12"
+  },
+  {
+   "id": "a2.vocab.bruyant",
+   "fr": "bruyant",
+   "pos": "adj",
+   "vi": "ồn ào",
+   "example": {
+    "fr": "une rue assez bruyante",
+    "vi": "một con phố khá ồn"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L12"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.circuler",
+   "inf": "circuler",
+   "vi": "đi lại, lưu thông",
+   "examples": {
+    "present": {
+     "fr": "Les habitants circulent à vélo.",
+     "vi": "Người dân đi lại bằng xe đạp."
+    },
+    "futur_proche": {
+     "fr": "On va circuler en tramway.",
+     "vi": "Chúng ta sẽ đi tàu điện."
+    },
+    "passe_compose": {
+     "fr": "Nous avons circulé toute la journée.",
+     "vi": "Chúng tôi đã đi lại cả ngày."
+    },
+    "imparfait": {
+     "fr": "Avant, les voitures circulaient dans le centre.",
+     "vi": "Trước đây ô tô chạy trong trung tâm."
+    },
+    "futur_simple": {
+     "fr": "Les bus circuleront la nuit.",
+     "vi": "Xe buýt sẽ chạy ban đêm."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "circule",
+     "tu": "circules",
+     "il": "circule",
+     "nous": "circulons",
+     "vous": "circulez",
+     "ils": "circulent"
+    },
+    "passe_compose": {
+     "je": "ai circulé",
+     "tu": "as circulé",
+     "il": "a circulé",
+     "nous": "avons circulé",
+     "vous": "avez circulé",
+     "ils": "ont circulé"
+    },
+    "imparfait": {
+     "je": "circulais",
+     "tu": "circulais",
+     "il": "circulait",
+     "nous": "circulions",
+     "vous": "circuliez",
+     "ils": "circulaient"
+    },
+    "futur_simple": {
+     "je": "circulerai",
+     "tu": "circuleras",
+     "il": "circulera",
+     "nous": "circulerons",
+     "vous": "circulerez",
+     "ils": "circuleront"
+    },
+    "futur_proche": {
+     "je": "vais circuler",
+     "tu": "vas circuler",
+     "il": "va circuler",
+     "nous": "allons circuler",
+     "vous": "allez circuler",
+     "ils": "vont circuler"
+    }
+   },
+   "pp": "circulé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.revoir",
+   "inf": "revoir",
+   "vi": "xem lại, gặp lại",
+   "examples": {
+    "present": {
+     "fr": "Je revois cet appartement demain.",
+     "vi": "Mai tôi xem lại căn hộ này."
+    },
+    "futur_proche": {
+     "fr": "Vous allez les revoir ?",
+     "vi": "Bà sẽ xem lại chúng chứ?"
+    },
+    "passe_compose": {
+     "fr": "Elle a revu ses amis à Lyon.",
+     "vi": "Cô ấy đã gặp lại bạn ở Lyon."
+    },
+    "imparfait": {
+     "fr": "Il revoyait souvent ce film.",
+     "vi": "Anh ấy hay xem lại bộ phim đó."
+    },
+    "futur_simple": {
+     "fr": "Nous nous reverrons bientôt.",
+     "vi": "Chúng ta sẽ sớm gặp lại."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "revois",
+     "tu": "revois",
+     "il": "revoit",
+     "nous": "revoyons",
+     "vous": "revoyez",
+     "ils": "revoient"
+    },
+    "passe_compose": {
+     "je": "ai revu",
+     "tu": "as revu",
+     "il": "a revu",
+     "nous": "avons revu",
+     "vous": "avez revu",
+     "ils": "ont revu"
+    },
+    "imparfait": {
+     "je": "revoyais",
+     "tu": "revoyais",
+     "il": "revoyait",
+     "nous": "revoyions",
+     "vous": "revoyiez",
+     "ils": "revoyaient"
+    },
+    "futur_simple": {
+     "je": "reverrai",
+     "tu": "reverras",
+     "il": "reverra",
+     "nous": "reverrons",
+     "vous": "reverrez",
+     "ils": "reverront"
+    },
+    "futur_proche": {
+     "je": "vais revoir",
+     "tu": "vas revoir",
+     "il": "va revoir",
+     "nous": "allons revoir",
+     "vous": "allez revoir",
+     "ils": "vont revoir"
+    }
+   },
+   "pp": "revu",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.souhaiter",
+   "inf": "souhaiter",
+   "vi": "mong muốn, chúc",
+   "examples": {
+    "present": {
+     "fr": "Je souhaite habiter près du centre.",
+     "vi": "Tôi mong ở gần trung tâm."
+    },
+    "futur_proche": {
+     "fr": "On va vous souhaiter la bienvenue.",
+     "vi": "Chúng tôi sẽ chào mừng anh chị."
+    },
+    "passe_compose": {
+     "fr": "Ils nous ont souhaité bonne chance.",
+     "vi": "Họ đã chúc chúng tôi may mắn."
+    },
+    "imparfait": {
+     "fr": "Elle souhaitait changer de vie.",
+     "vi": "Cô ấy mong đổi đời."
+    },
+    "futur_simple": {
+     "fr": "Je te souhaiterai bonne chance avant l'examen.",
+     "vi": "Tôi sẽ chúc bạn may mắn trước kỳ thi."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "souhaite",
+     "tu": "souhaites",
+     "il": "souhaite",
+     "nous": "souhaitons",
+     "vous": "souhaitez",
+     "ils": "souhaitent"
+    },
+    "passe_compose": {
+     "je": "ai souhaité",
+     "tu": "as souhaité",
+     "il": "a souhaité",
+     "nous": "avons souhaité",
+     "vous": "avez souhaité",
+     "ils": "ont souhaité"
+    },
+    "imparfait": {
+     "je": "souhaitais",
+     "tu": "souhaitais",
+     "il": "souhaitait",
+     "nous": "souhaitions",
+     "vous": "souhaitiez",
+     "ils": "souhaitaient"
+    },
+    "futur_simple": {
+     "je": "souhaiterai",
+     "tu": "souhaiteras",
+     "il": "souhaitera",
+     "nous": "souhaiterons",
+     "vous": "souhaiterez",
+     "ils": "souhaiteront"
+    },
+    "futur_proche": {
+     "je": "vais souhaiter",
+     "tu": "vas souhaiter",
+     "il": "va souhaiter",
+     "nous": "allons souhaiter",
+     "vous": "allez souhaiter",
+     "ils": "vont souhaiter"
+    }
+   },
+   "pp": "souhaité",
+   "aux": "avoir"
+  }
+ ]
+}

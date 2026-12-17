@@ -1,0 +1,1078 @@
+{
+ "lesson": {
+  "id": "a2.lesson.11",
+  "tag": "Leçon 11 (Taxi 2!)",
+  "title_vi": "Leçon 11 (Taxi 2!): Hướng về nắng",
+  "title_fr": "Leçon 11 : Destination soleil",
+  "minutes": 70,
+  "summary": "Quảng cáo thành phố **Montpellier**, miền nam nước Pháp: *la ville où le soleil ne se couche jamais*. **Benjamin và Natacha** rời Valenciennes ở miền bắc để về đây sống, và kể vì sao. Học **so sánh nhất** (le plus, la moins, le meilleur), cách nhấn mạnh **C'est … que / qui**, và khi nào đọc **plus** là [plys], [ply] hay [plyz].",
+  "goals": [
+   "Tả và hiểu một quảng cáo du lịch, một khẩu hiệu thành phố",
+   "Nghe hiểu lý do một gia đình chuyển nhà: khí hậu, môi trường, công việc",
+   "Dùng so sánh nhất: **la plus grande qualité, le moins de jours de pluie**",
+   "Dùng **le meilleur, le mieux** đúng chỗ",
+   "Nhấn mạnh bằng **C'est à Bastia qu'il y a…**",
+   "Đọc đúng **plus**: [plys] khi nói số lượng nhiều hơn, [ply] / [plyz] khi so sánh tính chất hoặc phủ định"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen với bài học",
+    "say": [
+     "**Montpellier** cách Paris 753 km về phía nam, thủ phủ tỉnh Hérault, khoảng 250 000 dân, rất nhiều sinh viên. Người Pháp hay nhắc đến nó khi được hỏi *muốn sống ở đâu*.",
+     "Việc nhỏ đầu tiên: nói to khẩu hiệu **Montpellier, la ville où le soleil ne se couche jamais** (thành phố nơi mặt trời không bao giờ lặn). Bạn thấy **où** của Leçon 9 rồi đấy."
+    ],
+    "checklist": [
+     "Mình biết bài này về Montpellier và so sánh nhất"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: thành phố và đời sống",
+    "say": [
+     "Từ mới theo sách giáo viên: **le climat** (khí hậu), **l'environnement** (môi trường), **le moral** (tinh thần, *bon pour le moral* = làm vui người), **le tramway** (tàu điện), **une piste cyclable** (làn xe đạp), **tomber amoureux de** (phải lòng), **citer** (nhắc tên), **se coucher** (lặn, đi ngủ).",
+     "Kèm theo vài từ để so sánh vùng miền: **le chômage, les jours de pluie, les heures de soleil, les habitants**."
+    ],
+    "words": [
+     {
+      "fr": "le climat",
+      "vi": "khí hậu"
+     },
+     {
+      "fr": "l'environnement",
+      "vi": "môi trường",
+      "note": "giống đực"
+     },
+     {
+      "fr": "le moral",
+      "vi": "tinh thần",
+      "note": "c'est bon pour le moral"
+     },
+     {
+      "fr": "le tramway",
+      "vi": "tàu điện mặt đất"
+     },
+     {
+      "fr": "une piste cyclable",
+      "vi": "làn xe đạp"
+     },
+     {
+      "fr": "un parking",
+      "vi": "bãi đỗ xe"
+     },
+     {
+      "fr": "tomber amoureux de",
+      "vi": "phải lòng"
+     },
+     {
+      "fr": "s'installer",
+      "vi": "đến ở, định cư"
+     },
+     {
+      "fr": "citer",
+      "vi": "nhắc tên, trích dẫn"
+     },
+     {
+      "fr": "le soleil se couche",
+      "vi": "mặt trời lặn"
+     },
+     {
+      "fr": "un slogan",
+      "vi": "khẩu hiệu"
+     },
+     {
+      "fr": "une publicité",
+      "vi": "quảng cáo"
+     },
+     {
+      "fr": "faire partie de",
+      "vi": "thuộc về, nằm trong"
+     },
+     {
+      "fr": "avoir la chance de",
+      "vi": "có may mắn được"
+     },
+     {
+      "fr": "la qualité",
+      "vi": "phẩm chất, điểm mạnh"
+     },
+     {
+      "fr": "le lieu de vie",
+      "vi": "nơi sống"
+     },
+     {
+      "fr": "magnifique",
+      "vi": "tuyệt đẹp"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Xem: hai quảng cáo Montpellier",
+    "say": [
+     "**Bài 1**: tả hai bức ảnh. Theo sách giáo viên: ảnh 1 là một cặp nhảy trong vũ trường, sau lưng nhiều thanh niên quanh quầy bar, màu cam, đỏ, vàng gợi mặt trời. Ảnh 2 là ba cô gái tươi cười dạo phố, cửa hàng nhiều màu, trời xanh. Cả hai là **quảng cáo** cho Montpellier.",
+     "**Bài 2a**: hai khẩu hiệu **« Montpellier, la ville où le soleil ne se couche jamais »** và **« Montpellier, mille et une vies »**. Nghĩa: ở Montpellier người ta sống cả ngày lẫn đêm, lúc nào cũng có ánh sáng và hoạt động. **Bài 2b**: gợi ý của sách: *Montpellier, la ville où rien ne s'arrête.*"
+    ],
+    "lines": [
+     {
+      "who": "Slogan 1",
+      "fr": "Montpellier, la ville où le soleil ne se couche jamais.",
+      "vi": "Montpellier, thành phố nơi mặt trời không bao giờ lặn."
+     },
+     {
+      "who": "Slogan 2",
+      "fr": "Montpellier, mille et une vies.",
+      "vi": "Montpellier, một nghìn lẻ một cuộc sống."
+     },
+     {
+      "who": "Gợi ý",
+      "fr": "Pour moi, Montpellier est une ville jeune et dynamique où la vie ne s'arrête pas la nuit.",
+      "vi": "Với tôi, Montpellier là một thành phố trẻ và năng động, nơi cuộc sống không ngừng lại vào ban đêm."
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: Interview, Benjamin và Natacha",
+    "say": [
+     "**Bài 2.1**: người được phỏng vấn là một **cặp vợ chồng**, Benjamin và Natacha, rời Valenciennes (miền bắc) về Montpellier hồi tháng 12 với **hai con gái**.",
+     "**Bài 2.2**: **a** một cặp vợ chồng có hai con; **b** ở một **ngôi nhà gần trung tâm**; **c** cả hai làm ở **tòa thị chính Montpellier**; **d** chọn Montpellier vì thành phố **tuyệt đẹp**, vì **khí hậu** và **chất lượng môi trường**: trung tâm ít ô tô, có bãi đỗ xe quanh trung tâm, làn xe đạp và **tàu điện**.",
+     "**Bài 2.3**: **a** C'est **la plus grande qualité** de cette ville. **b** C'est dans le sud qu'il y a **le moins de jours de pluie**. **c** Montpellier fait partie **des villes les plus citées**."
+    ],
+    "audios": [
+     {
+      "label": "Interview",
+      "audio": "a2/l11/c1-30.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Dẫn",
+      "fr": "En décembre dernier, Benjamin et Natacha ont quitté Valenciennes pour s'installer dans le sud de la France, à Montpellier. Ils racontent pourquoi ils ont choisi cette ville pour s'installer avec leurs deux filles.",
+      "vi": "Tháng 12 vừa rồi, Benjamin và Natacha rời Valenciennes để về sống ở miền nam nước Pháp, tại Montpellier. Họ kể vì sao chọn thành phố này để định cư cùng hai con gái."
+     },
+     {
+      "who": "Natacha",
+      "fr": "Eh ben, nous sommes venus en vacances dans la région l'année dernière et nous sommes tombés amoureux de Montpellier. D'abord, parce que c'est une ville magnifique, bien sûr, mais aussi pour le climat et pour la qualité de l'environnement.",
+      "vi": "Năm ngoái chúng tôi đi nghỉ ở vùng này và phải lòng Montpellier. Trước hết vì đây là một thành phố tuyệt đẹp, dĩ nhiên, nhưng cũng vì khí hậu và chất lượng môi trường."
+     },
+     {
+      "who": "Benjamin",
+      "fr": "Oui voilà, oui c'est ça. Par exemple, quand vous allez dans le centre-ville, ici, il n'y a pas beaucoup de voitures. La ville a réalisé des parkings autour du centre, des pistes cyclables. Ah ! et puis bien sûr, il y a le tramway. Pour moi ça, c'est la plus grande qualité de cette ville.",
+      "vi": "Đúng thế. Ví dụ, khi vào trung tâm ở đây, không có nhiều ô tô. Thành phố làm bãi đỗ xe quanh trung tâm, làm làn xe đạp. À, và dĩ nhiên có tàu điện. Với tôi, đó là điểm mạnh lớn nhất của thành phố này."
+     },
+     {
+      "who": "Natacha",
+      "fr": "Ah oui, ici, il y a moins de pollution, plus de soleil, c'est bon pour le moral.",
+      "vi": "Đúng, ở đây ít ô nhiễm hơn, nhiều nắng hơn, tốt cho tinh thần."
+     },
+     {
+      "who": "Benjamin",
+      "fr": "Ça, c'est vrai. Et puis c'est dans le sud qu'il y a le moins de jours de pluie, non ?",
+      "vi": "Đúng thế. Mà miền nam là nơi ít ngày mưa nhất, phải không?"
+     },
+     {
+      "who": "Natacha",
+      "fr": "On travaille tous les deux à la Mairie de Montpellier. Et on a trouvé une maison pas loin du centre.",
+      "vi": "Hai chúng tôi đều làm ở tòa thị chính Montpellier. Và chúng tôi tìm được một ngôi nhà không xa trung tâm."
+     },
+     {
+      "who": "Benjamin",
+      "fr": "Oui, nous, nous avons la chance de pouvoir choisir le lieu où nous vivons. Mais ce n'est pas possible pour tout le monde.",
+      "vi": "Vâng, chúng tôi có may mắn được chọn nơi mình sống. Nhưng không phải ai cũng làm được thế."
+     },
+     {
+      "who": "Natacha",
+      "fr": "Ah non, et puis, quand on demande aux Français où ils aimeraient habiter, Montpellier fait partie des villes les plus citées.",
+      "vi": "Đúng, mà khi hỏi người Pháp họ muốn sống ở đâu, Montpellier nằm trong số những thành phố được nhắc đến nhiều nhất."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Ngữ pháp: so sánh nhất",
+    "say": [
+     "**le / la / les + plus / moins + tính từ**: *la plus grande qualité*. **le plus de / le moins de + danh từ**: *le moins de jours de pluie*.",
+     "Bất quy tắc: **bon → le meilleur**, **bien → le mieux**. Mở chủ đề để xem vị trí của so sánh nhất (trước hay sau danh từ) và vế **de** sau nó."
+    ],
+    "grammar": "a2.grammar.superlatif"
+   },
+   {
+    "id": "s5",
+    "title": "Luyện tập: so sánh nhất",
+    "practice": {
+     "grammar": "a2.grammar.superlatif"
+    },
+    "say": [
+     "Xem hai ví dụ mẫu rồi làm. Ba câu hỏi: tính từ hay danh từ? giống và số nào? tính từ đứng trước hay sau danh từ?"
+    ]
+   },
+   {
+    "id": "s6",
+    "title": "Bài 3 của sách: Mais où aller vivre ?",
+    "say": [
+     "Đọc bảng so sánh các vùng và đặt câu với **C'est à / en … qu'il y a le plus / le moins de …**. Đáp án của sách: nắng nhiều nhất **Marseille**, ít nhất **Nancy**; mưa nhiều nhất **Brest**, ít nhất **Bastia**; đông dân nhất **Île-de-France**, ít nhất **Corse**; thất nghiệp nhiều nhất **Aquitaine**, ít nhất **Alsace**.",
+     "Chú ý: thành phố dùng **à** (à Marseille), vùng giống cái dùng **en** (en Corse, en Alsace)."
+    ],
+    "table": {
+     "head": [
+      "",
+      "le plus",
+      "le moins"
+     ],
+     "rows": [
+      [
+       "heures de soleil",
+       "à Marseille",
+       "à Nancy"
+      ],
+      [
+       "jours de pluie",
+       "à Brest",
+       "à Bastia"
+      ],
+      [
+       "habitants",
+       "en Île-de-France",
+       "en Corse"
+      ],
+      [
+       "chômage",
+       "en Aquitaine",
+       "en Alsace"
+      ]
+     ]
+    },
+    "practice": {
+     "lesson": "a2.lesson.11",
+     "set": "b3"
+    }
+   },
+   {
+    "id": "s7",
+    "title": "Bài 4 của sách: Qu'en pensez-vous ?",
+    "say": [
+     "So sánh hai khách sạn gần Montpellier, **Le Castel Rocca** và **L'Olivier**, dùng cả so sánh hơn và so sánh nhất. Theo sách giáo viên, Castel Rocca có **nhiều phòng hơn** và **đắt hơn**; L'Olivier **ít phòng hơn**, **rẻ hơn**.",
+     "Câu gợi ý của sách: *C'est au Castel Rocca qu'il y a le plus de chambres. Les prix de L'Olivier sont moins chers que ceux du Castel Rocca. Le plus cher, c'est le Castel Rocca. Le moins cher, c'est L'Olivier.* Chú ý **ceux du**: đại từ chỉ định của Leçon 5."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.11",
+     "set": "b4"
+    }
+   },
+   {
+    "id": "s8",
+    "title": "Nói: Votre lieu de vie idéal, Bienvenue chez moi !",
+    "say": [
+     "**Bài 5**: ngoài thành phố của bạn, bạn muốn sống ở thành phố nào? Vì sao? **Bài 6**: thuyết phục một nhóm người Pháp (cả lớp) đến sống ở vùng, thành phố hay làng của bạn. Họ đặt câu hỏi, bạn trả lời bằng so sánh và so sánh nhất. Đoạn mẫu dựa theo gợi ý của sách giáo viên."
+    ],
+    "lines": [
+     {
+      "who": "Mẫu bài 5",
+      "fr": "J'aimerais bien vivre au bord de la mer, dans un petit village. Je travaillerais dans un petit hôtel et pendant mes loisirs, je pourrais faire de la natation, du bateau… Le rêve !",
+      "vi": "Tôi rất muốn sống bên bờ biển, trong một làng nhỏ. Tôi sẽ làm ở một khách sạn nhỏ và lúc rảnh có thể bơi, đi thuyền… Mơ ước đấy!"
+     },
+     {
+      "who": "Người Pháp",
+      "fr": "Pourquoi est-ce que nous viendrions nous installer dans ta région ?",
+      "vi": "Tại sao chúng tôi lại đến sống ở vùng của bạn?"
+     },
+     {
+      "who": "Bạn",
+      "fr": "Parce que l'air est plus agréable que chez vous : il y a beaucoup moins de pollution !",
+      "vi": "Vì không khí dễ chịu hơn chỗ các bạn: ít ô nhiễm hơn nhiều!"
+     },
+     {
+      "who": "Người Pháp",
+      "fr": "Oui, mais nous, on aime vivre en France !",
+      "vi": "Ừ, nhưng chúng tôi thích sống ở Pháp!"
+     },
+     {
+      "who": "Bạn",
+      "fr": "Hanoï, c'est la ville la plus vivante du pays, et c'est ici qu'on mange la meilleure soupe du monde !",
+      "vi": "Hà Nội là thành phố sôi động nhất nước, và ở đây có món phở ngon nhất thế giới!"
+     }
+    ],
+    "checklist": [
+     "Mình nói được thành phố mình muốn sống và lý do",
+     "Mình thuyết phục được bằng so sánh nhất"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Nghe: Prononcez, il en faut plus ou il n'en faut plus ?",
+    "say": [
+     "**Bài 1**: nghe và xếp câu theo cách đọc **plus**. Đáp án của sách: **[plys]**: a, g, h. **[ply] hoặc [plyz]**: b, c, d, e, f, i.",
+     "**Bài 2**, quy tắc: đọc **[plys]** (có s) khi nói **số lượng nhiều hơn**: *plus de soleil, il faut plus parler, toujours plus, plus écouter*. Đọc **[ply]** khi so sánh **tính chất** trước phụ âm (*plus grand, plus petit*), **[plyz]** trước nguyên âm (nối âm bắt buộc: *la plus aimée, plus âgé*). Phủ định **ne… plus** cũng đọc [ply], hoặc [plyz] nếu nối âm (*plus envie, plus en faire*)."
+    ],
+    "audios": [
+     {
+      "label": "Il en faut plus ?",
+      "audio": "a2/l11/c1-31.mp3"
+     }
+    ],
+    "table": {
+     "head": [
+      "Câu",
+      "Cách đọc plus",
+      "Vì sao"
+     ],
+     "rows": [
+      [
+       "a Pour faire des progrès, il faut plus parler.",
+       "[plys]",
+       "số lượng: nói nhiều hơn"
+      ],
+      [
+       "b C'est la plus grande qualité de cette ville.",
+       "[ply]",
+       "so sánh tính chất, trước phụ âm"
+      ],
+      [
+       "c C'est la ville la plus aimée.",
+       "[plyz]",
+       "tính chất, trước nguyên âm"
+      ],
+      [
+       "d Il ne faut plus aller dans ce restaurant.",
+       "[ply] / [plyz]",
+       "phủ định ne… plus"
+      ],
+      [
+       "e Je ne veux plus entendre de bruit.",
+       "[ply] / [plyz]",
+       "phủ định"
+      ],
+      [
+       "f Il est plus petit que Martin.",
+       "[ply]",
+       "tính chất, trước phụ âm"
+      ],
+      [
+       "g J'en voudrais toujours plus !",
+       "[plys]",
+       "số lượng"
+      ],
+      [
+       "h Il faut plus écouter.",
+       "[plys]",
+       "số lượng: nghe nhiều hơn"
+      ],
+      [
+       "i Il est plus âgé que toi.",
+       "[plyz]",
+       "tính chất, trước nguyên âm"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "s9",
+    "title": "Tổng kết",
+    "say": [
+     "Bạn đã học: tả quảng cáo, hiểu lý do chuyển nhà, **so sánh nhất** với tính từ và danh từ, **le meilleur / le mieux**, nhấn mạnh **C'est … que**, và ba cách đọc **plus**.",
+     "Bấm **Bắt đầu tự luyện** ở trang tổng quan của bài để kiểm tra lại."
+    ],
+    "checklist": [
+     "Mình kể được vì sao Benjamin và Natacha chọn Montpellier",
+     "Mình dùng được la plus grande, le moins de",
+     "Mình nói « le meilleur », không nói « le plus bon »",
+     "Mình đặt được câu C'est à … qu'il y a le plus de …",
+     "Mình đọc đúng plus [plys] và plus [ply]"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.superlatif",
+   "title_vi": "So sánh nhất: le plus, le moins, le meilleur",
+   "title_fr": "Le superlatif",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Với tính từ",
+     "p": [
+      "**le / la / les** + **plus / moins** + tính từ. Mạo từ và tính từ **hợp giống, số** với danh từ.",
+      "*C'est* **la plus grande** *qualité de cette ville.* *Ce sont* **les moins chers**."
+     ],
+     "table": {
+      "head": [
+       "",
+       "nhất (hơn)",
+       "nhất (kém)"
+      ],
+      "rows": [
+       [
+        "đực ít",
+        "le plus grand",
+        "le moins grand"
+       ],
+       [
+        "cái ít",
+        "la plus grande",
+        "la moins grande"
+       ],
+       [
+        "nhiều",
+        "les plus grand(e)s",
+        "les moins grand(e)s"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "2. Vị trí: trước hay sau danh từ?",
+     "p": [
+      "So sánh nhất **đứng đúng chỗ của tính từ** (Leçon 6). Tính từ ngắn đứng trước: **la plus grande ville**. Tính từ đứng sau: **la ville la plus aimée** (lặp mạo từ **la** hai lần).",
+      ":warn: Khi đứng sau danh từ, {đỏ:đừng quên} mạo từ thứ hai: *la ville* **la** *plus citée*, *les villes* **les** *plus citées*."
+     ],
+     "examples": [
+      {
+       "fr": "C'est la plus belle plage de la région.",
+       "vi": "Đó là bãi biển đẹp nhất vùng."
+      },
+      {
+       "fr": "Montpellier fait partie des villes les plus citées.",
+       "vi": "Montpellier nằm trong số những thành phố được nhắc nhiều nhất."
+      }
+     ]
+    },
+    {
+     "h": "3. Với danh từ và động từ",
+     "p": [
+      "**le plus de / le moins de** + danh từ: *C'est là qu'il y a* **le moins de** *jours de pluie.*",
+      "Sau động từ: **le plus / le moins**: *C'est lui qui travaille* **le plus**."
+     ]
+    },
+    {
+     "h": "4. Bất quy tắc: le meilleur, le mieux",
+     "p": [
+      "**bon(ne) → le meilleur, la meilleure, les meilleur(e)s**: *la meilleure soupe du monde*.",
+      "**bien → le mieux**: *C'est elle qui chante* **le mieux**.",
+      ":no: *le plus bon* → :ok: **le meilleur**."
+     ]
+    },
+    {
+     "h": "5. Phạm vi: de",
+     "p": [
+      "Phạm vi so sánh đi với **de**: **de** *la région*, **du** *monde*, **de** *France*, **des** *trois*.",
+      "*C'est la ville la plus ensoleillée* **de** *France.*"
+     ]
+    },
+    {
+     "h": "6. Nhấn mạnh: C'est … que / qui",
+     "p": [
+      "Để nhấn một phần câu, đặt nó giữa **C'est … que** (bổ ngữ) hoặc **C'est … qui** (chủ ngữ).",
+      "*Il y a le moins de jours de pluie* **dans le sud** → **C'est dans le sud qu'**il y a le moins de jours de pluie.",
+      "**Ce tramway** *est la plus grande qualité* → **C'est le tramway qui** est la plus grande qualité."
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.superlatif.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.superlatif",
+   "demo": true,
+   "prompt_vi": "So sánh nhất (hơn): C'est (grand) qualité de cette ville.",
+   "answers": [
+    "C'est la plus grande qualité de cette ville.",
+    "la plus grande"
+   ],
+   "explain": "qualité giống cái → **la plus grande**; grand đứng trước danh từ."
+  },
+  {
+   "id": "a2.ex.superlatif.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.superlatif",
+   "demo": true,
+   "prompt_vi": "So sánh nhất (kém, danh từ): C'est dans le sud qu'il y a (jours de pluie).",
+   "answers": [
+    "C'est dans le sud qu'il y a le moins de jours de pluie.",
+    "le moins de jours de pluie"
+   ],
+   "explain": "Danh từ → **le moins de** + nom."
+  },
+  {
+   "id": "a2.ex.superlatif.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.superlatif",
+   "prompt_vi": "So sánh nhất, tính từ đứng sau: C'est la ville (aimé).",
+   "answers": [
+    "C'est la ville la plus aimée.",
+    "la plus aimée"
+   ],
+   "wrong": {
+    "la ville plus aimée": {
+     "kind": "grammar",
+     "why": "Tính từ đứng sau phải lặp mạo từ: la ville la plus aimée."
+    }
+   },
+   "explain": "Đứng sau danh từ → lặp mạo từ: la ville **la plus aimée**."
+  },
+  {
+   "id": "a2.ex.superlatif.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.superlatif",
+   "prompt_vi": "So sánh nhất: Montpellier fait partie des villes (cité).",
+   "answers": [
+    "Montpellier fait partie des villes les plus citées.",
+    "les plus citées"
+   ],
+   "explain": "villes giống cái số nhiều → **les plus citées**."
+  },
+  {
+   "id": "a2.ex.superlatif.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.superlatif",
+   "prompt_vi": "So sánh nhất (hơn): C'est (bon) restaurant de la ville.",
+   "answers": [
+    "C'est le meilleur restaurant de la ville.",
+    "le meilleur"
+   ],
+   "wrong": {
+    "le plus bon": {
+     "kind": "grammar",
+     "why": "Không nói le plus bon: dùng le meilleur."
+    }
+   },
+   "explain": "**bon → le meilleur**."
+  },
+  {
+   "id": "a2.ex.superlatif.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.superlatif",
+   "prompt_vi": "So sánh nhất: C'est elle qui chante (bien).",
+   "answers": [
+    "C'est elle qui chante le mieux.",
+    "le mieux"
+   ],
+   "explain": "chanter **bien** → **le mieux** (trạng từ)."
+  },
+  {
+   "id": "a2.ex.superlatif.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.superlatif",
+   "prompt_vi": "So sánh nhất (hơn, danh từ): C'est à Marseille qu'il y a (heures de soleil).",
+   "answers": [
+    "C'est à Marseille qu'il y a le plus d'heures de soleil.",
+    "le plus d'heures de soleil"
+   ],
+   "explain": "**le plus de** → le plus **d'**heures (h câm)."
+  },
+  {
+   "id": "a2.ex.superlatif.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.superlatif",
+   "prompt_vi": "So sánh nhất (kém): Cet hôtel est (cher) de la région.",
+   "answers": [
+    "Cet hôtel est le moins cher de la région.",
+    "le moins cher"
+   ],
+   "explain": "hôtel đực → **le moins cher**; phạm vi đi với **de**."
+  },
+  {
+   "id": "a2.ex.superlatif.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.superlatif",
+   "prompt_vi": "Nhấn mạnh với C'est … que: Il y a le plus d'habitants en Île-de-France.",
+   "answers": [
+    "C'est en Île-de-France qu'il y a le plus d'habitants."
+   ],
+   "explain": "Đưa nơi chốn vào **C'est … qu'**: C'est en Île-de-France qu'il y a…"
+  },
+  {
+   "id": "a2.ex.superlatif.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.superlatif",
+   "prompt_vi": "Dịch: Đây là bãi biển đẹp nhất vùng.",
+   "answers": [
+    "C'est la plus belle plage de la région.",
+    "Voici la plus belle plage de la région."
+   ],
+   "explain": "beau đứng trước, giống cái → **la plus belle** plage **de** la région."
+  },
+  {
+   "id": "a2.ex.superlatif.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.superlatif",
+   "prompt_vi": "Dịch: Hà Nội là thành phố sôi động nhất cả nước.",
+   "answers": [
+    "Hanoï est la ville la plus vivante du pays.",
+    "Hanoï, c'est la ville la plus vivante du pays.",
+    "Hanoï est la ville la plus animée du pays."
+   ],
+   "explain": "vivant đứng sau danh từ → la ville **la plus vivante** **du** pays."
+  },
+  {
+   "id": "a2.ex.l11.b3.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.11",
+   "set": "b3",
+   "demo": true,
+   "prompt_vi": "Đặt câu: jours de pluie, le moins, à Bastia",
+   "answers": [
+    "C'est à Bastia qu'il y a le moins de jours de pluie."
+   ],
+   "explain": "Ví dụ của sách: C'est à Bastia qu'il y a **le moins de** jours de pluie."
+  },
+  {
+   "id": "a2.ex.l11.b3.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.11",
+   "set": "b3",
+   "prompt_vi": "Đặt câu: heures de soleil, le plus, à Marseille",
+   "answers": [
+    "C'est à Marseille qu'il y a le plus d'heures de soleil."
+   ],
+   "explain": "le plus **d'**heures de soleil."
+  },
+  {
+   "id": "a2.ex.l11.b3.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.11",
+   "set": "b3",
+   "prompt_vi": "Đặt câu: jours de pluie, le plus, à Brest",
+   "answers": [
+    "C'est à Brest qu'il y a le plus de jours de pluie."
+   ],
+   "explain": "Brest, Bretagne: nơi mưa nhiều nhất."
+  },
+  {
+   "id": "a2.ex.l11.b3.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.11",
+   "set": "b3",
+   "prompt_vi": "Đặt câu: habitants, le moins, en Corse",
+   "answers": [
+    "C'est en Corse qu'il y a le moins d'habitants."
+   ],
+   "explain": "Vùng giống cái → **en** Corse; le moins **d'**habitants."
+  },
+  {
+   "id": "a2.ex.l11.b3.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.11",
+   "set": "b3",
+   "prompt_vi": "Đặt câu: chômage, le plus, en Aquitaine",
+   "answers": [
+    "C'est en Aquitaine qu'il y a le plus de chômage."
+   ],
+   "explain": "le plus **de** chômage."
+  },
+  {
+   "id": "a2.ex.l11.b3.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.11",
+   "set": "b3",
+   "prompt_vi": "Đặt câu: heures de soleil, le moins, à Nancy",
+   "answers": [
+    "C'est à Nancy qu'il y a le moins d'heures de soleil."
+   ],
+   "explain": "Nancy, miền đông bắc: ít nắng nhất."
+  },
+  {
+   "id": "a2.ex.l11.b4.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.11",
+   "set": "b4",
+   "demo": true,
+   "prompt_vi": "So sánh nhất: Le moins cher, c'est… (khách sạn rẻ hơn)",
+   "answers": [
+    "Le moins cher, c'est L'Olivier.",
+    "L'Olivier"
+   ],
+   "explain": "Theo sách giáo viên, **L'Olivier** rẻ hơn Castel Rocca."
+  },
+  {
+   "id": "a2.ex.l11.b4.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.11",
+   "set": "b4",
+   "prompt_vi": "So sánh hơn: Le Castel Rocca a ___ chambres que L'Olivier.",
+   "answers": [
+    "plus de"
+   ],
+   "explain": "Castel Rocca nhiều phòng hơn → **plus de** chambres."
+  },
+  {
+   "id": "a2.ex.l11.b4.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.11",
+   "set": "b4",
+   "prompt_vi": "So sánh nhất: C'est au Castel Rocca qu'il y a ___ chambres.",
+   "answers": [
+    "le plus de"
+   ],
+   "explain": "**le plus de** + nom."
+  },
+  {
+   "id": "a2.ex.l11.b4.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.11",
+   "set": "b4",
+   "prompt_vi": "Điền đại từ chỉ định: Les prix de L'Olivier sont moins chers que ___ du Castel Rocca.",
+   "answers": [
+    "ceux"
+   ],
+   "explain": "les prix (đực nhiều) → **ceux** du Castel Rocca."
+  },
+  {
+   "id": "a2.ex.l11.b4.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.11",
+   "set": "b4",
+   "prompt_vi": "So sánh nhất: ___ grand, c'est le Castel Rocca.",
+   "answers": [
+    "Le plus"
+   ],
+   "explain": "hôtel đực → **Le plus** grand."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.climat",
+   "fr": "climat",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "khí hậu",
+   "example": {
+    "fr": "Nous aimons le climat de Montpellier.",
+    "vi": "Chúng tôi thích khí hậu Montpellier."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L11"
+  },
+  {
+   "id": "a2.vocab.environnement",
+   "fr": "environnement",
+   "article": "l'",
+   "gender": "m",
+   "pos": "n",
+   "vi": "môi trường",
+   "example": {
+    "fr": "la qualité de l'environnement",
+    "vi": "chất lượng môi trường"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L11"
+  },
+  {
+   "id": "a2.vocab.moral",
+   "fr": "moral",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "tinh thần",
+   "example": {
+    "fr": "Le soleil, c'est bon pour le moral.",
+    "vi": "Nắng tốt cho tinh thần."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L11"
+  },
+  {
+   "id": "a2.vocab.tramway",
+   "fr": "tramway",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "tàu điện mặt đất",
+   "example": {
+    "fr": "Il y a le tramway.",
+    "vi": "Có tàu điện."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L11"
+  },
+  {
+   "id": "a2.vocab.pistecyclable",
+   "fr": "piste cyclable",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "làn xe đạp",
+   "example": {
+    "fr": "La ville a réalisé des pistes cyclables.",
+    "vi": "Thành phố đã làm làn xe đạp."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L11"
+  },
+  {
+   "id": "a2.vocab.slogan",
+   "fr": "slogan",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "khẩu hiệu",
+   "example": {
+    "fr": "Imaginez un slogan pour votre ville.",
+    "vi": "Hãy nghĩ một khẩu hiệu cho thành phố của bạn."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L11"
+  },
+  {
+   "id": "a2.vocab.publicite",
+   "fr": "publicité",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "quảng cáo",
+   "example": {
+    "fr": "Ces documents sont des publicités.",
+    "vi": "Những tài liệu này là quảng cáo."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L11"
+  },
+  {
+   "id": "a2.vocab.magnifique",
+   "fr": "magnifique",
+   "pos": "adj",
+   "vi": "tuyệt đẹp",
+   "example": {
+    "fr": "C'est une ville magnifique.",
+    "vi": "Đó là một thành phố tuyệt đẹp."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L11"
+  },
+  {
+   "id": "a2.vocab.chance",
+   "fr": "chance",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "may mắn",
+   "example": {
+    "fr": "Nous avons la chance de choisir où nous vivons.",
+    "vi": "Chúng tôi may mắn được chọn nơi mình sống."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L11"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.installer",
+   "inf": "s'installer",
+   "vi": "đến ở, định cư",
+   "examples": {
+    "present": {
+     "fr": "Ils s'installent à Montpellier.",
+     "vi": "Họ đến sống ở Montpellier."
+    },
+    "futur_proche": {
+     "fr": "Nous allons nous installer dans le sud.",
+     "vi": "Chúng tôi sắp về sống ở miền nam."
+    },
+    "passe_compose": {
+     "fr": "Elle s'est installée à Lyon en mai.",
+     "vi": "Cô ấy về sống ở Lyon hồi tháng Năm."
+    },
+    "imparfait": {
+     "fr": "Les touristes s'installaient sur la plage.",
+     "vi": "Du khách ngồi xuống bãi biển."
+    },
+    "futur_simple": {
+     "fr": "Je m'installerai à la campagne.",
+     "vi": "Tôi sẽ về sống ở quê."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "m'installe",
+     "tu": "t'installes",
+     "il": "s'installe",
+     "nous": "nous installons",
+     "vous": "vous installez",
+     "ils": "s'installent"
+    },
+    "passe_compose": {
+     "je": "me suis installé",
+     "tu": "t'es installé",
+     "il": "s'est installé",
+     "nous": "nous sommes installés",
+     "vous": "vous êtes installés",
+     "ils": "se sont installés"
+    },
+    "imparfait": {
+     "je": "m'installais",
+     "tu": "t'installais",
+     "il": "s'installait",
+     "nous": "nous installions",
+     "vous": "vous installiez",
+     "ils": "s'installaient"
+    },
+    "futur_simple": {
+     "je": "m'installerai",
+     "tu": "t'installeras",
+     "il": "s'installera",
+     "nous": "nous installerons",
+     "vous": "vous installerez",
+     "ils": "s'installeront"
+    },
+    "futur_proche": {
+     "je": "vais m'installer",
+     "tu": "vas t'installer",
+     "il": "va s'installer",
+     "nous": "allons nous installer",
+     "vous": "allez vous installer",
+     "ils": "vont s'installer"
+    }
+   },
+   "pp": "installé",
+   "aux": "etre",
+   "reflexive": true,
+   "sort": "installer"
+  },
+  {
+   "id": "a2.verb.citer",
+   "inf": "citer",
+   "vi": "nhắc tên, trích dẫn",
+   "examples": {
+    "present": {
+     "fr": "Les Français citent souvent Montpellier.",
+     "vi": "Người Pháp hay nhắc đến Montpellier."
+    },
+    "futur_proche": {
+     "fr": "Je vais citer trois villes.",
+     "vi": "Tôi sẽ kể tên ba thành phố."
+    },
+    "passe_compose": {
+     "fr": "Il a cité un poème.",
+     "vi": "Anh ấy đã trích một bài thơ."
+    },
+    "imparfait": {
+     "fr": "Elle citait toujours son professeur.",
+     "vi": "Cô ấy luôn trích lời thầy mình."
+    },
+    "futur_simple": {
+     "fr": "Vous citerez vos sources.",
+     "vi": "Bạn sẽ ghi nguồn."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "cite",
+     "tu": "cites",
+     "il": "cite",
+     "nous": "citons",
+     "vous": "citez",
+     "ils": "citent"
+    },
+    "passe_compose": {
+     "je": "ai cité",
+     "tu": "as cité",
+     "il": "a cité",
+     "nous": "avons cité",
+     "vous": "avez cité",
+     "ils": "ont cité"
+    },
+    "imparfait": {
+     "je": "citais",
+     "tu": "citais",
+     "il": "citait",
+     "nous": "citions",
+     "vous": "citiez",
+     "ils": "citaient"
+    },
+    "futur_simple": {
+     "je": "citerai",
+     "tu": "citeras",
+     "il": "citera",
+     "nous": "citerons",
+     "vous": "citerez",
+     "ils": "citeront"
+    },
+    "futur_proche": {
+     "je": "vais citer",
+     "tu": "vas citer",
+     "il": "va citer",
+     "nous": "allons citer",
+     "vous": "allez citer",
+     "ils": "vont citer"
+    }
+   },
+   "pp": "cité",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.tomber",
+   "inf": "tomber",
+   "vi": "ngã, rơi; tomber amoureux: phải lòng",
+   "examples": {
+    "present": {
+     "fr": "La pluie tombe.",
+     "vi": "Mưa rơi."
+    },
+    "futur_proche": {
+     "fr": "Attention, tu vas tomber !",
+     "vi": "Cẩn thận, bạn sắp ngã!"
+    },
+    "passe_compose": {
+     "fr": "Nous sommes tombés amoureux de Montpellier.",
+     "vi": "Chúng tôi đã phải lòng Montpellier."
+    },
+    "imparfait": {
+     "fr": "Il tombait souvent à vélo.",
+     "vi": "Cậu ấy hay ngã xe đạp."
+    },
+    "futur_simple": {
+     "fr": "Tu tomberas amoureuse de Paris.",
+     "vi": "Bạn sẽ phải lòng Paris."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "tombe",
+     "tu": "tombes",
+     "il": "tombe",
+     "nous": "tombons",
+     "vous": "tombez",
+     "ils": "tombent"
+    },
+    "passe_compose": {
+     "je": "suis tombé",
+     "tu": "es tombé",
+     "il": "est tombé",
+     "nous": "sommes tombés",
+     "vous": "êtes tombés",
+     "ils": "sont tombés"
+    },
+    "imparfait": {
+     "je": "tombais",
+     "tu": "tombais",
+     "il": "tombait",
+     "nous": "tombions",
+     "vous": "tombiez",
+     "ils": "tombaient"
+    },
+    "futur_simple": {
+     "je": "tomberai",
+     "tu": "tomberas",
+     "il": "tombera",
+     "nous": "tomberons",
+     "vous": "tomberez",
+     "ils": "tomberont"
+    },
+    "futur_proche": {
+     "je": "vais tomber",
+     "tu": "vas tomber",
+     "il": "va tomber",
+     "nous": "allons tomber",
+     "vous": "allez tomber",
+     "ils": "vont tomber"
+    }
+   },
+   "pp": "tombé",
+   "aux": "etre"
+  }
+ ]
+}

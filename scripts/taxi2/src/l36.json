@@ -1,0 +1,1203 @@
+{
+ "lesson": {
+  "id": "a2.lesson.36",
+  "tag": "Leçon 36 (Taxi 2!)",
+  "title_vi": "Leçon 36 (Taxi 2!): Chuyện giá trị sống",
+  "title_fr": "Leçon 36 : Arrêt sur… Une question de valeurs",
+  "minutes": 90,
+  "summary": "Hai bài báo **ủng hộ và phản đối** mở cửa hàng ngày chủ nhật trong tạp chí *Aujourd'hui Madame*, và điều luật Pháp quy định. Bài đọc, không có ngữ pháp mới: tìm lý lẽ, nhận ra câu mỉa mai, tranh luận, viết thư bạn đọc. Cuối bài: **Savoir-faire Unité 9** (ba tin nhắn, tranh luận về siêu thị, blog về bầu cử) và **Évaluation 3** kiểu DELF.",
+  "goals": [
+   "Đọc hiểu hai quan điểm trái ngược",
+   "Tìm lý lẽ của mỗi bên",
+   "Tranh luận và đóng vai",
+   "Viết thư nêu ý kiến",
+   "Kể lại tin nhắn bằng lời gián tiếp"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Đọc: Pour, Clarisse Cipriani",
+    "say": [
+     "Tạp chí **Aujourd'hui Madame**: *Une question de valeurs*. Hai nhà báo không đồng ý về **mở cửa hàng ngày chủ nhật** (đáp án **c**). **Clarisse Cipriani** ủng hộ."
+    ],
+    "lines": [
+     {
+      "who": "Clarisse Cipriani",
+      "fr": "Contrairement à beaucoup d'autres pays, la France continue à refuser l'ouverture des magasins le dimanche. On se demande bien pourquoi ! Quand les cinémas, les restaurants ou les cafés ouvrent ce jour-là, cela ne choque personne.",
+      "vi": "Khác với nhiều nước, Pháp vẫn từ chối mở cửa hàng ngày chủ nhật. Thật không hiểu vì sao! Khi rạp phim, nhà hàng, quán cà phê mở ngày đó, có ai sốc đâu."
+     },
+     {
+      "who": "Clarisse Cipriani",
+      "fr": "J'aimerais qu'on m'explique alors quelle différence il y a entre un serveur et un employé de supermarché. Pourquoi ne pas fermer les hôpitaux le dimanche, à ce moment-là ? Les infirmières aimeraient, elles aussi, passer leur dimanche en famille !",
+      "vi": "Vậy tôi muốn ai đó giải thích người phục vụ bàn khác nhân viên siêu thị chỗ nào. Thế thì sao không đóng cửa bệnh viện ngày chủ nhật luôn? Y tá cũng muốn ở nhà với gia đình chứ!"
+     },
+     {
+      "who": "Clarisse Cipriani",
+      "fr": "Et puis, imaginez un peu : comment font les personnes qui travaillent du lundi au samedi pour faire leurs courses ? Je ne suis pas sûre qu'elles aient envie d'aller dans les supermarchés le soir, à 21 heures.",
+      "vi": "Rồi hãy thử nghĩ: người làm việc từ thứ hai đến thứ bảy thì đi chợ lúc nào? Tôi không chắc họ muốn vào siêu thị lúc 9 giờ tối."
+     },
+     {
+      "who": "Clarisse Cipriani",
+      "fr": "Chacun est libre d'accepter ou de refuser de travailler le dimanche. Je ne vois pas où est le problème. En plus, en ouvrant ce jour-là, les magasins peuvent créer des emplois.",
+      "vi": "Mỗi người tự do nhận hay từ chối làm ngày chủ nhật. Tôi không thấy vấn đề ở đâu. Hơn nữa, mở cửa ngày đó, cửa hàng có thể tạo thêm việc làm."
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Đọc: Contre, Anne-Lise Wascheul",
+    "say": [
+     "**Anne-Lise Wascheul** phản đối, với giọng **mỉa mai** (bài 2.2): *Savez-vous que « l'achat de chaussures est devenu une activité familiale et de loisirs »… ? Vous pourrez répondre que vous achetez des chaussures. C'est le dernier sport à la mode.*"
+    ],
+    "lines": [
+     {
+      "who": "Anne-Lise Wascheul",
+      "fr": "Savez-vous que « l'achat de chaussures est devenu une activité familiale et de loisirs » ? C'est en tout cas ce que dit un récent arrêté préfectoral autorisant un grand magasin de chaussures de l'Essonne à ouvrir le dimanche.",
+      "vi": "Bạn có biết « mua giày đã thành hoạt động gia đình và giải trí »? Ít ra đó là điều một quyết định gần đây của tỉnh viết, khi cho phép một cửa hàng giày lớn ở Essonne mở cửa ngày chủ nhật."
+     },
+     {
+      "who": "Anne-Lise Wascheul",
+      "fr": "Alors maintenant, à la question « vous faites quoi comme loisirs le week-end ? », vous pourrez répondre que vous achetez des chaussures ! C'est le dernier sport à la mode !",
+      "vi": "Vậy từ nay, ai hỏi « cuối tuần bạn giải trí gì? », bạn cứ trả lời là đi mua giày! Môn thể thao thời thượng nhất đấy!"
+     },
+     {
+      "who": "Anne-Lise Wascheul",
+      "fr": "Le dimanche, comme activités, je connaissais les promenades, le déjeuner en famille, les après-midi « cinéma » ou le jeu de cartes à la maison. Mais ça, je n'ai pas encore essayé. Et, pour être sincère, ça ne m'intéresse pas.",
+      "vi": "Ngày chủ nhật, tôi chỉ biết đi dạo, ăn trưa cùng gia đình, buổi chiều xem phim hay chơi bài ở nhà. Còn cái kia thì tôi chưa thử. Thật lòng, tôi không hứng thú."
+     },
+     {
+      "who": "Anne-Lise Wascheul",
+      "fr": "En tout cas, pas le dimanche. Si je veux m'acheter des chaussures, il me reste tous les autres jours de la semaine. Je peux même le faire jusqu'à 22 heures dans certains supermarchés. Ce serait peut-être bien qu'une fois par semaine, on pense à autre chose qu'à consommer ou à travailler, non ?",
+      "vi": "Ít ra là không phải chủ nhật. Muốn mua giày, tôi còn mọi ngày khác trong tuần. Có siêu thị còn mở đến 10 giờ tối. Có lẽ sẽ tốt nếu mỗi tuần một lần, ta nghĩ đến điều gì khác ngoài tiêu dùng và làm việc, phải không?"
+     },
+     {
+      "who": "Que dit la loi ?",
+      "fr": "En France, le code du travail n'autorise que cinq ouvertures par an, le dimanche. Mais il existe parfois des autorisations spéciales. Les employés qui travaillent ce jour-là ont un salaire plus important que les autres jours de la semaine.",
+      "vi": "Ở Pháp, luật lao động chỉ cho phép năm lần mở cửa chủ nhật mỗi năm. Nhưng đôi khi có giấy phép đặc biệt. Nhân viên làm ngày đó được lương cao hơn các ngày khác."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.36",
+     "set": "r1"
+    }
+   },
+   {
+    "id": "s3",
+    "title": "Lập luận của hai bên",
+    "say": [
+     "**Bài 2.1**, đáp án sách giáo viên:",
+     "**Pour**: người ta không sốc khi rạp phim, nhà hàng, quán cà phê mở chủ nhật; nếu đóng siêu thị để bảo vệ nhân viên thì cũng phải đóng bệnh viện; người làm từ thứ hai đến thứ bảy cần đi chợ; nhân viên tự do nhận hay từ chối; mở cửa tạo việc làm.",
+     "**Contre**: có thể mua sắm từ thứ hai đến thứ bảy, có nơi đến 22 giờ; nên có một ngày trong tuần nghĩ đến điều khác ngoài tiêu dùng và làm việc.",
+     "**Bài 2.3**: a Clarisse Cipriani viết Pháp « từ chối » mở cửa chủ nhật, nhưng luật cho phép **năm lần mỗi năm**; b Anne-Lise Wascheul minh họa **giấy phép đặc biệt** của tỉnh (cửa hàng giày ở Essonne); c nhân viên làm chủ nhật có **lương cao hơn**."
+    ],
+    "checklist": [
+     "Mình kể được hai lý lẽ ủng hộ",
+     "Mình kể được hai lý lẽ phản đối",
+     "Mình nhận ra câu mỉa mai"
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Nói: débat và đóng vai",
+    "say": [
+     "**Bài 3**: cùng bạn trao đổi quan điểm về mở cửa hàng ngày chủ nhật.",
+     "**Bài 4**: đóng vai. **A** giám đốc cửa hàng quần áo, yêu cầu nhân viên làm **hai chủ nhật mỗi tháng**. **B** nhân viên không đồng ý. Dùng *même si, pourtant, contrairement à* và *je ne crois pas que* + subjonctif. Hội thoại mẫu do app soạn."
+    ],
+    "lines": [
+     {
+      "who": "Giám đốc",
+      "fr": "J'aimerais que vous travailliez deux dimanches par mois. Vous serez mieux payé.",
+      "vi": "Tôi muốn anh làm hai chủ nhật mỗi tháng. Anh sẽ được trả lương cao hơn."
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "Je comprends, mais je ne crois pas que ce soit possible. Le dimanche, je m'occupe de mes enfants.",
+      "vi": "Tôi hiểu, nhưng tôi không nghĩ là được. Chủ nhật tôi trông con."
+     },
+     {
+      "who": "Giám đốc",
+      "fr": "Pourtant, vos collègues ont accepté. Et la loi le permet.",
+      "vi": "Vậy mà đồng nghiệp anh đã đồng ý. Luật cũng cho phép."
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "Même si c'est autorisé, je suis libre de refuser. Je peux travailler le samedi soir, si vous voulez.",
+      "vi": "Dù được phép, tôi có quyền từ chối. Nếu ông muốn, tôi làm tối thứ bảy được."
+     }
+    ],
+    "checklist": [
+     "Mình nói được ý kiến của mình",
+     "Mình từ chối lịch sự và đưa lý do",
+     "Mình dùng được même si, pourtant"
+    ]
+   },
+   {
+    "id": "s5",
+    "title": "Viết: Le courrier des lecteurs",
+    "say": [
+     "**Bài 5**: viết thư gửi mục thư bạn đọc của *Aujourd'hui Madame*, tiếp câu mở đầu trong sách. Thư mẫu do app soạn."
+    ],
+    "lines": [
+     {
+      "who": "Thư mẫu",
+      "fr": "Madame, je viens de lire les points de vue de Clarisse Cipriani et Anne-Lise Wascheul sur l'ouverture des magasins le dimanche et j'aimerais vous donner mon opinion sur ce sujet.",
+      "vi": "Thưa bà, tôi vừa đọc quan điểm của Clarisse Cipriani và Anne-Lise Wascheul về việc mở cửa hàng ngày chủ nhật và muốn gửi ý kiến của mình."
+     },
+     {
+      "who": "Thư mẫu",
+      "fr": "Je suis plutôt d'accord avec Anne-Lise Wascheul. Même si c'est pratique, je ne pense pas qu'il soit nécessaire d'ouvrir les supermarchés le dimanche. Je crois que nous avons besoin d'un jour pour la famille et les amis. Pourtant, je comprends les personnes qui travaillent tard.",
+      "vi": "Tôi khá đồng ý với Anne-Lise Wascheul. Dù tiện lợi, tôi không nghĩ cần mở siêu thị ngày chủ nhật. Tôi tin chúng ta cần một ngày cho gia đình và bạn bè. Tuy vậy, tôi hiểu những người làm việc muộn."
+     }
+    ],
+    "checklist": [
+     "Mình viết được thư nêu ý kiến",
+     "Mình dùng được je pense que, je ne crois pas que"
+    ]
+   },
+   {
+    "id": "sf1",
+    "title": "Savoir-faire Unité 9: Messages",
+    "say": [
+     "Điện thoại có **ba tin nhắn**. Bạn đi làm và về muộn, nên để lại giấy nhắn cho vợ hoặc chồng, kể lại các tin nhắn bằng **lời gián tiếp**. Nghe hai lần.",
+     "Từ bản ghi: **Salima** nhờ ghi lại chương trình tối nay về **Sœur Emmanuelle**; **Jérôme** hỏi tối nay làm gì, rủ đi **nhà hàng** với Émilie, nhờ gọi lại; **Mẹ** đi **Nice** chiều nay, xin **địa chỉ mới của Alice**, tối sẽ gọi."
+    ],
+    "audios": [
+     {
+      "label": "Trois messages",
+      "audio": "a2/l36/c2-35.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Máy",
+      "fr": "Vous avez trois nouveaux messages. Message reçu aujourd'hui à 11 h 40.",
+      "vi": "Bạn có ba tin nhắn mới. Tin nhận lúc 11 giờ 40 hôm nay."
+     },
+     {
+      "who": "Salima",
+      "fr": "Bonjour, c'est Salima. Il y a une émission à la télé ce soir sur Sœur Emmanuelle. Et j'aimerais beaucoup la voir. Mais je ne serai pas à la maison ce soir pour la regarder. Est-ce que vous pouvez l'enregistrer ? Ce serait vraiment gentil. Je vous appelle demain. Bisou !",
+      "vi": "Chào, Salima đây. Tối nay trên tivi có chương trình về Sœur Emmanuelle, mình rất muốn xem. Nhưng tối nay mình không ở nhà. Các bạn ghi lại giúp được không? Tốt quá. Mai mình gọi. Hôn!"
+     },
+     {
+      "who": "Máy",
+      "fr": "Message reçu aujourd'hui à 11 h 55.",
+      "vi": "Tin nhận lúc 11 giờ 55."
+     },
+     {
+      "who": "Jérôme",
+      "fr": "Salut, c'est Jérôme. Qu'est-ce que vous faites ce soir ? On va au resto avec Émilie. Vous voulez venir avec nous ? Bon, bah… vous nous appelez. OK ?",
+      "vi": "Chào, Jérôme đây. Tối nay các bạn làm gì? Bọn mình đi nhà hàng với Émilie. Đi cùng không? Thôi… gọi lại cho bọn mình nhé?"
+     },
+     {
+      "who": "Máy",
+      "fr": "Message reçu aujourd'hui à 12 h 10.",
+      "vi": "Tin nhận lúc 12 giờ 10."
+     },
+     {
+      "who": "Mẹ",
+      "fr": "Coucou ! C'est Maman ! Dites-moi. Je pars cet après-midi à Nice. Mais je n'ai pas la nouvelle adresse d'Alice pour lui envoyer une carte postale. Vous pourriez me la donner ? Je vous fais plein de bisous. Et je vous appelle ce soir quand j'arrive à Nice.",
+      "vi": "Chào các con! Mẹ đây! Chiều nay mẹ đi Nice. Nhưng mẹ không có địa chỉ mới của Alice để gửi bưu thiếp. Các con cho mẹ nhé? Hôn các con. Tối đến Nice mẹ gọi."
+     },
+     {
+      "who": "Giấy nhắn mẫu",
+      "fr": "Mon cœur, nous avons reçu un message de Salima. Elle dit qu'il y a une émission à la télé ce soir sur Sœur Emmanuelle et elle demande si nous pouvons l'enregistrer. Jérôme demande ce que nous faisons ce soir : il va au resto avec Émilie et il veut savoir si nous voulons venir. Ta mère part à Nice cet après-midi ; elle demande si nous pouvons lui donner la nouvelle adresse d'Alice. Elle appelle ce soir. Bisous",
+      "vi": "Anh/em yêu, nhà mình có tin của Salima. Bạn ấy nói tối nay có chương trình về Sœur Emmanuelle và hỏi mình ghi lại được không. Jérôme hỏi tối nay mình làm gì: cậu ấy đi nhà hàng với Émilie và muốn biết mình có đi không. Mẹ đi Nice chiều nay, hỏi mình cho mẹ địa chỉ mới của Alice được không. Tối mẹ gọi. Hôn"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.36",
+     "set": "sf1"
+    }
+   },
+   {
+    "id": "sf2",
+    "title": "Savoir-faire Unité 9: Prochainement près de chez vous",
+    "say": [
+     "Thành phố nhỏ của bạn sắp mở **một siêu thị lớn**. Chọn vai và chuẩn bị lý lẽ, rồi tranh luận trước **thị trưởng**.",
+     "**Pour**: một bà mẹ, một người thất nghiệp, thị trưởng. **Contre**: một thợ làm bánh, một người già, một người bảo vệ môi trường. Câu mẫu do app soạn."
+    ],
+    "lines": [
+     {
+      "who": "Người thất nghiệp",
+      "fr": "Je suis pour. Ce supermarché va créer des emplois et j'aimerais bien en trouver un.",
+      "vi": "Tôi ủng hộ. Siêu thị sẽ tạo việc làm và tôi rất mong tìm được một việc."
+     },
+     {
+      "who": "Thợ làm bánh",
+      "fr": "Je suis contre. Je ne crois pas que les petits commerces puissent survivre à côté d'un grand supermarché.",
+      "vi": "Tôi phản đối. Tôi không tin cửa hàng nhỏ sống nổi cạnh một siêu thị lớn."
+     },
+     {
+      "who": "Người bảo vệ môi trường",
+      "fr": "Même si c'est pratique, il y aura plus de voitures et plus de pollution.",
+      "vi": "Dù tiện, sẽ có nhiều xe hơn và ô nhiễm hơn."
+     }
+    ],
+    "checklist": [
+     "Mình nêu được hai lý lẽ cho vai của mình",
+     "Mình phản bác được ý kiến bên kia"
+    ]
+   },
+   {
+    "id": "sf3",
+    "title": "Savoir-faire Unité 9: Blog",
+    "say": [
+     "Đọc blog **Pourquoi je ne vote plus** của Mickeytonic và **trả lời bằng văn bản**. Câu trả lời mẫu do app soạn."
+    ],
+    "lines": [
+     {
+      "who": "Mickeytonic",
+      "fr": "J'ai déménagé en 2004 et depuis cette année-là, je ne suis plus inscrit sur les listes électorales. Cela ne sert à rien de voter. Tous les hommes politiques sont nuls. Et, si les élections changeaient quelque chose, on le verrait. Depuis 50 ans, en France, il y a toujours les mêmes problèmes.",
+      "vi": "Tôi chuyển nhà năm 2004 và từ đó không còn trong danh sách cử tri. Đi bầu chẳng ích gì. Chính khách nào cũng tệ. Nếu bầu cử thay đổi được gì, người ta đã thấy rồi. 50 năm nay ở Pháp vẫn những vấn đề cũ."
+     },
+     {
+      "who": "Trả lời mẫu",
+      "fr": "Je ne suis pas d'accord avec toi. Je comprends que la politique t'énerve, pourtant je pense que voter est important. Si personne ne vote, ce sont toujours les mêmes qui décident. Contrairement à toi, je crois que les choses peuvent changer. Réinscris-toi à la mairie avant le 31 décembre !",
+      "vi": "Mình không đồng ý với bạn. Mình hiểu chính trị làm bạn bực, vậy mà mình nghĩ đi bầu quan trọng. Nếu không ai bầu, vẫn những người cũ quyết định. Khác với bạn, mình tin mọi thứ có thể thay đổi. Hãy đăng ký lại ở tòa thị chính trước 31 tháng 12!"
+     }
+    ],
+    "checklist": [
+     "Mình viết được câu trả lời nêu ý kiến trái ngược"
+    ]
+   },
+   {
+    "id": "ev1",
+    "title": "Évaluation 3: nghe và đọc kiểu DELF",
+    "say": [
+     "**Nghe** hai lần: một bà kể chuyện **hai cô con gái**, rồi bản tin radio về **Fête du Cinéma**. **Đọc**: bài báo về **Quốc hội trẻ em** và điện thoại di động.",
+     "Đáp án do app suy ra từ bản ghi và bài báo: bài 1: con gái đầu **a, c**; con gái thứ hai **b**. Bài 2: **1 c, 2 b, 3 b, 4 b, 5 a**. Đọc: **1 c, 2 b**; 3: **a faux, b faux, c vrai, d vrai**. Bài 1 câu 1 (chọn ảnh) cần xem ảnh trong sách."
+    ],
+    "audios": [
+     {
+      "label": "Objectif 1",
+      "audio": "a2/l36/c2-36.mp3"
+     },
+     {
+      "label": "Objectif 2",
+      "audio": "a2/l36/c2-37.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Người A",
+      "fr": "Bonjour, Madame. Comment allez-vous ?",
+      "vi": "Chào bà. Bà khỏe không?"
+     },
+     {
+      "who": "Bà",
+      "fr": "Ça va, merci. Et vous, ça va mieux ?",
+      "vi": "Khỏe, cảm ơn. Còn bà, đỡ hơn chưa?"
+     },
+     {
+      "who": "Người A",
+      "fr": "Oh ! Moi, ça peut aller. Mais, une de mes filles ne va pas très bien en ce moment.",
+      "vi": "Tôi thì tạm được. Nhưng một đứa con gái tôi dạo này không ổn lắm."
+     },
+     {
+      "who": "Bà",
+      "fr": "Ah bon. Qu'est-ce qu'il lui arrive ?",
+      "vi": "Thế à. Cô ấy bị sao?"
+     },
+     {
+      "who": "Người A",
+      "fr": "Elle travaillait dans un petit magasin qui marchait pas très bien depuis un moment déjà, et puis ils l'ont licenciée… Et en plus, elle a eu un accident de voiture il y a deux jours. Elle… elle a rien mais… y a plus de voiture.",
+      "vi": "Nó làm ở một cửa hàng nhỏ làm ăn không tốt từ lâu, rồi họ cho nó nghỉ việc… Lại thêm hai hôm trước nó bị tai nạn ô tô. Người thì không sao nhưng… xe hỏng luôn."
+     },
+     {
+      "who": "Bà",
+      "fr": "Oh là, là ! La pauvre ! Et l'autre, la plus jeune ? Elle va bien ?",
+      "vi": "Trời ơi! Tội nghiệp! Còn đứa kia, đứa út? Nó khỏe chứ?"
+     },
+     {
+      "who": "Người A",
+      "fr": "Ah, ne m'en parlez pas de celle-là ! Elle a décidé d'arrêter la fac pour faire du théâtre. Ah ! Les jeunes, c'est pas toujours facile !",
+      "vi": "Đừng nhắc đến nó! Nó quyết định bỏ đại học để đi đóng kịch. Bọn trẻ bây giờ, chẳng dễ gì!"
+     },
+     {
+      "who": "Radio",
+      "fr": "Lancée en 1985 par Jack Lang, le ministre de la Culture de l'époque, la fête du Cinéma a chaque année un succès de plus en plus important. Au début, elle ne durait qu'un seul jour. La formule change ensuite pour passer à trois jours.",
+      "vi": "Ra đời năm 1985 do Jack Lang, Bộ trưởng Văn hóa khi đó, khởi xướng, Fête du Cinéma mỗi năm một thành công hơn. Ban đầu chỉ kéo dài một ngày. Sau đó đổi thành ba ngày."
+     },
+     {
+      "who": "Radio",
+      "fr": "Pour participer, c'est simple : on achète un billet plein tarif et on reçoit un passeport qui donne droit à un nombre illimité de places à seulement 2,00 €. Une formule qui est valable aujourd'hui, demain et mardi, dans 5000 salles en France.",
+      "vi": "Tham gia rất đơn giản: mua một vé giá đủ, nhận một « hộ chiếu » cho phép xem không giới hạn số suất, mỗi suất chỉ 2 €. Áp dụng hôm nay, ngày mai và thứ ba, ở 5 000 phòng chiếu khắp nước Pháp."
+     },
+     {
+      "who": "Bài báo",
+      "fr": "Le 14e Parlement des enfants se réunira samedi 7 juin à l'Assemblée Nationale. Sur proposition d'une classe de Dijon, l'interdiction de la vente de portables aux enfants âgés de 4 à 10 ans a été inscrite à l'ordre du jour.",
+      "vi": "Quốc hội trẻ em lần thứ 14 họp thứ bảy 7/6 tại Quốc hội. Theo đề xuất của một lớp ở Dijon, việc cấm bán điện thoại cho trẻ 4 đến 10 tuổi được đưa vào chương trình nghị sự."
+     },
+     {
+      "who": "Bài báo",
+      "fr": "« Ces enfants ont compris ce que les hommes politiques ne veulent pas voir depuis plusieurs années », indique le président de l'association Agir pour l'environnement. Une étude brésilienne montre que les téléphones portables sont dangereux pour les plus jeunes. C'est pourquoi l'association demande une loi sur ce sujet.",
+      "vi": "« Các em đã hiểu điều mà chính khách nhiều năm nay không muốn thấy », chủ tịch hội Agir pour l'environnement nói. Một nghiên cứu ở Brazil cho thấy điện thoại nguy hiểm cho trẻ nhỏ. Vì vậy hội đòi một đạo luật về việc này."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.36",
+     "set": "ev"
+    }
+   },
+   {
+    "id": "ev2",
+    "title": "Évaluation 3: nói và viết",
+    "say": [
+     "**Nói**: chọn một: tưởng tượng **cuộc sống của bạn mười năm nữa** hoặc kể về **kỳ nghỉ sắp tới** (futur simple). Rồi đóng vai: **A** muốn tặng con gái 12 tuổi một điện thoại di động, **B** không đồng ý.",
+     "**Viết** (60 đến 80 từ): Malvina và Samuel báo tin **cưới vào tháng Bảy ở Nice** và mời bạn. Viết thư **cảm ơn**, nói rõ **khi nào, đi bằng gì** và **ở bao lâu**. Thư mẫu do app soạn."
+    ],
+    "lines": [
+     {
+      "who": "A",
+      "fr": "Je voudrais offrir un portable à notre fille pour ses 12 ans. Comme ça, elle pourra nous appeler.",
+      "vi": "Em muốn tặng con gái điện thoại nhân sinh nhật 12 tuổi. Như vậy con có thể gọi cho mình."
+     },
+     {
+      "who": "B",
+      "fr": "Je ne crois pas que ce soit une bonne idée. Elle est trop jeune, et les portables sont peut-être dangereux pour les enfants.",
+      "vi": "Anh không nghĩ đó là ý hay. Con còn nhỏ quá, và điện thoại có thể nguy hiểm cho trẻ em."
+     },
+     {
+      "who": "Thư mẫu",
+      "fr": "Chers Malvina et Samuel, quelle bonne nouvelle ! Merci beaucoup pour votre invitation, je serai très heureux de venir à votre mariage. J'arriverai à Nice en train le vendredi 9 juillet au soir et je resterai jusqu'au lundi 12. Merci aussi de me loger dans votre villa ! J'ai hâte de vous voir. Je vous embrasse. Nguyên",
+      "vi": "Malvina và Samuel thân mến, tin vui quá! Cảm ơn lời mời, mình rất vui được dự đám cưới. Mình sẽ đến Nice bằng tàu tối thứ sáu 9/7 và ở đến thứ hai 12. Cảm ơn đã cho mình ở nhờ biệt thự! Mong gặp hai bạn. Hôn. Nguyên"
+     }
+    ],
+    "checklist": [
+     "Mình nói được về tương lai bằng futur simple",
+     "Mình bày tỏ được sự không đồng ý",
+     "Mình viết được thư cảm ơn và báo lịch đến"
+    ]
+   },
+   {
+    "id": "u9",
+    "title": "Tổng kết Unité 9: Vous voulez mon avis ?",
+    "say": [
+     "Unité 9 đã học: **lời nói gián tiếp ở hiện tại** (Leçon 33), **đối lập, nhượng bộ** và **ce qui, ce que** (Leçon 34), **indicatif hay subjonctif** (Leçon 35), và cách **đọc, nêu lý lẽ, tranh luận** (Leçon 36).",
+     "Đây là Unité cuối của **Taxi 2!**. Bấm **Bắt đầu tự luyện** ở trang tổng quan của từng bài để ôn lại."
+    ],
+    "checklist": [
+     "Mình hiểu hai bài báo pour và contre",
+     "Mình tranh luận được về một vấn đề xã hội",
+     "Mình kể lại được tin nhắn bằng lời gián tiếp",
+     "Mình làm xong bài nghe và đọc Évaluation 3"
+    ]
+   }
+  ]
+ },
+ "grammar": [],
+ "exercises": [
+  {
+   "id": "a2.ex.l36.r1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "r1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: hai nhà báo không đồng ý về chuyện gì? (a giờ mở cửa buổi tối, b mở mọi nơi công cộng cuối tuần, c mở cửa hàng ngày chủ nhật)",
+   "answers": [
+    "c"
+   ],
+   "explain": "Đáp án sách: **c** l'ouverture des magasins le dimanche."
+  },
+  {
+   "id": "a2.ex.l36.r1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "r1",
+   "prompt_vi": "Vì sao Pháp khác nhiều nước khác? Pháp vẫn … mở cửa hàng ngày chủ nhật. (một động từ)",
+   "answers": [
+    "refuse",
+    "refuser",
+    "từ chối"
+   ],
+   "explain": "Đáp án sách: *la France* **refuse** *l'ouverture des magasins le dimanche*."
+  },
+  {
+   "id": "a2.ex.l36.r1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "r1",
+   "prompt_vi": "Kể một nơi thường mở cửa ngày chủ nhật ở Pháp (theo hai bài báo)",
+   "answers": [
+    "les cinémas",
+    "cinémas",
+    "cinéma",
+    "les cafés",
+    "cafés",
+    "café",
+    "les restaurants",
+    "restaurants",
+    "restaurant",
+    "les hôpitaux",
+    "hôpitaux",
+    "hôpital",
+    "un magasin de chaussures",
+    "magasin de chaussures"
+   ],
+   "explain": "Đáp án sách: **rạp chiếu phim, quán cà phê, nhà hàng, bệnh viện** và một cửa hàng giày lớn ở Essonne."
+  },
+  {
+   "id": "a2.ex.l36.r1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "r1",
+   "prompt_vi": "Có thể bắt ai đó làm việc ngày chủ nhật không? (oui / non)",
+   "answers": [
+    "non",
+    "không"
+   ],
+   "explain": "Đáp án sách: **non**, *chacun est libre d'accepter ou de refuser*."
+  },
+  {
+   "id": "a2.ex.l36.r1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "r1",
+   "prompt_vi": "Một hoạt động truyền thống ngày chủ nhật (theo Anne-Lise Wascheul)",
+   "answers": [
+    "les promenades",
+    "promenade",
+    "promenades",
+    "le déjeuner en famille",
+    "déjeuner en famille",
+    "le cinéma",
+    "cinéma",
+    "le jeu de cartes",
+    "jeu de cartes"
+   ],
+   "explain": "Đáp án sách: **đi dạo, ăn trưa cùng gia đình, xem phim, chơi bài**."
+  },
+  {
+   "id": "a2.ex.l36.r1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "r1",
+   "prompt_vi": "Clarisse Cipriani ủng hộ hay phản đối (pour / contre)?",
+   "answers": [
+    "pour"
+   ],
+   "explain": "Đáp án sách: Clarisse Cipriani **pour**, Anne-Lise Wascheul **contre**."
+  },
+  {
+   "id": "a2.ex.l36.r1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "r1",
+   "prompt_vi": "Theo Clarisse Cipriani, mở cửa chủ nhật còn giúp các cửa hàng tạo ra …",
+   "answers": [
+    "des emplois",
+    "emplois",
+    "việc làm"
+   ],
+   "explain": "*les magasins peuvent créer* **des emplois**."
+  },
+  {
+   "id": "a2.ex.l36.r1.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "r1",
+   "prompt_vi": "Theo Anne-Lise Wascheul, ở vài siêu thị có thể mua sắm đến mấy giờ?",
+   "answers": [
+    "22 heures",
+    "22h",
+    "22",
+    "22 h"
+   ],
+   "explain": "*jusqu'à* **22 heures** *dans certains supermarchés*."
+  },
+  {
+   "id": "a2.ex.l36.r1.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "r1",
+   "prompt_vi": "Một câu mỉa mai của Anne-Lise Wascheul: C'est le dernier … à la mode !",
+   "answers": [
+    "sport"
+   ],
+   "explain": "Đáp án sách: *C'est le dernier* **sport** *à la mode, apparemment.* (mua giày như một môn thể thao)."
+  },
+  {
+   "id": "a2.ex.l36.r1.09",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "r1",
+   "prompt_vi": "Luật lao động cho phép mấy lần mở cửa chủ nhật mỗi năm?",
+   "answers": [
+    "cinq",
+    "5"
+   ],
+   "explain": "*le code du travail n'autorise que* **cinq** *ouvertures par an*."
+  },
+  {
+   "id": "a2.ex.l36.r1.10",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "r1",
+   "prompt_vi": "Vì vậy, Clarisse Cipriani nói chưa hoàn toàn đúng khi viết Pháp « từ chối » mở cửa chủ nhật. (vrai / faux)",
+   "answers": [
+    "vrai"
+   ],
+   "explain": "Đáp án sách: **vrai**: thực ra luật cho phép năm lần mỗi năm."
+  },
+  {
+   "id": "a2.ex.l36.r1.11",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "r1",
+   "prompt_vi": "Vì sao làm việc chủ nhật có lợi hơn cho nhân viên?",
+   "answers": [
+    "salaire plus important",
+    "un salaire plus important",
+    "lương cao hơn",
+    "salaire plus élevé",
+    "le salaire"
+   ],
+   "explain": "Đáp án sách: họ có **lương cao hơn** các ngày khác."
+  },
+  {
+   "id": "a2.ex.l36.sf1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "sf1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: Salima muốn gì?",
+   "answers": [
+    "enregistrer l'émission",
+    "qu'on enregistre l'émission",
+    "ghi lại chương trình",
+    "enregistrer"
+   ],
+   "explain": "Từ bản ghi: *Est-ce que vous pouvez* **l'enregistrer** *?* (chương trình về Sœur Emmanuelle)."
+  },
+  {
+   "id": "a2.ex.l36.sf1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "sf1",
+   "prompt_vi": "Chương trình tối nay nói về ai?",
+   "answers": [
+    "Sœur Emmanuelle",
+    "Soeur Emmanuelle"
+   ],
+   "explain": "*une émission à la télé ce soir sur* **Sœur Emmanuelle**."
+  },
+  {
+   "id": "a2.ex.l36.sf1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "sf1",
+   "prompt_vi": "Jérôme rủ đi đâu tối nay?",
+   "answers": [
+    "au resto",
+    "au restaurant",
+    "resto",
+    "restaurant",
+    "nhà hàng"
+   ],
+   "explain": "*On va* **au resto** *avec Émilie*."
+  },
+  {
+   "id": "a2.ex.l36.sf1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "sf1",
+   "prompt_vi": "Jérôme đi cùng ai?",
+   "answers": [
+    "Émilie",
+    "Emilie"
+   ],
+   "explain": "*avec* **Émilie**."
+  },
+  {
+   "id": "a2.ex.l36.sf1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "sf1",
+   "prompt_vi": "Mẹ đi đâu chiều nay?",
+   "answers": [
+    "à Nice",
+    "Nice"
+   ],
+   "explain": "*Je pars cet après-midi* **à Nice**."
+  },
+  {
+   "id": "a2.ex.l36.sf1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "sf1",
+   "prompt_vi": "Mẹ cần gì? la nouvelle … d'Alice",
+   "answers": [
+    "adresse"
+   ],
+   "explain": "*je n'ai pas la nouvelle* **adresse** *d'Alice*."
+  },
+  {
+   "id": "a2.ex.l36.sf1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "sf1",
+   "prompt_vi": "Viết lại bằng lời gián tiếp: Jérôme demande … vous faites ce soir.",
+   "answers": [
+    "ce que"
+   ],
+   "explain": "*Qu'est-ce que vous faites ?* → *Jérôme demande* **ce que** *nous faisons ce soir*."
+  },
+  {
+   "id": "a2.ex.l36.sf1.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "sf1",
+   "prompt_vi": "Viết lại: Maman demande … nous pouvons lui donner l'adresse d'Alice.",
+   "answers": [
+    "si"
+   ],
+   "explain": "*Vous pourriez me la donner ?* → *Maman demande* **si** *nous pouvons lui donner l'adresse*."
+  },
+  {
+   "id": "a2.ex.l36.ev.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "ev",
+   "demo": true,
+   "prompt_vi": "Ví dụ, bài 1: con gái đầu của bà (chọn 2: a mất việc, b đỗ tú tài, c bị tai nạn ô tô, d sinh con thứ hai). Viết hai chữ",
+   "answers": [
+    "a c",
+    "ac",
+    "a, c",
+    "a et c",
+    "c a"
+   ],
+   "explain": "Từ bản ghi: *ils l'ont* **licenciée** (a) và *elle a eu* **un accident de voiture** (c)."
+  },
+  {
+   "id": "a2.ex.l36.ev.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "ev",
+   "prompt_vi": "Con gái thứ hai: (a học kịch ở đại học, b bỏ đại học để đóng kịch, c muốn đóng kịch sau đại học)",
+   "answers": [
+    "b"
+   ],
+   "explain": "*Elle a décidé d'***arrêter la fac pour faire du théâtre**: **b**."
+  },
+  {
+   "id": "a2.ex.l36.ev.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "ev",
+   "prompt_vi": "Bài 2: Fête du Cinéma có từ (a 5 năm, b 15 năm, c hơn 20 năm)",
+   "answers": [
+    "c"
+   ],
+   "explain": "*Lancée en* **1985**: tính đến lúc sách ra là **hơn 20 năm** (c)."
+  },
+  {
+   "id": "a2.ex.l36.ev.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "ev",
+   "prompt_vi": "Ai lập ra Fête du Cinéma? (a 150 rạp Paris, b Bộ trưởng Văn hóa, c Hội đồng châu Âu)",
+   "answers": [
+    "b"
+   ],
+   "explain": "*par Jack Lang,* **le ministre de la Culture**: **b**."
+  },
+  {
+   "id": "a2.ex.l36.ev.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "ev",
+   "prompt_vi": "Ngày hội kéo dài bao lâu hiện nay? (a một ngày, b ba ngày, c năm ngày)",
+   "answers": [
+    "b"
+   ],
+   "explain": "*La formule change ensuite pour passer à* **trois jours**: **b**."
+  },
+  {
+   "id": "a2.ex.l36.ev.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "ev",
+   "prompt_vi": "Xem mọi phim miễn phí (a đúng, b sai, c không nói)",
+   "answers": [
+    "b"
+   ],
+   "explain": "**b faux**: mua một vé giá đủ, rồi mỗi suất **2 €**."
+  },
+  {
+   "id": "a2.ex.l36.ev.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "ev",
+   "prompt_vi": "Số rạp tham gia (a 5 000, b 15 000, c 50 000)",
+   "answers": [
+    "a"
+   ],
+   "explain": "*dans* **5000** *salles*: **a**."
+  },
+  {
+   "id": "a2.ex.l36.ev.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "ev",
+   "prompt_vi": "Đọc: Quốc hội trẻ em họp ở đâu? (a một trường ở Dijon, b Đại học Porto Alegre, c Quốc hội)",
+   "answers": [
+    "c"
+   ],
+   "explain": "*à l'***Assemblée Nationale**: **c**."
+  },
+  {
+   "id": "a2.ex.l36.ev.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "ev",
+   "prompt_vi": "Lớp ở Dijon đề xuất cấm (a quảng cáo trên báo trẻ em, b bán điện thoại cho trẻ dưới mười tuổi, c quảng cáo điện thoại trên tạp chí)",
+   "answers": [
+    "b"
+   ],
+   "explain": "*l'interdiction de la vente de portables aux enfants âgés de 4 à 10 ans*: **b**."
+  },
+  {
+   "id": "a2.ex.l36.ev.09",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "ev",
+   "prompt_vi": "a. Trẻ em và chính khách đồng ý về chuyện này. (vrai / faux)",
+   "answers": [
+    "faux"
+   ],
+   "explain": "**faux**: *Ces enfants ont compris ce que les hommes politiques ne veulent pas voir*."
+  },
+  {
+   "id": "a2.ex.l36.ev.10",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "ev",
+   "prompt_vi": "b. Điện thoại không nguy hiểm cho trẻ em.",
+   "answers": [
+    "faux"
+   ],
+   "explain": "**faux**: *une étude… montre que les téléphones portables sont dangereux pour les plus jeunes*."
+  },
+  {
+   "id": "a2.ex.l36.ev.11",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "ev",
+   "prompt_vi": "c. Một số trẻ em đôi khi được tặng điện thoại.",
+   "answers": [
+    "vrai"
+   ],
+   "explain": "**vrai**: *Certains journaux pour enfants offrent des portables fictifs* (điện thoại giả). App tự suy ra đáp án này."
+  },
+  {
+   "id": "a2.ex.l36.ev.12",
+   "topic": "verbs",
+   "lesson": "a2.lesson.36",
+   "set": "ev",
+   "prompt_vi": "d. Hội Agir pour l'environnement muốn có luật cấm bán điện thoại cho trẻ em.",
+   "answers": [
+    "vrai"
+   ],
+   "explain": "**vrai**: *l'association demande une loi sur ce sujet*."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.ouverture",
+   "fr": "ouverture",
+   "article": "l'",
+   "gender": "f",
+   "pos": "n",
+   "vi": "sự mở cửa",
+   "example": {
+    "fr": "l'ouverture des magasins le dimanche",
+    "vi": "mở cửa hàng ngày chủ nhật"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L36"
+  },
+  {
+   "id": "a2.vocab.employe",
+   "fr": "employé",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "nhân viên",
+   "example": {
+    "fr": "un employé de supermarché",
+    "vi": "nhân viên siêu thị"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L36"
+  },
+  {
+   "id": "a2.vocab.infirmier",
+   "fr": "infirmier",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "y tá",
+   "example": {
+    "fr": "Les infirmières aimeraient passer leur dimanche en famille.",
+    "vi": "Y tá cũng muốn ở nhà với gia đình ngày chủ nhật."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L36"
+  },
+  {
+   "id": "a2.vocab.promenade",
+   "fr": "promenade",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "cuộc đi dạo",
+   "example": {
+    "fr": "les promenades du dimanche",
+    "vi": "những buổi đi dạo chủ nhật"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L36"
+  },
+  {
+   "id": "a2.vocab.code_travail",
+   "fr": "code du travail",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "bộ luật lao động",
+   "example": {
+    "fr": "le code du travail",
+    "vi": "bộ luật lao động"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L36"
+  },
+  {
+   "id": "a2.vocab.arrete_prefectoral",
+   "fr": "arrêté préfectoral",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "quyết định của tỉnh",
+   "example": {
+    "fr": "un récent arrêté préfectoral",
+    "vi": "một quyết định gần đây của tỉnh"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L36"
+  },
+  {
+   "id": "a2.vocab.sincere",
+   "fr": "sincère",
+   "pos": "adj",
+   "vi": "thật lòng",
+   "example": {
+    "fr": "pour être sincère",
+    "vi": "nói thật lòng"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L36"
+  },
+  {
+   "id": "a2.vocab.autorisation",
+   "fr": "autorisation",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "giấy phép, sự cho phép",
+   "example": {
+    "fr": "des autorisations spéciales",
+    "vi": "giấy phép đặc biệt"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L36"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.refuser",
+   "inf": "refuser",
+   "vi": "từ chối",
+   "examples": {
+    "present": {
+     "fr": "Je refuse de travailler le dimanche.",
+     "vi": "Tôi từ chối làm ngày chủ nhật."
+    },
+    "futur_proche": {
+     "fr": "Elle va refuser cette offre.",
+     "vi": "Cô ấy sẽ từ chối lời đề nghị này."
+    },
+    "passe_compose": {
+     "fr": "Il a refusé l'invitation.",
+     "vi": "Anh ấy đã từ chối lời mời."
+    },
+    "imparfait": {
+     "fr": "La France refusait l'ouverture des magasins.",
+     "vi": "Pháp từng từ chối mở cửa hàng."
+    },
+    "futur_simple": {
+     "fr": "Ils refuseront sûrement.",
+     "vi": "Chắc chắn họ sẽ từ chối."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "refuse",
+     "tu": "refuses",
+     "il": "refuse",
+     "nous": "refusons",
+     "vous": "refusez",
+     "ils": "refusent"
+    },
+    "passe_compose": {
+     "je": "ai refusé",
+     "tu": "as refusé",
+     "il": "a refusé",
+     "nous": "avons refusé",
+     "vous": "avez refusé",
+     "ils": "ont refusé"
+    },
+    "imparfait": {
+     "je": "refusais",
+     "tu": "refusais",
+     "il": "refusait",
+     "nous": "refusions",
+     "vous": "refusiez",
+     "ils": "refusaient"
+    },
+    "futur_simple": {
+     "je": "refuserai",
+     "tu": "refuseras",
+     "il": "refusera",
+     "nous": "refuserons",
+     "vous": "refuserez",
+     "ils": "refuseront"
+    },
+    "futur_proche": {
+     "je": "vais refuser",
+     "tu": "vas refuser",
+     "il": "va refuser",
+     "nous": "allons refuser",
+     "vous": "allez refuser",
+     "ils": "vont refuser"
+    }
+   },
+   "pp": "refusé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.choquer",
+   "inf": "choquer",
+   "vi": "làm sốc",
+   "examples": {
+    "present": {
+     "fr": "Cela ne choque personne.",
+     "vi": "Điều đó chẳng làm ai sốc."
+    },
+    "futur_proche": {
+     "fr": "Ce film va choquer le public.",
+     "vi": "Bộ phim sẽ làm khán giả sốc."
+    },
+    "passe_compose": {
+     "fr": "Ses paroles m'ont choqué.",
+     "vi": "Lời anh ấy làm tôi sốc."
+    },
+    "imparfait": {
+     "fr": "Ce comportement choquait les voisins.",
+     "vi": "Cách cư xử đó từng làm hàng xóm sốc."
+    },
+    "futur_simple": {
+     "fr": "La nouvelle choquera beaucoup de gens.",
+     "vi": "Tin này sẽ làm nhiều người sốc."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "choque",
+     "tu": "choques",
+     "il": "choque",
+     "nous": "choquons",
+     "vous": "choquez",
+     "ils": "choquent"
+    },
+    "passe_compose": {
+     "je": "ai choqué",
+     "tu": "as choqué",
+     "il": "a choqué",
+     "nous": "avons choqué",
+     "vous": "avez choqué",
+     "ils": "ont choqué"
+    },
+    "imparfait": {
+     "je": "choquais",
+     "tu": "choquais",
+     "il": "choquait",
+     "nous": "choquions",
+     "vous": "choquiez",
+     "ils": "choquaient"
+    },
+    "futur_simple": {
+     "je": "choquerai",
+     "tu": "choqueras",
+     "il": "choquera",
+     "nous": "choquerons",
+     "vous": "choquerez",
+     "ils": "choqueront"
+    },
+    "futur_proche": {
+     "je": "vais choquer",
+     "tu": "vas choquer",
+     "il": "va choquer",
+     "nous": "allons choquer",
+     "vous": "allez choquer",
+     "ils": "vont choquer"
+    }
+   },
+   "pp": "choqué",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.autoriser",
+   "inf": "autoriser",
+   "vi": "cho phép",
+   "examples": {
+    "present": {
+     "fr": "La loi autorise cinq ouvertures par an.",
+     "vi": "Luật cho phép năm lần mở cửa mỗi năm."
+    },
+    "futur_proche": {
+     "fr": "Le préfet va autoriser le magasin à ouvrir.",
+     "vi": "Tỉnh trưởng sẽ cho phép cửa hàng mở."
+    },
+    "passe_compose": {
+     "fr": "On a autorisé un magasin à ouvrir le dimanche.",
+     "vi": "Người ta đã cho phép một cửa hàng mở chủ nhật."
+    },
+    "imparfait": {
+     "fr": "Mes parents m'autorisaient à sortir le samedi.",
+     "vi": "Bố mẹ từng cho tôi đi chơi tối thứ bảy."
+    },
+    "futur_simple": {
+     "fr": "Ils autoriseront peut-être les photos.",
+     "vi": "Có lẽ họ sẽ cho chụp ảnh."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "autorise",
+     "tu": "autorises",
+     "il": "autorise",
+     "nous": "autorisons",
+     "vous": "autorisez",
+     "ils": "autorisent"
+    },
+    "passe_compose": {
+     "je": "ai autorisé",
+     "tu": "as autorisé",
+     "il": "a autorisé",
+     "nous": "avons autorisé",
+     "vous": "avez autorisé",
+     "ils": "ont autorisé"
+    },
+    "imparfait": {
+     "je": "autorisais",
+     "tu": "autorisais",
+     "il": "autorisait",
+     "nous": "autorisions",
+     "vous": "autorisiez",
+     "ils": "autorisaient"
+    },
+    "futur_simple": {
+     "je": "autoriserai",
+     "tu": "autoriseras",
+     "il": "autorisera",
+     "nous": "autoriserons",
+     "vous": "autoriserez",
+     "ils": "autoriseront"
+    },
+    "futur_proche": {
+     "je": "vais autoriser",
+     "tu": "vas autoriser",
+     "il": "va autoriser",
+     "nous": "allons autoriser",
+     "vous": "allez autoriser",
+     "ils": "vont autoriser"
+    }
+   },
+   "pp": "autorisé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.consommer",
+   "inf": "consommer",
+   "vi": "tiêu dùng",
+   "examples": {
+    "present": {
+     "fr": "Nous consommons trop.",
+     "vi": "Chúng ta tiêu dùng quá nhiều."
+    },
+    "futur_proche": {
+     "fr": "Je vais consommer moins d'eau.",
+     "vi": "Tôi sẽ dùng ít nước hơn."
+    },
+    "passe_compose": {
+     "fr": "Ils ont consommé tout le café.",
+     "vi": "Họ đã dùng hết cà phê."
+    },
+    "imparfait": {
+     "fr": "On consommait moins autrefois.",
+     "vi": "Ngày xưa người ta tiêu dùng ít hơn."
+    },
+    "futur_simple": {
+     "fr": "Cette voiture consommera peu.",
+     "vi": "Xe này sẽ ít hao xăng."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "consomme",
+     "tu": "consommes",
+     "il": "consomme",
+     "nous": "consommons",
+     "vous": "consommez",
+     "ils": "consomment"
+    },
+    "passe_compose": {
+     "je": "ai consommé",
+     "tu": "as consommé",
+     "il": "a consommé",
+     "nous": "avons consommé",
+     "vous": "avez consommé",
+     "ils": "ont consommé"
+    },
+    "imparfait": {
+     "je": "consommais",
+     "tu": "consommais",
+     "il": "consommait",
+     "nous": "consommions",
+     "vous": "consommiez",
+     "ils": "consommaient"
+    },
+    "futur_simple": {
+     "je": "consommerai",
+     "tu": "consommeras",
+     "il": "consommera",
+     "nous": "consommerons",
+     "vous": "consommerez",
+     "ils": "consommeront"
+    },
+    "futur_proche": {
+     "je": "vais consommer",
+     "tu": "vas consommer",
+     "il": "va consommer",
+     "nous": "allons consommer",
+     "vous": "allez consommer",
+     "ils": "vont consommer"
+    }
+   },
+   "pp": "consommé",
+   "aux": "avoir"
+  }
+ ]
+}

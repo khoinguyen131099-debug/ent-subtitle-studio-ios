@@ -1,0 +1,665 @@
+[
+ {
+  "lesson": "a2.lesson.33",
+  "items": [
+   {
+    "t": "chon",
+    "q": "« Je suis fatigué. » → Il dit ___ il est fatigué.",
+    "o": [
+     "qu'",
+     "si",
+     "ce que",
+     "de"
+    ],
+    "a": 0,
+    "fr": "Il dit qu'il est fatigué.",
+    "vi": "Anh ấy nói anh ấy mệt.",
+    "why": "Câu khẳng định: dire que; que + il → qu'il."
+   },
+   {
+    "t": "chon",
+    "q": "« Tu viens ce soir ? » → Elle me demande ___ je viens ce soir.",
+    "o": [
+     "si",
+     "que",
+     "ce que",
+     "quel"
+    ],
+    "a": 0,
+    "fr": "Elle me demande si je viens ce soir.",
+    "vi": "Cô ấy hỏi tối nay tôi có đến không.",
+    "why": "Câu hỏi có/không: demander si."
+   },
+   {
+    "t": "chon",
+    "q": "« Qu'est-ce que tu fais ? » → Il me demande ___ je fais.",
+    "o": [
+     "ce que",
+     "qu'est-ce que",
+     "ce qui",
+     "si"
+    ],
+    "a": 0,
+    "fr": "Il me demande ce que je fais.",
+    "vi": "Anh ấy hỏi tôi đang làm gì.",
+    "why": "qu'est-ce que → ce que."
+   },
+   {
+    "t": "chon",
+    "q": "« Qu'est-ce qui est important ? » → On demande ___ est important.",
+    "o": [
+     "ce qui",
+     "ce que",
+     "qu'est-ce qui",
+     "si"
+    ],
+    "a": 0,
+    "fr": "On demande ce qui est important.",
+    "vi": "Người ta hỏi điều gì quan trọng.",
+    "why": "qu'est-ce qui → ce qui."
+   },
+   {
+    "t": "chon",
+    "q": "« Ferme la porte ! » → Elle lui demande ___ fermer la porte.",
+    "o": [
+     "de",
+     "que",
+     "si",
+     "à"
+    ],
+    "a": 0,
+    "fr": "Elle lui demande de fermer la porte.",
+    "vi": "Cô ấy bảo anh ấy đóng cửa.",
+    "why": "Mệnh lệnh: demander de + nguyên mẫu."
+   },
+   {
+    "t": "chon",
+    "q": "« Il est parti ? » → Je demande ___ est parti.",
+    "o": [
+     "s'il",
+     "si il",
+     "qu'il",
+     "ce qu'il"
+    ],
+    "a": 0,
+    "fr": "Je demande s'il est parti.",
+    "vi": "Tôi hỏi anh ấy đã đi chưa.",
+    "why": "si + il viết thành s'il."
+   },
+   {
+    "t": "viet",
+    "q": "Thuật lại: « J'aime mon travail. » → Elle dit qu'elle aime …",
+    "a": [
+     "Elle dit qu'elle aime son travail.",
+     "Elle dit qu'elle aime son travail",
+     "elle dit qu'elle aime son travail",
+     "son travail"
+    ],
+    "fr": "Elle dit qu'elle aime son travail.",
+    "vi": "Cô ấy nói cô ấy thích công việc của mình.",
+    "why": "mon → son khi người khác kể lại."
+   },
+   {
+    "t": "viet",
+    "q": "Thuật lại: « Où habitez-vous ? » → Il nous demande où nous …",
+    "a": [
+     "Il nous demande où nous habitons.",
+     "Il nous demande où nous habitons",
+     "il nous demande où nous habitons",
+     "habitons"
+    ],
+    "fr": "Il nous demande où nous habitons.",
+    "vi": "Anh ấy hỏi chúng tôi sống ở đâu.",
+    "why": "Giữ từ để hỏi où; vous → nous khi chúng tôi kể lại."
+   },
+   {
+    "t": "viet",
+    "q": "Thuật lại: « Quelles personnalités symbolisent la réussite ? » → On leur demande … personnalités symbolisent la réussite.",
+    "a": [
+     "On leur demande quelles personnalités symbolisent la réussite.",
+     "On leur demande quelles personnalités symbolisent la réussite",
+     "on leur demande quelles personnalités symbolisent la réussite",
+     "quelles"
+    ],
+    "fr": "On leur demande quelles personnalités symbolisent la réussite.",
+    "vi": "Người ta hỏi họ những nhân vật nào tượng trưng cho thành công.",
+    "why": "Giữ nguyên từ để hỏi quelles."
+   },
+   {
+    "t": "viet",
+    "q": "Viết từ: sự thành công (la …)",
+    "a": [
+     "la réussite",
+     "réussite"
+    ],
+    "fr": "la réussite",
+    "vi": "sự thành công",
+    "why": "réussir → la réussite."
+   },
+   {
+    "t": "chon",
+    "q": "Với người Pháp, điều quan trọng nhất để có cuộc đời thành công là",
+    "o": [
+     "gia đình hạnh phúc",
+     "có nhiều tiền",
+     "nổi tiếng",
+     "sự nghiệp đẹp"
+    ],
+    "a": 0,
+    "fr": "Avoir une famille heureuse.",
+    "vi": "Có gia đình hạnh phúc.",
+    "why": "Cuộc điều tra Capital: 78 %."
+   },
+   {
+    "t": "chon",
+    "q": "Trong mỗi nhóm nhịp, tiếng Pháp nhấn vào",
+    "o": [
+     "âm tiết cuối",
+     "âm tiết đầu",
+     "âm tiết giữa",
+     "mọi âm tiết như nhau"
+    ],
+    "a": 0,
+    "fr": "Si on demande aux Français…",
+    "vi": "Nếu hỏi người Pháp…",
+    "why": "Nhấn âm tiết cuối mỗi nhóm."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.34",
+  "items": [
+   {
+    "t": "chon",
+    "q": "___ à mes amis, j'ai gardé ma nationalité.",
+    "o": [
+     "Contrairement",
+     "Même si",
+     "Pourtant",
+     "Mais"
+    ],
+    "a": 0,
+    "fr": "Contrairement à mes amis, j'ai gardé ma nationalité.",
+    "vi": "Khác với bạn bè, tôi giữ quốc tịch của mình.",
+    "why": "contrairement à + danh từ."
+   },
+   {
+    "t": "chon",
+    "q": "___ je suis inscrit, je ne vote plus.",
+    "o": [
+     "Même si",
+     "Contrairement à",
+     "Pourtant",
+     "Ce qui"
+    ],
+    "a": 0,
+    "fr": "Même si je suis inscrit, je ne vote plus.",
+    "vi": "Dù có đăng ký, tôi không đi bầu nữa.",
+    "why": "même si + mệnh đề."
+   },
+   {
+    "t": "chon",
+    "q": "Je m'intéresse à la politique, ___ je ne vote pas.",
+    "o": [
+     "pourtant",
+     "contrairement à",
+     "même si",
+     "ce que"
+    ],
+    "a": 0,
+    "fr": "Je m'intéresse à la politique, pourtant je ne vote pas.",
+    "vi": "Tôi quan tâm chính trị, thế nhưng tôi không đi bầu.",
+    "why": "pourtant = vậy mà."
+   },
+   {
+    "t": "chon",
+    "q": "___ m'énerve, c'est le bruit.",
+    "o": [
+     "Ce qui",
+     "Ce que",
+     "Ce qu'",
+     "Qui"
+    ],
+    "a": 0,
+    "fr": "Ce qui m'énerve, c'est le bruit.",
+    "vi": "Điều làm tôi bực là tiếng ồn.",
+    "why": "Theo sau là động từ → ce qui."
+   },
+   {
+    "t": "chon",
+    "q": "Dis-moi ___ tu penses.",
+    "o": [
+     "ce que",
+     "ce qui",
+     "que",
+     "qu'est-ce que"
+    ],
+    "a": 0,
+    "fr": "Dis-moi ce que tu penses.",
+    "vi": "Nói cho tôi biết bạn nghĩ gì.",
+    "why": "Theo sau là chủ ngữ tu → ce que."
+   },
+   {
+    "t": "chon",
+    "q": "Il y a une différence entre ___ ils disent et ___ ils font.",
+    "o": [
+     "ce qu' / ce qu'",
+     "ce qui / ce qui",
+     "ce que / ce qui",
+     "qu' / qu'"
+    ],
+    "a": 0,
+    "fr": "Il y a une différence entre ce qu'ils disent et ce qu'ils font.",
+    "vi": "Có khoảng cách giữa điều họ nói và điều họ làm.",
+    "why": "Theo sau là ils → ce qu'."
+   },
+   {
+    "t": "viet",
+    "q": "Điền ce qui hoặc ce que: J'ai oublié de m'inscrire, … m'a empêché de voter.",
+    "a": [
+     "J'ai oublié de m'inscrire, ce qui m'a empêché de voter.",
+     "J'ai oublié de m'inscrire, ce qui m'a empêché de voter",
+     "j'ai oublié de m'inscrire, ce qui m'a empêché de voter",
+     "ce qui"
+    ],
+    "fr": "J'ai oublié de m'inscrire, ce qui m'a empêché de voter.",
+    "vi": "Tôi quên đăng ký, vì thế không bầu được.",
+    "why": "ce = cả ý trước, làm chủ ngữ của a empêché."
+   },
+   {
+    "t": "viet",
+    "q": "Điền: Tout … je sais, c'est que je n'irai plus voter.",
+    "a": [
+     "Tout ce que je sais, c'est que je n'irai plus voter.",
+     "Tout ce que je sais, c'est que je n'irai plus voter",
+     "tout ce que je sais, c'est que je n'irai plus voter",
+     "ce que"
+    ],
+    "fr": "Tout ce que je sais, c'est que je n'irai plus voter.",
+    "vi": "Tất cả những gì tôi biết là tôi sẽ không đi bầu nữa.",
+    "why": "Theo sau là chủ ngữ je."
+   },
+   {
+    "t": "viet",
+    "q": "Viết từ: cuộc bầu cử (une …)",
+    "a": [
+     "une élection",
+     "élection"
+    ],
+    "fr": "une élection",
+    "vi": "cuộc bầu cử",
+    "why": "les élections présidentielles."
+   },
+   {
+    "t": "viet",
+    "q": "Viết động từ: chuyển nhà (nguyên mẫu)",
+    "a": [
+     "déménager"
+    ],
+    "fr": "déménager",
+    "vi": "chuyển nhà",
+    "why": "J'ai déménagé l'année dernière."
+   },
+   {
+    "t": "chon",
+    "q": "Ở Pháp, muốn đăng ký danh sách cử tri phải",
+    "o": [
+     "đủ tuổi thành niên và có quốc tịch Pháp",
+     "sống ở Pháp một năm",
+     "đăng ký vào tháng Mười hai",
+     "đóng phí"
+    ],
+    "a": 0,
+    "fr": "Il faut être majeur, de nationalité française…",
+    "vi": "Phải đủ tuổi thành niên, có quốc tịch Pháp…",
+    "why": "Trang web Leçon 34."
+   },
+   {
+    "t": "chon",
+    "q": "Ở Pháp, đi bầu là",
+    "o": [
+     "không bắt buộc",
+     "bắt buộc",
+     "chỉ bắt buộc với người trên 18",
+     "bắt buộc mỗi năm"
+    ],
+    "a": 0,
+    "fr": "Le vote n'est pas obligatoire en France.",
+    "vi": "Ở Pháp đi bầu không bắt buộc.",
+    "why": "contrairement à d'autres pays."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.35",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Je pense que c'___ une bonne idée.",
+    "o": [
+     "est",
+     "soit",
+     "sois",
+     "être"
+    ],
+    "a": 0,
+    "fr": "Je pense que c'est une bonne idée.",
+    "vi": "Tôi nghĩ đó là ý hay.",
+    "why": "Ý kiến khẳng định → indicatif."
+   },
+   {
+    "t": "chon",
+    "q": "Je ne pense pas que ce ___ une bonne idée.",
+    "o": [
+     "soit",
+     "est",
+     "sera",
+     "était"
+    ],
+    "a": 0,
+    "fr": "Je ne pense pas que ce soit une bonne idée.",
+    "vi": "Tôi không nghĩ đó là ý hay.",
+    "why": "Phủ định, nghi ngờ → subjonctif."
+   },
+   {
+    "t": "chon",
+    "q": "J'aimerais que tu ___ avec moi.",
+    "o": [
+     "viennes",
+     "viens",
+     "viendras",
+     "venir"
+    ],
+    "a": 0,
+    "fr": "J'aimerais que tu viennes avec moi.",
+    "vi": "Tôi mong bạn đi cùng tôi.",
+    "why": "Mong muốn → subjonctif."
+   },
+   {
+    "t": "chon",
+    "q": "Je suis sûr qu'il ___ raison.",
+    "o": [
+     "a",
+     "ait",
+     "aie",
+     "avoir"
+    ],
+    "a": 0,
+    "fr": "Je suis sûr qu'il a raison.",
+    "vi": "Tôi chắc anh ấy đúng.",
+    "why": "Chắc chắn → indicatif."
+   },
+   {
+    "t": "chon",
+    "q": "Il faut que nous ___ prêts.",
+    "o": [
+     "soyons",
+     "sommes",
+     "serons",
+     "être"
+    ],
+    "a": 0,
+    "fr": "Il faut que nous soyons prêts.",
+    "vi": "Chúng ta phải sẵn sàng.",
+    "why": "Il faut que + subjonctif; être → soyons."
+   },
+   {
+    "t": "chon",
+    "q": "Ce serait bien que l'argent ___ moins de place.",
+    "o": [
+     "prenne",
+     "prend",
+     "prendra",
+     "prendre"
+    ],
+    "a": 0,
+    "fr": "Ce serait bien que l'argent prenne moins de place.",
+    "vi": "Sẽ tốt nếu tiền chiếm ít chỗ hơn.",
+    "why": "Ce serait bien que + subjonctif."
+   },
+   {
+    "t": "viet",
+    "q": "Chia động từ: Je ne crois pas que tu (savoir) … ce que c'est.",
+    "a": [
+     "Je ne crois pas que tu saches ce que c'est.",
+     "Je ne crois pas que tu saches ce que c'est",
+     "je ne crois pas que tu saches ce que c'est",
+     "saches"
+    ],
+    "fr": "Je ne crois pas que tu saches ce que c'est.",
+    "vi": "Tôi không nghĩ bạn biết đó là gì.",
+    "why": "Subjonctif của savoir: que tu saches."
+   },
+   {
+    "t": "viet",
+    "q": "Chia động từ: Il faut absolument que l'on (pouvoir) … aider tout le monde.",
+    "a": [
+     "Il faut absolument que l'on puisse aider tout le monde.",
+     "Il faut absolument que l'on puisse aider tout le monde",
+     "il faut absolument que l'on puisse aider tout le monde",
+     "puisse"
+    ],
+    "fr": "Il faut absolument que l'on puisse aider tout le monde.",
+    "vi": "Nhất định phải giúp được mọi người.",
+    "why": "Subjonctif của pouvoir: qu'il puisse."
+   },
+   {
+    "t": "viet",
+    "q": "Chia động từ: J'ai l'impression qu'il n'y (avoir) … plus de solidarité.",
+    "a": [
+     "J'ai l'impression qu'il n'y a plus de solidarité.",
+     "J'ai l'impression qu'il n'y a plus de solidarité",
+     "j'ai l'impression qu'il n'y a plus de solidarité",
+     "a"
+    ],
+    "fr": "J'ai l'impression qu'il n'y a plus de solidarité.",
+    "vi": "Tôi có cảm giác không còn tình đoàn kết.",
+    "why": "J'ai l'impression que (khẳng định) → indicatif."
+   },
+   {
+    "t": "viet",
+    "q": "Viết từ: tình đoàn kết (la …)",
+    "a": [
+     "la solidarité",
+     "solidarité"
+    ],
+    "fr": "la solidarité",
+    "vi": "tình đoàn kết",
+    "why": "Une valeur plus importante que l'argent."
+   },
+   {
+    "t": "chon",
+    "q": "Theo Richard, để thay đổi lối nghĩ phải bắt đầu từ",
+    "o": [
+     "giáo dục trẻ em",
+     "chính trị",
+     "các hiệp hội",
+     "truyền thông"
+    ],
+    "a": 0,
+    "fr": "Il faut commencer par l'éducation des enfants.",
+    "vi": "Phải bắt đầu từ giáo dục trẻ em.",
+    "why": "Đáp án sách g2."
+   },
+   {
+    "t": "chon",
+    "q": "« C'est toujours la même chose ! » đọc giọng than thở thể hiện",
+    "o": [
+     "than phiền",
+     "vui",
+     "nghi ngờ",
+     "ngạc nhiên"
+    ],
+    "a": 0,
+    "fr": "C'est toujours la même chose !",
+    "vi": "Lúc nào cũng thế!",
+    "why": "Đáp án sách 3a: plainte."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.36",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Clarisse Cipriani nghĩ gì về mở cửa hàng ngày chủ nhật?",
+    "o": [
+     "ủng hộ",
+     "phản đối",
+     "không có ý kiến",
+     "chỉ ủng hộ cho rạp phim"
+    ],
+    "a": 0,
+    "fr": "Clarisse Cipriani est pour.",
+    "vi": "Clarisse Cipriani ủng hộ.",
+    "why": "Bài « Pour »."
+   },
+   {
+    "t": "chon",
+    "q": "Luật lao động Pháp cho phép mấy lần mở cửa chủ nhật mỗi năm?",
+    "o": [
+     "năm",
+     "ba",
+     "mười",
+     "không lần nào"
+    ],
+    "a": 0,
+    "fr": "Le code du travail n'autorise que cinq ouvertures par an.",
+    "vi": "Luật chỉ cho phép năm lần mỗi năm.",
+    "why": "Khung « Que dit la loi ? »."
+   },
+   {
+    "t": "chon",
+    "q": "Nhân viên làm ngày chủ nhật",
+    "o": [
+     "được lương cao hơn",
+     "bị bắt buộc",
+     "không được trả lương",
+     "chỉ làm nửa ngày"
+    ],
+    "a": 0,
+    "fr": "Ils ont un salaire plus important.",
+    "vi": "Họ được lương cao hơn.",
+    "why": "Khung luật."
+   },
+   {
+    "t": "chon",
+    "q": "« C'est le dernier sport à la mode ! » là câu",
+    "o": [
+     "mỉa mai",
+     "khen thật lòng",
+     "giải thích luật",
+     "hỏi ý kiến"
+    ],
+    "a": 0,
+    "fr": "C'est le dernier sport à la mode !",
+    "vi": "Môn thể thao thời thượng nhất đấy!",
+    "why": "Anne-Lise Wascheul chế giễu việc mua giày ngày chủ nhật."
+   },
+   {
+    "t": "chon",
+    "q": "« Chacun est libre d'accepter ou de refuser » nghĩa là",
+    "o": [
+     "mỗi người tự do nhận hay từ chối",
+     "ai cũng phải nhận",
+     "không ai được từ chối",
+     "chỉ giám đốc quyết định"
+    ],
+    "a": 0,
+    "fr": "Chacun est libre d'accepter ou de refuser.",
+    "vi": "Mỗi người tự do nhận hay từ chối.",
+    "why": "Lý lẽ của Clarisse Cipriani."
+   },
+   {
+    "t": "chon",
+    "q": "Kể lại tin nhắn: « Vous pouvez l'enregistrer ? » → Salima demande ___ nous pouvons l'enregistrer.",
+    "o": [
+     "si",
+     "que",
+     "ce que",
+     "de"
+    ],
+    "a": 0,
+    "fr": "Salima demande si nous pouvons l'enregistrer.",
+    "vi": "Salima hỏi mình ghi lại được không.",
+    "why": "Câu hỏi có/không → si."
+   },
+   {
+    "t": "viet",
+    "q": "Viết từ: sự mở cửa (l'…)",
+    "a": [
+     "l'ouverture",
+     "ouverture"
+    ],
+    "fr": "l'ouverture",
+    "vi": "sự mở cửa",
+    "why": "l'ouverture des magasins le dimanche."
+   },
+   {
+    "t": "viet",
+    "q": "Viết động từ: từ chối (nguyên mẫu)",
+    "a": [
+     "refuser"
+    ],
+    "fr": "refuser",
+    "vi": "từ chối",
+    "why": "La France continue à refuser l'ouverture des magasins."
+   },
+   {
+    "t": "viet",
+    "q": "Hoàn thành: Je ne suis pas sûre qu'elles (avoir) … envie d'aller au supermarché à 21 heures.",
+    "a": [
+     "Je ne suis pas sûre qu'elles aient envie d'aller au supermarché à 21 heures.",
+     "Je ne suis pas sûre qu'elles aient envie d'aller au supermarché à 21 heures",
+     "je ne suis pas sûre qu'elles aient envie d'aller au supermarché à 21 heures",
+     "aient"
+    ],
+    "fr": "Je ne suis pas sûre qu'elles aient envie d'aller au supermarché à 21 heures.",
+    "vi": "Tôi không chắc họ muốn đi siêu thị lúc 9 giờ tối.",
+    "why": "Nghi ngờ → subjonctif; avoir → qu'elles aient."
+   },
+   {
+    "t": "viet",
+    "q": "Hoàn thành: … si c'est autorisé, je suis libre de refuser.",
+    "a": [
+     "Même si c'est autorisé, je suis libre de refuser.",
+     "Même si c'est autorisé, je suis libre de refuser",
+     "même si c'est autorisé, je suis libre de refuser",
+     "Même",
+     "même"
+    ],
+    "fr": "Même si c'est autorisé, je suis libre de refuser.",
+    "vi": "Dù được phép, tôi có quyền từ chối.",
+    "why": "même si + mệnh đề (Leçon 34)."
+   },
+   {
+    "t": "chon",
+    "q": "Fête du Cinéma: mỗi suất (sau vé đầu) giá",
+    "o": [
+     "2 €",
+     "miễn phí",
+     "5 €",
+     "10 €"
+    ],
+    "a": 0,
+    "fr": "Un nombre illimité de places à seulement 2,00 €.",
+    "vi": "Không giới hạn số suất, mỗi suất 2 €.",
+    "why": "Évaluation 3, bài 2."
+   },
+   {
+    "t": "chon",
+    "q": "Trong Évaluation 3, con gái út của bà đã",
+    "o": [
+     "bỏ đại học để đóng kịch",
+     "bị mất việc",
+     "bị tai nạn",
+     "đỗ tú tài"
+    ],
+    "a": 0,
+    "fr": "Elle a décidé d'arrêter la fac pour faire du théâtre.",
+    "vi": "Nó quyết định bỏ đại học để đóng kịch.",
+    "why": "Évaluation 3, bài 1."
+   }
+  ]
+ }
+]

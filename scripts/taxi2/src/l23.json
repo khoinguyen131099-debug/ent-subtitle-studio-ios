@@ -1,0 +1,1193 @@
+{
+ "lesson": {
+  "id": "a2.lesson.23",
+  "tag": "Leçon 23 (Taxi 2!)",
+  "title_vi": "Leçon 23 (Taxi 2!): Cuối tuần",
+  "title_fr": "Leçon 23 : Week-end",
+  "minutes": 70,
+  "summary": "Áp phích *Et vous, vous faites quoi ce week-end ?* và phóng sự về **cuối tuần dài** của người Pháp nhờ giảm giờ làm: thuê nhà xe kéo, câu cá, chèo canoë, trượt tuyết. Ngữ pháp: **gérondif** (*en arrivant, en proposant*). Gọi điện đặt chỗ ở văn phòng du lịch. Phát âm: **[ɑ̃], [ɔ̃], [ɛ̃]**.",
+  "goals": [
+   "Hiểu phóng sự về cuối tuần dài",
+   "Nói về hoạt động cuối tuần",
+   "Tạo và dùng gérondif",
+   "Phân biệt cách thức, nguyên nhân, đồng thời",
+   "Gọi điện cho văn phòng du lịch",
+   "Phân biệt ba nguyên âm mũi"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen: Et vous, vous faites quoi ce week-end ?",
+    "say": [
+     "Quan sát áp phích quảng cáo. **Bài 1a**, đáp án sách giáo viên: **Comité national du tourisme** làm áp phích này để người Pháp, nhất là dân thành phố, **muốn đi chơi xa thường hơn**; nó giới thiệu các môn thể thao, hoạt động ở tỉnh.",
+     "**Bài 1b**: các hoạt động trên áp phích: trượt tuyết, câu cá, cưỡi ngựa, đi biển, chèo canoë, đi thuyền, tham quan văn hóa, đi bộ đường dài, đạp xe."
+    ],
+    "lines": [
+     {
+      "who": "Áp phích",
+      "fr": "Et vous, vous faites quoi ce week-end ?",
+      "vi": "Còn bạn, cuối tuần này bạn làm gì?"
+     },
+     {
+      "who": "Câu trả lời mẫu",
+      "fr": "Ce week-end, je vais faire du vélo autour du lac et peut-être pêcher avec mon père.",
+      "vi": "Cuối tuần này tôi sẽ đạp xe quanh hồ và có lẽ đi câu với bố."
+     }
+    ],
+    "checklist": [
+     "Mình kể tên được các hoạt động trên áp phích"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: cuối tuần dài",
+    "say": [
+     "Từ mới theo sách: **s'adapter** (thích nghi), **ailleurs** (nơi khác), **le canoë**, **la caravane** (nhà xe kéo), **le comité** (ủy ban, sở), **la neige** (tuyết), **partout** (khắp nơi), **pêcher** (câu cá), **perdre** (mất), **prêt** (sẵn sàng), **prolongé** (kéo dài), **le professionnel** (người trong nghề), **la réduction** (sự giảm), **la visite** (chuyến tham quan).",
+     "**Un week-end prolongé** là cuối tuần dài ba, bốn ngày. **La réduction du temps de travail** là việc giảm giờ làm (ở Pháp: 35 giờ mỗi tuần)."
+    ],
+    "words": [
+     {
+      "fr": "un week-end prolongé",
+      "vi": "cuối tuần kéo dài"
+     },
+     {
+      "fr": "la réduction du temps de travail",
+      "vi": "việc giảm giờ làm"
+     },
+     {
+      "fr": "à la dernière minute",
+      "vi": "vào phút chót",
+      "note": "= au dernier moment"
+     },
+     {
+      "fr": "un peu partout",
+      "vi": "hầu như khắp nơi"
+     },
+     {
+      "fr": "ailleurs",
+      "vi": "nơi khác"
+     },
+     {
+      "fr": "s'adapter",
+      "vi": "thích nghi"
+     },
+     {
+      "fr": "le comité du tourisme",
+      "vi": "sở du lịch (của một vùng)"
+     },
+     {
+      "fr": "louer une caravane",
+      "vi": "thuê nhà xe kéo"
+     },
+     {
+      "fr": "pêcher",
+      "vi": "câu cá",
+      "note": "la pêche = việc câu cá"
+     },
+     {
+      "fr": "faire du canoë",
+      "vi": "chèo xuồng canoë"
+     },
+     {
+      "fr": "la neige",
+      "vi": "tuyết"
+     },
+     {
+      "fr": "prêt(e)",
+      "vi": "sẵn sàng"
+     },
+     {
+      "fr": "perdre du temps",
+      "vi": "mất thời gian"
+     },
+     {
+      "fr": "c'est parti !",
+      "vi": "bắt đầu thôi!"
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: phóng sự week-ends prolongés",
+    "say": [
+     "**Bài 2**, đáp án: chủ đề là **2, les week-ends prolongés**; hai người được phỏng vấn làm ở **Comité du tourisme de Charente-Maritime** và **Comité du tourisme de Savoie**.",
+     "**Bài 3a**: hoạt động nói đến: tham quan, đạp xe, câu cá, chèo canoë, trượt tuyết. **3b**: các nơi nói đến: **la Charente-Maritime, la Creuse, la Savoie, la Lozère** (không có Alsace và Landes).",
+     "**Bài 4**: a vrai, b faux, c không nói, d vrai, e vrai, f vrai. **Bài 2.1** (En réfléchissant bien): giới du lịch thích nghi **b, en proposant de nombreuses possibilités**; câu hỏi phù hợp là **De quelle manière…?**, gérondif ở đây chỉ **cách thức**."
+    ],
+    "audios": [
+     {
+      "label": "Reportage",
+      "audio": "a2/l23/c2-06.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Phóng viên",
+      "fr": "Grâce à la réduction du temps de travail, les Français peuvent maintenant organiser des week-ends prolongés un peu partout en France, souvent d'ailleurs à la dernière minute, comme l'explique Delphine Bertrand du Comité du tourisme de Charente-Maritime.",
+      "vi": "Nhờ giảm giờ làm, giờ đây người Pháp có thể tổ chức những cuối tuần dài ở khắp nước Pháp, thường là vào phút chót, như Delphine Bertrand của sở du lịch Charente-Maritime giải thích."
+     },
+     {
+      "who": "Delphine Bertrand",
+      "fr": "Les gens nous appellent souvent au dernier moment pour trouver un hôtel et préparer leur week-end.",
+      "vi": "Mọi người thường gọi cho chúng tôi vào phút chót để tìm khách sạn và chuẩn bị cuối tuần."
+     },
+     {
+      "who": "Delphine Bertrand",
+      "fr": "En arrivant ici, l'hôtel est réservé, les vélos sont prêts, les visites sont organisées, tout est prêt. Une heure après, ils sont sur les vélos dans la nature, ils ne perdent pas de temps.",
+      "vi": "Khi đến nơi, khách sạn đã đặt, xe đạp đã sẵn, các chuyến tham quan đã sắp xếp, mọi thứ sẵn sàng. Một giờ sau họ đã đạp xe giữa thiên nhiên, chẳng mất chút thời gian nào."
+     },
+     {
+      "who": "Phóng viên",
+      "fr": "En France donc, les professionnels du tourisme s'adaptent en proposant de nombreuses possibilités et les idées de week-ends prolongés ne manquent pas.",
+      "vi": "Vậy là ở Pháp, giới du lịch thích nghi bằng cách đưa ra nhiều lựa chọn, và ý tưởng cho cuối tuần dài thì không thiếu."
+     },
+     {
+      "who": "Phóng viên",
+      "fr": "Il est possible de louer une caravane en Charente-Maritime, de pêcher dans la Creuse, de faire du canoë en Lozère ou du ski en Savoie. Thierry Bazin, du Comité du tourisme de Savoie.",
+      "vi": "Có thể thuê nhà xe kéo ở Charente-Maritime, câu cá ở Creuse, chèo canoë ở Lozère hay trượt tuyết ở Savoie. Thierry Bazin, sở du lịch Savoie."
+     },
+     {
+      "who": "Thierry Bazin",
+      "fr": "Vous partez de Paris en TGV à 18 heures : trois heures après, vous êtes à Chambéry. Le samedi matin, vous mettez vos skis et c'est parti. C'est magnifique ! En trois heures, vous êtes ailleurs.",
+      "vi": "Bạn rời Paris bằng TGV lúc 18 giờ: ba tiếng sau bạn đã ở Chambéry. Sáng thứ bảy, bạn đi giày trượt tuyết và bắt đầu thôi. Tuyệt vời! Chỉ ba tiếng là bạn đã ở một nơi khác."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.23",
+     "set": "b2"
+    }
+   },
+   {
+    "id": "s3",
+    "title": "Ngữ pháp: gérondif",
+    "say": [
+     "**en + gốc nous + -ant**: *nous prenons → en prenant*. Bất quy tắc: **en étant, en ayant, en sachant**.",
+     "Gérondif chỉ **cách thức, nguyên nhân** hoặc **hai việc cùng lúc**, và hai động từ phải **cùng chủ ngữ**."
+    ],
+    "grammar": "a2.grammar.gerondif"
+   },
+   {
+    "id": "s4",
+    "title": "Luyện tập: gérondif",
+    "say": [
+     "Bài 3 (manière, cause hay simultanéité) và bài 4 (Week-end en bateau) của sách nằm trong phần này, chấm từng câu."
+    ],
+    "practice": {
+     "grammar": "a2.grammar.gerondif"
+    }
+   },
+   {
+    "id": "s5",
+    "title": "Bài 5: On va où ?",
+    "say": [
+     "Gọi điện cho một **Office de tourisme** để hỏi thông tin và đặt chỗ cho một cuối tuần đi chơi. Câu mẫu theo sách giáo viên, ghép thành hội thoại dưới đây.",
+     "Thêm câu hỏi thảo luận của sách giáo viên: bạn làm hoạt động nào vào cuối tuần? Có đi vùng khác không? Ngủ ở đâu? Đặt chỗ trước hay vào phút chót?"
+    ],
+    "lines": [
+     {
+      "who": "Office de tourisme",
+      "fr": "Office de tourisme d'Auvergne, bonjour !",
+      "vi": "Văn phòng du lịch Auvergne xin nghe!"
+     },
+     {
+      "who": "Khách",
+      "fr": "Allô ? Oui, bonjour. Je m'appelle Nguyên. Je voudrais passer un grand week-end dans votre région avec des amis.",
+      "vi": "A lô? Vâng, chào chị. Tôi tên Nguyên. Tôi muốn đi một cuối tuần dài ở vùng của chị với bạn bè."
+     },
+     {
+      "who": "Office de tourisme",
+      "fr": "Oui, en ville ou à la campagne ? Un week-end sportif ou un week-end détente ?",
+      "vi": "Vâng, ở thành phố hay ở quê? Cuối tuần thể thao hay nghỉ ngơi?"
+     },
+     {
+      "who": "Khách",
+      "fr": "Plutôt détente. Est-ce que vous pourriez me donner l'adresse d'un hôtel familial, pas trop cher, avec une piscine et pas loin d'un centre d'équitation ?",
+      "vi": "Nghỉ ngơi thôi. Chị có thể cho tôi địa chỉ một khách sạn gia đình, không đắt quá, có bể bơi và gần trung tâm cưỡi ngựa không?"
+     },
+     {
+      "who": "Office de tourisme",
+      "fr": "Oui, bien sûr. J'ai trois hôtels qui correspondent à votre demande. Voici leur nom et leur adresse…",
+      "vi": "Vâng, tất nhiên. Tôi có ba khách sạn đúng yêu cầu của anh. Đây là tên và địa chỉ…"
+     },
+     {
+      "who": "Khách",
+      "fr": "J'aimerais réserver trois chambres doubles et une simple, pour un enfant.",
+      "vi": "Tôi muốn đặt ba phòng đôi và một phòng đơn cho một đứa trẻ."
+     },
+     {
+      "who": "Office de tourisme",
+      "fr": "En réservant aujourd'hui, vous avez dix pour cent de réduction.",
+      "vi": "Đặt hôm nay thì anh được giảm mười phần trăm."
+     }
+    ],
+    "checklist": [
+     "Mình gọi được cho văn phòng du lịch để hỏi và đặt chỗ",
+     "Mình dùng được một câu có gérondif"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Phát âm: On m'attend ce matin",
+    "say": [
+     "Ba nguyên âm mũi: **[ɑ̃]** (*temps, banc, cent*), **[ɔ̃]** (*on, bon, son*), **[ɛ̃]** (*vin, matin, pain*).",
+     "**Bài 1**, có [ɑ̃]: a **m'attend**, b **étant**, c **pense**, d **allant**. **Bài 2**, có [ɔ̃]: a **font**, b **mon**, c **son thé**, d **bon**. **Bài 3**, từ nghe được: 1 **temps**, 2 **banc**, 3 **on**, 4 **vin**, 5 **cent**, 6 **Alain**."
+    ],
+    "audios": [
+     {
+      "label": "Bài 1: [ɑ̃]",
+      "audio": "a2/l23/c2-07.mp3"
+     },
+     {
+      "label": "Bài 2: [ɔ̃]",
+      "audio": "a2/l23/c2-08.mp3"
+     },
+     {
+      "label": "Bài 3: mot entendu",
+      "audio": "a2/l23/c2-09.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Bài 1",
+      "fr": "matin, m'attend ; étant, éteint ; pense, pince ; Alain, allant",
+      "vi": "sáng, chờ tôi; là, đã tắt; nghĩ, cái kẹp; Alain, đi"
+     },
+     {
+      "who": "Bài 2",
+      "fr": "faim, font ; mon, main ; cinq thés, son thé ; bon, ben",
+      "vi": "đói, làm; của tôi, bàn tay; năm tách trà, trà của anh ấy; tốt, thì"
+     },
+     {
+      "who": "Bài 3",
+      "fr": "temps, banc, on, vin, cent, Alain",
+      "vi": "thời gian, ghế dài, người ta, rượu vang, một trăm, Alain"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.23",
+     "set": "p1"
+    }
+   },
+   {
+    "id": "s6",
+    "title": "Tổng kết",
+    "say": [
+     "Bài này: cuối tuần dài của người Pháp, hoạt động giải trí, gọi điện đặt chỗ; **gérondif** chỉ cách thức, nguyên nhân, đồng thời; ba nguyên âm mũi."
+    ],
+    "checklist": [
+     "Mình tạo được gérondif từ dạng nous",
+     "Mình phân biệt ba nghĩa của gérondif",
+     "Mình gọi điện đặt được một cuối tuần",
+     "Mình nghe ra [ɑ̃], [ɔ̃], [ɛ̃]"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.gerondif",
+   "title_vi": "Gérondif: en + -ant",
+   "title_fr": "Le gérondif",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Cách tạo",
+     "p": [
+      "**en** + gốc của **nous** ở présent + **-ant**. Gérondif **không đổi** theo giống, số.",
+      "Hai hành động phải có **cùng chủ ngữ**: *Les gens aiment prendre un verre* **en regardant** *la mer* (chính người ta vừa uống vừa ngắm)."
+     ],
+     "table": {
+      "head": [
+       "nous (présent)",
+       "gérondif"
+      ],
+      "rows": [
+       [
+        "nous allons",
+        "en allant"
+       ],
+       [
+        "nous changeons",
+        "en changeant"
+       ],
+       [
+        "nous prenons",
+        "en prenant"
+       ],
+       [
+        "nous faisons",
+        "en faisant"
+       ],
+       [
+        "nous finissons",
+        "en finissant"
+       ],
+       [
+        "nous arrivons",
+        "en arrivant"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "2. Ba dạng bất quy tắc",
+     "p": [
+      "**être** → *en étant*; **avoir** → *en ayant*; **savoir** → *en sachant*.",
+      ":idea: Động từ phản thân giữ đại từ theo chủ ngữ: *Vous découvrez la Bourgogne* **en vous reposant**."
+     ]
+    },
+    {
+     "h": "3. Ba nghĩa",
+     "p": [
+      "Gérondif có thể chỉ **cách thức** (trả lời *Comment ? De quelle manière ?*), **nguyên nhân** (*Pourquoi ?*) hoặc **đồng thời** (*Quand ?*, hai việc cùng lúc)."
+     ],
+     "table": {
+      "head": [
+       "Nghĩa",
+       "Ví dụ của sách"
+      ],
+      "rows": [
+       [
+        "cách thức",
+        "Vous pouvez faire cinquante kilomètres par jour en faisant des petites pauses."
+       ],
+       [
+        "nguyên nhân",
+        "En réservant à la dernière minute, certaines personnes ne trouvent parfois pas d'hôtel."
+       ],
+       [
+        "đồng thời",
+        "Les gens aiment bien prendre un verre en regardant la mer."
+       ]
+      ]
+     },
+     "examples": [
+      {
+       "fr": "Les professionnels du tourisme s'adaptent en proposant de nombreuses possibilités.",
+       "vi": "Giới du lịch thích nghi bằng cách đưa ra nhiều lựa chọn (cách thức)."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.gerondif.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.gerondif",
+   "demo": true,
+   "prompt_vi": "Viết gérondif của « arriver »",
+   "answers": [
+    "en arrivant"
+   ],
+   "explain": "nous **arriv**ons → **en arrivant**."
+  },
+  {
+   "id": "a2.ex.gerondif.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.gerondif",
+   "demo": true,
+   "prompt_vi": "Biến đổi: Quand vous arrivez à Baye, allez directement à l'agence. → … à Baye, allez directement à l'agence.",
+   "answers": [
+    "En arrivant",
+    "en arrivant"
+   ],
+   "explain": "Ví dụ của sách: **En arrivant** à Baye, allez directement à l'agence."
+  },
+  {
+   "id": "a2.ex.gerondif.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.gerondif",
+   "prompt_vi": "Viết gérondif của « manger »",
+   "answers": [
+    "en mangeant"
+   ],
+   "wrong": {
+    "en mangant": {
+     "kind": "spelling",
+     "why": "Giữ e sau g để đọc [ʒ]: mangeant (như nous mangeons)."
+    }
+   },
+   "explain": "nous **mangeons** giữ chữ e: **en mangeant**."
+  },
+  {
+   "id": "a2.ex.gerondif.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.gerondif",
+   "prompt_vi": "Viết gérondif của « faire »",
+   "answers": [
+    "en faisant"
+   ],
+   "explain": "nous **fais**ons → **en faisant**."
+  },
+  {
+   "id": "a2.ex.gerondif.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.gerondif",
+   "prompt_vi": "Viết gérondif của « être »",
+   "answers": [
+    "en étant"
+   ],
+   "explain": "Bất quy tắc: **en étant**."
+  },
+  {
+   "id": "a2.ex.gerondif.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.gerondif",
+   "prompt_vi": "Viết gérondif của « avoir »",
+   "answers": [
+    "en ayant"
+   ],
+   "explain": "Bất quy tắc: **en ayant**."
+  },
+  {
+   "id": "a2.ex.gerondif.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.gerondif",
+   "prompt_vi": "Biến đổi: Vous réservez les visites par téléphone, vous gagnez du temps. → … les visites par téléphone, vous gagnez du temps.",
+   "answers": [
+    "En réservant",
+    "en réservant"
+   ],
+   "explain": "Đáp án của sách: **En réservant** les visites par téléphone, vous gagnez du temps."
+  },
+  {
+   "id": "a2.ex.gerondif.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.gerondif",
+   "prompt_vi": "Biến đổi: Vous découvrez la Bourgogne et vous vous reposez en même temps. → Vous découvrez la Bourgogne …",
+   "answers": [
+    "en vous reposant",
+    "en vous reposant en même temps"
+   ],
+   "wrong": {
+    "en se reposant": {
+     "kind": "grammar",
+     "why": "Đại từ phản thân theo chủ ngữ vous: en vous reposant."
+    }
+   },
+   "explain": "Đáp án của sách: *Vous découvrez la Bourgogne* **en vous reposant**. Giữ đại từ *vous*."
+  },
+  {
+   "id": "a2.ex.gerondif.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.gerondif",
+   "prompt_vi": "Biến đổi: Vous visitez une grande partie de la région mais vous prenez votre temps. → Vous visitez une grande partie de la région …",
+   "answers": [
+    "en prenant votre temps"
+   ],
+   "explain": "Đáp án của sách: … **en prenant** votre temps."
+  },
+  {
+   "id": "a2.ex.gerondif.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.gerondif",
+   "prompt_vi": "Biến đổi: Vous laissez votre voiture au parking de l'aéroport ; vous n'aurez pas besoin d'appeler un taxi. → … votre voiture au parking de l'aéroport, vous n'aurez pas besoin d'appeler un taxi.",
+   "answers": [
+    "En laissant",
+    "en laissant"
+   ],
+   "explain": "Đáp án của sách: **En laissant** votre voiture…"
+  },
+  {
+   "id": "a2.ex.gerondif.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.gerondif",
+   "prompt_vi": "Nghĩa của gérondif (manière / cause / simultanéité): Nous avons pris les clés de la location en arrivant.",
+   "answers": [
+    "simultanéité",
+    "simultaneite"
+   ],
+   "explain": "Đáp án của sách: **simultanéité** (lúc vừa đến)."
+  },
+  {
+   "id": "a2.ex.gerondif.10",
+   "topic": "verbs",
+   "grammar": "a2.grammar.gerondif",
+   "prompt_vi": "Nghĩa: En prenant son train à cette heure-là, il est arrivé trop tard à Chambéry.",
+   "answers": [
+    "cause"
+   ],
+   "explain": "Đáp án của sách: **cause** (vì đi chuyến đó nên đến muộn)."
+  },
+  {
+   "id": "a2.ex.gerondif.11",
+   "topic": "verbs",
+   "grammar": "a2.grammar.gerondif",
+   "prompt_vi": "Nghĩa: J'ai trouvé l'hôtel en cherchant sur Internet.",
+   "answers": [
+    "manière",
+    "maniere"
+   ],
+   "explain": "Đáp án của sách: **manière** (tìm bằng cách nào)."
+  },
+  {
+   "id": "a2.ex.gerondif.12",
+   "topic": "verbs",
+   "grammar": "a2.grammar.gerondif",
+   "prompt_vi": "Nghĩa: On parlera de ton week-end en mangeant.",
+   "answers": [
+    "simultanéité",
+    "simultaneite"
+   ],
+   "explain": "Đáp án của sách: **simultanéité**."
+  },
+  {
+   "id": "a2.ex.gerondif.13",
+   "topic": "verbs",
+   "grammar": "a2.grammar.gerondif",
+   "prompt_vi": "Nghĩa: En refusant de réserver les vélos maintenant, vous perdrez du temps.",
+   "answers": [
+    "cause"
+   ],
+   "explain": "Đáp án của sách: **cause**."
+  },
+  {
+   "id": "a2.ex.l23.b2.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.23",
+   "set": "b2",
+   "demo": true,
+   "prompt_vi": "Ví dụ: chủ đề phóng sự là gì? (1 vacances à l'étranger, 2 week-ends prolongés, 3 Français et sport)",
+   "answers": [
+    "2"
+   ],
+   "explain": "Đáp án của sách: **2** les week-ends prolongés."
+  },
+  {
+   "id": "a2.ex.l23.b2.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.23",
+   "set": "b2",
+   "prompt_vi": "Delphine Bertrand làm ở Comité du tourisme của vùng nào?",
+   "answers": [
+    "Charente-Maritime",
+    "la Charente-Maritime"
+   ],
+   "explain": "*Delphine Bertrand du Comité du tourisme de* **Charente-Maritime**."
+  },
+  {
+   "id": "a2.ex.l23.b2.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.23",
+   "set": "b2",
+   "prompt_vi": "Thierry Bazin làm ở Comité du tourisme của vùng nào?",
+   "answers": [
+    "Savoie",
+    "la Savoie",
+    "de Savoie"
+   ],
+   "explain": "*Thierry Bazin, du Comité du tourisme de* **Savoie**."
+  },
+  {
+   "id": "a2.ex.l23.b2.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.23",
+   "set": "b2",
+   "prompt_vi": "Vrai, faux hay pas dit (vrai / faux / pas dit): a. Người Pháp đi cuối tuần nhiều hơn vì làm việc ít hơn trước.",
+   "answers": [
+    "vrai"
+   ],
+   "explain": "Đáp án: **vrai** (*grâce à la réduction du temps de travail*)."
+  },
+  {
+   "id": "a2.ex.l23.b2.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.23",
+   "set": "b2",
+   "prompt_vi": "b. Người ta thường đặt khách sạn một tuần trước khi đi.",
+   "answers": [
+    "faux"
+   ],
+   "explain": "Đáp án: **faux** (*Les gens nous appellent souvent au dernier moment*)."
+  },
+  {
+   "id": "a2.ex.l23.b2.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.23",
+   "set": "b2",
+   "prompt_vi": "c. Người Pháp thích miền Nam cho cuối tuần dài.",
+   "answers": [
+    "pas dit",
+    "n'est pas dit",
+    "cela n'est pas dit"
+   ],
+   "explain": "Đáp án: **cela n'est pas dit**."
+  },
+  {
+   "id": "a2.ex.l23.b2.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.23",
+   "set": "b2",
+   "prompt_vi": "d. Mọi thứ được sắp xếp để tiết kiệm thời gian.",
+   "answers": [
+    "vrai"
+   ],
+   "explain": "Đáp án: **vrai** (*tout est prêt… ils ne perdent pas de temps*)."
+  },
+  {
+   "id": "a2.ex.l23.b2.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.23",
+   "set": "b2",
+   "prompt_vi": "e. Ở Creuse có thể câu cá.",
+   "answers": [
+    "vrai"
+   ],
+   "explain": "Đáp án: **vrai** (*pêcher dans la Creuse*)."
+  },
+  {
+   "id": "a2.ex.l23.b2.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.23",
+   "set": "b2",
+   "prompt_vi": "f. Thích tuyết thì đi Savoie.",
+   "answers": [
+    "vrai"
+   ],
+   "explain": "Đáp án: **vrai** (*du ski en Savoie*)."
+  },
+  {
+   "id": "a2.ex.l23.b2.09",
+   "topic": "verbs",
+   "lesson": "a2.lesson.23",
+   "set": "b2",
+   "prompt_vi": "Đi TGV từ Paris lúc 18 giờ thì đến Chambéry sau mấy tiếng?",
+   "answers": [
+    "trois",
+    "3",
+    "trois heures",
+    "3 heures"
+   ],
+   "explain": "*trois heures après, vous êtes à Chambéry*."
+  },
+  {
+   "id": "a2.ex.l23.b2.10",
+   "topic": "verbs",
+   "lesson": "a2.lesson.23",
+   "set": "b2",
+   "prompt_vi": "Giới du lịch thích nghi thế nào? (a đón khách ở ga, b đưa ra nhiều lựa chọn, c đổi giá)",
+   "answers": [
+    "b"
+   ],
+   "explain": "Đáp án: **b** *en proposant de nombreuses possibilités* (gérondif chỉ cách thức)."
+  },
+  {
+   "id": "a2.ex.l23.p1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.23",
+   "set": "p1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: cặp a « matin / m'attend », từ nào có âm [ɑ̃]?",
+   "answers": [
+    "m'attend",
+    "mattend"
+   ],
+   "explain": "Đáp án: **m'attend** [ɑ̃]; *matin* có [ɛ̃]."
+  },
+  {
+   "id": "a2.ex.l23.p1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.23",
+   "set": "p1",
+   "prompt_vi": "Cặp b « étant / éteint », từ nào có [ɑ̃]?",
+   "answers": [
+    "étant",
+    "etant"
+   ],
+   "explain": "Đáp án: **étant**."
+  },
+  {
+   "id": "a2.ex.l23.p1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.23",
+   "set": "p1",
+   "prompt_vi": "Cặp c « pense / pince », từ nào có [ɑ̃]?",
+   "answers": [
+    "pense"
+   ],
+   "explain": "Đáp án: **pense** [pɑ̃s]; *pince* [pɛ̃s]."
+  },
+  {
+   "id": "a2.ex.l23.p1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.23",
+   "set": "p1",
+   "prompt_vi": "Cặp d « Alain / allant », từ nào có [ɑ̃]?",
+   "answers": [
+    "allant"
+   ],
+   "explain": "Đáp án: **allant**."
+  },
+  {
+   "id": "a2.ex.l23.p1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.23",
+   "set": "p1",
+   "prompt_vi": "Bài 2, cặp a « faim / font », từ nào có [ɔ̃]?",
+   "answers": [
+    "font"
+   ],
+   "explain": "Đáp án: **font** [fɔ̃]."
+  },
+  {
+   "id": "a2.ex.l23.p1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.23",
+   "set": "p1",
+   "prompt_vi": "Cặp c « cinq thés / son thé », cụm nào có [ɔ̃]?",
+   "answers": [
+    "son thé",
+    "son the"
+   ],
+   "explain": "Đáp án: **son thé**."
+  },
+  {
+   "id": "a2.ex.l23.p1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.23",
+   "set": "p1",
+   "prompt_vi": "Bài 3: câu 1 nghe được từ nào? (a teint, b temps, c ton)",
+   "answers": [
+    "b",
+    "temps"
+   ],
+   "explain": "Bản ghi: **temps** [tɑ̃]."
+  },
+  {
+   "id": "a2.ex.l23.p1.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.23",
+   "set": "p1",
+   "prompt_vi": "Câu 3 nghe được? (a un, b en, c on)",
+   "answers": [
+    "c",
+    "on"
+   ],
+   "explain": "Bản ghi: **on** [ɔ̃]."
+  },
+  {
+   "id": "a2.ex.l23.p1.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.23",
+   "set": "p1",
+   "prompt_vi": "Câu 4 nghe được? (a vin, b vent, c vont)",
+   "answers": [
+    "a",
+    "vin"
+   ],
+   "explain": "Bản ghi: **vin** [vɛ̃]."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.weekendprolonge",
+   "fr": "week-end prolongé",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "cuối tuần kéo dài",
+   "example": {
+    "fr": "organiser des week-ends prolongés",
+    "vi": "tổ chức cuối tuần dài"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L23"
+  },
+  {
+   "id": "a2.vocab.reduction",
+   "fr": "réduction",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "sự giảm",
+   "example": {
+    "fr": "la réduction du temps de travail",
+    "vi": "việc giảm giờ làm"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L23"
+  },
+  {
+   "id": "a2.vocab.caravane",
+   "fr": "caravane",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "nhà xe kéo",
+   "example": {
+    "fr": "louer une caravane",
+    "vi": "thuê nhà xe kéo"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L23"
+  },
+  {
+   "id": "a2.vocab.canoe",
+   "fr": "canoë",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "xuồng canoë",
+   "example": {
+    "fr": "faire du canoë en Lozère",
+    "vi": "chèo canoë ở Lozère"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L23"
+  },
+  {
+   "id": "a2.vocab.neige",
+   "fr": "neige",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "tuyết",
+   "example": {
+    "fr": "Vous aimez la neige ?",
+    "vi": "Bạn thích tuyết không?"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L23"
+  },
+  {
+   "id": "a2.vocab.comite",
+   "fr": "comité",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "ủy ban, sở",
+   "example": {
+    "fr": "le Comité du tourisme",
+    "vi": "sở du lịch"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L23"
+  },
+  {
+   "id": "a2.vocab.ailleurs",
+   "fr": "ailleurs",
+   "pos": "adv",
+   "vi": "nơi khác",
+   "example": {
+    "fr": "En trois heures, vous êtes ailleurs.",
+    "vi": "Ba tiếng là bạn ở nơi khác."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L23"
+  },
+  {
+   "id": "a2.vocab.partout",
+   "fr": "partout",
+   "pos": "adv",
+   "vi": "khắp nơi",
+   "example": {
+    "fr": "un peu partout en France",
+    "vi": "hầu như khắp nước Pháp"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L23"
+  },
+  {
+   "id": "a2.vocab.pret",
+   "fr": "prêt",
+   "pos": "adj",
+   "vi": "sẵn sàng",
+   "example": {
+    "fr": "Tout est prêt.",
+    "vi": "Mọi thứ đã sẵn sàng."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L23"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.pêcher",
+   "inf": "pêcher",
+   "vi": "câu cá",
+   "examples": {
+    "present": {
+     "fr": "Mon père pêche dans la Creuse.",
+     "vi": "Bố tôi câu cá ở Creuse."
+    },
+    "futur_proche": {
+     "fr": "On va pêcher ce week-end.",
+     "vi": "Cuối tuần này mình đi câu."
+    },
+    "passe_compose": {
+     "fr": "J'ai pêché trois poissons.",
+     "vi": "Tôi câu được ba con cá."
+    },
+    "imparfait": {
+     "fr": "Enfant, je pêchais avec mon grand-père.",
+     "vi": "Hồi nhỏ tôi đi câu với ông."
+    },
+    "futur_simple": {
+     "fr": "Nous pêcherons samedi matin.",
+     "vi": "Sáng thứ bảy chúng tôi sẽ đi câu."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "pêche",
+     "tu": "pêches",
+     "il": "pêche",
+     "nous": "pêchons",
+     "vous": "pêchez",
+     "ils": "pêchent"
+    },
+    "passe_compose": {
+     "je": "ai pêché",
+     "tu": "as pêché",
+     "il": "a pêché",
+     "nous": "avons pêché",
+     "vous": "avez pêché",
+     "ils": "ont pêché"
+    },
+    "imparfait": {
+     "je": "pêchais",
+     "tu": "pêchais",
+     "il": "pêchait",
+     "nous": "pêchions",
+     "vous": "pêchiez",
+     "ils": "pêchaient"
+    },
+    "futur_simple": {
+     "je": "pêcherai",
+     "tu": "pêcheras",
+     "il": "pêchera",
+     "nous": "pêcherons",
+     "vous": "pêcherez",
+     "ils": "pêcheront"
+    },
+    "futur_proche": {
+     "je": "vais pêcher",
+     "tu": "vas pêcher",
+     "il": "va pêcher",
+     "nous": "allons pêcher",
+     "vous": "allez pêcher",
+     "ils": "vont pêcher"
+    }
+   },
+   "pp": "pêché",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.perdre",
+   "inf": "perdre",
+   "vi": "mất, đánh mất",
+   "examples": {
+    "present": {
+     "fr": "Ils ne perdent pas de temps.",
+     "vi": "Họ không mất thời gian."
+    },
+    "futur_proche": {
+     "fr": "Tu vas perdre ton train !",
+     "vi": "Bạn sẽ lỡ tàu đấy!"
+    },
+    "passe_compose": {
+     "fr": "J'ai perdu mes clés.",
+     "vi": "Tôi làm mất chìa khóa."
+    },
+    "imparfait": {
+     "fr": "Il perdait toujours ses lunettes.",
+     "vi": "Anh ấy lúc nào cũng làm mất kính."
+    },
+    "futur_simple": {
+     "fr": "Vous perdrez du temps.",
+     "vi": "Anh chị sẽ mất thời gian."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "perds",
+     "tu": "perds",
+     "il": "perd",
+     "nous": "perdons",
+     "vous": "perdez",
+     "ils": "perdent"
+    },
+    "passe_compose": {
+     "je": "ai perdu",
+     "tu": "as perdu",
+     "il": "a perdu",
+     "nous": "avons perdu",
+     "vous": "avez perdu",
+     "ils": "ont perdu"
+    },
+    "imparfait": {
+     "je": "perdais",
+     "tu": "perdais",
+     "il": "perdait",
+     "nous": "perdions",
+     "vous": "perdiez",
+     "ils": "perdaient"
+    },
+    "futur_simple": {
+     "je": "perdrai",
+     "tu": "perdras",
+     "il": "perdra",
+     "nous": "perdrons",
+     "vous": "perdrez",
+     "ils": "perdront"
+    },
+    "futur_proche": {
+     "je": "vais perdre",
+     "tu": "vas perdre",
+     "il": "va perdre",
+     "nous": "allons perdre",
+     "vous": "allez perdre",
+     "ils": "vont perdre"
+    }
+   },
+   "pp": "perdu",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.sadapter",
+   "inf": "s'adapter",
+   "vi": "thích nghi",
+   "examples": {
+    "present": {
+     "fr": "Les professionnels s'adaptent.",
+     "vi": "Người trong nghề thích nghi."
+    },
+    "futur_proche": {
+     "fr": "Tu vas t'adapter vite.",
+     "vi": "Bạn sẽ thích nghi nhanh."
+    },
+    "passe_compose": {
+     "fr": "Elle s'est adaptée à sa nouvelle vie.",
+     "vi": "Cô ấy đã quen với cuộc sống mới."
+    },
+    "imparfait": {
+     "fr": "Nous nous adaptions mal au froid.",
+     "vi": "Chúng tôi khó quen với cái lạnh."
+    },
+    "futur_simple": {
+     "fr": "Vous vous adapterez.",
+     "vi": "Anh chị sẽ thích nghi được."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "m'adapte",
+     "tu": "t'adaptes",
+     "il": "s'adapte",
+     "nous": "nous adaptons",
+     "vous": "vous adaptez",
+     "ils": "s'adaptent"
+    },
+    "passe_compose": {
+     "je": "me suis adapté",
+     "tu": "t'es adapté",
+     "il": "s'est adapté",
+     "nous": "nous sommes adaptés",
+     "vous": "vous êtes adaptés",
+     "ils": "se sont adaptés"
+    },
+    "imparfait": {
+     "je": "m'adaptais",
+     "tu": "t'adaptais",
+     "il": "s'adaptait",
+     "nous": "nous adaptions",
+     "vous": "vous adaptiez",
+     "ils": "s'adaptaient"
+    },
+    "futur_simple": {
+     "je": "m'adapterai",
+     "tu": "t'adapteras",
+     "il": "s'adaptera",
+     "nous": "nous adapterons",
+     "vous": "vous adapterez",
+     "ils": "s'adapteront"
+    },
+    "futur_proche": {
+     "je": "vais m'adapter",
+     "tu": "vas t'adapter",
+     "il": "va s'adapter",
+     "nous": "allons nous adapter",
+     "vous": "allez vous adapter",
+     "ils": "vont s'adapter"
+    }
+   },
+   "pp": "adapté",
+   "aux": "etre",
+   "reflexive": true,
+   "sort": "adapter"
+  },
+  {
+   "id": "a2.verb.louer",
+   "inf": "louer",
+   "vi": "thuê, cho thuê",
+   "examples": {
+    "present": {
+     "fr": "Nous louons une caravane.",
+     "vi": "Chúng tôi thuê một nhà xe kéo."
+    },
+    "futur_proche": {
+     "fr": "Je vais louer un vélo.",
+     "vi": "Tôi sẽ thuê xe đạp."
+    },
+    "passe_compose": {
+     "fr": "Ils ont loué une maison à la mer.",
+     "vi": "Họ đã thuê nhà ở biển."
+    },
+    "imparfait": {
+     "fr": "On louait un chalet chaque hiver.",
+     "vi": "Mùa đông nào chúng tôi cũng thuê nhà gỗ."
+    },
+    "futur_simple": {
+     "fr": "Tu loueras des skis sur place.",
+     "vi": "Bạn sẽ thuê ván trượt tại chỗ."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "loue",
+     "tu": "loues",
+     "il": "loue",
+     "nous": "louons",
+     "vous": "louez",
+     "ils": "louent"
+    },
+    "passe_compose": {
+     "je": "ai loué",
+     "tu": "as loué",
+     "il": "a loué",
+     "nous": "avons loué",
+     "vous": "avez loué",
+     "ils": "ont loué"
+    },
+    "imparfait": {
+     "je": "louais",
+     "tu": "louais",
+     "il": "louait",
+     "nous": "louions",
+     "vous": "louiez",
+     "ils": "louaient"
+    },
+    "futur_simple": {
+     "je": "louerai",
+     "tu": "loueras",
+     "il": "louera",
+     "nous": "louerons",
+     "vous": "louerez",
+     "ils": "loueront"
+    },
+    "futur_proche": {
+     "je": "vais louer",
+     "tu": "vas louer",
+     "il": "va louer",
+     "nous": "allons louer",
+     "vous": "allez louer",
+     "ils": "vont louer"
+    }
+   },
+   "pp": "loué",
+   "aux": "avoir"
+  }
+ ]
+}

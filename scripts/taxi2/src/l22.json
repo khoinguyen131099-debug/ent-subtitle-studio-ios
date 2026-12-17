@@ -1,0 +1,1231 @@
+{
+ "lesson": {
+  "id": "a2.lesson.22",
+  "tag": "Leçon 22 (Taxi 2!)",
+  "title_vi": "Leçon 22 (Taxi 2!): Mỗi người một quán cà phê",
+  "title_fr": "Leçon 22 : À chacun son café",
+  "minutes": 70,
+  "summary": "Vì sao mỗi năm nước Pháp mất gần 6 000 quán cà phê? Nghe năm người trả lời, đọc bài **Nouveaux bistrots** về năm quán độc đáo. Ngữ pháp: **nói nguyên nhân** với *parce que, puisque, à cause de, grâce à*. Phát âm: ngữ điệu khen và chê.",
+  "goals": [
+   "Hiểu lý do quán cà phê biến mất",
+   "Nối quán với mô tả",
+   "Nói nguyên nhân: parce que, puisque, à cause de, grâce à",
+   "Giải thích vì sao mình chọn một quán",
+   "Nghe ra giọng khen hay chê"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen: quán cà phê biến mất",
+    "say": [
+     "Đọc **tài liệu 1**. **Bài 1a**, đáp án của sách: các từ khác chỉ quán cà phê là **un bar** và **un bistrot**.",
+     "**Bài 1b**: năm 1910 có **510 000** quán; năm **1960** còn **200 000**; nay chỉ còn **49 000**; mỗi năm mất gần **6 000** quán.",
+     "**Bài 1c**, giả thuyết sách giáo viên gợi ý: người trẻ không thích quán cà phê; quán không còn hợp thời; người ta ít quen nhau hơn; người Pháp mời bạn về nhà nhiều hơn; họ có nhiều thời gian rảnh và hay đi xa cuối tuần."
+    ],
+    "lines": [
+     {
+      "who": "Tài liệu 1",
+      "fr": "En 1910, il y avait 510 000 cafés et bars en France. En 1960, il y en avait encore 200 000.",
+      "vi": "Năm 1910 nước Pháp có 510 000 quán cà phê và bar. Năm 1960 vẫn còn 200 000."
+     },
+     {
+      "who": "Tài liệu 1",
+      "fr": "Aujourd'hui, il n'en reste plus que 49 000. Comment expliquer la disparition de presque 6 000 bistrots chaque année ?",
+      "vi": "Ngày nay chỉ còn 49 000. Giải thích thế nào việc gần 6 000 quán biến mất mỗi năm?"
+     }
+    ],
+    "checklist": [
+     "Mình biết bar và bistrot cũng là quán cà phê",
+     "Mình đọc được các con số trong bài"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: quán cà phê",
+    "say": [
+     "Từ mới theo sách: **à cause de**, **le bistrot**, **bronzer** (rám nắng), **chacun** (mỗi người), **déprimer** (chán nản), **disparaître** (biến mất), **la disparition**, **dommage** (tiếc), **éduquer** (giáo dục), **exotique**, **grâce à**, **le manque** (sự thiếu), **particulier** (đặc biệt), **se ressembler** (giống nhau), **le roman** (tiểu thuyết), **le sujet** (chủ đề), **les UV** (tia cực tím, phòng tắm nắng).",
+     "Tên bài **À chacun son café** = mỗi người một quán cà phê của riêng mình."
+    ],
+    "words": [
+     {
+      "fr": "le bistrot",
+      "vi": "quán cà phê nhỏ, quán rượu bình dân"
+     },
+     {
+      "fr": "prendre un verre",
+      "vi": "đi uống chút gì"
+     },
+     {
+      "fr": "disparaître",
+      "vi": "biến mất",
+      "note": "la disparition = sự biến mất"
+     },
+     {
+      "fr": "il n'en reste plus que…",
+      "vi": "chỉ còn lại…"
+     },
+     {
+      "fr": "chacun",
+      "vi": "mỗi người"
+     },
+     {
+      "fr": "déprimer",
+      "vi": "chán nản, buồn"
+     },
+     {
+      "fr": "bronzer",
+      "vi": "rám nắng"
+     },
+     {
+      "fr": "exotique",
+      "vi": "lạ, nhiệt đới"
+     },
+     {
+      "fr": "éduquer",
+      "vi": "giáo dục, nuôi dạy"
+     },
+     {
+      "fr": "le roman",
+      "vi": "tiểu thuyết"
+     },
+     {
+      "fr": "le sujet",
+      "vi": "chủ đề"
+     },
+     {
+      "fr": "se ressembler",
+      "vi": "giống nhau"
+     },
+     {
+      "fr": "c'est dommage",
+      "vi": "thật đáng tiếc"
+     },
+     {
+      "fr": "particulier, particulière",
+      "vi": "đặc biệt"
+     },
+     {
+      "fr": "l'accès à Internet",
+      "vi": "truy cập mạng"
+     },
+     {
+      "fr": "gratuit(e)",
+      "vi": "miễn phí"
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: vì sao ít quán hơn?",
+    "say": [
+     "**Bài 1.2a**, đáp án sách giáo viên: người 1 trách **ti vi**; người 2 trách **giá cả** (*beaucoup trop cher*); người 3 thấy quán **giống nhau** và **không được hút thuốc** bên trong; người 4: **thói quen người trẻ** đã đổi; người 5: **phục vụ không thân thiện**.",
+     "**Bài 1.2b**, vì sao họ vẫn thích quán: gặp gỡ, trò chuyện; vui chơi; đi uống chút gì; gặp bạn bè; không khí khu phố, ai cũng quen nhau."
+    ],
+    "audios": [
+     {
+      "label": "Micro-trottoir",
+      "audio": "a2/l22/c2-03.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Nhà báo",
+      "fr": "Pardon, monsieur, comment expliquez-vous la disparition de nombreux cafés en France ?",
+      "vi": "Xin lỗi ông, ông giải thích thế nào việc nhiều quán cà phê ở Pháp biến mất?"
+     },
+     {
+      "who": "Người 1",
+      "fr": "Pour moi, le problème, c'est la télé. Le soir, les gens préfèrent rester chez eux devant un film ou une émission et puis voilà, c'est tout.",
+      "vi": "Theo tôi, vấn đề là ti vi. Buổi tối người ta thích ở nhà xem phim hay chương trình, thế thôi."
+     },
+     {
+      "who": "Người 1",
+      "fr": "C'est dommage parce que, dans un café, on rencontre des gens, on discute. Devant sa télé, c'est pas pareil.",
+      "vi": "Tiếc thật vì ở quán cà phê người ta gặp nhau, trò chuyện. Ngồi trước ti vi thì khác."
+     },
+     {
+      "who": "Người 2",
+      "fr": "Nous, on aimerait bien aller plus souvent dans les bars pour faire la fête mais c'est pas possible à cause des prix.",
+      "vi": "Bọn tôi cũng muốn đến bar thường hơn để vui chơi nhưng không được vì giá cả."
+     },
+     {
+      "who": "Người 2",
+      "fr": "C'est vrai, quoi… quand tu vois le prix d'un verre… eh bien… moi, je dis : « C'est beaucoup trop cher ! »",
+      "vi": "Thật đấy… nhìn giá một ly là… tôi nói: « Đắt quá trời! »"
+     },
+     {
+      "who": "Người 3",
+      "fr": "Moi, j'adore aller prendre un verre dans un café. C'est sympa, tu rencontres des amis, tu parles. C'est bien, non ?",
+      "vi": "Tôi rất thích đi uống ở quán cà phê. Vui lắm, gặp bạn bè, nói chuyện. Hay mà, phải không?"
+     },
+     {
+      "who": "Người 3",
+      "fr": "Mais c'est vrai aussi qu'aujourd'hui beaucoup de cafés se ressemblent. Et puis, on ne peut plus fumer à l'intérieur maintenant !",
+      "vi": "Nhưng cũng đúng là giờ nhiều quán giống nhau quá. Mà giờ còn không được hút thuốc bên trong nữa!"
+     },
+     {
+      "who": "Người 4",
+      "fr": "Ce sont les habitudes des jeunes qui ont changé. Regardez autour de vous. Il n'y a plus que des fast-foods. Je trouve ça triste !",
+      "vi": "Chính thói quen của người trẻ đã thay đổi. Nhìn quanh mà xem. Chỉ còn toàn đồ ăn nhanh. Tôi thấy buồn!"
+     },
+     {
+      "who": "Người 5",
+      "fr": "Moi, je vais toujours dans le même café, à côté de chez moi. Tout le monde se connaît, c'est bien.",
+      "vi": "Tôi luôn đến cùng một quán cạnh nhà. Ai cũng quen nhau, hay lắm."
+     },
+     {
+      "who": "Người 5",
+      "fr": "Mais souvent, dans les autres cafés, les serveurs ne sont pas sympas.",
+      "vi": "Nhưng ở các quán khác phục vụ thường không thân thiện."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.22",
+     "set": "b2"
+    }
+   },
+   {
+    "id": "s3",
+    "title": "Đọc: Nouveaux bistrots",
+    "say": [
+     "**Bài 2.1**: nối năm quán với năm đoạn mô tả. Đáp án của sách: **1d, 2e, 3a, 4b, 5c**. Ghép lại dưới đây.",
+     "**Bài 2.2**: (1) người ở Sun Café chán nản **à cause du manque de soleil** (kết quả xấu); (2) phụ huynh tìm câu trả lời **grâce à un lieu un peu particulier** (kết quả tốt)."
+    ],
+    "lines": [
+     {
+      "who": "Mở đầu",
+      "fr": "Les cafés traditionnels vous ennuient ? Vous recherchez un lieu original pour sortir seul(e) ou entre amis ? Voici quelques endroits qui pourront peut-être vous intéresser.",
+      "vi": "Quán truyền thống làm bạn chán? Bạn tìm một chỗ độc đáo để đi một mình hay với bạn bè? Đây là vài nơi có thể bạn sẽ thích."
+     },
+     {
+      "who": "1 Pour bronzer: le Sun Café",
+      "fr": "Vous déprimez à cause du manque de soleil et vous aimeriez être un peu plus bronzé(e) ? Alors, rendez-vous dans ce nouveau café où vous pourrez boire un verre… sous les UV. Avec, comme musique, le bruit de la mer… bien sûr !",
+      "vi": "Bạn buồn vì thiếu nắng và muốn da rám hơn chút? Vậy hãy đến quán mới này, nơi bạn uống nước… dưới đèn UV. Nhạc nền là tiếng sóng biển… tất nhiên!"
+     },
+     {
+      "who": "2 Pour voyager: le Jungle Café",
+      "fr": "Vous adorez les musiques exotiques ? Ce café est fait pour vous ! Vous y trouverez toutes les semaines des concerts de groupes cubains… comme si vous étiez là-bas !",
+      "vi": "Bạn mê nhạc nhiệt đới? Quán này dành cho bạn! Tuần nào ở đây cũng có ban nhạc Cuba biểu diễn… như thể bạn đang ở đó!"
+     },
+     {
+      "who": "3 Pour éduquer: le Café de l'École des parents",
+      "fr": "Vous voulez parler de votre premier bébé, de l'école ou de jeux pour enfants ? Grâce à ce lieu un peu particulier, vous pourrez rencontrer d'autres parents pour parler de ces différents sujets.",
+      "vi": "Bạn muốn nói về đứa con đầu lòng, về trường học hay đồ chơi trẻ em? Nhờ chốn hơi đặc biệt này, bạn sẽ gặp các phụ huynh khác để bàn những chuyện đó."
+     },
+     {
+      "who": "4 Pour lire: le Café des Mots",
+      "fr": "Vous avez envie de prendre un verre et de lire un roman en même temps ? C'est très facile ! Votre verre à la main, installez-vous dans un fauteuil devant un des très nombreux livres de ce café.",
+      "vi": "Bạn muốn vừa uống vừa đọc tiểu thuyết? Dễ lắm! Tay cầm ly, ngồi vào ghế bành trước một trong rất nhiều cuốn sách của quán."
+     },
+     {
+      "who": "5 Pour surfer: le Cybercafé",
+      "fr": "Vous avez envie de prendre un verre avec Luis à Mexico ou Emiko à Tokyo ? C'est possible dans ce café où l'accès à Internet est gratuit !",
+      "vi": "Bạn muốn uống cùng Luis ở Mexico hay Emiko ở Tokyo? Được thôi, ở quán này truy cập mạng miễn phí!"
+     }
+    ],
+    "checklist": [
+     "Mình nối được năm quán với năm mô tả",
+     "Mình tìm ra à cause du và grâce à trong bài"
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Ngữ pháp: nói nguyên nhân",
+    "say": [
+     "**parce que / puisque + mệnh đề**; **à cause de + danh từ** (kết quả xấu); **grâce à + danh từ** (kết quả tốt).",
+     ":warn: Nhớ gộp mạo từ: à cause **du / des**, grâce **au / aux**."
+    ],
+    "grammar": "a2.grammar.cause"
+   },
+   {
+    "id": "s5",
+    "title": "Luyện tập: cause",
+    "say": [
+     "Mỗi câu hỏi hai điều: sau chỗ trống là **mệnh đề hay danh từ**? Kết quả **tốt hay xấu**? Bài 3 và bài 5 của sách nằm trong phần này."
+    ],
+    "practice": {
+     "grammar": "a2.grammar.cause"
+    }
+   },
+   {
+    "id": "s6",
+    "title": "Bài 4, 6: quán của bạn",
+    "say": [
+     "**Bài 4**: giải thích vì sao bạn thích một quán. Câu mẫu của sách giáo viên: *Je viens pour le goût du café : c'est le meilleur du quartier et, en plus, il n'est pas cher. Je viens aussi pour les propriétaires, ils sont très sympas, et parce que j'habite à deux minutes à pied.*",
+     "**Bài 6**: trả lời sáu câu (trả lời tự do). Dưới là bài mẫu về Hà Nội."
+    ],
+    "lines": [
+     {
+      "who": "Sách",
+      "fr": "Pourquoi venez-vous souvent dans ce café ? Pour l'accueil et parce que c'est ici qu'on boit le meilleur café !",
+      "vi": "Sao anh hay đến quán này? Vì cách đón khách và vì đây là chỗ cà phê ngon nhất!"
+     },
+     {
+      "who": "Sách",
+      "fr": "C'est un café qui a toujours du succès grâce à la serveuse : elle connaît le prénom de tout le monde.",
+      "vi": "Quán này lúc nào cũng đông nhờ cô phục vụ: cô ấy biết tên mọi người."
+     },
+     {
+      "who": "1. Allez-vous souvent dans des cafés ?",
+      "fr": "Oui, presque tous les jours. À Hanoï, il y a des cafés partout.",
+      "vi": "Có, gần như ngày nào cũng đi. Ở Hà Nội đâu cũng có quán cà phê."
+     },
+     {
+      "who": "2. Pourquoi ?",
+      "fr": "J'y vais parce que j'aime le café au lait glacé et grâce aux cafés, je vois mes amis.",
+      "vi": "Tôi đi vì thích cà phê sữa đá và nhờ quán cà phê mà tôi gặp bạn bè."
+     },
+     {
+      "who": "3. À quel moment ?",
+      "fr": "Le matin avant le travail, parce que c'est calme.",
+      "vi": "Buổi sáng trước giờ làm, vì lúc đó yên tĩnh."
+     },
+     {
+      "who": "5. Des bars originaux dans votre pays ?",
+      "fr": "Oui, il y a des cafés au bord de la voie ferrée : on boit un café et le train passe juste devant !",
+      "vi": "Có, có những quán cạnh đường tàu: vừa uống cà phê vừa thấy tàu chạy ngay trước mặt!"
+     },
+     {
+      "who": "6. Quel café de l'article choisiriez-vous ?",
+      "fr": "Je choisirais le Café des Mots parce que j'adore lire.",
+      "vi": "Tôi sẽ chọn Café des Mots vì tôi rất thích đọc sách."
+     }
+    ],
+    "checklist": [
+     "Mình giải thích được vì sao thích một quán",
+     "Mình dùng được parce que, grâce à, à cause de khi nói"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Phát âm: Comment le trouvez-vous ?",
+    "say": [
+     "Ngữ điệu cho biết **khen hay chê**. Theo sách giáo viên: khi cảm thán, giọng **cao hơn và mạnh hơn**, thường là ý tích cực; cùng câu đó nói giọng đều, như câu kể, có thể mang ý **tiêu cực** (mỉa mai).",
+     "**Bài 1**, đáp án: ý kiến **tích cực: a, d**; **tiêu cực: b, c, e**.",
+     "**Bài 2**, đáp án: **1** a tích cực, b tiêu cực; **2** a tích cực, b tiêu cực; **3** a tiêu cực, b tích cực; **4** a tích cực, b tiêu cực; **5** a tiêu cực, b tích cực. **Bài 3**: nghe lại và nhắc theo."
+    ],
+    "audios": [
+     {
+      "label": "Dialogues",
+      "audio": "a2/l22/c2-04.mp3"
+     },
+     {
+      "label": "Expressions",
+      "audio": "a2/l22/c2-05.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "a",
+      "fr": "– Alors, comment trouves-tu ce café ? – Chaleureux, oui, très chaleureux !",
+      "vi": "– Thế cậu thấy quán này sao? – Ấm cúng, ừ, rất ấm cúng!"
+     },
+     {
+      "who": "b",
+      "fr": "– Je n'aime pas ce bar, les serveurs ne sont pas sympas ! – Tu trouves ? – Ah non, vraiment pas !",
+      "vi": "– Mình không thích quán bar này, phục vụ chẳng thân thiện! – Cậu thấy thế à? – Ừ, chẳng thân thiện chút nào!"
+     },
+     {
+      "who": "c",
+      "fr": "– Je n'aime pas la musique dans ce café ! – Ah bon. – Mais alors, pas du tout ! – Du tout ? – Du tout, du tout !",
+      "vi": "– Mình không thích nhạc ở quán này! – Thế à. – Không thích chút nào! – Chút nào? – Chút nào hết!"
+     },
+     {
+      "who": "d",
+      "fr": "– Moi, j'aime bien les petits bistrots typiques. – Les bistrots comment ? – Les bistrots typiques… avec un petit air ancien…",
+      "vi": "– Mình thích mấy quán nhỏ đặc trưng. – Quán thế nào cơ? – Quán đặc trưng… có chút không khí xưa…"
+     },
+     {
+      "who": "e",
+      "fr": "– Je n'aime pas du tout les cafés intellos où les prix sont scandaleux ! – Oh, tu exagères… – Absolument pas ! Je n'exagère pas ! Je t'assure !",
+      "vi": "– Mình chẳng thích mấy quán trí thức giá cắt cổ! – Ôi, cậu nói quá… – Không hề! Mình không nói quá! Thật đấy!"
+     },
+     {
+      "who": "Bài 2",
+      "fr": "Très chouette, ton idée ! Formidable ! Génial ! Bravo ! Mais, je rêve !",
+      "vi": "Ý hay quá! Tuyệt vời! Hay quá! Hoan hô! Mình đang mơ à!"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.22",
+     "set": "p1"
+    }
+   },
+   {
+    "id": "s7",
+    "title": "Tổng kết",
+    "say": [
+     "Bài này: nói về quán cà phê, giải thích một vấn đề và lý do chọn lựa với **parce que, puisque, à cause de, grâce à**; dùng ngữ điệu để khen hay chê."
+    ],
+    "checklist": [
+     "Mình phân biệt được à cause de và grâce à",
+     "Mình gộp đúng du, des, au, aux",
+     "Mình kể được vì sao thích một quán",
+     "Mình nghe ra giọng khen hay chê"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.cause",
+   "title_vi": "Nói nguyên nhân: parce que, à cause de, grâce à, puisque",
+   "title_fr": "L'expression de la cause",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. parce que + mệnh đề",
+     "p": [
+      "**parce que** (vì) theo sau là một **mệnh đề** có chủ ngữ và động từ ở indicatif. Thường trả lời câu hỏi **Pourquoi ?**",
+      "Trước nguyên âm viết **parce qu'**: *parce qu'on peut rencontrer des gens*."
+     ],
+     "examples": [
+      {
+       "fr": "J'aime bien les cafés parce qu'on peut rencontrer des gens et discuter.",
+       "vi": "Tôi thích quán cà phê vì có thể gặp gỡ và trò chuyện."
+      }
+     ]
+    },
+    {
+     "h": "2. à cause de + danh từ: kết quả xấu",
+     "p": [
+      "**à cause de** + danh từ hay đại từ nhấn mạnh, khi nguyên nhân dẫn đến **kết quả tiêu cực**.",
+      "Nhớ gộp mạo từ: **à cause du** (de + le), **à cause des** (de + les), **à cause de la**, **à cause de l'**. Với đại từ: *à cause de* **lui, d'elle, de toi**."
+     ],
+     "examples": [
+      {
+       "fr": "On n'y va plus à cause des prix. C'est trop cher.",
+       "vi": "Không ai đến đó nữa vì giá cả. Đắt quá."
+      },
+      {
+       "fr": "À cause de lui, je ne suis pas allée à la soirée du Sun Café.",
+       "vi": "Tại anh ấy mà tôi không đi buổi tối ở Sun Café."
+      }
+     ]
+    },
+    {
+     "h": "3. grâce à + danh từ: kết quả tốt",
+     "p": [
+      "**grâce à** (nhờ) + danh từ hay đại từ, khi nguyên nhân dẫn đến **kết quả tích cực**.",
+      "Gộp mạo từ: **grâce au** (à + le), **grâce aux** (à + les), **grâce à la**, **grâce à l'**. Với đại từ: *grâce à* **toi, lui, elle**."
+     ],
+     "examples": [
+      {
+       "fr": "Grâce à ce café, vous pourrez rencontrer d'autres parents.",
+       "vi": "Nhờ quán này, bạn có thể gặp các phụ huynh khác."
+      },
+      {
+       "fr": "J'ai découvert ce café grâce à toi.",
+       "vi": "Nhờ bạn mà tôi biết quán này."
+      }
+     ]
+    },
+    {
+     "h": "4. puisque + mệnh đề: nguyên nhân ai cũng biết",
+     "p": [
+      "**puisque** (vì, bởi lẽ) + mệnh đề, khi nguyên nhân là điều **hiển nhiên**, người nghe đã biết. Đáp án bài 3 của sách dùng puisque: *tout ça ne peut pas disparaître* **puisque** *les gens adorent se retrouver dans les bistrots*.",
+      ":warn: Không nói *à cause que* hay *grâce que*: sau **à cause de, grâce à** luôn là **danh từ**; sau **parce que, puisque** là **mệnh đề**."
+     ],
+     "table": {
+      "head": [
+       "Từ nối",
+       "Theo sau",
+       "Sắc thái"
+      ],
+      "rows": [
+       [
+        "parce que",
+        "mệnh đề",
+        "trung tính, trả lời Pourquoi"
+       ],
+       [
+        "puisque",
+        "mệnh đề",
+        "nguyên nhân đã biết"
+       ],
+       [
+        "à cause de",
+        "danh từ, đại từ",
+        "kết quả xấu"
+       ],
+       [
+        "grâce à",
+        "danh từ, đại từ",
+        "kết quả tốt"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.cause.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cause",
+   "demo": true,
+   "prompt_vi": "Điền: J'aime les cafés … on peut y discuter. (vì)",
+   "answers": [
+    "parce qu'",
+    "parce que"
+   ],
+   "explain": "Sau chỗ trống là mệnh đề (*on peut*): **parce qu'** (bỏ e trước nguyên âm)."
+  },
+  {
+   "id": "a2.ex.cause.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cause",
+   "demo": true,
+   "prompt_vi": "Điền à cause de hay grâce à (gộp mạo từ nếu cần): Ils ne sortent plus … prix. (kết quả xấu)",
+   "answers": [
+    "à cause des"
+   ],
+   "wrong": {
+    "à cause de les": {
+     "kind": "grammar",
+     "why": "de + les gộp thành des: à cause des prix."
+    }
+   },
+   "explain": "Kết quả xấu + *les prix*: de + les = **à cause des**."
+  },
+  {
+   "id": "a2.ex.cause.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cause",
+   "prompt_vi": "Điền: … la serveuse, ce café a toujours du succès. (nhờ)",
+   "answers": [
+    "Grâce à",
+    "grâce à"
+   ],
+   "explain": "Kết quả tốt + danh từ giống cái có la: **grâce à la** serveuse."
+  },
+  {
+   "id": "a2.ex.cause.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cause",
+   "prompt_vi": "Điền: Vous déprimez … manque de soleil. (vì, kết quả xấu)",
+   "answers": [
+    "à cause du"
+   ],
+   "wrong": {
+    "à cause de le": {
+     "kind": "grammar",
+     "why": "de + le gộp thành du: à cause du manque."
+    }
+   },
+   "explain": "de + le manque = **à cause du** manque."
+  },
+  {
+   "id": "a2.ex.cause.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cause",
+   "prompt_vi": "Điền: Selon moi, c'est … la télé qu'il y a moins de bars.",
+   "answers": [
+    "à cause de"
+   ],
+   "explain": "Đáp án của sách: **à cause de** la télé (ti vi là nguyên nhân xấu)."
+  },
+  {
+   "id": "a2.ex.cause.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cause",
+   "prompt_vi": "Điền: Heureusement, … certains nouveaux cafés très originaux, tout reste encore possible.",
+   "answers": [
+    "grâce à"
+   ],
+   "explain": "Đáp án của sách: **grâce à** (kết quả tốt)."
+  },
+  {
+   "id": "a2.ex.cause.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cause",
+   "prompt_vi": "Điền: Tout ça ne peut pas disparaître … les gens adorent se retrouver dans les bistrots. (điều ai cũng biết)",
+   "answers": [
+    "puisque",
+    "parce que"
+   ],
+   "explain": "Đáp án của sách: **puisque** (mệnh đề, nguyên nhân hiển nhiên). *parce que* cũng đúng ngữ pháp."
+  },
+  {
+   "id": "a2.ex.cause.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cause",
+   "prompt_vi": "Điền: J'ai découvert ce café … toi.",
+   "answers": [
+    "grâce à"
+   ],
+   "explain": "Kết quả tốt, với đại từ nhấn mạnh: **grâce à toi**."
+  },
+  {
+   "id": "a2.ex.cause.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cause",
+   "prompt_vi": "Điền: … lui, je ne suis pas allée à la soirée. (tại anh ấy)",
+   "answers": [
+    "À cause de",
+    "à cause de"
+   ],
+   "explain": "Kết quả xấu + đại từ: **à cause de lui**."
+  },
+  {
+   "id": "a2.ex.cause.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cause",
+   "prompt_vi": "Điền (gộp mạo từ): Il a trouvé du travail … stage qu'il a fait. (nhờ)",
+   "answers": [
+    "grâce au"
+   ],
+   "wrong": {
+    "grâce à le": {
+     "kind": "grammar",
+     "why": "à + le gộp thành au: grâce au stage."
+    }
+   },
+   "explain": "à + le stage = **grâce au** stage."
+  },
+  {
+   "id": "a2.ex.cause.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cause",
+   "prompt_vi": "Nối câu: 1. À cause des prix trop élevés dans les bars, … (chọn a, b, c hay d) a certains bars ont toujours beaucoup de monde. b à cause des fast-foods. c parce qu'ils organisent des concerts. d certains jeunes préfèrent acheter des boissons dans les supermarchés.",
+   "answers": [
+    "d"
+   ],
+   "explain": "Đáp án của sách: **1d** (giá đắt → mua đồ uống ở siêu thị)."
+  },
+  {
+   "id": "a2.ex.cause.10",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cause",
+   "prompt_vi": "Nối câu: 2. Ces bars-là ont beaucoup de succès … (a, b, c hay d)",
+   "answers": [
+    "c"
+   ],
+   "explain": "Đáp án của sách: **2c** *parce qu'ils organisent régulièrement des concerts*."
+  },
+  {
+   "id": "a2.ex.cause.11",
+   "topic": "verbs",
+   "grammar": "a2.grammar.cause",
+   "prompt_vi": "Nối câu: 3. Grâce à la qualité de l'accueil, … ; 4. Un jour, il n'y aura plus de petits bars de quartier … Viết hai chữ cái cho 3 và 4.",
+   "answers": [
+    "a b",
+    "ab",
+    "a, b",
+    "3a 4b",
+    "a,b"
+   ],
+   "explain": "Đáp án của sách: **3a, 4b**."
+  },
+  {
+   "id": "a2.ex.l22.b2.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.22",
+   "set": "b2",
+   "demo": true,
+   "prompt_vi": "Ví dụ: theo người 1, cái gì làm quán cà phê biến mất?",
+   "answers": [
+    "la télé",
+    "la télévision",
+    "télé"
+   ],
+   "explain": "*Pour moi, le problème, c'est* **la télé**."
+  },
+  {
+   "id": "a2.ex.l22.b2.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.22",
+   "set": "b2",
+   "prompt_vi": "Người 2 không đi quán thường xuyên vì sao? À cause des …",
+   "answers": [
+    "prix"
+   ],
+   "explain": "*c'est pas possible* **à cause des prix**."
+  },
+  {
+   "id": "a2.ex.l22.b2.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.22",
+   "set": "b2",
+   "prompt_vi": "Người 3 nói giờ không được làm gì trong quán nữa? On ne peut plus …",
+   "answers": [
+    "fumer",
+    "fumer à l'intérieur"
+   ],
+   "explain": "*on ne peut plus* **fumer** *à l'intérieur maintenant*."
+  },
+  {
+   "id": "a2.ex.l22.b2.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.22",
+   "set": "b2",
+   "prompt_vi": "Người 4: cái gì đã thay đổi? Les … des jeunes.",
+   "answers": [
+    "habitudes"
+   ],
+   "explain": "*Ce sont les* **habitudes** *des jeunes qui ont changé.*"
+  },
+  {
+   "id": "a2.ex.l22.b2.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.22",
+   "set": "b2",
+   "prompt_vi": "Người 4 nói xung quanh giờ chỉ còn gì?",
+   "answers": [
+    "des fast-foods",
+    "fast-foods",
+    "les fast-foods"
+   ],
+   "explain": "*Il n'y a plus que des* **fast-foods**."
+  },
+  {
+   "id": "a2.ex.l22.b2.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.22",
+   "set": "b2",
+   "prompt_vi": "Người 5 chê ai ở các quán khác?",
+   "answers": [
+    "les serveurs",
+    "serveurs"
+   ],
+   "explain": "*les serveurs ne sont pas sympas*."
+  },
+  {
+   "id": "a2.ex.l22.b2.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.22",
+   "set": "b2",
+   "prompt_vi": "Người 2 muốn đến quán để làm gì? pour faire la …",
+   "answers": [
+    "fête"
+   ],
+   "explain": "*pour faire la* **fête**."
+  },
+  {
+   "id": "a2.ex.l22.b2.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.22",
+   "set": "b2",
+   "prompt_vi": "Năm 1960 nước Pháp có bao nhiêu quán cà phê và bar? (viết số)",
+   "answers": [
+    "200 000",
+    "200000",
+    "deux cent mille"
+   ],
+   "explain": "*En 1960, il y en avait encore* **200 000**."
+  },
+  {
+   "id": "a2.ex.l22.b2.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.22",
+   "set": "b2",
+   "prompt_vi": "Mỗi năm có khoảng bao nhiêu quán biến mất?",
+   "answers": [
+    "6 000",
+    "6000",
+    "six mille"
+   ],
+   "explain": "*la disparition de presque* **6 000** *bistrots chaque année*."
+  },
+  {
+   "id": "a2.ex.l22.p1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.22",
+   "set": "p1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: dialogue a « Chaleureux, oui, très chaleureux ! » Ý kiến tích cực hay tiêu cực? (positif / négatif)",
+   "answers": [
+    "positif"
+   ],
+   "explain": "Đáp án của sách: **a** tích cực."
+  },
+  {
+   "id": "a2.ex.l22.p1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.22",
+   "set": "p1",
+   "prompt_vi": "Dialogue b « Les serveurs ne sont pas sympas ! » (positif / négatif)",
+   "answers": [
+    "négatif",
+    "negatif"
+   ],
+   "explain": "Đáp án: **b** tiêu cực."
+  },
+  {
+   "id": "a2.ex.l22.p1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.22",
+   "set": "p1",
+   "prompt_vi": "Dialogue c « Mais alors, pas du tout ! » (positif / négatif)",
+   "answers": [
+    "négatif",
+    "negatif"
+   ],
+   "explain": "Đáp án: **c** tiêu cực."
+  },
+  {
+   "id": "a2.ex.l22.p1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.22",
+   "set": "p1",
+   "prompt_vi": "Dialogue d « les petits bistrots typiques » (positif / négatif)",
+   "answers": [
+    "positif"
+   ],
+   "explain": "Đáp án: **d** tích cực."
+  },
+  {
+   "id": "a2.ex.l22.p1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.22",
+   "set": "p1",
+   "prompt_vi": "Dialogue e « les prix sont scandaleux ! » (positif / négatif)",
+   "answers": [
+    "négatif",
+    "negatif"
+   ],
+   "explain": "Đáp án: **e** tiêu cực."
+  },
+  {
+   "id": "a2.ex.l22.p1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.22",
+   "set": "p1",
+   "prompt_vi": "Bài 2, cặp 1: « Très chouette, ton idée ! » câu a nói giọng gì? (positif / négatif)",
+   "answers": [
+    "positif"
+   ],
+   "explain": "Đáp án: **1** a tích cực, b tiêu cực."
+  },
+  {
+   "id": "a2.ex.l22.p1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.22",
+   "set": "p1",
+   "prompt_vi": "Cặp 3: « Génial ! » câu a? (positif / négatif)",
+   "answers": [
+    "négatif",
+    "negatif"
+   ],
+   "explain": "Đáp án: **3** a tiêu cực (mỉa mai), b tích cực."
+  },
+  {
+   "id": "a2.ex.l22.p1.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.22",
+   "set": "p1",
+   "prompt_vi": "Cặp 5: « Mais, je rêve ! » câu b? (positif / négatif)",
+   "answers": [
+    "positif"
+   ],
+   "explain": "Đáp án: **5** a tiêu cực, b tích cực. Giọng **cao và mạnh** khi vui; giọng **đều, thấp** khi mỉa mai."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.bistrot",
+   "fr": "bistrot",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "quán cà phê bình dân",
+   "example": {
+    "fr": "un petit bistrot de quartier",
+    "vi": "một quán nhỏ trong khu phố"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L22"
+  },
+  {
+   "id": "a2.vocab.disparition",
+   "fr": "disparition",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "sự biến mất",
+   "example": {
+    "fr": "la disparition des cafés",
+    "vi": "sự biến mất của quán cà phê"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L22"
+  },
+  {
+   "id": "a2.vocab.roman",
+   "fr": "roman",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "tiểu thuyết",
+   "example": {
+    "fr": "lire un roman",
+    "vi": "đọc tiểu thuyết"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L22"
+  },
+  {
+   "id": "a2.vocab.sujet",
+   "fr": "sujet",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "chủ đề",
+   "example": {
+    "fr": "parler de différents sujets",
+    "vi": "nói về nhiều chủ đề"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L22"
+  },
+  {
+   "id": "a2.vocab.exotique",
+   "fr": "exotique",
+   "pos": "adj",
+   "vi": "lạ, nhiệt đới",
+   "example": {
+    "fr": "les musiques exotiques",
+    "vi": "nhạc nhiệt đới"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L22"
+  },
+  {
+   "id": "a2.vocab.dommage",
+   "fr": "dommage",
+   "pos": "adj",
+   "vi": "đáng tiếc",
+   "example": {
+    "fr": "C'est dommage !",
+    "vi": "Tiếc quá!"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L22"
+  },
+  {
+   "id": "a2.vocab.chacun",
+   "fr": "chacun",
+   "pos": "pron",
+   "vi": "mỗi người",
+   "example": {
+    "fr": "À chacun son café.",
+    "vi": "Mỗi người một quán."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L22"
+  },
+  {
+   "id": "a2.vocab.acausede",
+   "fr": "à cause de",
+   "pos": "prep",
+   "vi": "vì, tại (kết quả xấu)",
+   "example": {
+    "fr": "à cause des prix",
+    "vi": "vì giá cả"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L22"
+  },
+  {
+   "id": "a2.vocab.gracea",
+   "fr": "grâce à",
+   "pos": "prep",
+   "vi": "nhờ",
+   "example": {
+    "fr": "grâce à toi",
+    "vi": "nhờ bạn"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L22"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.disparaître",
+   "inf": "disparaître",
+   "vi": "biến mất",
+   "examples": {
+    "present": {
+     "fr": "Beaucoup de cafés disparaissent.",
+     "vi": "Nhiều quán biến mất."
+    },
+    "futur_proche": {
+     "fr": "Ce bistrot va disparaître.",
+     "vi": "Quán này sắp biến mất."
+    },
+    "passe_compose": {
+     "fr": "6 000 cafés ont disparu cette année.",
+     "vi": "Năm nay 6 000 quán đã biến mất."
+    },
+    "imparfait": {
+     "fr": "Les petits commerces disparaissaient.",
+     "vi": "Các cửa hàng nhỏ dần biến mất."
+    },
+    "futur_simple": {
+     "fr": "Les cafés ne disparaîtront pas.",
+     "vi": "Quán cà phê sẽ không biến mất."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "disparais",
+     "tu": "disparais",
+     "il": "disparaît",
+     "nous": "disparaissons",
+     "vous": "disparaissez",
+     "ils": "disparaissent"
+    },
+    "passe_compose": {
+     "je": "ai disparu",
+     "tu": "as disparu",
+     "il": "a disparu",
+     "nous": "avons disparu",
+     "vous": "avez disparu",
+     "ils": "ont disparu"
+    },
+    "imparfait": {
+     "je": "disparaissais",
+     "tu": "disparaissais",
+     "il": "disparaissait",
+     "nous": "disparaissions",
+     "vous": "disparaissiez",
+     "ils": "disparaissaient"
+    },
+    "futur_simple": {
+     "je": "disparaîtrai",
+     "tu": "disparaîtras",
+     "il": "disparaîtra",
+     "nous": "disparaîtrons",
+     "vous": "disparaîtrez",
+     "ils": "disparaîtront"
+    },
+    "futur_proche": {
+     "je": "vais disparaître",
+     "tu": "vas disparaître",
+     "il": "va disparaître",
+     "nous": "allons disparaître",
+     "vous": "allez disparaître",
+     "ils": "vont disparaître"
+    }
+   },
+   "pp": "disparu",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.déprimer",
+   "inf": "déprimer",
+   "vi": "chán nản",
+   "examples": {
+    "present": {
+     "fr": "Je déprime en hiver.",
+     "vi": "Mùa đông tôi buồn chán."
+    },
+    "futur_proche": {
+     "fr": "Tu vas déprimer seul ici.",
+     "vi": "Ở đây một mình bạn sẽ buồn."
+    },
+    "passe_compose": {
+     "fr": "Il a déprimé après son licenciement.",
+     "vi": "Anh ấy chán nản sau khi bị cho nghỉ việc."
+    },
+    "imparfait": {
+     "fr": "Elle déprimait à cause du manque de soleil.",
+     "vi": "Cô ấy buồn vì thiếu nắng."
+    },
+    "futur_simple": {
+     "fr": "Vous ne déprimerez plus !",
+     "vi": "Bạn sẽ không buồn nữa!"
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "déprime",
+     "tu": "déprimes",
+     "il": "déprime",
+     "nous": "déprimons",
+     "vous": "déprimez",
+     "ils": "dépriment"
+    },
+    "passe_compose": {
+     "je": "ai déprimé",
+     "tu": "as déprimé",
+     "il": "a déprimé",
+     "nous": "avons déprimé",
+     "vous": "avez déprimé",
+     "ils": "ont déprimé"
+    },
+    "imparfait": {
+     "je": "déprimais",
+     "tu": "déprimais",
+     "il": "déprimait",
+     "nous": "déprimions",
+     "vous": "déprimiez",
+     "ils": "déprimaient"
+    },
+    "futur_simple": {
+     "je": "déprimerai",
+     "tu": "déprimeras",
+     "il": "déprimera",
+     "nous": "déprimerons",
+     "vous": "déprimerez",
+     "ils": "déprimeront"
+    },
+    "futur_proche": {
+     "je": "vais déprimer",
+     "tu": "vas déprimer",
+     "il": "va déprimer",
+     "nous": "allons déprimer",
+     "vous": "allez déprimer",
+     "ils": "vont déprimer"
+    }
+   },
+   "pp": "déprimé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.bronzer",
+   "inf": "bronzer",
+   "vi": "rám nắng",
+   "examples": {
+    "present": {
+     "fr": "Je bronze vite.",
+     "vi": "Tôi rám nắng nhanh."
+    },
+    "futur_proche": {
+     "fr": "On va bronzer à la plage.",
+     "vi": "Mình sẽ đi tắm nắng ở biển."
+    },
+    "passe_compose": {
+     "fr": "Tu as bien bronzé !",
+     "vi": "Bạn rám nắng đẹp quá!"
+    },
+    "imparfait": {
+     "fr": "Nous bronzions tout l'été.",
+     "vi": "Cả mùa hè chúng tôi tắm nắng."
+    },
+    "futur_simple": {
+     "fr": "Vous bronzerez sous les UV.",
+     "vi": "Bạn sẽ rám da dưới đèn UV."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "bronze",
+     "tu": "bronzes",
+     "il": "bronze",
+     "nous": "bronzons",
+     "vous": "bronzez",
+     "ils": "bronzent"
+    },
+    "passe_compose": {
+     "je": "ai bronzé",
+     "tu": "as bronzé",
+     "il": "a bronzé",
+     "nous": "avons bronzé",
+     "vous": "avez bronzé",
+     "ils": "ont bronzé"
+    },
+    "imparfait": {
+     "je": "bronzais",
+     "tu": "bronzais",
+     "il": "bronzait",
+     "nous": "bronzions",
+     "vous": "bronziez",
+     "ils": "bronzaient"
+    },
+    "futur_simple": {
+     "je": "bronzerai",
+     "tu": "bronzeras",
+     "il": "bronzera",
+     "nous": "bronzerons",
+     "vous": "bronzerez",
+     "ils": "bronzeront"
+    },
+    "futur_proche": {
+     "je": "vais bronzer",
+     "tu": "vas bronzer",
+     "il": "va bronzer",
+     "nous": "allons bronzer",
+     "vous": "allez bronzer",
+     "ils": "vont bronzer"
+    }
+   },
+   "pp": "bronzé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.seressembler",
+   "inf": "se ressembler",
+   "vi": "giống nhau (phân từ không hợp giống số: ils se sont ressemblé)",
+   "examples": {
+    "present": {
+     "fr": "Beaucoup de cafés se ressemblent.",
+     "vi": "Nhiều quán giống nhau."
+    },
+    "futur_proche": {
+     "fr": "Les deux frères vont se ressembler.",
+     "vi": "Hai anh em sẽ giống nhau."
+    },
+    "passe_compose": {
+     "fr": "Ils se sont toujours ressemblé.",
+     "vi": "Họ lúc nào cũng giống nhau."
+    },
+    "imparfait": {
+     "fr": "Les villes se ressemblaient.",
+     "vi": "Các thành phố giống nhau."
+    },
+    "futur_simple": {
+     "fr": "Vos enfants se ressembleront.",
+     "vi": "Các con bạn sẽ giống nhau."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "me ressemble",
+     "tu": "te ressembles",
+     "il": "se ressemble",
+     "nous": "nous ressemblons",
+     "vous": "vous ressemblez",
+     "ils": "se ressemblent"
+    },
+    "passe_compose": {
+     "je": "me suis ressemblé",
+     "tu": "t'es ressemblé",
+     "il": "s'est ressemblé",
+     "nous": "nous sommes ressemblé",
+     "vous": "vous êtes ressemblé",
+     "ils": "se sont ressemblé"
+    },
+    "imparfait": {
+     "je": "me ressemblais",
+     "tu": "te ressemblais",
+     "il": "se ressemblait",
+     "nous": "nous ressemblions",
+     "vous": "vous ressembliez",
+     "ils": "se ressemblaient"
+    },
+    "futur_simple": {
+     "je": "me ressemblerai",
+     "tu": "te ressembleras",
+     "il": "se ressemblera",
+     "nous": "nous ressemblerons",
+     "vous": "vous ressemblerez",
+     "ils": "se ressembleront"
+    },
+    "futur_proche": {
+     "je": "vais me ressembler",
+     "tu": "vas te ressembler",
+     "il": "va se ressembler",
+     "nous": "allons nous ressembler",
+     "vous": "allez vous ressembler",
+     "ils": "vont se ressembler"
+    }
+   },
+   "pp": "ressemblé",
+   "aux": "etre",
+   "reflexive": true,
+   "sort": "ressembler"
+  }
+ ]
+}

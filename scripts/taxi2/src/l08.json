@@ -1,0 +1,1235 @@
+{
+ "lesson": {
+  "id": "a2.lesson.8",
+  "tag": "Leçon 8 (Taxi 2!)",
+  "title_vi": "Leçon 8 (Taxi 2!): Tuổi mới lớn",
+  "title_fr": "Leçon 8 : Les ados",
+  "minutes": 70,
+  "summary": "Một bài báo vẽ chân dung bốn thiếu niên Pháp: **Simon, Estelle, Sarah, Félix**. Bố mẹ làm nghề gì, các em thích gì, lo gì, mơ gì. Bài ôn cả **Unité 2**: đặt câu hỏi, **lequel**, **ce que / ce qui**, nói ước mơ bằng **conditionnel**. Cuối bài là **Savoir-faire**: viết danh sách mười điều muốn làm, gọi điện bàn quà, nghe một cuộc gọi đến công ty mai mối và viết một mẩu tin tìm bạn.",
+  "goals": [
+   "Đọc hiểu chân dung ngắn: bố mẹ, nghề tương lai, sở thích, nỗi lo, ước mơ",
+   "Hỏi một thiếu niên bằng **tu**: **Quel métier aimerais-tu faire ? Quel est ton rêve ?**",
+   "Đặt câu đố với **lequel / laquelle**: **Estelle a un rêve. Lequel ?**",
+   "Nói và viết **dix choses que j'aimerais faire** bằng conditionnel",
+   "Nghe một cuộc gọi đến công ty mai mối và điền phiếu",
+   "Viết **une petite annonce** theo mẫu"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen với bài học",
+    "say": [
+     "**Leçon 8** khép lại **Unité 2, Vivre ensemble**. Bài báo nói về **les ados** (viết tắt của *adolescents*): thanh thiếu niên 13 đến 17 tuổi.",
+     "Bài này chủ yếu đọc và nói, không có ngữ pháp mới. Bạn dùng lại những gì đã học từ Leçon 5 đến 7: câu hỏi, **ceux qui**, **lequel**, **conditionnel**. Việc nhỏ đầu tiên: nói to ước mơ của bạn: **Mon rêve : …**"
+    ],
+    "checklist": [
+     "Mình biết đây là bài ôn Unité 2"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: gia đình, nghề, ước mơ",
+    "say": [
+     "Từ mới theo sách giáo viên. **Un ado** = thiếu niên. **Le collège** = trường trung học cơ sở (11 đến 15 tuổi), **le lycée** = trung học phổ thông. **Une préoccupation** = mối lo, điều bận tâm. **Un rêve** = ước mơ.",
+     "Nghề của bố mẹ trong bài: **ouvrier** (công nhân), **femme de ménage** (người giúp việc dọn dẹp), **agriculteur** (nông dân), **dentiste**, **prof**. **Au chômage** = thất nghiệp."
+    ],
+    "words": [
+     {
+      "fr": "un / une ado",
+      "vi": "thiếu niên (adolescent)"
+     },
+     {
+      "fr": "le collège",
+      "vi": "trường trung học cơ sở"
+     },
+     {
+      "fr": "une préoccupation",
+      "vi": "mối lo, điều bận tâm"
+     },
+     {
+      "fr": "un rêve",
+      "vi": "ước mơ"
+     },
+     {
+      "fr": "réellement",
+      "vi": "thực sự"
+     },
+     {
+      "fr": "fort / forte",
+      "vi": "mạnh, rõ rệt",
+      "note": "des différences très fortes"
+     },
+     {
+      "fr": "riche ≠ pauvre",
+      "vi": "giàu ≠ nghèo"
+     },
+     {
+      "fr": "la pauvreté",
+      "vi": "sự nghèo đói"
+     },
+     {
+      "fr": "le racisme",
+      "vi": "nạn phân biệt chủng tộc"
+     },
+     {
+      "fr": "le chômage",
+      "vi": "nạn thất nghiệp"
+     },
+     {
+      "fr": "être au chômage",
+      "vi": "đang thất nghiệp"
+     },
+     {
+      "fr": "un ouvrier / une ouvrière",
+      "vi": "công nhân"
+     },
+     {
+      "fr": "une femme de ménage",
+      "vi": "người giúp việc dọn dẹp"
+     },
+     {
+      "fr": "un agriculteur / une agricultrice",
+      "vi": "nông dân"
+     },
+     {
+      "fr": "un / une vétérinaire",
+      "vi": "bác sĩ thú y"
+     },
+     {
+      "fr": "divorcé(e)",
+      "vi": "đã ly hôn"
+     },
+     {
+      "fr": "surfer sur Internet",
+      "vi": "lướt mạng"
+     },
+     {
+      "fr": "la science-fiction",
+      "vi": "khoa học viễn tưởng"
+     },
+     {
+      "fr": "le marathon",
+      "vi": "cuộc chạy marathon"
+     },
+     {
+      "fr": "faire le tour du monde",
+      "vi": "đi vòng quanh thế giới"
+     },
+     {
+      "fr": "l'avenir",
+      "vi": "tương lai"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Đọc: phần giới thiệu bài báo",
+    "say": [
+     "**Bài 1** của sách. **a** Ai được gọi là *les ados*? Đáp án: thanh thiếu niên **13 đến 17 tuổi**. **b** Những *khác biệt rất rõ* là gì? Đáp án: khác về **tuổi** (học collège hay lycée), **giới** (gái, trai), **nơi sống** (thành phố, nông thôn), **hoàn cảnh** (giàu, nghèo), và cả mối lo, ước mơ."
+    ],
+    "lines": [
+     {
+      "who": "Article",
+      "fr": "Ils ont treize, quinze ou dix-sept ans. On leur donne un nom très pratique, « les ados », qui cache bien sûr des différences très fortes.",
+      "vi": "Các em mười ba, mười lăm hay mười bảy tuổi. Người ta gọi các em bằng một cái tên rất tiện, « les ados », dĩ nhiên cái tên ấy che đi những khác biệt rất lớn."
+     },
+     {
+      "who": "Article",
+      "fr": "Entre ceux qui sont au collège et ceux qui vont au lycée, entre filles et garçons, entre ville et campagne, entre riches et pauvres…",
+      "vi": "Giữa những em học trung học cơ sở và những em học phổ thông, giữa con gái và con trai, giữa thành phố và nông thôn, giữa giàu và nghèo…"
+     },
+     {
+      "who": "Article",
+      "fr": "Mais qui sont-ils réellement ? Quelles sont leurs préoccupations ou leurs rêves dans la vie ? Enquête.",
+      "vi": "Nhưng thực sự các em là ai? Các em lo gì, mơ gì trong cuộc sống? Phóng sự."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Đọc: bốn chân dung",
+    "say": [
+     "**Bài 2**: các em sống ở đâu? Đáp án: **Simon** ở Paris, quận 20. **Estelle** ở miền **tây**, vùng Bretagne, thị trấn nhỏ **Pontivy**. **Sarah** ở **Strasbourg**, miền **đông**. **Félix** ở **Montpellier**, miền **nam**.",
+     "Đọc bảng, chú ý **ce que** các em thích và **ce qui** làm các em lo (Leçon 5)."
+    ],
+    "table": {
+     "head": [
+      "",
+      "Simon, 16",
+      "Estelle, 17",
+      "Sarah, 15",
+      "Félix, 14"
+     ],
+     "rows": [
+      [
+       "Bố mẹ",
+       "bố công nhân hãng Renault, mẹ giúp việc",
+       "nông dân",
+       "ly hôn; bố thất nghiệp, mẹ nha sĩ",
+       "giáo viên trung học"
+      ],
+      [
+       "Nghề tương lai",
+       "giáo viên thể dục",
+       "bác sĩ thú y",
+       "nhà báo",
+       "chưa biết"
+      ],
+      [
+       "Thích",
+       "thể thao, lướt mạng, các bạn gái",
+       "thiên nhiên, nghe nhạc",
+       "thời trang, hát, nói chuyện với bạn",
+       "trượt patin, phim viễn tưởng, rap"
+      ],
+      [
+       "Lo",
+       "phân biệt chủng tộc, thất nghiệp",
+       "tiền bạc của bố mẹ, việc học",
+       "sự nghèo đói",
+       "tương lai"
+      ],
+      [
+       "Ước mơ",
+       "chạy marathon New York",
+       "tìm được tình yêu",
+       "làm nhà báo truyền hình",
+       "đi vòng quanh thế giới"
+      ]
+     ]
+    },
+    "lines": [
+     {
+      "who": "Simon",
+      "fr": "Mes parents : mon père, ouvrier chez Renault, ma mère, femme de ménage. Mon futur métier : professeur de sport. Mon rêve : faire un jour le marathon de New York.",
+      "vi": "Bố mẹ: bố là công nhân ở Renault, mẹ làm giúp việc. Nghề tương lai: giáo viên thể dục. Ước mơ: một ngày nào đó chạy marathon New York."
+     },
+     {
+      "who": "Estelle",
+      "fr": "Mes parents : agriculteurs. Mon futur métier : vétérinaire. Mes préoccupations : les problèmes d'argent de mes parents, le lycée. Mon rêve : trouver l'amour.",
+      "vi": "Bố mẹ: nông dân. Nghề tương lai: bác sĩ thú y. Mối lo: chuyện tiền bạc của bố mẹ, việc học. Ước mơ: tìm được tình yêu."
+     },
+     {
+      "who": "Sarah",
+      "fr": "Mes parents : divorcés, mon père, au chômage, ma mère, dentiste. Les choses que j'aime : la mode, chanter, parler avec mes copines.",
+      "vi": "Bố mẹ: đã ly hôn, bố thất nghiệp, mẹ là nha sĩ. Những thứ em thích: thời trang, hát, nói chuyện với các bạn gái."
+     },
+     {
+      "who": "Félix",
+      "fr": "Mon futur métier : je ne sais pas. Mes préoccupations : l'avenir. Mon rêve : faire le tour du monde.",
+      "vi": "Nghề tương lai: em chưa biết. Mối lo: tương lai. Ước mơ: đi vòng quanh thế giới."
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "title": "Bài 3 của sách: câu hỏi của nhà báo",
+    "say": [
+     "Tìm lại câu hỏi nhà báo đã đặt, dùng **tu**. Đáp án của sách: **1** Comment t'appelles-tu ? **2** Quel âge as-tu ? **3** Où habites-tu ? **4** Quelle est la profession de tes parents ? **5** Quel métier aimerais-tu faire ? **6** Quelles sont les choses que tu aimes ? **7** Quelles sont tes préoccupations ? **8** Quel est ton rêve ?",
+     "Câu hỏi khác gợi ý: *Quel type de musique aimes-tu ? Quel est ton film préféré ? Est-ce que tu as des frères et sœurs ?*"
+    ],
+    "practice": {
+     "lesson": "a2.lesson.8",
+     "set": "b3"
+    }
+   },
+   {
+    "id": "s6",
+    "title": "Bài 2 của sách: Devinettes",
+    "say": [
+     "Viết câu đố về bốn bạn, dùng **lequel / laquelle / lesquels / lesquelles**, rồi đố người bên cạnh (không nhìn bài báo). Đáp án gợi ý của sách: *Quel est l'âge d'Estelle ? Où habite Félix ? Simon a deux préoccupations dans la vie, lesquelles ? Estelle a un rêve, lequel ? Quelles sont les trois choses que Sarah aime dans la vie ?*"
+    ],
+    "practice": {
+     "lesson": "a2.lesson.8",
+     "set": "b2"
+    }
+   },
+   {
+    "id": "s7",
+    "title": "Nói và viết: Jeu de rôles, À vous !, Portraits",
+    "say": [
+     "**Bài 3, Jeu de rôles**: bạn là bố hoặc mẹ của một bạn trong bài; một nhà báo hỏi về bạn và về con. **Bài 4, À vous !**: nói với người bên cạnh về ước mơ và mối lo hôm nay, và hồi 13, 14 tuổi.",
+     "**Bài 5, Portraits**: viết bài báo kiểu *Parisiens, qui êtes-vous ?* (Leçon 5) vẽ chân dung hai thiếu niên, tả ngoại hình (tóc, quần áo, Leçon 6) và đặt tên cho mỗi chân dung, như *Julie, la Parisienne branchée*. Đoạn mẫu bên dưới là gợi ý của app."
+    ],
+    "lines": [
+     {
+      "who": "Nhà báo",
+      "fr": "Quelle est votre profession ?",
+      "vi": "Ông làm nghề gì?"
+     },
+     {
+      "who": "Bố của Félix",
+      "fr": "Je suis professeur de français au lycée Sainte-Marie de Montpellier.",
+      "vi": "Tôi là giáo viên tiếng Pháp ở trường Sainte-Marie, Montpellier."
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Est-ce que vous savez quel métier votre fils aimerait faire ?",
+      "vi": "Ông có biết con trai ông muốn làm nghề gì không?"
+     },
+     {
+      "who": "Bố của Félix",
+      "fr": "Il ne sait pas. Il a le temps de décider. Il voudrait travailler avec des animaux.",
+      "vi": "Nó chưa biết. Nó còn thời gian để quyết định. Nó muốn làm việc với động vật."
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Votre fils aime les films de science-fiction. Et vous ?",
+      "vi": "Con trai ông thích phim khoa học viễn tưởng. Còn ông?"
+     },
+     {
+      "who": "Bố của Félix",
+      "fr": "Moi, j'adore le cinéma, mais la science-fiction… Je préfère les films d'action.",
+      "vi": "Tôi rất mê điện ảnh, nhưng phim viễn tưởng thì… Tôi thích phim hành động hơn."
+     },
+     {
+      "who": "Mẫu chân dung",
+      "fr": "Minh, le Hanoïen sportif. Il a quinze ans, les cheveux noirs et courts, et il porte toujours un jean et des baskets. Son rêve : jouer au football en France.",
+      "vi": "Minh, chàng trai Hà Nội mê thể thao. Em mười lăm tuổi, tóc đen ngắn, lúc nào cũng mặc quần jean và đi giày thể thao. Ước mơ: chơi bóng đá ở Pháp."
+     }
+    ],
+    "checklist": [
+     "Mình đóng được vai bố mẹ trả lời nhà báo",
+     "Mình viết được hai chân dung ngắn có tả ngoại hình"
+    ]
+   },
+   {
+    "id": "s8",
+    "title": "Savoir-faire 1: Dix choses",
+    "say": [
+     "Tạp chí *Viva* làm bài *Dix choses que j'aimerais faire dans ma vie*. Theo mẫu của **Érika**, 19 tuổi, viết danh sách mười điều bạn muốn làm.",
+     "Chú ý cách Érika thay đổi cách nói cho đỡ lặp: **j'aimerais, je voudrais, j'adorerais, j'aimerais bien, j'aimerais beaucoup, ça me ferait plaisir de, ça serait super de**. Tất cả đều là **conditionnel** (Leçon 7)."
+    ],
+    "lines": [
+     {
+      "who": "Érika",
+      "fr": "J'aimerais apprendre l'espagnol.",
+      "vi": "Tôi muốn học tiếng Tây Ban Nha."
+     },
+     {
+      "who": "Érika",
+      "fr": "Je voudrais faire le tour du monde.",
+      "vi": "Tôi muốn đi vòng quanh thế giới."
+     },
+     {
+      "who": "Érika",
+      "fr": "J'adorerais vivre au soleil, dans un pays étranger.",
+      "vi": "Tôi rất muốn sống ở nơi nhiều nắng, ở một nước ngoài."
+     },
+     {
+      "who": "Érika",
+      "fr": "J'aimerais avoir deux ou trois enfants.",
+      "vi": "Tôi muốn có hai hay ba đứa con."
+     },
+     {
+      "who": "Érika",
+      "fr": "Ça me ferait plaisir de faire du théâtre.",
+      "vi": "Được đóng kịch thì tôi sẽ rất vui."
+     },
+     {
+      "who": "Érika",
+      "fr": "J'aimerais bien chanter devant 5 000 personnes.",
+      "vi": "Tôi rất muốn hát trước 5 000 người."
+     },
+     {
+      "who": "Érika",
+      "fr": "Je voudrais changer d'appartement.",
+      "vi": "Tôi muốn đổi căn hộ."
+     },
+     {
+      "who": "Érika",
+      "fr": "Ça serait super d'aller en haut de la tour Eiffel.",
+      "vi": "Lên đỉnh tháp Eiffel thì tuyệt lắm."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.8",
+     "set": "sf1"
+    }
+   },
+   {
+    "id": "s9",
+    "title": "Savoir-faire 2: Cadeaux",
+    "say": [
+     "Bạn nhận tin nhắn của **Sam**: anh ấy có ý tưởng quà sinh nhật cho **Lucie và Bastien** và hỏi ý bạn. Gọi lại cho Sam: Sam kể ý tưởng, bạn góp ý, hai người tả cách ăn mặc của Lucie và Bastien, rồi thống nhất.",
+     "Dùng **celui-ci / celle-là** (Leçon 5), **ceux qui / celles que** (Leçon 6), tính từ đúng chỗ, và **tu pourrais** để nhờ. Đoạn mẫu bên dưới là gợi ý của app."
+    ],
+    "lines": [
+     {
+      "who": "Sam",
+      "fr": "Pour Lucie, je voudrais acheter un pull. Tu préfères celui-ci, le bleu, ou celui-là, le gris ?",
+      "vi": "Cho Lucie, mình muốn mua một cái áo len. Bạn thích cái này, màu xanh, hay cái kia, màu xám?"
+     },
+     {
+      "who": "Bạn",
+      "fr": "Celui-là ! Lucie porte toujours des vêtements classiques, elle n'aime pas ceux qui sont trop colorés.",
+      "vi": "Cái kia! Lucie luôn mặc đồ cổ điển, cô ấy không thích những cái quá sặc sỡ."
+     },
+     {
+      "who": "Sam",
+      "fr": "Et pour Bastien ? Il adore les baskets.",
+      "vi": "Còn Bastien? Cậu ấy mê giày thể thao."
+     },
+     {
+      "who": "Bạn",
+      "fr": "D'accord, mais lesquelles ? Tu pourrais m'envoyer une photo ?",
+      "vi": "Được, nhưng đôi nào? Bạn gửi mình tấm ảnh được không?"
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Savoir-faire 3: Petite annonce, nghe và điền phiếu",
+    "say": [
+     "Một nhân viên công ty mai mối **Nous Deux** gọi điện phỏng vấn **Maxime**. Nghe và điền phiếu *Qui aimeriez-vous rencontrer ?*",
+     "Đáp án theo bản ghi: Maxime **29 tuổi**, nghề **agriculteur** (nông dân), tìm **une femme** từ **25 đến 30 tuổi** (ô **20 đến 30**), sở thích: **la nature** (thích nông thôn), **la cuisine**, **la lecture**; phong cách **classique**; ước mơ: có **một gia đình đông con** và **tiếp tục sống ở nông thôn**."
+    ],
+    "audios": [
+     {
+      "label": "Petite annonce",
+      "audio": "a2/l08/c1-24.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Nhân viên",
+      "fr": "Alors, pourriez-vous me dire quel type de femme vous recherchez, Monsieur ?",
+      "vi": "Vậy anh có thể cho tôi biết anh tìm người phụ nữ như thế nào không?"
+     },
+     {
+      "who": "Maxime",
+      "fr": "Oui. Je cherche une femme de mon âge, 29 ans, ou entre 25 et 30 ans. Je suis agriculteur, alors bien sûr je cherche aussi une femme qui aime la campagne. C'est important.",
+      "vi": "Vâng. Tôi tìm một người bằng tuổi tôi, 29, hoặc từ 25 đến 30. Tôi là nông dân, nên dĩ nhiên tôi cũng tìm người thích nông thôn. Điều đó quan trọng."
+     },
+     {
+      "who": "Maxime",
+      "fr": "Et je voudrais rencontrer une personne qui aime faire la cuisine et qui aime lire. Je lis beaucoup.",
+      "vi": "Và tôi muốn gặp một người thích nấu ăn và thích đọc sách. Tôi đọc nhiều lắm."
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "Très bien, quel style de femme préférez-vous ?",
+      "vi": "Rất tốt, anh thích phụ nữ phong cách nào?"
+     },
+     {
+      "who": "Maxime",
+      "fr": "Oh, je préfère les femmes un peu classiques, vous savez. Je n'aime pas celles qui portent des vêtements trop élégants ou trop à la mode.",
+      "vi": "Ồ, tôi thích phụ nữ hơi cổ điển một chút. Tôi không thích những người mặc đồ quá sang trọng hay quá thời thượng."
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "D'accord. Vous avez un rêve dans la vie ?",
+      "vi": "Được. Anh có ước mơ gì trong cuộc sống không?"
+     },
+     {
+      "who": "Maxime",
+      "fr": "Un rêve ? Euh, ben… oui… J'aimerais avoir une famille avec beaucoup d'enfants et continuer à vivre à la campagne. Oui, c'est ça mon rêve.",
+      "vi": "Ước mơ à? Ờ… có… Tôi muốn có một gia đình đông con và tiếp tục sống ở nông thôn. Vâng, đó là ước mơ của tôi."
+     }
+    ]
+   },
+   {
+    "id": "s10",
+    "title": "Kiểm tra phiếu của Maxime",
+    "say": [
+     "Điền từng ô của phiếu từ trí nhớ, rồi đọc to cả phiếu."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.8",
+     "set": "sf"
+    }
+   },
+   {
+    "id": "s11",
+    "title": "Savoir-faire 3b: viết mẩu tin của Maxime",
+    "say": [
+     "Đọc mẩu tin mẫu của **Sylvia**, rồi viết mẩu tin của Maxime theo đúng khung: tuổi và một tính từ làm tiêu đề, người đó thích gì, làm nghề gì ở đâu, muốn gặp ai (dùng **voudrait / aimerait**), ước mơ, số tham chiếu.",
+     "Đoạn mẫu cho Maxime là gợi ý của app."
+    ],
+    "lines": [
+     {
+      "who": "Annonce Sylvia",
+      "fr": "31 ans, branchée. Sylvia adore parler avec les autres, aller au restaurant avec des amis et faire du shopping. Elle travaille dans un magasin de vêtements près du Centre Beaubourg, à Paris.",
+      "vi": "31 tuổi, sành điệu. Sylvia rất thích trò chuyện, đi nhà hàng với bạn bè và mua sắm. Cô làm ở một cửa hàng quần áo gần Trung tâm Beaubourg, Paris."
+     },
+     {
+      "who": "Annonce Sylvia",
+      "fr": "Elle voudrait rencontrer un homme entre 30 et 35 ans, souriant, sportif, qui habite à Paris comme elle. Et elle aimerait faire un voyage aux États-Unis. Réf. 587",
+      "vi": "Cô muốn gặp một người đàn ông từ 30 đến 35 tuổi, hay cười, thích thể thao, sống ở Paris như cô. Và cô muốn đi du lịch Mỹ. Mã 587"
+     },
+     {
+      "who": "Mẫu Maxime",
+      "fr": "29 ans, classique. Maxime adore la nature, faire la cuisine et lire. Il est agriculteur et il habite à la campagne.",
+      "vi": "29 tuổi, cổ điển. Maxime rất thích thiên nhiên, nấu ăn và đọc sách. Anh là nông dân và sống ở nông thôn."
+     },
+     {
+      "who": "Mẫu Maxime",
+      "fr": "Il voudrait rencontrer une femme entre 25 et 30 ans, classique, qui aime la campagne. Et il aimerait avoir une famille avec beaucoup d'enfants.",
+      "vi": "Anh muốn gặp một người phụ nữ từ 25 đến 30 tuổi, cổ điển, thích nông thôn. Và anh mong có một gia đình đông con."
+     }
+    ],
+    "checklist": [
+     "Mình viết được mẩu tin của Maxime theo khung của Sylvia"
+    ]
+   },
+   {
+    "id": "s12",
+    "title": "Tổng kết Unité 2",
+    "say": [
+     "Xong **Unité 2, Vivre ensemble**. Bạn đã học: **qui / que** (đại từ quan hệ), **celui-ci / celui-là**, vị trí tính từ, **celui qui / celui que**, **conditionnel présent**, **lequel**, và cách tả người, quần áo, dự án, ước mơ.",
+     "Bấm **Bắt đầu tự luyện** ở trang tổng quan của bài để kiểm tra lại cả Unité."
+    ],
+    "checklist": [
+     "Mình đọc hiểu được bốn chân dung thiếu niên",
+     "Mình hỏi được một thiếu niên bằng tu",
+     "Mình viết được mười điều muốn làm bằng conditionnel",
+     "Mình nghe và điền được phiếu của Maxime",
+     "Mình viết được một mẩu tin tìm bạn"
+    ]
+   }
+  ]
+ },
+ "grammar": [],
+ "exercises": [
+  {
+   "id": "a2.ex.l8.b3.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "b3",
+   "demo": true,
+   "prompt_vi": "Viết câu hỏi (dùng tu) cho câu trả lời: Mon rêve : faire le tour du monde.",
+   "answers": [
+    "Quel est ton rêve ?",
+    "C'est quoi, ton rêve ?"
+   ],
+   "explain": "rêve: giống đực → **Quel est ton rêve ?**"
+  },
+  {
+   "id": "a2.ex.l8.b3.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "b3",
+   "prompt_vi": "Viết câu hỏi (tu, đảo chủ ngữ) cho: J'ai seize ans.",
+   "answers": [
+    "Quel âge as-tu ?",
+    "Tu as quel âge ?"
+   ],
+   "explain": "Hỏi tuổi luôn dùng **avoir**: Quel âge as-tu ?"
+  },
+  {
+   "id": "a2.ex.l8.b3.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "b3",
+   "prompt_vi": "Viết câu hỏi (tu) cho: Mes parents ? Agriculteurs.",
+   "answers": [
+    "Quelle est la profession de tes parents ?",
+    "Qu'est-ce que font tes parents ?",
+    "Que font tes parents ?"
+   ],
+   "wrong": {
+    "Quel est la profession de tes parents ?": {
+     "kind": "grammar",
+     "why": "profession là giống cái: quelle."
+    }
+   },
+   "explain": "**Quelle est la profession de tes parents ?** (profession: giống cái)."
+  },
+  {
+   "id": "a2.ex.l8.b3.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "b3",
+   "prompt_vi": "Viết câu hỏi (tu, dùng conditionnel) cho: Mon futur métier : vétérinaire.",
+   "answers": [
+    "Quel métier aimerais-tu faire ?",
+    "Quel métier voudrais-tu faire ?",
+    "Tu aimerais faire quel métier ?"
+   ],
+   "explain": "Nghề tương lai là mong muốn → **aimerais-tu** (conditionnel)."
+  },
+  {
+   "id": "a2.ex.l8.b3.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "b3",
+   "prompt_vi": "Viết câu hỏi (tu) cho: Les choses que j'aime : la nature, écouter de la musique.",
+   "answers": [
+    "Quelles sont les choses que tu aimes ?",
+    "Qu'est-ce que tu aimes ?"
+   ],
+   "explain": "choses: giống cái số nhiều → **Quelles** sont les choses **que** tu aimes ?"
+  },
+  {
+   "id": "a2.ex.l8.b3.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "b3",
+   "prompt_vi": "Viết câu hỏi (tu) cho: Mes préoccupations : l'avenir.",
+   "answers": [
+    "Quelles sont tes préoccupations ?"
+   ],
+   "explain": "préoccupations: giống cái số nhiều → **Quelles sont tes préoccupations ?**"
+  },
+  {
+   "id": "a2.ex.l8.b3.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "b3",
+   "prompt_vi": "Viết câu hỏi (tu, đảo chủ ngữ) cho: J'habite à Montpellier.",
+   "answers": [
+    "Où habites-tu ?",
+    "Tu habites où ?"
+   ],
+   "explain": "**Où habites-tu ?** đảo chủ ngữ có gạch nối."
+  },
+  {
+   "id": "a2.ex.l8.b2.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "b2",
+   "demo": true,
+   "prompt_vi": "Hoàn thành câu đố: Estelle a un rêve. … ?",
+   "answers": [
+    "Lequel ?",
+    "Lequel",
+    "lequel"
+   ],
+   "explain": "rêve: giống đực số ít → **Lequel ?** Đáp: trouver l'amour."
+  },
+  {
+   "id": "a2.ex.l8.b2.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "b2",
+   "prompt_vi": "Hoàn thành câu đố: Simon a deux préoccupations dans la vie. … ?",
+   "answers": [
+    "Lesquelles ?",
+    "Lesquelles",
+    "lesquelles"
+   ],
+   "explain": "préoccupations: giống cái số nhiều → **Lesquelles ?** Đáp: le racisme, le chômage."
+  },
+  {
+   "id": "a2.ex.l8.b2.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "b2",
+   "prompt_vi": "Hoàn thành câu đố: Félix aime trois choses dans la vie. … ?",
+   "answers": [
+    "Lesquelles ?",
+    "Lesquelles",
+    "lesquelles"
+   ],
+   "explain": "choses: giống cái số nhiều → **Lesquelles ?** Đáp: le roller, la science-fiction, le rap."
+  },
+  {
+   "id": "a2.ex.l8.b2.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "b2",
+   "prompt_vi": "Hoàn thành câu đố: Sarah voudrait faire un métier. … ?",
+   "answers": [
+    "Lequel ?",
+    "Lequel",
+    "lequel"
+   ],
+   "explain": "métier: giống đực → **Lequel ?** Đáp: journaliste."
+  },
+  {
+   "id": "a2.ex.l8.b2.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "b2",
+   "prompt_vi": "Trả lời câu đố bằng tiếng Pháp: Félix a un rêve. Lequel ?",
+   "answers": [
+    "Faire le tour du monde.",
+    "Il voudrait faire le tour du monde.",
+    "Il aimerait faire le tour du monde.",
+    "faire le tour du monde"
+   ],
+   "explain": "Ước mơ của Félix: **faire le tour du monde**."
+  },
+  {
+   "id": "a2.ex.l8.b2.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "b2",
+   "prompt_vi": "Trả lời: Où habite Estelle ? (viết cả câu, có vùng và hướng)",
+   "answers": [
+    "Elle habite à Pontivy, dans l'ouest de la France.",
+    "Elle habite à Pontivy, en Bretagne.",
+    "Elle habite à Pontivy, dans l'ouest de la France, en Bretagne.",
+    "À Pontivy, dans l'ouest de la France."
+   ],
+   "explain": "Estelle ở **Pontivy**, miền **tây** nước Pháp (**dans l'ouest de la France**), vùng Bretagne."
+  },
+  {
+   "id": "a2.ex.l8.sf1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "sf1",
+   "demo": true,
+   "prompt_vi": "Viết lại cho khỏi lặp (dùng adorer): J'aimerais vivre au soleil.",
+   "answers": [
+    "J'adorerais vivre au soleil."
+   ],
+   "explain": "adorer ở conditionnel: **j'adorerais**."
+  },
+  {
+   "id": "a2.ex.l8.sf1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "sf1",
+   "prompt_vi": "Dịch (dùng vouloir): Tôi muốn đổi căn hộ.",
+   "answers": [
+    "Je voudrais changer d'appartement."
+   ],
+   "wrong": {
+    "Je voudrais changer d'un appartement.": {
+     "kind": "grammar",
+     "why": "changer de + danh từ không mạo từ: changer d'appartement."
+    }
+   },
+   "explain": "**changer de** + danh từ trần: *changer d'appartement*."
+  },
+  {
+   "id": "a2.ex.l8.sf1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "sf1",
+   "prompt_vi": "Chia: Ça me (faire) plaisir de faire du théâtre. (conditionnel)",
+   "answers": [
+    "Ça me ferait plaisir de faire du théâtre.",
+    "ferait"
+   ],
+   "explain": "faire → gốc **fer-** + **-ait**: ça me ferait plaisir."
+  },
+  {
+   "id": "a2.ex.l8.sf1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "sf1",
+   "prompt_vi": "Chia: Ça (être) super d'aller en haut de la tour Eiffel. (conditionnel)",
+   "answers": [
+    "Ça serait super d'aller en haut de la tour Eiffel.",
+    "serait"
+   ],
+   "explain": "être → gốc **ser-** + **-ait**: ça serait super."
+  },
+  {
+   "id": "a2.ex.l8.sf1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "sf1",
+   "prompt_vi": "Dịch (aimer + bien): Tôi rất muốn hát trước 5 000 người.",
+   "answers": [
+    "J'aimerais bien chanter devant 5 000 personnes.",
+    "J'aimerais bien chanter devant cinq mille personnes."
+   ],
+   "explain": "**J'aimerais bien** + nguyên mẫu = tôi rất muốn."
+  },
+  {
+   "id": "a2.ex.l8.sf1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "sf1",
+   "prompt_vi": "Viết một điều bạn muốn làm, bắt đầu bằng « J'aimerais beaucoup » và kết thúc bằng « en France ».",
+   "answers": [
+    "J'aimerais beaucoup vivre en France.",
+    "J'aimerais beaucoup travailler en France.",
+    "J'aimerais beaucoup étudier en France.",
+    "J'aimerais beaucoup voyager en France."
+   ],
+   "explain": "**J'aimerais beaucoup** + nguyên mẫu + en France (en trước tên nước giống cái)."
+  },
+  {
+   "id": "a2.ex.l8.sf.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "sf",
+   "demo": true,
+   "prompt_vi": "Phiếu: Votre âge ? (viết bằng chữ)",
+   "answers": [
+    "vingt-neuf ans",
+    "29 ans",
+    "vingt-neuf"
+   ],
+   "explain": "Maxime nói: *une femme de mon âge, **29 ans***."
+  },
+  {
+   "id": "a2.ex.l8.sf.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "sf",
+   "prompt_vi": "Phiếu: Votre profession ?",
+   "answers": [
+    "agriculteur",
+    "Agriculteur",
+    "Je suis agriculteur."
+   ],
+   "explain": "*Je suis **agriculteur***: nông dân."
+  },
+  {
+   "id": "a2.ex.l8.sf.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "sf",
+   "prompt_vi": "Phiếu: Vous recherchez : un homme hay une femme ?",
+   "answers": [
+    "une femme",
+    "Une femme"
+   ],
+   "explain": "*Je cherche **une femme** de mon âge.*"
+  },
+  {
+   "id": "a2.ex.l8.sf.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "sf",
+   "prompt_vi": "Phiếu: Son âge ? Chọn ô: 20-30, 30-40, 40-50, 50-60, + de 60",
+   "answers": [
+    "20-30",
+    "20 - 30"
+   ],
+   "explain": "*entre 25 et 30 ans* → ô **20-30**."
+  },
+  {
+   "id": "a2.ex.l8.sf.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "sf",
+   "prompt_vi": "Phiếu: Ses goûts ? Viết ba ô Maxime chọn, cách nhau bằng dấu phẩy (la nature, la lecture, la cuisine theo thứ tự bất kỳ).",
+   "answers": [
+    "la nature, la lecture, la cuisine",
+    "la nature, la cuisine, la lecture",
+    "la cuisine, la lecture, la nature",
+    "la cuisine, la nature, la lecture",
+    "la lecture, la nature, la cuisine",
+    "la lecture, la cuisine, la nature"
+   ],
+   "explain": "Người phụ nữ phải **thích nông thôn** (la nature), **nấu ăn** (la cuisine), **đọc sách** (la lecture)."
+  },
+  {
+   "id": "a2.ex.l8.sf.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "sf",
+   "prompt_vi": "Phiếu: Son style ? sportif, élégant, branché hay classique?",
+   "answers": [
+    "classique",
+    "Classique"
+   ],
+   "explain": "*Je préfère les femmes un peu **classiques***. Không phải élégant: Maxime không thích người mặc đồ quá sang trọng (*trop élégants*)."
+  },
+  {
+   "id": "a2.ex.l8.sf.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.8",
+   "set": "sf",
+   "prompt_vi": "Phiếu: Votre rêve dans la vie ? (viết câu bắt đầu bằng J'aimerais)",
+   "answers": [
+    "J'aimerais avoir une famille avec beaucoup d'enfants et continuer à vivre à la campagne.",
+    "J'aimerais avoir une famille avec beaucoup d'enfants."
+   ],
+   "explain": "*J'aimerais avoir une famille avec beaucoup d'enfants et continuer à vivre à la campagne.*"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.ado",
+   "fr": "ado",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "thiếu niên",
+   "example": {
+    "fr": "Les ados ont des rêves différents.",
+    "vi": "Thiếu niên có những ước mơ khác nhau."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L8"
+  },
+  {
+   "id": "a2.vocab.college",
+   "fr": "collège",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "trường trung học cơ sở",
+   "example": {
+    "fr": "Il est au collège.",
+    "vi": "Em đang học trung học cơ sở."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L8"
+  },
+  {
+   "id": "a2.vocab.preoccupation",
+   "fr": "préoccupation",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "mối lo",
+   "example": {
+    "fr": "Quelles sont tes préoccupations ?",
+    "vi": "Bạn lo những gì?"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L8"
+  },
+  {
+   "id": "a2.vocab.reve",
+   "fr": "rêve",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "ước mơ",
+   "example": {
+    "fr": "Mon rêve : trouver l'amour.",
+    "vi": "Ước mơ của tôi: tìm được tình yêu."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L8"
+  },
+  {
+   "id": "a2.vocab.chomage",
+   "fr": "chômage",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "nạn thất nghiệp",
+   "example": {
+    "fr": "Son père est au chômage.",
+    "vi": "Bố cô ấy đang thất nghiệp."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L8"
+  },
+  {
+   "id": "a2.vocab.pauvrete",
+   "fr": "pauvreté",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "sự nghèo đói",
+   "example": {
+    "fr": "Sarah pense à la pauvreté.",
+    "vi": "Sarah lo về sự nghèo đói."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L8"
+  },
+  {
+   "id": "a2.vocab.racisme",
+   "fr": "racisme",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "nạn phân biệt chủng tộc",
+   "example": {
+    "fr": "Le racisme est une préoccupation de Simon.",
+    "vi": "Phân biệt chủng tộc là một mối lo của Simon."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L8"
+  },
+  {
+   "id": "a2.vocab.ouvrier",
+   "fr": "ouvrier",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "công nhân",
+   "example": {
+    "fr": "Son père est ouvrier chez Renault.",
+    "vi": "Bố cậu ấy là công nhân ở Renault."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L8"
+  },
+  {
+   "id": "a2.vocab.agriculteur",
+   "fr": "agriculteur",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "nông dân",
+   "example": {
+    "fr": "Maxime est agriculteur.",
+    "vi": "Maxime là nông dân."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L8"
+  },
+  {
+   "id": "a2.vocab.veterinaire",
+   "fr": "vétérinaire",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "bác sĩ thú y",
+   "example": {
+    "fr": "Estelle voudrait être vétérinaire.",
+    "vi": "Estelle muốn làm bác sĩ thú y."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L8"
+  },
+  {
+   "id": "a2.vocab.avenir",
+   "fr": "avenir",
+   "article": "l'",
+   "gender": "m",
+   "pos": "n",
+   "vi": "tương lai",
+   "example": {
+    "fr": "Félix pense à l'avenir.",
+    "vi": "Félix lo về tương lai."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L8"
+  },
+  {
+   "id": "a2.vocab.pauvre",
+   "fr": "pauvre",
+   "pos": "adj",
+   "vi": "nghèo",
+   "example": {
+    "fr": "entre riches et pauvres",
+    "vi": "giữa người giàu và người nghèo"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L8"
+  },
+  {
+   "id": "a2.vocab.annonce",
+   "fr": "petite annonce",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "mẩu tin rao vặt",
+   "example": {
+    "fr": "Écrivez la petite annonce de Maxime.",
+    "vi": "Hãy viết mẩu tin của Maxime."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L8"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.rever",
+   "inf": "rêver",
+   "vi": "mơ, mơ ước",
+   "examples": {
+    "present": {
+     "fr": "Je rêve de faire le tour du monde.",
+     "vi": "Tôi mơ được đi vòng quanh thế giới."
+    },
+    "futur_proche": {
+     "fr": "Tu vas rêver de lui.",
+     "vi": "Bạn sẽ mơ thấy anh ấy."
+    },
+    "passe_compose": {
+     "fr": "J'ai rêvé de toi.",
+     "vi": "Tôi đã mơ thấy bạn."
+    },
+    "imparfait": {
+     "fr": "Petit, il rêvait d'être pilote.",
+     "vi": "Hồi nhỏ cậu ấy mơ làm phi công."
+    },
+    "futur_simple": {
+     "fr": "Nous rêverons de ces vacances.",
+     "vi": "Chúng ta sẽ còn mơ về kỳ nghỉ này."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "rêve",
+     "tu": "rêves",
+     "il": "rêve",
+     "nous": "rêvons",
+     "vous": "rêvez",
+     "ils": "rêvent"
+    },
+    "passe_compose": {
+     "je": "ai rêvé",
+     "tu": "as rêvé",
+     "il": "a rêvé",
+     "nous": "avons rêvé",
+     "vous": "avez rêvé",
+     "ils": "ont rêvé"
+    },
+    "imparfait": {
+     "je": "rêvais",
+     "tu": "rêvais",
+     "il": "rêvait",
+     "nous": "rêvions",
+     "vous": "rêviez",
+     "ils": "rêvaient"
+    },
+    "futur_simple": {
+     "je": "rêverai",
+     "tu": "rêveras",
+     "il": "rêvera",
+     "nous": "rêverons",
+     "vous": "rêverez",
+     "ils": "rêveront"
+    },
+    "futur_proche": {
+     "je": "vais rêver",
+     "tu": "vas rêver",
+     "il": "va rêver",
+     "nous": "allons rêver",
+     "vous": "allez rêver",
+     "ils": "vont rêver"
+    }
+   },
+   "pp": "rêvé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.cacher",
+   "inf": "cacher",
+   "vi": "che giấu",
+   "examples": {
+    "present": {
+     "fr": "Ce nom cache des différences.",
+     "vi": "Cái tên này che giấu những khác biệt."
+    },
+    "futur_proche": {
+     "fr": "Je vais cacher le cadeau.",
+     "vi": "Tôi sẽ giấu món quà."
+    },
+    "passe_compose": {
+     "fr": "Elle a caché la lettre.",
+     "vi": "Cô ấy đã giấu lá thư."
+    },
+    "imparfait": {
+     "fr": "Il cachait ses problèmes.",
+     "vi": "Anh ấy giấu những rắc rối của mình."
+    },
+    "futur_simple": {
+     "fr": "Nous ne cacherons rien.",
+     "vi": "Chúng tôi sẽ không giấu gì."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "cache",
+     "tu": "caches",
+     "il": "cache",
+     "nous": "cachons",
+     "vous": "cachez",
+     "ils": "cachent"
+    },
+    "passe_compose": {
+     "je": "ai caché",
+     "tu": "as caché",
+     "il": "a caché",
+     "nous": "avons caché",
+     "vous": "avez caché",
+     "ils": "ont caché"
+    },
+    "imparfait": {
+     "je": "cachais",
+     "tu": "cachais",
+     "il": "cachait",
+     "nous": "cachions",
+     "vous": "cachiez",
+     "ils": "cachaient"
+    },
+    "futur_simple": {
+     "je": "cacherai",
+     "tu": "cacheras",
+     "il": "cachera",
+     "nous": "cacherons",
+     "vous": "cacherez",
+     "ils": "cacheront"
+    },
+    "futur_proche": {
+     "je": "vais cacher",
+     "tu": "vas cacher",
+     "il": "va cacher",
+     "nous": "allons cacher",
+     "vous": "allez cacher",
+     "ils": "vont cacher"
+    }
+   },
+   "pp": "caché",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.rechercher",
+   "inf": "rechercher",
+   "vi": "tìm kiếm",
+   "examples": {
+    "present": {
+     "fr": "Quel type de femme recherchez-vous ?",
+     "vi": "Anh tìm người phụ nữ như thế nào?"
+    },
+    "futur_proche": {
+     "fr": "On va rechercher un appartement.",
+     "vi": "Chúng ta sẽ tìm một căn hộ."
+    },
+    "passe_compose": {
+     "fr": "Ils ont recherché un vétérinaire.",
+     "vi": "Họ đã tìm một bác sĩ thú y."
+    },
+    "imparfait": {
+     "fr": "Elle recherchait du travail.",
+     "vi": "Cô ấy đang tìm việc."
+    },
+    "futur_simple": {
+     "fr": "Je rechercherai une solution.",
+     "vi": "Tôi sẽ tìm giải pháp."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "recherche",
+     "tu": "recherches",
+     "il": "recherche",
+     "nous": "recherchons",
+     "vous": "recherchez",
+     "ils": "recherchent"
+    },
+    "passe_compose": {
+     "je": "ai recherché",
+     "tu": "as recherché",
+     "il": "a recherché",
+     "nous": "avons recherché",
+     "vous": "avez recherché",
+     "ils": "ont recherché"
+    },
+    "imparfait": {
+     "je": "recherchais",
+     "tu": "recherchais",
+     "il": "recherchait",
+     "nous": "recherchions",
+     "vous": "recherchiez",
+     "ils": "recherchaient"
+    },
+    "futur_simple": {
+     "je": "rechercherai",
+     "tu": "rechercheras",
+     "il": "recherchera",
+     "nous": "rechercherons",
+     "vous": "rechercherez",
+     "ils": "rechercheront"
+    },
+    "futur_proche": {
+     "je": "vais rechercher",
+     "tu": "vas rechercher",
+     "il": "va rechercher",
+     "nous": "allons rechercher",
+     "vous": "allez rechercher",
+     "ils": "vont rechercher"
+    }
+   },
+   "pp": "recherché",
+   "aux": "avoir"
+  }
+ ]
+}

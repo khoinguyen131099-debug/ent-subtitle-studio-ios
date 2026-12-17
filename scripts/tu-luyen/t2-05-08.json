@@ -1,0 +1,618 @@
+[
+ {
+  "lesson": "a2.lesson.5",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Chọn đại từ quan hệ: C'est une ville ___ j'adore.",
+    "o": [
+     "qui",
+     "que",
+     "où",
+     "dont"
+    ],
+    "a": 1,
+    "fr": "C'est une ville que j'adore.",
+    "vi": "Đó là một thành phố mà tôi rất thích.",
+    "why": "Sau chỗ trống đã có chủ ngữ j' (je), nên ville là bổ ngữ của adorer: dùng que. Qui chỉ dùng khi ngay sau đó là động từ, vì qui làm chủ ngữ."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn đại từ quan hệ: J'ai un ami ___ habite à Belleville.",
+    "o": [
+     "que",
+     "qu'",
+     "qui",
+     "où"
+    ],
+    "a": 2,
+    "fr": "J'ai un ami qui habite à Belleville.",
+    "vi": "Tôi có một người bạn sống ở Belleville.",
+    "why": "Ngay sau chỗ trống là động từ habite, chưa có chủ ngữ: qui làm chủ ngữ của habite. Qui không bao giờ bỏ i trước nguyên âm."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn dạng đúng: C'est le livre ___ il a acheté.",
+    "o": [
+     "que",
+     "qu'",
+     "qui",
+     "quoi"
+    ],
+    "a": 1,
+    "fr": "C'est le livre qu'il a acheté.",
+    "vi": "Đó là cuốn sách anh ấy đã mua.",
+    "why": "Cần que (bổ ngữ, sau đó có chủ ngữ il). Trước nguyên âm i, que bỏ e thành qu'. Qui thì không bao giờ rút gọn."
+   },
+   {
+    "t": "chon",
+    "q": "Hai chiếc áo, chỉ cái ở gần bạn: Je préfère ___.",
+    "o": [
+     "celui-ci",
+     "celle-ci",
+     "ceux-ci",
+     "celles-ci"
+    ],
+    "a": 0,
+    "fr": "Je préfère celui-ci.",
+    "vi": "Tôi thích cái này hơn.",
+    "why": "un pull là giống đực số ít, nên dùng celui. Thêm -ci cho cái ở gần, -là cho cái ở xa."
+   },
+   {
+    "t": "chon",
+    "q": "Nói về hai cô gái ở xa: ___ sont mes cousines.",
+    "o": [
+     "Celui-là",
+     "Celle-là",
+     "Ceux-là",
+     "Celles-là"
+    ],
+    "a": 3,
+    "fr": "Celles-là sont mes cousines.",
+    "vi": "Mấy cô kia là em họ tôi.",
+    "why": "cousines là giống cái số nhiều: celles. Ở xa nên thêm -là."
+   },
+   {
+    "t": "chon",
+    "q": "Trong bài báo Tapage, Gigi là ai?",
+    "o": [
+     "một nữ sinh",
+     "một bà giúp việc đã nghỉ hưu",
+     "một thợ máy",
+     "một bà mẹ thất nghiệp"
+    ],
+    "a": 1,
+    "fr": "Née en Italie en 1927, cette femme de ménage à la retraite est arrivée à Belleville après la guerre.",
+    "vi": "Sinh ở Ý năm 1927, bà giúp việc đã nghỉ hưu này đến Belleville sau chiến tranh.",
+    "why": "Gigi là femme de ménage à la retraite, sống với 600 € lương hưu. Thợ máy là Farès, bà mẹ thất nghiệp là Armelle."
+   },
+   {
+    "t": "viet",
+    "q": "Nối hai câu bằng qui: J'ai une voisine. Elle est très sympa.",
+    "a": [
+     "J'ai une voisine qui est très sympa."
+    ],
+    "fr": "J'ai une voisine qui est très sympa.",
+    "vi": "Tôi có một bà hàng xóm rất dễ mến.",
+    "why": "Elle (chủ ngữ của câu thứ hai) được thay bằng qui đặt ngay sau une voisine."
+   },
+   {
+    "t": "viet",
+    "q": "Nối hai câu bằng que: Voici le quartier. J'aime ce quartier.",
+    "a": [
+     "Voici le quartier que j'aime."
+    ],
+    "fr": "Voici le quartier que j'aime.",
+    "vi": "Đây là khu phố tôi yêu.",
+    "why": "ce quartier là bổ ngữ của aime, được thay bằng que. Câu sau giữ chủ ngữ j'aime."
+   },
+   {
+    "t": "viet",
+    "q": "Điền một từ: Tu veux quelle robe, celle-ci ou ___ ?",
+    "a": [
+     "celle-là"
+    ],
+    "fr": "Tu veux quelle robe, celle-ci ou celle-là ?",
+    "vi": "Bạn muốn cái váy nào, cái này hay cái kia?",
+    "why": "robe giống cái số ít: celle. So sánh cái gần (-ci) với cái xa (-là)."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch: Đó là người đàn ông mà tôi đã gặp hôm qua.",
+    "a": [
+     "C'est l'homme que j'ai rencontré hier.",
+     "C'est l'homme que j'ai vu hier."
+    ],
+    "fr": "C'est l'homme que j'ai rencontré hier.",
+    "vi": "Đó là người đàn ông mà tôi đã gặp hôm qua.",
+    "why": "l'homme là bổ ngữ của rencontrer, nên dùng que; sau que là chủ ngữ j'."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch: Tôi có một người bạn nói được ba thứ tiếng.",
+    "a": [
+     "J'ai un ami qui parle trois langues.",
+     "J'ai une amie qui parle trois langues."
+    ],
+    "fr": "J'ai un ami qui parle trois langues.",
+    "vi": "Tôi có một người bạn nói được ba thứ tiếng.",
+    "why": "Người bạn là chủ ngữ của parle, nên dùng qui."
+   },
+   {
+    "t": "viet",
+    "q": "Viết câu hỏi lịch sự (vous, đảo chủ ngữ) cho: J'habite à Belleville depuis dix ans.",
+    "a": [
+     "Depuis combien de temps habitez-vous à Belleville ?",
+     "Depuis quand habitez-vous à Belleville ?"
+    ],
+    "fr": "Depuis combien de temps habitez-vous à Belleville ?",
+    "vi": "Ông/bà sống ở Belleville bao lâu rồi?",
+    "why": "depuis + khoảng thời gian → hỏi bằng depuis combien de temps. Đảo chủ ngữ: habitez-vous."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.6",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Chọn vị trí đúng của tính từ:",
+    "o": [
+     "une robe belle",
+     "une belle robe",
+     "une bellee robe",
+     "une robe bel"
+    ],
+    "a": 1,
+    "fr": "une belle robe",
+    "vi": "một chiếc váy đẹp",
+    "why": "beau, joli, petit, grand, jeune, vieux, bon… là tính từ ngắn thông dụng, đứng trước danh từ. beau ở giống cái là belle."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn vị trí đúng:",
+    "o": [
+     "une italienne voiture",
+     "une voiture italienne",
+     "un voiture italien",
+     "une voiture italien"
+    ],
+    "a": 1,
+    "fr": "une voiture italienne",
+    "vi": "một chiếc xe Ý",
+    "why": "Tính từ chỉ quốc tịch, màu sắc, hình dáng đứng sau danh từ. voiture giống cái nên italienne."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn dạng đúng: un ___ appartement",
+    "o": [
+     "vieux",
+     "vieil",
+     "vieille",
+     "vieilles"
+    ],
+    "a": 1,
+    "fr": "un vieil appartement",
+    "vi": "một căn hộ cũ",
+    "why": "Trước danh từ giống đực bắt đầu bằng nguyên âm hoặc h câm, vieux đổi thành vieil (như beau → bel, nouveau → nouvel)."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn đại từ: Ces chaussures ? Ce sont ___ que je préfère.",
+    "o": [
+     "ceux",
+     "celles",
+     "celui",
+     "celle"
+    ],
+    "a": 1,
+    "fr": "Ce sont celles que je préfère.",
+    "vi": "Đó là đôi tôi thích nhất.",
+    "why": "chaussures giống cái số nhiều: celles. Sau đó có chủ ngữ je, nên dùng que."
+   },
+   {
+    "t": "chon",
+    "q": "Nói về người (giống đực, số nhiều): J'aime ___ sourient.",
+    "o": [
+     "ceux qui",
+     "ceux que",
+     "celles que",
+     "celui qui"
+    ],
+    "a": 0,
+    "fr": "J'aime ceux qui sourient.",
+    "vi": "Tôi thích những người hay cười.",
+    "why": "Nói chung về người, giống đực số nhiều: ceux. Ngay sau là động từ sourient, nên dùng qui."
+   },
+   {
+    "t": "chon",
+    "q": "Trong bài Prononcez, « Il est classique ton pull rouge ! » là lời:",
+    "o": [
+     "khen thật lòng",
+     "mỉa mai",
+     "câu hỏi",
+     "xin lỗi"
+    ],
+    "a": 1,
+    "fr": "Il est classique ton pull rouge !",
+    "vi": "Áo len đỏ của bạn cổ điển ghê!",
+    "why": "Đây là ví dụ mỉa trong sách: giọng lên mạnh ở chữ bị mỉa (classique) rồi mới xuống. Câu khen thật lòng thì xuống giọng ở cuối."
+   },
+   {
+    "t": "viet",
+    "q": "Đặt tính từ đúng chỗ và hợp giống: une chemise (blanc)",
+    "a": [
+     "une chemise blanche"
+    ],
+    "fr": "une chemise blanche",
+    "vi": "một cái áo sơ mi trắng",
+    "why": "Màu đứng sau danh từ. blanc ở giống cái là blanche."
+   },
+   {
+    "t": "viet",
+    "q": "Đặt tính từ đúng chỗ và hợp giống: une fille (petit, brun)",
+    "a": [
+     "une petite fille brune"
+    ],
+    "fr": "une petite fille brune",
+    "vi": "một cô bé tóc nâu",
+    "why": "petit đứng trước, brun (màu tóc) đứng sau. Cả hai hợp giống cái: petite, brune."
+   },
+   {
+    "t": "viet",
+    "q": "Điền: Les pulls ? Je prends ___ qui sont en solde.",
+    "a": [
+     "ceux"
+    ],
+    "fr": "Je prends ceux qui sont en solde.",
+    "vi": "Tôi lấy những cái đang giảm giá.",
+    "why": "pulls giống đực số nhiều: ceux qui."
+   },
+   {
+    "t": "viet",
+    "q": "Điền: Cette veste est ___ que ma mère m'a offerte.",
+    "a": [
+     "celle"
+    ],
+    "fr": "Cette veste est celle que ma mère m'a offerte.",
+    "vi": "Chiếc áo khoác này là cái mẹ tôi tặng.",
+    "why": "veste giống cái số ít: celle. Sau đó có chủ ngữ ma mère, nên que."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch: Tôi không thích những người mặc đồ quá thời thượng.",
+    "a": [
+     "Je n'aime pas ceux qui portent des vêtements trop à la mode.",
+     "Je n'aime pas les gens qui portent des vêtements trop à la mode."
+    ],
+    "fr": "Je n'aime pas ceux qui portent des vêtements trop à la mode.",
+    "vi": "Tôi không thích những người mặc đồ quá thời thượng.",
+    "why": "ceux qui + động từ: những người mà… Ở đây ceux làm chủ ngữ của portent."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch: một chàng trai trẻ người Ý",
+    "a": [
+     "un jeune Italien",
+     "un jeune homme italien",
+     "un jeune garçon italien"
+    ],
+    "fr": "un jeune homme italien",
+    "vi": "một chàng trai trẻ người Ý",
+    "why": "jeune đứng trước, quốc tịch đứng sau. Dùng làm danh từ thì viết hoa: un jeune Italien."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.7",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Đâu là conditionnel của vouloir ở ngôi je?",
+    "o": [
+     "je voulais",
+     "je voudrai",
+     "je voudrais",
+     "je veux"
+    ],
+    "a": 2,
+    "fr": "je voudrais",
+    "vi": "tôi muốn (lịch sự)",
+    "why": "Conditionnel = gốc futur (voudr-) + đuôi imparfait (-ais). je voulais là imparfait, je voudrai là futur."
+   },
+   {
+    "t": "chon",
+    "q": "Câu nào nhờ vả lịch sự nhất?",
+    "o": [
+     "Envoyez vos dons.",
+     "Vous envoyez vos dons ?",
+     "Pouvez-vous envoyer vos dons ?",
+     "Pourriez-vous envoyer vos dons, s'il vous plaît ?"
+    ],
+    "a": 3,
+    "fr": "Pourriez-vous envoyer vos dons, s'il vous plaît ?",
+    "vi": "Xin quý vị vui lòng gửi quyên góp được không?",
+    "why": "Conditionnel (pourriez) + đảo chủ ngữ + s'il vous plaît là mức lịch sự cao nhất. Nina dùng đúng câu này trên đài."
+   },
+   {
+    "t": "chon",
+    "q": "« Nous aimerions organiser deux semaines de vacances à la mer » là:",
+    "o": [
+     "một mệnh lệnh",
+     "một mong muốn",
+     "một việc đã xảy ra",
+     "một câu hỏi"
+    ],
+    "a": 1,
+    "fr": "Nous aimerions organiser deux semaines de vacances à la mer.",
+    "vi": "Chúng tôi muốn tổ chức hai tuần nghỉ ở biển.",
+    "why": "aimer ở conditionnel nói điều mong muốn nhưng chưa chắc làm được. Đó là dự án của Malek."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn: Prends une de ces deux chansons. — D'accord, mais ___ ?",
+    "o": [
+     "lequel",
+     "laquelle",
+     "lesquels",
+     "quelle"
+    ],
+    "a": 1,
+    "fr": "D'accord, mais laquelle ?",
+    "vi": "Được, nhưng bài nào?",
+    "why": "une chanson giống cái số ít: laquelle. quelle phải đi với danh từ, không đứng một mình."
+   },
+   {
+    "t": "chon",
+    "q": "Nghe cuối từ: « il pourrait » có âm cuối là:",
+    "o": [
+     "[a]",
+     "[ε]",
+     "[e]",
+     "[o]"
+    ],
+    "a": 1,
+    "fr": "il pourrait",
+    "vi": "anh ấy có thể",
+    "why": "Đuôi -ait của conditionnel đọc [ε]. Futur il pourra tận cùng [a]. Phân biệt hai âm này để nghe ra thì của câu."
+   },
+   {
+    "t": "chon",
+    "q": "Malek muốn gì từ thính giả?",
+    "o": [
+     "tiền quyên góp",
+     "đồ chơi",
+     "ý tưởng và lời khuyên",
+     "vé đi biển"
+    ],
+    "a": 2,
+    "fr": "Si vous avez des idées ou des conseils, téléphonez à « Cité Jeunes ».",
+    "vi": "Nếu bạn có ý tưởng hay lời khuyên, hãy gọi cho « Cité Jeunes ».",
+    "why": "Malek xin ý tưởng, lời khuyên và sự giúp đỡ; Nina mới là người xin quyên góp."
+   },
+   {
+    "t": "viet",
+    "q": "Chia conditionnel: nous (être)",
+    "a": [
+     "nous serions",
+     "serions"
+    ],
+    "fr": "nous serions",
+    "vi": "chúng tôi sẽ là",
+    "why": "être có gốc futur ser-, thêm đuôi -ions: nous serions."
+   },
+   {
+    "t": "viet",
+    "q": "Chia conditionnel: vous (aimer)",
+    "a": [
+     "vous aimeriez",
+     "aimeriez"
+    ],
+    "fr": "vous aimeriez",
+    "vi": "các bạn muốn",
+    "why": "aimer- + -iez: vous aimeriez. Đừng nhầm với futur vous aimerez."
+   },
+   {
+    "t": "viet",
+    "q": "Nói lịch sự hơn: Je veux deux cartes postales.",
+    "a": [
+     "Je voudrais deux cartes postales.",
+     "Je voudrais deux cartes postales, s'il vous plaît.",
+     "Je voudrais deux cartes postales s'il vous plaît."
+    ],
+    "fr": "Je voudrais deux cartes postales, s'il vous plaît.",
+    "vi": "Cho tôi hai tấm bưu thiếp.",
+    "why": "Ở cửa hàng, je veux nghe cộc; đổi sang conditionnel je voudrais."
+   },
+   {
+    "t": "viet",
+    "q": "Viết lại với tu và conditionnel (nhờ vả): Tu peux m'aider ?",
+    "a": [
+     "Tu pourrais m'aider ?",
+     "Pourrais-tu m'aider ?"
+    ],
+    "fr": "Tu pourrais m'aider ?",
+    "vi": "Bạn giúp mình được không?",
+    "why": "peux → pourrais (gốc pourr- + -ais): nhẹ nhàng, lịch sự hơn."
+   },
+   {
+    "t": "viet",
+    "q": "Hỏi lại bằng một từ: J'ai vu tes amis hier. — … ?",
+    "a": [
+     "Lesquels ?",
+     "Lesquels"
+    ],
+    "fr": "Lesquels ?",
+    "vi": "Những ai?",
+    "why": "amis giống đực số nhiều: lesquels."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch: Nina muốn tặng quà cho trẻ em ở bệnh viện.",
+    "a": [
+     "Nina voudrait donner des cadeaux aux enfants à l'hôpital.",
+     "Nina aimerait donner des cadeaux aux enfants à l'hôpital.",
+     "Nina voudrait donner des cadeaux aux enfants de l'hôpital.",
+     "Nina aimerait donner des cadeaux aux enfants de l'hôpital."
+    ],
+    "fr": "Nina voudrait donner des cadeaux aux enfants à l'hôpital.",
+    "vi": "Nina muốn tặng quà cho trẻ em ở bệnh viện.",
+    "why": "Mong muốn → voudrait / aimerait. donner quelque chose à quelqu'un; à + les = aux."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.8",
+  "items": [
+   {
+    "t": "chon",
+    "q": "« Les ados » là những người:",
+    "o": [
+     "8 đến 12 tuổi",
+     "13 đến 17 tuổi",
+     "18 đến 25 tuổi",
+     "nghỉ hưu"
+    ],
+    "a": 1,
+    "fr": "Ils ont treize, quinze ou dix-sept ans.",
+    "vi": "Các em mười ba, mười lăm hay mười bảy tuổi.",
+    "why": "ado là viết tắt của adolescent. Bài báo nói rõ tuổi ở câu đầu."
+   },
+   {
+    "t": "chon",
+    "q": "Estelle sống ở đâu?",
+    "o": [
+     "Paris",
+     "Strasbourg",
+     "Montpellier",
+     "Pontivy, miền tây"
+    ],
+    "a": 3,
+    "fr": "Estelle habite à Pontivy, dans l'ouest de la France.",
+    "vi": "Estelle sống ở Pontivy, miền tây nước Pháp.",
+    "why": "Pontivy là thị trấn nhỏ ở Bretagne. Strasbourg là của Sarah, Montpellier của Félix, Paris của Simon."
+   },
+   {
+    "t": "chon",
+    "q": "Câu hỏi đúng cho « Mon futur métier : vétérinaire »:",
+    "o": [
+     "Quel métier aimerais-tu faire ?",
+     "Quelle métier tu aimes ?",
+     "Lequel métier ?",
+     "Qu'est-ce que métier ?"
+    ],
+    "a": 0,
+    "fr": "Quel métier aimerais-tu faire ?",
+    "vi": "Bạn muốn làm nghề gì?",
+    "why": "métier giống đực: quel. Nghề tương lai là mong muốn nên dùng conditionnel aimerais-tu."
+   },
+   {
+    "t": "chon",
+    "q": "Hoàn thành câu đố: Sarah aime trois choses. ___ ?",
+    "o": [
+     "Lesquels",
+     "Lesquelles",
+     "Laquelle",
+     "Quelles"
+    ],
+    "a": 1,
+    "fr": "Lesquelles ?",
+    "vi": "Những thứ nào?",
+    "why": "choses giống cái số nhiều: lesquelles. Đáp: la mode, chanter, parler avec ses copines."
+   },
+   {
+    "t": "chon",
+    "q": "Maxime muốn gặp người phụ nữ phong cách:",
+    "o": [
+     "thể thao",
+     "sang trọng",
+     "sành điệu",
+     "cổ điển"
+    ],
+    "a": 3,
+    "fr": "Je préfère les femmes un peu classiques.",
+    "vi": "Tôi thích phụ nữ hơi cổ điển.",
+    "why": "Maxime nói rõ không thích người mặc đồ quá sang trọng hay quá thời thượng."
+   },
+   {
+    "t": "chon",
+    "q": "Cách nói nào KHÔNG phải mong muốn?",
+    "o": [
+     "J'aimerais bien…",
+     "Ça me ferait plaisir de…",
+     "Ça serait super de…",
+     "J'ai aimé…"
+    ],
+    "a": 3,
+    "fr": "J'ai aimé ce film.",
+    "vi": "Tôi đã thích bộ phim này.",
+    "why": "J'ai aimé là passé composé, kể chuyện đã qua. Ba cách kia đều ở conditionnel, như danh sách của Érika."
+   },
+   {
+    "t": "viet",
+    "q": "Viết câu hỏi (tu, đảo chủ ngữ): hỏi một bạn trẻ về mối lo của bạn ấy.",
+    "a": [
+     "Quelles sont tes préoccupations ?"
+    ],
+    "fr": "Quelles sont tes préoccupations ?",
+    "vi": "Bạn lo những gì?",
+    "why": "préoccupations giống cái số nhiều: quelles sont tes…"
+   },
+   {
+    "t": "viet",
+    "q": "Dịch: Bố cô ấy đang thất nghiệp.",
+    "a": [
+     "Son père est au chômage."
+    ],
+    "fr": "Son père est au chômage.",
+    "vi": "Bố cô ấy đang thất nghiệp.",
+    "why": "être au chômage = đang thất nghiệp. son père dù là bố của cô hay của anh, vì son hợp với père (giống đực)."
+   },
+   {
+    "t": "viet",
+    "q": "Chia conditionnel: Ça me (faire) plaisir de faire du théâtre.",
+    "a": [
+     "Ça me ferait plaisir de faire du théâtre.",
+     "ferait"
+    ],
+    "fr": "Ça me ferait plaisir de faire du théâtre.",
+    "vi": "Được đóng kịch thì tôi sẽ rất vui.",
+    "why": "faire có gốc fer-, thêm -ait: ferait."
+   },
+   {
+    "t": "viet",
+    "q": "Viết một điều bạn muốn làm, bắt đầu bằng « Je voudrais » và nói về đi vòng quanh thế giới.",
+    "a": [
+     "Je voudrais faire le tour du monde."
+    ],
+    "fr": "Je voudrais faire le tour du monde.",
+    "vi": "Tôi muốn đi vòng quanh thế giới.",
+    "why": "faire le tour du monde là cụm cố định; je voudrais + nguyên mẫu."
+   },
+   {
+    "t": "viet",
+    "q": "Viết lại cho mẩu tin của Maxime: Il veut rencontrer une femme entre 25 et 30 ans. (dùng conditionnel)",
+    "a": [
+     "Il voudrait rencontrer une femme entre 25 et 30 ans.",
+     "Il aimerait rencontrer une femme entre 25 et 30 ans.",
+     "Il voudrait rencontrer une femme entre vingt-cinq et trente ans."
+    ],
+    "fr": "Il voudrait rencontrer une femme entre 25 et 30 ans.",
+    "vi": "Anh muốn gặp một người phụ nữ từ 25 đến 30 tuổi.",
+    "why": "Mẩu tin của Sylvia dùng voudrait / aimerait để nói người muốn gặp."
+   },
+   {
+    "t": "viet",
+    "q": "Dịch: Ước mơ của Simon là chạy marathon New York.",
+    "a": [
+     "Le rêve de Simon, c'est de faire le marathon de New York.",
+     "Le rêve de Simon est de faire le marathon de New York.",
+     "Le rêve de Simon, c'est faire le marathon de New York."
+    ],
+    "fr": "Le rêve de Simon, c'est de faire le marathon de New York.",
+    "vi": "Ước mơ của Simon là chạy marathon New York.",
+    "why": "Bài báo viết: Mon rêve : faire un jour le marathon de New York. Le rêve de… est de + nguyên mẫu."
+   }
+  ]
+ }
+]

@@ -1,0 +1,1623 @@
+{
+ "lesson": {
+  "id": "a2.lesson.7",
+  "tag": "Leçon 7 (Taxi 2!)",
+  "title_vi": "Leçon 7 (Taxi 2!): Một phút cho một dự án",
+  "title_fr": "Leçon 7 : Une minute pour un projet",
+  "minutes": 75,
+  "summary": "Đài **Flyrock** cho thính giả một phút để giới thiệu dự án của mình. **Malek** muốn đưa thanh thiếu niên ngoại ô đi biển, **Nina** muốn mang quà và một buổi diễn đến cho trẻ em nằm viện dịp Noël. Học **thì điều kiện hiện tại** (conditionnel présent) để nói **mong muốn** và **nhờ vả lịch sự**, đại từ nghi vấn **lequel, laquelle, lesquels, lesquelles**, và phân biệt âm [e], [ε], [a].",
+  "goals": [
+   "Hiểu một tin nhắn giới thiệu dự án trên đài: ai, ở đâu, làm gì, cho ai, cần gì",
+   "Chia **conditionnel présent**: gốc của futur + đuôi của imparfait: **j'aimerais, nous voudrions, vous pourriez**",
+   "Nói mong muốn: **Nous aimerions organiser deux semaines de vacances.**",
+   "Nhờ vả lịch sự: **Pourriez-vous envoyer vos dons ? Tu pourrais téléphoner ?**",
+   "Hỏi để chọn với **lequel, laquelle, lesquels, lesquelles**: **Une seule radio… Laquelle ?**",
+   "Nghe phân biệt **il paiera** [a] và **il paierait** [ε], **j'ai** [e] và **mais** [ε]"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen với bài học",
+    "say": [
+     "**Leçon 7** là chương trình *Une minute pour un projet* của đài **Flyrock**: mỗi ngày thính giả gọi đến, để lại một tin nhắn một phút giới thiệu dự án, và 19 giờ tối đài phát hai tin nhắn.",
+     "Bạn sẽ học **thì điều kiện** (conditionnel), thì dùng rất nhiều để nói *tôi muốn, tôi mong, bạn có thể… không*. Việc nhỏ đầu tiên: đọc to **J'aimerais apprendre le français. Pourriez-vous m'aider ?** (Tôi muốn học tiếng Pháp. Bạn có thể giúp tôi không?)"
+    ],
+    "checklist": [
+     "Mình biết bài này về dự án, mong muốn và nhờ vả lịch sự"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: dự án, hội, ngoại ô",
+    "say": [
+     "Từ mới của bài theo sách giáo viên. **Une association** = hội, tổ chức phi lợi nhuận. **La banlieue** = vùng ngoại ô; **une cité** ở đây là khu chung cư lớn ở ngoại ô. **Un don** = khoản quyên góp, quà tặng.",
+     "**Un lycéen / une lycéenne** = học sinh trung học phổ thông (lycée, 15 đến 18 tuổi). **Un auditeur** = thính giả. **Passer un message à la radio** = phát một tin nhắn trên đài."
+    ],
+    "words": [
+     {
+      "fr": "un projet",
+      "vi": "dự án, dự định"
+     },
+     {
+      "fr": "réaliser un projet",
+      "vi": "thực hiện một dự án"
+     },
+     {
+      "fr": "une association",
+      "vi": "hội, tổ chức"
+     },
+     {
+      "fr": "la banlieue",
+      "vi": "ngoại ô",
+      "note": "Sarcelles est en banlieue parisienne"
+     },
+     {
+      "fr": "une cité",
+      "vi": "khu chung cư lớn (ở ngoại ô)"
+     },
+     {
+      "fr": "un lycée",
+      "vi": "trường trung học phổ thông"
+     },
+     {
+      "fr": "un lycéen / une lycéenne",
+      "vi": "học sinh trung học phổ thông"
+     },
+     {
+      "fr": "une région",
+      "vi": "vùng, miền"
+     },
+     {
+      "fr": "un auditeur / une auditrice",
+      "vi": "thính giả"
+     },
+     {
+      "fr": "un message",
+      "vi": "tin nhắn"
+     },
+     {
+      "fr": "passer (un message) à la radio",
+      "vi": "phát (tin nhắn) trên đài"
+     },
+     {
+      "fr": "un répondeur",
+      "vi": "máy trả lời tự động"
+     },
+     {
+      "fr": "organiser",
+      "vi": "tổ chức"
+     },
+     {
+      "fr": "aider",
+      "vi": "giúp đỡ"
+     },
+     {
+      "fr": "un conseil",
+      "vi": "lời khuyên"
+     },
+     {
+      "fr": "un don",
+      "vi": "khoản quyên góp"
+     },
+     {
+      "fr": "un hôpital",
+      "vi": "bệnh viện"
+     },
+     {
+      "fr": "un spectacle",
+      "vi": "buổi biểu diễn"
+     },
+     {
+      "fr": "une compétition sportive",
+      "vi": "cuộc thi thể thao"
+     },
+     {
+      "fr": "l'adresse suivante",
+      "vi": "địa chỉ sau đây"
+     },
+     {
+      "fr": "activités sportives et culturelles",
+      "vi": "hoạt động thể thao và văn hóa"
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: tin nhắn của Malek và Nina",
+    "say": [
+     "**Bài 1** của sách: Flyrock giúp người ta thực hiện dự án thế nào? Đáp án: thính giả gọi đến đài, để lại trên máy trả lời **một tin nhắn một phút** giới thiệu dự án; đài phát tin nhắn lúc **19 giờ**.",
+     "**Bài 3** (điền phiếu): Malek **trên 25 tuổi**, sống ở **vùng Paris**, dự án là **một chuyến đi du lịch**. Nina **15 đến 20 tuổi**, sống ở **vùng khác** (Pau), dự án **cùng trường học**.",
+     "**Bài 4**: **a** Malek làm người phụ trách hoạt động ở một hội, Nina là học sinh trung học. **b** Tin nhắn phát vào **tháng 11 hoặc 12** (trước Noël). **c** Malek: tổ chức **hai tuần ở biển** mùa hè tới cho **30 thanh thiếu niên** chưa bao giờ đi nghỉ. Nina: gom **đồ chơi** cho trẻ em đón Noël trong bệnh viện và tổ chức **buổi diễn Noël**. **d** Malek cần **lời khuyên, ý tưởng**; Nina xin **quyên góp**."
+    ],
+    "audios": [
+     {
+      "label": "Une minute pour un projet",
+      "audio": "a2/l07/c1-20.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Flyrock",
+      "fr": "Tous les jours, Flyrock vous laisse une minute pour présenter un projet. Et tous les soirs, à 19 heures, nous passons deux messages à la radio. Voici, ce soir, le projet de Malek et celui de Nina.",
+      "vi": "Mỗi ngày Flyrock dành cho bạn một phút để giới thiệu một dự án. Và mỗi tối lúc 19 giờ, chúng tôi phát hai tin nhắn trên đài. Tối nay là dự án của Malek và dự án của Nina."
+     },
+     {
+      "who": "Malek",
+      "fr": "Salut. Je m'appelle Malek, j'ai trente et un ans et je travaille à Sarcelles en banlieue parisienne dans une association qui s'appelle « Cité Jeunes ». Cette association propose aux jeunes des activités sportives et culturelles.",
+      "vi": "Chào. Tôi tên Malek, 31 tuổi, làm việc ở Sarcelles, ngoại ô Paris, trong một hội tên « Cité Jeunes ». Hội này tổ chức cho thanh thiếu niên các hoạt động thể thao và văn hóa."
+     },
+     {
+      "who": "Malek",
+      "fr": "Dans le quartier, beaucoup de familles n'ont pas assez d'argent pour partir en vacances l'été. Alors, avec notre association, nous aimerions organiser deux semaines de vacances à la mer, l'été prochain, pour trente jeunes de douze à seize ans.",
+      "vi": "Trong khu, nhiều gia đình không đủ tiền đi nghỉ hè. Vì vậy, hội chúng tôi muốn tổ chức hai tuần nghỉ ở biển vào mùa hè tới cho ba mươi em từ mười hai đến mười sáu tuổi."
+     },
+     {
+      "who": "Malek",
+      "fr": "Si vous pouvez aider l'association, si vous avez des idées ou des conseils, téléphonez à « Cité Jeunes » et demandez Malek. Merci à tous.",
+      "vi": "Nếu bạn có thể giúp hội, nếu bạn có ý tưởng hay lời khuyên, hãy gọi cho « Cité Jeunes » và hỏi gặp Malek. Cảm ơn mọi người."
+     },
+     {
+      "who": "Nina",
+      "fr": "Bonsoir, je m'appelle Nina, j'ai seize ans, j'habite à Pau, dans les Pyrénées, et je suis lycéenne.",
+      "vi": "Chào buổi tối, mình tên Nina, mười sáu tuổi, sống ở Pau, vùng núi Pyrénées, và là học sinh trung học."
+     },
+     {
+      "who": "Nina",
+      "fr": "Alors, ben, voilà, dans mon lycée, nous aimerions donner des cadeaux aux enfants qui vont passer Noël à l'hôpital ; et puis, pour le 25 décembre, nous voudrions aussi présenter un petit spectacle avec des chansons et du théâtre.",
+      "vi": "Thế này, ở trường mình, chúng mình muốn tặng quà cho các em nhỏ sẽ đón Noël trong bệnh viện; và vào ngày 25 tháng 12, chúng mình cũng muốn biểu diễn một chương trình nhỏ với bài hát và kịch."
+     },
+     {
+      "who": "Nina",
+      "fr": "Alors, si ce projet vous intéresse, pourriez-vous, s'il vous plaît, envoyer tous vos dons à l'adresse suivante : Projets de Noël, Lycée Sainte-Marie, Pau. Et surtout joyeux Noël à tous !",
+      "vi": "Nếu dự án này làm bạn quan tâm, xin bạn vui lòng gửi mọi quyên góp đến địa chỉ sau: Projets de Noël, trường Lycée Sainte-Marie, Pau. Và nhất là chúc mọi người Giáng sinh vui vẻ!"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Mẫu: mong muốn hay nhờ vả?",
+    "say": [
+     "**Bài 4 (Demande polie ou souhait ?)** của sách: nói ai nói câu này (Malek hay Nina), và đó là lời **nhờ vả lịch sự** hay **mong muốn**. Đáp án: **1** Nina, mong muốn. **2** Malek, mong muốn. **3** Nina, nhờ vả lịch sự.",
+     "**Bài 2** của sách: *laquelle* trong quảng cáo thay cho gì? Đáp án: **Quelle radio ?** Đó là đại từ nghi vấn **lequel**, bạn học ở bước sau."
+    ],
+    "table": {
+     "head": [
+      "Câu",
+      "Ai nói",
+      "Mong muốn hay nhờ vả"
+     ],
+     "rows": [
+      [
+       "Nous voudrions aussi présenter un petit spectacle.",
+       "Nina",
+       "mong muốn"
+      ],
+      [
+       "Nous aimerions organiser deux semaines de vacances à la mer.",
+       "Malek",
+       "mong muốn"
+      ],
+      [
+       "Pourriez-vous, s'il vous plaît, envoyer tous vos dons à l'adresse suivante ?",
+       "Nina",
+       "nhờ vả lịch sự"
+      ]
+     ]
+    },
+    "examples": [
+     {
+      "fr": "Une seule radio vous aide à réaliser vos projets. Laquelle ? Flyrock bien sûr !",
+      "vi": "Chỉ một đài giúp bạn thực hiện dự án. Đài nào? Flyrock chứ còn gì!"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Ngữ pháp: conditionnel présent",
+    "say": [
+     "**Thì điều kiện hiện tại** = **gốc của futur simple** + **đuôi của imparfait** (-ais, -ais, -ait, -ions, -iez, -aient). *j'aimer-ai* (futur) → **j'aimerais**.",
+     "Bài này dùng nó cho hai việc: **nói mong muốn** (*Nous aimerions organiser…*) và **nhờ vả lịch sự** (*Pourriez-vous envoyer…?*). Mở chủ đề để xem các động từ bất quy tắc: **vouloir → voudr-, pouvoir → pourr-, être → ser-, avoir → aur-, aller → ir-, faire → fer-**."
+    ],
+    "grammar": "a2.grammar.conditionnel"
+   },
+   {
+    "id": "s5",
+    "title": "Luyện tập: conditionnel présent",
+    "practice": {
+     "grammar": "a2.grammar.conditionnel"
+    },
+    "say": [
+     "Xem hai ví dụ mẫu rồi làm. Ba bước: lấy gốc futur, thêm đuôi imparfait, kiểm tra chủ ngữ."
+    ]
+   },
+   {
+    "id": "s6",
+    "title": "Ngữ pháp: lequel, laquelle, lesquels, lesquelles",
+    "say": [
+     "**Lequel** hỏi để **chọn một trong nhiều** người hoặc vật đã nói đến, thay cho **quel + danh từ**: *Laquelle ?* = *Quelle radio ?*",
+     "Nó hợp giống và số với danh từ: **lequel** (đực, ít), **laquelle** (cái, ít), **lesquels** (đực, nhiều), **lesquelles** (cái, nhiều)."
+    ],
+    "grammar": "a2.grammar.lequel"
+   },
+   {
+    "id": "s7",
+    "title": "Luyện tập: lequel, laquelle…",
+    "practice": {
+     "grammar": "a2.grammar.lequel"
+    },
+    "say": [
+     "Xem hai ví dụ mẫu rồi làm. Tìm danh từ được hỏi, xem giống và số của nó."
+    ]
+   },
+   {
+    "id": "s8",
+    "title": "Bài 3 của sách: Désir ou politesse ?",
+    "say": [
+     "Chia động từ trong ngoặc ở **conditionnel présent**, rồi nói câu đó là mong muốn, nhờ vả lịch sự hay cả hai. Đáp án của sách: **1** voudraient (mong muốn và nhờ vả), **2** pourrais (nhờ vả lịch sự), **3** aimerions (mong muốn và xin phép lịch sự), **4** voudrais (nhờ vả lịch sự, kiểu nói trong cửa hàng), **5** adorerait (mong muốn)."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.7",
+     "set": "b3"
+    }
+   },
+   {
+    "id": "s9",
+    "title": "Bài 4 của sách: Dans mon quartier",
+    "say": [
+     "Đọc câu trả lời, nói đó là trả lời cho **nhờ vả lịch sự** hay cho **câu hỏi về mong muốn**, rồi tưởng tượng câu hỏi, dùng conditionnel. Đáp án của sách: **a, c, e** hỏi về mong muốn; **b, d** nhờ vả lịch sự để hỏi thông tin.",
+     "Câu hỏi gợi ý của sách: **a** Est-ce que tu aimerais habiter à Belleville ? **b** Tu pourrais me donner le numéro de téléphone de « Cité Jeunes », s'il te plaît ? **c** Qu'est-ce que Diane voudrait faire cet été ? **d** Pourriez-vous, s'il vous plaît, me dire le nom du directeur de l'association ? **e** Et Malik, qu'est-ce qu'il aimerait faire ?"
+    ],
+    "practice": {
+     "lesson": "a2.lesson.7",
+     "set": "b4"
+    }
+   },
+   {
+    "id": "s10",
+    "title": "Bài 5 của sách: Un projet pour Noël",
+    "say": [
+     "Ghép câu 1 đến 5 với câu hỏi lại a đến e. Đáp án của sách: **1b, 2e, 3c, 4a, 5d**. Mẹo: nhìn **lequel / laquelle / lesquels / lesquelles** rồi tìm danh từ hợp giống và số ở câu bên kia (projet → lequel, lycéennes → laquelle, association → laquelle, chansons → lesquelles, CD → lesquels)."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.7",
+     "set": "b5"
+    }
+   },
+   {
+    "id": "s11",
+    "title": "Nói: À vous ! tin nhắn cho Flyrock",
+    "say": [
+     "**Bài 6**: cùng người bên cạnh (hoặc một mình), nghĩ một dự án bạn muốn làm: dự án gì, cho ai, khi nào, ở đâu. Rồi soạn tin nhắn một phút để lại cho Flyrock.",
+     "Dùng conditionnel ít nhất hai lần: một lần nói mong muốn (*nous aimerions, je voudrais*), một lần nhờ vả (*pourriez-vous*). Sách gợi ý: tổ chức cuộc đua xe đạp trong thành phố, làm một tờ báo miễn phí trên mạng, lập hội tìm hiểu văn hóa thế giới. Đoạn mẫu bên dưới là gợi ý của app."
+    ],
+    "lines": [
+     {
+      "who": "Mẫu",
+      "fr": "Bonsoir, je m'appelle Lan, j'ai vingt-cinq ans et j'habite à Hanoï, au Vietnam.",
+      "vi": "Chào buổi tối, tôi tên Lan, 25 tuổi, sống ở Hà Nội, Việt Nam."
+     },
+     {
+      "who": "Mẫu",
+      "fr": "Avec mes amis, nous aimerions créer un petit club de français pour les étudiants de notre quartier.",
+      "vi": "Cùng các bạn, chúng tôi muốn lập một câu lạc bộ tiếng Pháp nhỏ cho sinh viên trong khu."
+     },
+     {
+      "who": "Mẫu",
+      "fr": "Nous voudrions organiser une soirée de films français tous les vendredis.",
+      "vi": "Chúng tôi muốn tổ chức một buổi tối xem phim Pháp vào mỗi thứ Sáu."
+     },
+     {
+      "who": "Mẫu",
+      "fr": "Si ce projet vous intéresse, pourriez-vous nous envoyer des livres ou des DVD ? Merci à tous !",
+      "vi": "Nếu dự án này làm bạn quan tâm, bạn có thể gửi cho chúng tôi sách hoặc DVD không? Cảm ơn mọi người!"
+     }
+    ],
+    "checklist": [
+     "Mình soạn được một tin nhắn một phút giới thiệu dự án",
+     "Mình dùng conditionnel cho mong muốn và nhờ vả"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Nghe: Prononcez, [ε] hay [a]",
+    "say": [
+     "**Bài 1**: nghe và đánh dấu khi bạn nghe âm **[ε]** (như *è*). Đáp án của sách: có [ε] ở **a** il neige, **b** le lait, **f** mais, **g** il n'est pas mal, **k** la vraie, **l** la fraise, **m** il fait, **p** en paix. Các từ còn lại có âm [a]: le rat, malade, il n'a pas mal, le bas, le bras, le crabe, je nage, la phrase."
+    ],
+    "audios": [
+     {
+      "label": "Bài 1: [ε] hay [a]",
+      "audio": "a2/l07/c1-21.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "[ε]",
+      "fr": "il neige · le lait · mais · il n'est pas mal · la vraie · la fraise · il fait · en paix",
+      "vi": "trời có tuyết · sữa · nhưng · không tệ đâu · cái thật · quả dâu tây · anh ấy làm · trong hòa bình"
+     },
+     {
+      "who": "[a]",
+      "fr": "le rat · malade · il n'a pas mal · le bas · le bras · le crabe · je nage · la phrase",
+      "vi": "con chuột · ốm · nó không đau · phần dưới · cánh tay · con cua · tôi bơi · câu"
+     }
+    ]
+   },
+   {
+    "id": "au3",
+    "title": "Nghe: Prononcez, il paiera hay il paierait",
+    "say": [
+     "**Bài 2**: nghe và lặp lại các dạng động từ, rồi nói bạn nghe [ε] hay [a] ở cuối. Đây là cách phân biệt **futur** (đuôi **-ra** [a]) và **conditionnel** (đuôi **-rait** [ε]).",
+     "Đáp án của sách: **[a]** il pourra, il fera, il dira, il rira, il paiera; **[ε]** il paierait, il rirait, il ferait, il dirait, il pourrait.",
+     "**Bài 3**: *il est gai, j'ai, j'aurai* có âm **[e]**; *la paix, il aimerait, oui, mais* có âm **[ε]**. Quy tắc của sách: chữ **ai đứng cuối, không có chữ nào sau** đọc [e]; **ai + chữ câm phía sau** (ais, ait, aix) đọc [ε]."
+    ],
+    "audios": [
+     {
+      "label": "Bài 2: futur hay conditionnel",
+      "audio": "a2/l07/c1-22.mp3"
+     },
+     {
+      "label": "Bài 3: [e] hay [ε]",
+      "audio": "a2/l07/c1-23.mp3"
+     }
+    ],
+    "table": {
+     "head": [
+      "Futur [a]",
+      "Conditionnel [ε]"
+     ],
+     "rows": [
+      [
+       "il pourra",
+       "il pourrait"
+      ],
+      [
+       "il fera",
+       "il ferait"
+      ],
+      [
+       "il dira",
+       "il dirait"
+      ],
+      [
+       "il rira",
+       "il rirait"
+      ],
+      [
+       "il paiera",
+       "il paierait"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "s12",
+    "title": "Tổng kết",
+    "say": [
+     "Bạn đã học: hiểu và soạn tin nhắn giới thiệu dự án, **conditionnel présent** (cách chia, mong muốn, nhờ vả lịch sự), **lequel, laquelle, lesquels, lesquelles**, phân biệt **-ra** và **-rait** khi nghe.",
+     "Bấm **Bắt đầu tự luyện** ở trang tổng quan của bài để kiểm tra lại."
+    ],
+    "checklist": [
+     "Mình kể được dự án của Malek và của Nina",
+     "Mình chia được conditionnel của aimer, vouloir, pouvoir",
+     "Mình nhờ vả lịch sự được bằng pourriez-vous, tu pourrais",
+     "Mình dùng đúng lequel, laquelle, lesquels, lesquelles",
+     "Mình nghe phân biệt được il pourra và il pourrait"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.conditionnel",
+   "title_vi": "Thì điều kiện hiện tại (conditionnel présent): mong muốn và nhờ vả lịch sự",
+   "title_fr": "Le conditionnel présent",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Cách chia: gốc futur + đuôi imparfait",
+     "p": [
+      "Lấy **gốc của futur simple** (thường là nguyên mẫu: *aimer-*, *finir-*, *prendr-*) rồi thêm **đuôi của imparfait**: **-ais, -ais, -ait, -ions, -iez, -aient**.",
+      "*j'aimer***ai** (futur) → *j'aimer***ais** (conditionnel). Chữ **r** trước đuôi luôn có mặt, đó là dấu hiệu nhận ra conditionnel."
+     ],
+     "table": {
+      "head": [
+       "Ngôi",
+       "aimer",
+       "finir",
+       "prendre"
+      ],
+      "rows": [
+       [
+        "je",
+        "aimerais",
+        "finirais",
+        "prendrais"
+       ],
+       [
+        "tu",
+        "aimerais",
+        "finirais",
+        "prendrais"
+       ],
+       [
+        "il / elle / on",
+        "aimerait",
+        "finirait",
+        "prendrait"
+       ],
+       [
+        "nous",
+        "aimerions",
+        "finirions",
+        "prendrions"
+       ],
+       [
+        "vous",
+        "aimeriez",
+        "finiriez",
+        "prendriez"
+       ],
+       [
+        "ils / elles",
+        "aimeraient",
+        "finiraient",
+        "prendraient"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "2. Động từ bất quy tắc: gốc giống futur",
+     "p": [
+      "Các động từ bất quy tắc ở futur thì bất quy tắc y như vậy ở conditionnel. Thuộc gốc là xong."
+     ],
+     "table": {
+      "head": [
+       "Nguyên mẫu",
+       "Gốc",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "être",
+        "ser-",
+        "je **serais**"
+       ],
+       [
+        "avoir",
+        "aur-",
+        "tu **aurais**"
+       ],
+       [
+        "aller",
+        "ir-",
+        "il **irait**"
+       ],
+       [
+        "faire",
+        "fer-",
+        "nous **ferions**"
+       ],
+       [
+        "vouloir",
+        "voudr-",
+        "je **voudrais**"
+       ],
+       [
+        "pouvoir",
+        "pourr-",
+        "vous **pourriez**"
+       ],
+       [
+        "devoir",
+        "devr-",
+        "tu **devrais**"
+       ],
+       [
+        "venir",
+        "viendr-",
+        "elles **viendraient**"
+       ],
+       [
+        "voir",
+        "verr-",
+        "on **verrait**"
+       ],
+       [
+        "savoir",
+        "saur-",
+        "je **saurais**"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "3. Nói mong muốn, ước muốn",
+     "p": [
+      "Với **aimer, vouloir, adorer, préférer**, conditionnel diễn tả điều mình **muốn** nhưng chưa chắc làm được: **Nous aimerions** *organiser deux semaines de vacances à la mer.*",
+      "**J'aimerais bien** + nguyên mẫu = tôi rất muốn… ; **Il adorerait** *vivre à la campagne* = anh ấy sẽ rất thích sống ở quê (nhưng hiện chưa sống ở đó)."
+     ],
+     "examples": [
+      {
+       "fr": "Malik aimerait bien être chanteur.",
+       "vi": "Malik rất muốn làm ca sĩ."
+      },
+      {
+       "fr": "Elle voudrait partir à la montagne.",
+       "vi": "Cô ấy muốn đi núi."
+      }
+     ]
+    },
+    {
+     "h": "4. Nhờ vả, yêu cầu lịch sự",
+     "p": [
+      "Conditionnel làm câu nhẹ nhàng hơn thì hiện tại. *Je veux deux cartes postales* nghe cộc; **Je voudrais** *deux cartes postales, s'il vous plaît* là cách nói đúng ở cửa hàng.",
+      "**Pourriez-vous / Tu pourrais** + nguyên mẫu = bạn có thể … không? **Pourriez-vous**, *s'il vous plaît, envoyer vos dons…?*",
+      ":idea: Mức lịch sự tăng dần: *Envoyez* (mệnh lệnh) < *Vous pouvez envoyer ?* < **Pouvez-vous envoyer ?** < **Pourriez-vous envoyer, s'il vous plaît ?**"
+     ],
+     "examples": [
+      {
+       "fr": "Tu pourrais téléphoner à l'Office de tourisme ?",
+       "vi": "Bạn gọi điện cho phòng du lịch giúp mình được không?"
+      },
+      {
+       "fr": "Pourriez-vous me dire le nom du directeur ?",
+       "vi": "Ông có thể cho tôi biết tên giám đốc được không?"
+      }
+     ]
+    },
+    {
+     "h": "5. Phủ định và câu hỏi",
+     "p": [
+      "Phủ định như các thì đơn: *Je* **ne** *voudrais* **pas** *vivre là-bas.* (Tôi không muốn sống ở đó.)",
+      "Câu hỏi đảo chủ ngữ: **Aimeriez-vous** *habiter à Paris ?* **Pourrais-tu** *m'aider ?* Thân mật: *Tu aimerais habiter à Paris ?*"
+     ],
+     "examples": [
+      {
+       "fr": "Je suis née en Bretagne, mais je ne voudrais pas vivre là-bas.",
+       "vi": "Tôi sinh ở Bretagne, nhưng tôi không muốn sống ở đó."
+      },
+      {
+       "fr": "Est-ce que tu aimerais habiter à Belleville ?",
+       "vi": "Bạn có muốn sống ở Belleville không?"
+      }
+     ]
+    },
+    {
+     "h": "6. Chỗ khó: futur hay conditionnel?",
+     "p": [
+      "**je** chia futur và conditionnel đọc gần giống: *j'aimerai* [e] (futur) / *j'aimerais* [ε] (conditionnel). Viết thì khác nhau một chữ **s**.",
+      "Ở ngôi **il**: *il pourra* [a] (futur, sẽ) / *il pourrait* [ε] (conditionnel, có thể, muốn). Tai phải nghe âm cuối.",
+      ":warn: Không dùng conditionnel sau **si** khi nói điều kiện thực: *Si vous* **pouvez** *aider…* (không viết *si vous pourriez*)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2.grammar.lequel",
+   "title_vi": "Đại từ nghi vấn lequel, laquelle, lesquels, lesquelles",
+   "title_fr": "Le pronom interrogatif lequel",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Dùng để làm gì?",
+     "p": [
+      "**Lequel** hỏi để **chọn** một (hoặc vài) người, vật **trong một nhóm đã biết**. Nó thay cho **quel + danh từ**, để khỏi lặp danh từ.",
+      "*Une seule radio vous aide à réaliser vos projets.* **Laquelle ?** = **Quelle radio ?**"
+     ],
+     "table": {
+      "head": [
+       "",
+       "Số ít",
+       "Số nhiều"
+      ],
+      "rows": [
+       [
+        "Giống đực",
+        "lequel",
+        "lesquels"
+       ],
+       [
+        "Giống cái",
+        "laquelle",
+        "lesquelles"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "2. Hợp giống và số",
+     "p": [
+      "Nhìn danh từ đang nói đến: *un projet* → **lequel ?**; *une association* → **laquelle ?**; *des CD* → **lesquels ?**; *des chansons* → **lesquelles ?**",
+      "Thường trả lời bằng **celui / celle / ceux / celles** (Leçon 5, 6): **Lequel ?** — *Celui de Pau.* **Laquelle ?** — *Celle qui est à côté de l'hôpital.*"
+     ],
+     "examples": [
+      {
+       "fr": "On voudrait réaliser ce projet avec l'hôpital. — Lequel, celui de Pau ?",
+       "vi": "Chúng tôi muốn làm dự án này với bệnh viện. — Bệnh viện nào, cái ở Pau à?"
+      },
+      {
+       "fr": "Nous voudrions chanter des chansons pour eux. — D'accord, mais lesquelles ?",
+       "vi": "Chúng tôi muốn hát vài bài cho các em. — Được, nhưng bài nào?"
+      }
+     ]
+    },
+    {
+     "h": "3. Lequel đứng một mình hay trong câu",
+     "p": [
+      "Một mình: **Laquelle ?** Trong câu: **Lequel** *tu préfères ?* / **Lequel préférez-vous ?** (Bạn thích cái nào?)",
+      "Với **de**: **Lequel de** *ces deux pulls* … ? (Cái nào trong hai áo len này?)"
+     ],
+     "examples": [
+      {
+       "fr": "Il y a trois robes. Laquelle tu préfères ?",
+       "vi": "Có ba cái váy. Bạn thích cái nào?"
+      },
+      {
+       "fr": "Lesquels de ces films avez-vous vus ?",
+       "vi": "Bạn đã xem những phim nào trong số này?"
+      }
+     ]
+    },
+    {
+     "h": "4. Phân biệt với quel",
+     "p": [
+      "**quel** luôn **đi với danh từ** hoặc với être: *Quelle radio ? Quel est ton nom ?*",
+      "**lequel** **đứng thay** danh từ: *Laquelle ?* {đỏ:Không nói} *Quelle ?* một mình.",
+      ":warn: **lequel** viết liền, có mạo từ dính vào: le + quel, la + quelle, les + quels, les + quelles."
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.conditionnel.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.conditionnel",
+   "demo": true,
+   "prompt_vi": "Chia conditionnel: nous (aimer)",
+   "answers": [
+    "nous aimerions",
+    "aimerions"
+   ],
+   "explain": "Gốc futur **aimer-** + đuôi imparfait **-ions** → nous aimerions."
+  },
+  {
+   "id": "a2.ex.conditionnel.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.conditionnel",
+   "demo": true,
+   "prompt_vi": "Chia conditionnel: vous (pouvoir)",
+   "answers": [
+    "vous pourriez",
+    "pourriez"
+   ],
+   "explain": "pouvoir có gốc bất quy tắc **pourr-** + **-iez** → vous pourriez (hai chữ r)."
+  },
+  {
+   "id": "a2.ex.conditionnel.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.conditionnel",
+   "prompt_vi": "Chia conditionnel: je (vouloir)",
+   "answers": [
+    "je voudrais",
+    "voudrais"
+   ],
+   "wrong": {
+    "je voulais": {
+     "kind": "conjugation",
+     "why": "Đó là imparfait. Conditionnel dùng gốc futur voudr-: je voudrais."
+    },
+    "je voudrai": {
+     "kind": "conjugation",
+     "why": "Đó là futur simple. Conditionnel có thêm s: je voudrais."
+    }
+   },
+   "explain": "vouloir → gốc **voudr-** + **-ais**: je voudrais."
+  },
+  {
+   "id": "a2.ex.conditionnel.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.conditionnel",
+   "prompt_vi": "Chia conditionnel: elles (vouloir)",
+   "answers": [
+    "elles voudraient",
+    "voudraient"
+   ],
+   "explain": "voudr- + **-aient** → elles voudraient."
+  },
+  {
+   "id": "a2.ex.conditionnel.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.conditionnel",
+   "prompt_vi": "Chia conditionnel: tu (pouvoir)",
+   "answers": [
+    "tu pourrais",
+    "pourrais"
+   ],
+   "wrong": {
+    "tu pouvais": {
+     "kind": "conjugation",
+     "why": "Đó là imparfait. Conditionnel: gốc pourr- → tu pourrais."
+    }
+   },
+   "explain": "pourr- + **-ais** → tu pourrais."
+  },
+  {
+   "id": "a2.ex.conditionnel.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.conditionnel",
+   "prompt_vi": "Chia conditionnel: il (adorer)",
+   "answers": [
+    "il adorerait",
+    "adorerait"
+   ],
+   "explain": "adorer- + **-ait** → il adorerait."
+  },
+  {
+   "id": "a2.ex.conditionnel.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.conditionnel",
+   "prompt_vi": "Chia conditionnel: nous (être)",
+   "answers": [
+    "nous serions",
+    "serions"
+   ],
+   "explain": "être có gốc **ser-** → nous serions."
+  },
+  {
+   "id": "a2.ex.conditionnel.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.conditionnel",
+   "prompt_vi": "Chia conditionnel: on (aller)",
+   "answers": [
+    "on irait",
+    "irait"
+   ],
+   "explain": "aller có gốc **ir-** → on irait."
+  },
+  {
+   "id": "a2.ex.conditionnel.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.conditionnel",
+   "prompt_vi": "Nói lịch sự hơn: Je veux un café.",
+   "answers": [
+    "Je voudrais un café.",
+    "Je voudrais un café, s'il vous plaît.",
+    "Je voudrais un café s'il vous plaît."
+   ],
+   "explain": "Đổi **veux** sang conditionnel **voudrais**: lịch sự hơn nhiều."
+  },
+  {
+   "id": "a2.ex.conditionnel.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.conditionnel",
+   "prompt_vi": "Nói lịch sự hơn, đảo chủ ngữ: Vous pouvez m'aider ?",
+   "answers": [
+    "Pourriez-vous m'aider ?",
+    "Pourriez-vous m'aider, s'il vous plaît ?"
+   ],
+   "explain": "pouvez → **pourriez**, đảo chủ ngữ với gạch nối: Pourriez-vous m'aider ?"
+  },
+  {
+   "id": "a2.ex.conditionnel.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.conditionnel",
+   "prompt_vi": "Dịch: Chúng tôi muốn tổ chức một buổi biểu diễn.",
+   "answers": [
+    "Nous voudrions organiser un spectacle.",
+    "Nous aimerions organiser un spectacle.",
+    "On voudrait organiser un spectacle.",
+    "On aimerait organiser un spectacle."
+   ],
+   "explain": "Mong muốn: **nous voudrions / nous aimerions** + nguyên mẫu."
+  },
+  {
+   "id": "a2.ex.conditionnel.10",
+   "topic": "verbs",
+   "grammar": "a2.grammar.conditionnel",
+   "prompt_vi": "Futur hay conditionnel? Chọn dạng nghĩa là « anh ấy có thể (nếu muốn) »: il pourra / il pourrait",
+   "answers": [
+    "il pourrait"
+   ],
+   "wrong": {
+    "il pourra": {
+     "kind": "conjugation",
+     "why": "il pourra là futur (anh ấy sẽ có thể). Conditionnel có đuôi -ait."
+    }
+   },
+   "explain": "Conditionnel ngôi il tận cùng **-rait** [ε]; futur tận cùng **-ra** [a]."
+  },
+  {
+   "id": "a2.ex.lequel.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.lequel",
+   "demo": true,
+   "prompt_vi": "Hỏi lại: Une seule radio vous aide. … ?",
+   "answers": [
+    "Laquelle ?",
+    "Laquelle",
+    "laquelle"
+   ],
+   "explain": "radio là giống cái số ít → **laquelle** (= quelle radio ?)."
+  },
+  {
+   "id": "a2.ex.lequel.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.lequel",
+   "demo": true,
+   "prompt_vi": "Hỏi lại: Prends tes CD avec toi. … ?",
+   "answers": [
+    "Lesquels ?",
+    "Lesquels",
+    "lesquels"
+   ],
+   "explain": "CD (des disques) là giống đực số nhiều → **lesquels**."
+  },
+  {
+   "id": "a2.ex.lequel.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.lequel",
+   "prompt_vi": "Hỏi lại: J'ai vu un bon film hier. … ?",
+   "answers": [
+    "Lequel ?",
+    "Lequel",
+    "lequel"
+   ],
+   "explain": "film: giống đực số ít → **lequel**."
+  },
+  {
+   "id": "a2.ex.lequel.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.lequel",
+   "prompt_vi": "Hỏi lại: On va chanter des chansons. … ?",
+   "answers": [
+    "Lesquelles ?",
+    "Lesquelles",
+    "lesquelles"
+   ],
+   "wrong": {
+    "Lesquels ?": {
+     "kind": "grammar",
+     "why": "chanson là giống cái: lesquelles."
+    }
+   },
+   "explain": "chansons: giống cái số nhiều → **lesquelles**."
+  },
+  {
+   "id": "a2.ex.lequel.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.lequel",
+   "prompt_vi": "Điền: Il y a trois robes. … tu préfères ?",
+   "answers": [
+    "Laquelle"
+   ],
+   "explain": "robe: giống cái số ít → **Laquelle** tu préfères ?"
+  },
+  {
+   "id": "a2.ex.lequel.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.lequel",
+   "prompt_vi": "Điền: … de ces deux pulls préférez-vous ?",
+   "answers": [
+    "Lequel"
+   ],
+   "explain": "pull: giống đực số ít → **Lequel** de ces deux pulls…"
+  },
+  {
+   "id": "a2.ex.lequel.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.lequel",
+   "prompt_vi": "Chọn đúng: Tu as lu ces livres ? Oui, mais (quels / lesquels) ?",
+   "answers": [
+    "lesquels"
+   ],
+   "wrong": {
+    "quels": {
+     "kind": "grammar",
+     "why": "Quels phải đi với danh từ. Đứng một mình dùng lesquels."
+    }
+   },
+   "explain": "Không có danh từ theo sau → đại từ **lesquels**."
+  },
+  {
+   "id": "a2.ex.lequel.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.lequel",
+   "prompt_vi": "Hỏi lại bằng quel + danh từ, rồi bằng lequel: Une association aimerait aider. (viết dạng lequel)",
+   "answers": [
+    "Laquelle ?",
+    "Laquelle",
+    "laquelle"
+   ],
+   "explain": "Quelle association ? = **Laquelle ?**"
+  },
+  {
+   "id": "a2.ex.lequel.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.lequel",
+   "prompt_vi": "Dịch: Bạn muốn đi thăm những thành phố nào? (lesquelles, đã nói đến các thành phố)",
+   "answers": [
+    "Lesquelles voudrais-tu visiter ?",
+    "Lesquelles tu voudrais visiter ?",
+    "Lesquelles voulez-vous visiter ?",
+    "Lesquelles voudriez-vous visiter ?",
+    "Lesquelles tu veux visiter ?"
+   ],
+   "explain": "ville: giống cái số nhiều → **Lesquelles** + câu hỏi."
+  },
+  {
+   "id": "a2.ex.lequel.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.lequel",
+   "prompt_vi": "Chọn đúng: (Quelle / Laquelle) est ta couleur préférée ?",
+   "answers": [
+    "Quelle"
+   ],
+   "wrong": {
+    "Laquelle": {
+     "kind": "grammar",
+     "why": "Trước être + danh từ (ta couleur) dùng quel: Quelle est ta couleur préférée ?"
+    }
+   },
+   "explain": "**quel** đi với être + danh từ; **lequel** chỉ đứng thay khi đã nói đến một nhóm để chọn."
+  },
+  {
+   "id": "a2.ex.l7.b3.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.7",
+   "set": "b3",
+   "demo": true,
+   "prompt_vi": "Chia conditionnel: Elles (vouloir) un cadeau à Noël.",
+   "answers": [
+    "Elles voudraient un cadeau à Noël.",
+    "voudraient"
+   ],
+   "explain": "**voudraient**: vừa là mong muốn (các em mong có quà) vừa có thể là xin lịch sự."
+  },
+  {
+   "id": "a2.ex.l7.b3.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.7",
+   "set": "b3",
+   "prompt_vi": "Chia conditionnel: Tu (pouvoir) téléphoner à l'Office de tourisme ?",
+   "answers": [
+    "Tu pourrais téléphoner à l'Office de tourisme ?",
+    "pourrais"
+   ],
+   "explain": "**pourrais**: nhờ vả lịch sự, một kiểu ra lệnh nhẹ nhàng."
+  },
+  {
+   "id": "a2.ex.l7.b3.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.7",
+   "set": "b3",
+   "prompt_vi": "Chia conditionnel: Cet été, nous (aimer) partir en vacances au Maroc.",
+   "answers": [
+    "Cet été, nous aimerions partir en vacances au Maroc.",
+    "aimerions"
+   ],
+   "explain": "**aimerions**: mong muốn, hoặc xin phép lịch sự (với bố mẹ, sếp)."
+  },
+  {
+   "id": "a2.ex.l7.b3.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.7",
+   "set": "b3",
+   "prompt_vi": "Chia conditionnel: Bonjour, Madame, je (vouloir) ces deux cartes postales, s'il vous plaît.",
+   "answers": [
+    "Bonjour, Madame, je voudrais ces deux cartes postales, s'il vous plaît.",
+    "voudrais"
+   ],
+   "explain": "**voudrais**: nhờ vả lịch sự, kiểu nói chuẩn khi mua hàng."
+  },
+  {
+   "id": "a2.ex.l7.b3.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.7",
+   "set": "b3",
+   "prompt_vi": "Chia conditionnel: Il (adorer) vivre à la campagne.",
+   "answers": [
+    "Il adorerait vivre à la campagne.",
+    "adorerait"
+   ],
+   "explain": "**adorerait**: mong muốn; anh ấy chưa sống ở quê nhưng rất thích ý tưởng đó."
+  },
+  {
+   "id": "a2.ex.l7.b4.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.7",
+   "set": "b4",
+   "demo": true,
+   "prompt_vi": "Viết câu hỏi (mong muốn) cho câu trả lời: Oh non ! Je préfère habiter à Sarcelles !",
+   "answers": [
+    "Est-ce que tu aimerais habiter à Belleville ?",
+    "Tu aimerais habiter à Belleville ?",
+    "Aimerais-tu habiter à Belleville ?",
+    "Tu aimerais habiter à Paris ?",
+    "Est-ce que tu aimerais habiter à Paris ?"
+   ],
+   "explain": "Câu hỏi về mong muốn với **aimerais**. Câu gợi ý của sách: Est-ce que tu aimerais habiter à Belleville ?"
+  },
+  {
+   "id": "a2.ex.l7.b4.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.7",
+   "set": "b4",
+   "prompt_vi": "Viết câu hỏi lịch sự cho câu trả lời: Le numéro de téléphone de « Cité Jeunes » ? Oui, c'est le 01 49 62 08 17.",
+   "answers": [
+    "Tu pourrais me donner le numéro de téléphone de « Cité Jeunes », s'il te plaît ?",
+    "Pourriez-vous me donner le numéro de téléphone de « Cité Jeunes », s'il vous plaît ?",
+    "Tu pourrais me donner le numéro de téléphone de Cité Jeunes ?",
+    "Pourriez-vous me donner le numéro de téléphone de Cité Jeunes ?"
+   ],
+   "explain": "Nhờ vả lịch sự: **Tu pourrais / Pourriez-vous** me donner…"
+  },
+  {
+   "id": "a2.ex.l7.b4.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.7",
+   "set": "b4",
+   "prompt_vi": "Viết câu hỏi (mong muốn) cho câu trả lời: Elle voudrait partir à la montagne avec des filles du quartier. (hỏi về Diane)",
+   "answers": [
+    "Qu'est-ce que Diane voudrait faire cet été ?",
+    "Qu'est-ce que Diane voudrait faire ?",
+    "Que voudrait faire Diane cet été ?"
+   ],
+   "explain": "Câu gợi ý của sách: Qu'est-ce que Diane **voudrait** faire cet été ?"
+  },
+  {
+   "id": "a2.ex.l7.b4.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.7",
+   "set": "b4",
+   "prompt_vi": "Viết câu hỏi lịch sự cho câu trả lời: Le directeur de l'association ? Il s'appelle Romain Le Bihan.",
+   "answers": [
+    "Pourriez-vous, s'il vous plaît, me dire le nom du directeur de l'association ?",
+    "Pourriez-vous me dire le nom du directeur de l'association ?",
+    "Tu pourrais me dire le nom du directeur de l'association ?"
+   ],
+   "explain": "**Pourriez-vous** me dire… : hỏi thông tin lịch sự."
+  },
+  {
+   "id": "a2.ex.l7.b4.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.7",
+   "set": "b4",
+   "prompt_vi": "Viết câu hỏi (mong muốn) cho câu trả lời: Malik ? Il aimerait bien être chanteur.",
+   "answers": [
+    "Et Malik, qu'est-ce qu'il aimerait faire ?",
+    "Qu'est-ce que Malik aimerait faire ?",
+    "Et Malik, qu'est-ce qu'il voudrait faire ?"
+   ],
+   "explain": "Câu gợi ý của sách: Et Malik, qu'est-ce qu'il **aimerait** faire ?"
+  },
+  {
+   "id": "a2.ex.l7.b5.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.7",
+   "set": "b5",
+   "demo": true,
+   "prompt_vi": "Ghép: « On voudrait réaliser ce projet avec l'hôpital. » được hỏi lại bằng câu nào? (viết câu hỏi)",
+   "answers": [
+    "Lequel, celui de Pau ?"
+   ],
+   "explain": "hôpital: giống đực số ít → **Lequel**, celui de Pau ? (1b)"
+  },
+  {
+   "id": "a2.ex.l7.b5.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.7",
+   "set": "b5",
+   "prompt_vi": "Hỏi lại: Vous pourriez téléphoner à une des deux lycéennes qui organisent ce projet ? — Oui, je veux bien, mais … ?",
+   "answers": [
+    "laquelle"
+   ],
+   "explain": "une des lycéennes: giống cái số ít → **laquelle** (2e)."
+  },
+  {
+   "id": "a2.ex.l7.b5.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.7",
+   "set": "b5",
+   "prompt_vi": "Hỏi lại: Il y a aussi une association qui aimerait faire quelque chose. — … ? Celle qui est à côté de l'hôpital ?",
+   "answers": [
+    "Laquelle"
+   ],
+   "explain": "association: giống cái số ít → **Laquelle** ? (3c)"
+  },
+  {
+   "id": "a2.ex.l7.b5.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.7",
+   "set": "b5",
+   "prompt_vi": "Hỏi lại: Nous voudrions chanter des chansons pour eux. — D'accord, mais … ?",
+   "answers": [
+    "lesquelles"
+   ],
+   "explain": "chansons: giống cái số nhiều → **lesquelles** (4a)."
+  },
+  {
+   "id": "a2.ex.l7.b5.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.7",
+   "set": "b5",
+   "prompt_vi": "Hỏi lại: Est-ce que tu pourrais prendre tes CD pour la fête des enfants ? — … ? Ceux qui ont des chansons de Noël ?",
+   "answers": [
+    "Lesquels"
+   ],
+   "explain": "CD: giống đực số nhiều → **Lesquels** ? (5d)"
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.projet",
+   "fr": "projet",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "dự án, dự định",
+   "example": {
+    "fr": "Voici le projet de Malek.",
+    "vi": "Đây là dự án của Malek."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L7"
+  },
+  {
+   "id": "a2.vocab.association",
+   "fr": "association",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "hội, tổ chức",
+   "example": {
+    "fr": "Il travaille dans une association.",
+    "vi": "Anh ấy làm việc ở một hội."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L7"
+  },
+  {
+   "id": "a2.vocab.banlieue",
+   "fr": "banlieue",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "ngoại ô",
+   "example": {
+    "fr": "Sarcelles est en banlieue parisienne.",
+    "vi": "Sarcelles ở ngoại ô Paris."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L7"
+  },
+  {
+   "id": "a2.vocab.cite",
+   "fr": "cité",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "khu chung cư lớn (ngoại ô)",
+   "example": {
+    "fr": "Les jeunes de la cité.",
+    "vi": "Thanh thiếu niên trong khu chung cư."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L7"
+  },
+  {
+   "id": "a2.vocab.lyceen",
+   "fr": "lycéen",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "học sinh trung học phổ thông",
+   "example": {
+    "fr": "Nina est lycéenne.",
+    "vi": "Nina là học sinh trung học."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L7"
+  },
+  {
+   "id": "a2.vocab.lycee",
+   "fr": "lycée",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "trường trung học phổ thông",
+   "example": {
+    "fr": "Dans mon lycée, nous aimerions donner des cadeaux.",
+    "vi": "Ở trường mình, chúng mình muốn tặng quà."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L7"
+  },
+  {
+   "id": "a2.vocab.region",
+   "fr": "région",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "vùng, miền",
+   "example": {
+    "fr": "Dans quelle région habitez-vous ?",
+    "vi": "Bạn sống ở vùng nào?"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L7"
+  },
+  {
+   "id": "a2.vocab.auditeur",
+   "fr": "auditeur",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "thính giả",
+   "example": {
+    "fr": "Les auditeurs laissent un message.",
+    "vi": "Thính giả để lại tin nhắn."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L7"
+  },
+  {
+   "id": "a2.vocab.don",
+   "fr": "don",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "khoản quyên góp",
+   "example": {
+    "fr": "Envoyez vos dons à cette adresse.",
+    "vi": "Hãy gửi quyên góp đến địa chỉ này."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L7"
+  },
+  {
+   "id": "a2.vocab.hopital",
+   "fr": "hôpital",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "bệnh viện",
+   "example": {
+    "fr": "Des enfants passent Noël à l'hôpital.",
+    "vi": "Có những em nhỏ đón Noël trong bệnh viện."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L7"
+  },
+  {
+   "id": "a2.vocab.spectacle",
+   "fr": "spectacle",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "buổi biểu diễn",
+   "example": {
+    "fr": "Nous voudrions présenter un petit spectacle.",
+    "vi": "Chúng tôi muốn biểu diễn một chương trình nhỏ."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L7"
+  },
+  {
+   "id": "a2.vocab.conseil",
+   "fr": "conseil",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "lời khuyên",
+   "example": {
+    "fr": "Si vous avez des conseils, téléphonez-nous.",
+    "vi": "Nếu bạn có lời khuyên, hãy gọi cho chúng tôi."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L7"
+  },
+  {
+   "id": "a2.vocab.competition",
+   "fr": "compétition",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "cuộc thi",
+   "example": {
+    "fr": "Une compétition sportive.",
+    "vi": "Một cuộc thi thể thao."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L7"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.aider",
+   "inf": "aider",
+   "vi": "giúp đỡ",
+   "examples": {
+    "present": {
+     "fr": "Flyrock vous aide à réaliser vos projets.",
+     "vi": "Flyrock giúp bạn thực hiện dự án."
+    },
+    "futur_proche": {
+     "fr": "Je vais t'aider.",
+     "vi": "Mình sẽ giúp bạn."
+    },
+    "passe_compose": {
+     "fr": "Ils ont aidé l'association.",
+     "vi": "Họ đã giúp hội."
+    },
+    "imparfait": {
+     "fr": "Elle aidait sa mère le dimanche.",
+     "vi": "Chủ nhật cô ấy hay giúp mẹ."
+    },
+    "futur_simple": {
+     "fr": "Nous vous aiderons.",
+     "vi": "Chúng tôi sẽ giúp bạn."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "aide",
+     "tu": "aides",
+     "il": "aide",
+     "nous": "aidons",
+     "vous": "aidez",
+     "ils": "aident"
+    },
+    "passe_compose": {
+     "je": "ai aidé",
+     "tu": "as aidé",
+     "il": "a aidé",
+     "nous": "avons aidé",
+     "vous": "avez aidé",
+     "ils": "ont aidé"
+    },
+    "imparfait": {
+     "je": "aidais",
+     "tu": "aidais",
+     "il": "aidait",
+     "nous": "aidions",
+     "vous": "aidiez",
+     "ils": "aidaient"
+    },
+    "futur_simple": {
+     "je": "aiderai",
+     "tu": "aideras",
+     "il": "aidera",
+     "nous": "aiderons",
+     "vous": "aiderez",
+     "ils": "aideront"
+    },
+    "futur_proche": {
+     "je": "vais aider",
+     "tu": "vas aider",
+     "il": "va aider",
+     "nous": "allons aider",
+     "vous": "allez aider",
+     "ils": "vont aider"
+    }
+   },
+   "pp": "aidé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.organiser",
+   "inf": "organiser",
+   "vi": "tổ chức",
+   "examples": {
+    "present": {
+     "fr": "Deux lycéennes organisent ce projet.",
+     "vi": "Hai nữ sinh tổ chức dự án này."
+    },
+    "futur_proche": {
+     "fr": "On va organiser une fête.",
+     "vi": "Chúng ta sắp tổ chức một bữa tiệc."
+    },
+    "passe_compose": {
+     "fr": "Malek a organisé un voyage.",
+     "vi": "Malek đã tổ chức một chuyến đi."
+    },
+    "imparfait": {
+     "fr": "Nous organisions des concerts.",
+     "vi": "Hồi đó chúng tôi hay tổ chức hòa nhạc."
+    },
+    "futur_simple": {
+     "fr": "Ils organiseront deux semaines à la mer.",
+     "vi": "Họ sẽ tổ chức hai tuần ở biển."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "organise",
+     "tu": "organises",
+     "il": "organise",
+     "nous": "organisons",
+     "vous": "organisez",
+     "ils": "organisent"
+    },
+    "passe_compose": {
+     "je": "ai organisé",
+     "tu": "as organisé",
+     "il": "a organisé",
+     "nous": "avons organisé",
+     "vous": "avez organisé",
+     "ils": "ont organisé"
+    },
+    "imparfait": {
+     "je": "organisais",
+     "tu": "organisais",
+     "il": "organisait",
+     "nous": "organisions",
+     "vous": "organisiez",
+     "ils": "organisaient"
+    },
+    "futur_simple": {
+     "je": "organiserai",
+     "tu": "organiseras",
+     "il": "organisera",
+     "nous": "organiserons",
+     "vous": "organiserez",
+     "ils": "organiseront"
+    },
+    "futur_proche": {
+     "je": "vais organiser",
+     "tu": "vas organiser",
+     "il": "va organiser",
+     "nous": "allons organiser",
+     "vous": "allez organiser",
+     "ils": "vont organiser"
+    }
+   },
+   "pp": "organisé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.presenter",
+   "inf": "présenter",
+   "vi": "giới thiệu; trình diễn",
+   "examples": {
+    "present": {
+     "fr": "Je vous présente mon projet.",
+     "vi": "Tôi xin giới thiệu dự án của tôi."
+    },
+    "futur_proche": {
+     "fr": "Elle va présenter un spectacle.",
+     "vi": "Cô ấy sẽ trình diễn một chương trình."
+    },
+    "passe_compose": {
+     "fr": "Il m'a présenté sa sœur.",
+     "vi": "Anh ấy đã giới thiệu em gái cho tôi."
+    },
+    "imparfait": {
+     "fr": "Il présentait la météo à la télé.",
+     "vi": "Anh ấy từng dẫn bản tin thời tiết trên truyền hình."
+    },
+    "futur_simple": {
+     "fr": "Nous présenterons nos chansons le 25.",
+     "vi": "Ngày 25 chúng tôi sẽ trình diễn các bài hát."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "présente",
+     "tu": "présentes",
+     "il": "présente",
+     "nous": "présentons",
+     "vous": "présentez",
+     "ils": "présentent"
+    },
+    "passe_compose": {
+     "je": "ai présenté",
+     "tu": "as présenté",
+     "il": "a présenté",
+     "nous": "avons présenté",
+     "vous": "avez présenté",
+     "ils": "ont présenté"
+    },
+    "imparfait": {
+     "je": "présentais",
+     "tu": "présentais",
+     "il": "présentait",
+     "nous": "présentions",
+     "vous": "présentiez",
+     "ils": "présentaient"
+    },
+    "futur_simple": {
+     "je": "présenterai",
+     "tu": "présenteras",
+     "il": "présentera",
+     "nous": "présenterons",
+     "vous": "présenterez",
+     "ils": "présenteront"
+    },
+    "futur_proche": {
+     "je": "vais présenter",
+     "tu": "vas présenter",
+     "il": "va présenter",
+     "nous": "allons présenter",
+     "vous": "allez présenter",
+     "ils": "vont présenter"
+    }
+   },
+   "pp": "présenté",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.laisser",
+   "inf": "laisser",
+   "vi": "để lại; để cho",
+   "examples": {
+    "present": {
+     "fr": "Flyrock vous laisse une minute.",
+     "vi": "Flyrock để cho bạn một phút."
+    },
+    "futur_proche": {
+     "fr": "Je vais laisser un message.",
+     "vi": "Tôi sẽ để lại tin nhắn."
+    },
+    "passe_compose": {
+     "fr": "Tu as laissé tes clés ici.",
+     "vi": "Bạn đã để quên chìa khóa ở đây."
+    },
+    "imparfait": {
+     "fr": "Elle laissait la porte ouverte.",
+     "vi": "Cô ấy hay để cửa mở."
+    },
+    "futur_simple": {
+     "fr": "Vous laisserez votre numéro.",
+     "vi": "Bạn sẽ để lại số điện thoại."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "laisse",
+     "tu": "laisses",
+     "il": "laisse",
+     "nous": "laissons",
+     "vous": "laissez",
+     "ils": "laissent"
+    },
+    "passe_compose": {
+     "je": "ai laissé",
+     "tu": "as laissé",
+     "il": "a laissé",
+     "nous": "avons laissé",
+     "vous": "avez laissé",
+     "ils": "ont laissé"
+    },
+    "imparfait": {
+     "je": "laissais",
+     "tu": "laissais",
+     "il": "laissait",
+     "nous": "laissions",
+     "vous": "laissiez",
+     "ils": "laissaient"
+    },
+    "futur_simple": {
+     "je": "laisserai",
+     "tu": "laisseras",
+     "il": "laissera",
+     "nous": "laisserons",
+     "vous": "laisserez",
+     "ils": "laisseront"
+    },
+    "futur_proche": {
+     "je": "vais laisser",
+     "tu": "vas laisser",
+     "il": "va laisser",
+     "nous": "allons laisser",
+     "vous": "allez laisser",
+     "ils": "vont laisser"
+    }
+   },
+   "pp": "laissé",
+   "aux": "avoir"
+  }
+ ]
+}

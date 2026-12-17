@@ -1,0 +1,1709 @@
+{
+ "lesson": {
+  "id": "a2.lesson.5",
+  "tag": "Leçon 5 (Taxi 2!)",
+  "title_vi": "Leçon 5 (Taxi 2!): Người Paris, bạn là ai?",
+  "title_fr": "Leçon 5 : Parisiens, qui êtes-vous ?",
+  "minutes": 75,
+  "summary": "Unité 2 *La vie des autres*. Tạp chí **Tapage** vẽ chân dung ba người ở khu **Belleville** (Paris): bà **Gigi** đã nghỉ hưu, anh thợ máy **Farès**, chị **Armelle** đang thất nghiệp. Học cách **giới thiệu một người** (gốc gác, công việc, thu nhập, nơi ở), nối hai câu bằng **đại từ quan hệ qui / que**, và tránh lặp từ bằng **đại từ chỉ định celui-ci, celle-ci**.",
+  "goals": [
+   "Đọc và hiểu một bài chân dung ngắn: tuổi, nơi sinh, nơi ở, nghề, thu nhập, sở thích",
+   "Hỏi để viết chân dung: **Où êtes-vous né(e) ? Combien gagnez-vous par mois ? Qu'est-ce que vous faites dans la vie ?**",
+   "Nối hai câu bằng **qui** (chủ ngữ) và **que / qu'** (bổ ngữ trực tiếp): **Elle a un fils qui vit à Strasbourg. C'est un pays que je ne connais pas.**",
+   "Dùng **celui-ci, celle-ci, ceux-ci, celles-ci** để khỏi lặp danh từ",
+   "Phân biệt khi nghe **qui l'** và **qu'il**, **qu'il** và **qu'elle**"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen với bài học",
+    "say": [
+     "**Unité 2** tên là *La vie des autres* (cuộc sống của người khác). Mở đầu là **Leçon 5**: tạp chí *Tapage* giới thiệu ba người dân khu **Belleville**, quận 20 của Paris, một khu bình dân, nhiều người nhập cư.",
+     "Bạn sẽ đọc bài báo, nghe một cuộc phỏng vấn, rồi học cách **nối hai câu thành một** bằng **qui** và **que**. Việc nhỏ đầu tiên: đọc to **Gigi est une femme qui aime parler aux autres.** (Gigi là người thích trò chuyện với người khác.)"
+    ],
+    "checklist": [
+     "Mình biết bài này về chân dung ba người ở Belleville"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: gốc gác, công việc, tiền bạc",
+    "say": [
+     "Từ của bài báo và bài nghe. **Être à la retraite** = đã nghỉ hưu; **la retraite** cũng là lương hưu (600 € de retraite). **Être au chômage** = đang thất nghiệp. **Gagner / toucher … € par mois** = kiếm được, lĩnh được … mỗi tháng.",
+     "**Le loyer** là tiền thuê nhà, còn **louer** là thuê. **Un arrondissement** là một quận của Paris (Paris có 20 quận, Belleville ở quận 20). **Ça me va** = vậy là được với tôi, tôi thấy ổn.",
+     "Mẹo: che cột nghĩa, nhìn từ tiếng Pháp rồi tự nói nghĩa, sau đó bấm **Nghe** để nghe giọng đọc."
+    ],
+    "words": [
+     {
+      "fr": "un quartier",
+      "vi": "khu phố"
+     },
+     {
+      "fr": "un habitant / une habitante",
+      "vi": "cư dân, người sống ở đó"
+     },
+     {
+      "fr": "un arrondissement",
+      "vi": "quận (ở Paris, Lyon, Marseille)",
+      "note": "le 20e arrondissement = quận 20"
+     },
+     {
+      "fr": "une femme de ménage",
+      "vi": "người giúp việc, lao công"
+     },
+     {
+      "fr": "être à la retraite",
+      "vi": "đã nghỉ hưu"
+     },
+     {
+      "fr": "la retraite",
+      "vi": "sự nghỉ hưu; lương hưu"
+     },
+     {
+      "fr": "un mécanicien / une mécanicienne",
+      "vi": "thợ máy, thợ sửa xe"
+     },
+     {
+      "fr": "un garage",
+      "vi": "xưởng sửa xe"
+     },
+     {
+      "fr": "être au chômage",
+      "vi": "thất nghiệp"
+     },
+     {
+      "fr": "chercher du travail",
+      "vi": "tìm việc"
+     },
+     {
+      "fr": "un diplôme",
+      "vi": "bằng cấp"
+     },
+     {
+      "fr": "gagner / toucher 795 € par mois",
+      "vi": "kiếm được, lĩnh 795 € mỗi tháng"
+     },
+     {
+      "fr": "le loyer",
+      "vi": "tiền thuê nhà"
+     },
+     {
+      "fr": "un studio",
+      "vi": "căn hộ một phòng"
+     },
+     {
+      "fr": "divorcé(e)",
+      "vi": "đã ly hôn"
+     },
+     {
+      "fr": "célibataire",
+      "vi": "độc thân"
+     },
+     {
+      "fr": "une chienne",
+      "vi": "con chó cái",
+      "note": "un chien → une chienne"
+     },
+     {
+      "fr": "les cheveux gris",
+      "vi": "tóc bạc"
+     },
+     {
+      "fr": "après la guerre",
+      "vi": "sau chiến tranh"
+     },
+     {
+      "fr": "quitter (un pays)",
+      "vi": "rời bỏ (một nước)"
+     },
+     {
+      "fr": "une moto",
+      "vi": "xe máy (mô tô)"
+     },
+     {
+      "fr": "une passion",
+      "vi": "niềm đam mê"
+     },
+     {
+      "fr": "mon plaisir, c'est de…",
+      "vi": "niềm vui của tôi là…"
+     },
+     {
+      "fr": "Ça ne coûte pas cher.",
+      "vi": "Cái đó không tốn kém."
+     },
+     {
+      "fr": "Ça me va.",
+      "vi": "Vậy là ổn với tôi."
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Đọc: bài báo của Tapage",
+    "say": [
+     "Đọc ba chân dung bên dưới, mỗi đoạn kèm bản dịch. Khi đọc, gạch chân trong đầu bốn thông tin: **tuổi, nơi sinh, nơi ở, tiền mỗi tháng**.",
+     "Để ý các câu có **qui** và **que**: *une petite femme aux cheveux gris* **qui** *parle à ses amis*, *795 € par mois* **qu'**elle *utilise*… Đó là ngữ pháp chính của bài."
+    ],
+    "lines": [
+     {
+      "who": "Tapage",
+      "fr": "Après Montmartre, Tapage propose ce mois-ci le portrait de trois habitants d'un autre quartier de Paris : Belleville.",
+      "vi": "Sau Montmartre, tháng này Tapage giới thiệu chân dung ba cư dân của một khu khác ở Paris: Belleville."
+     },
+     {
+      "who": "Gigi",
+      "fr": "Boulevard de Belleville, vous verrez certainement une petite femme aux cheveux gris qui parle à ses amis ou à sa chienne, Capucine. Dans le quartier, tout le monde l'appelle Gigi.",
+      "vi": "Trên đại lộ Belleville, chắc chắn bạn sẽ thấy một bà nhỏ người, tóc bạc, đang nói chuyện với bạn bè hoặc với con chó cái của bà, Capucine. Trong khu, ai cũng gọi bà là Gigi."
+     },
+     {
+      "who": "Gigi",
+      "fr": "Née en Italie en 1927, cette femme de ménage à la retraite est arrivée à Belleville après la guerre. Elle a un fils qui vit maintenant à Strasbourg.",
+      "vi": "Sinh ở Ý năm 1927, bà giúp việc đã nghỉ hưu này đến Belleville sau chiến tranh. Bà có một người con trai hiện sống ở Strasbourg."
+     },
+     {
+      "who": "Gigi",
+      "fr": "Avec 600 € de retraite par mois, Gigi habite aujourd'hui dans un petit studio de 25 m², rue du Pressoir. « Ce n'est pas très grand, mais ça me va. »",
+      "vi": "Với 600 € lương hưu mỗi tháng, ngày nay Gigi sống trong một căn hộ một phòng nhỏ 25 m², phố Pressoir. « Không rộng lắm, nhưng vậy là đủ với tôi. »"
+     },
+     {
+      "who": "Farès",
+      "fr": "En 1962, les parents de Farès ont quitté Alger et sont arrivés dans le 20e arrondissement de Paris. C'est dans ce quartier que celui-ci est né et qu'il habite avec ses parents et ses sœurs, Monia et Zhora.",
+      "vi": "Năm 1962, bố mẹ Farès rời Alger (thủ đô Algérie) và đến quận 20 của Paris. Chính ở khu này anh ấy đã sinh ra và đang sống cùng bố mẹ và hai chị em gái, Monia và Zhora."
+     },
+     {
+      "who": "Farès",
+      "fr": "À 25 ans, Farès est mécanicien dans un garage, rue de Ménilmontant. Avec 1 038 € par mois, il ne peut pas encore avoir son appartement ou acheter une moto, sa passion.",
+      "vi": "25 tuổi, Farès là thợ máy trong một xưởng sửa xe ở phố Ménilmontant. Với 1 038 € mỗi tháng, anh chưa thể có căn hộ riêng hay mua xe mô tô, niềm đam mê của anh."
+     },
+     {
+      "who": "Armelle",
+      "fr": "Aujourd'hui, cette mère de deux garçons de 15 et 17 ans, divorcée, cherche du travail. « J'ai 45 ans et pas de diplôme, qu'est-ce que je peux faire ! »",
+      "vi": "Hiện nay, người mẹ của hai cậu con trai 15 và 17 tuổi này, đã ly hôn, đang tìm việc. « Tôi 45 tuổi và không có bằng cấp, tôi làm được gì chứ! »"
+     },
+     {
+      "who": "Armelle",
+      "fr": "Au chômage, elle gagne 795 € par mois qu'elle utilise d'abord pour payer le loyer de son appartement et ensuite pour ses fils, Michaël et Kévin.",
+      "vi": "Đang thất nghiệp, chị lĩnh 795 € mỗi tháng, số tiền chị dùng trước hết để trả tiền thuê căn hộ, sau đó cho hai con trai, Michaël và Kévin."
+     },
+     {
+      "who": "Armelle",
+      "fr": "Et pour elle ? « Vous savez, mon plaisir, c'est de rester chez moi, tranquille. Ça ne coûte pas cher, ça ! »",
+      "vi": "Còn cho bản thân chị? « Anh biết đấy, niềm vui của tôi là ở nhà, yên tĩnh. Cái đó thì không tốn tiền! »"
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: phỏng vấn người thứ ba",
+    "say": [
+     "**Bài 3** của sách: nghe và nói ai đang được phỏng vấn, Gina (Gigi), Farès hay Armelle? Đáp án: **c, Armelle** (45 tuổi, thất nghiệp, hai con trai).",
+     "**Bài 4**: nghe lại và tìm những thông tin đã có trong bài báo: thất nghiệp, 45 tuổi không bằng cấp, 795 € mỗi tháng, tiền thuê nhà và hai con, Michaël 17 tuổi và Kevin 15 tuổi, niềm vui là ở nhà yên tĩnh.",
+     "Thông tin **mới** chỉ có trong bài nghe: chị **sinh ở Bretagne**, hay về đó nhưng không muốn sống ở đó; hai con trai muốn đi xem phim, đi cà phê với bạn nên cần tiền."
+    ],
+    "audios": [
+     {
+      "label": "Phỏng vấn Armelle",
+      "audio": "a2/l05/c1-15.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Nhà báo",
+      "fr": "Alors, qu'est-ce que vous faites dans la vie ?",
+      "vi": "Vậy chị làm nghề gì?"
+     },
+     {
+      "who": "Armelle",
+      "fr": "Ben, en ce moment, je suis au chômage. Alors, je cherche quelque chose. Mais vous savez, j'ai 45 ans et pas de diplôme, qu'est-ce que je peux faire !",
+      "vi": "Ờ, lúc này tôi đang thất nghiệp. Nên tôi đang tìm việc. Nhưng anh biết đấy, tôi 45 tuổi và không có bằng cấp, tôi làm được gì chứ!"
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Vous avez combien par mois, pour vivre ?",
+      "vi": "Mỗi tháng chị có bao nhiêu để sống?"
+     },
+     {
+      "who": "Armelle",
+      "fr": "795 €. Mais avec le loyer de l'appartement et mes deux fils qui sont à l'école, c'est pas facile !",
+      "vi": "795 €. Nhưng với tiền thuê căn hộ và hai đứa con trai còn đi học, không dễ đâu!"
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Ouais, ils ont quel âge ?",
+      "vi": "Vâng, hai cháu bao nhiêu tuổi?"
+     },
+     {
+      "who": "Armelle",
+      "fr": "Michaël a 17 ans et Kevin, 15 ans. Alors à cet âge-là, on veut aller au cinéma ou au café avec les copains. Et pour ça, il faut de l'argent !",
+      "vi": "Michaël 17 tuổi, còn Kevin 15. Ở tuổi đó, tụi nó muốn đi xem phim hay đi cà phê với bạn. Mà muốn vậy thì phải có tiền!"
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Bon et vous ? Vous avez des activités ?",
+      "vi": "Thế còn chị? Chị có hoạt động gì không?"
+     },
+     {
+      "who": "Armelle",
+      "fr": "Oh moi, vous savez, mon plaisir, c'est de rester chez moi, tranquille. Ça ne coûte pas cher, ça !",
+      "vi": "Ôi tôi ấy à, anh biết đấy, niềm vui của tôi là ở nhà, yên tĩnh. Cái đó thì không tốn tiền!"
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Vous avez toujours habité à Belleville ?",
+      "vi": "Chị luôn sống ở Belleville à?"
+     },
+     {
+      "who": "Armelle",
+      "fr": "Non, je suis née en Bretagne. J'y retourne souvent mais je ne voudrais pas vivre là-bas.",
+      "vi": "Không, tôi sinh ở Bretagne. Tôi hay về đó nhưng tôi không muốn sống ở đó."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Mẫu: tám câu hỏi để vẽ chân dung",
+    "say": [
+     "**Bài 1 và 2** của sách: nhà báo đã hỏi ba người tám câu. Từ các câu trả lời, tìm lại câu hỏi, rồi điền bảng. Đây là đáp án của sách giáo viên, dùng được ngay khi bạn phỏng vấn ai đó.",
+     "Mẹo: câu hỏi **trang trọng** (đảo chủ ngữ, nói vous) như *Où êtes-vous né(e) ?* dùng với người lạ; với bạn bè nói *Tu es né(e) où ?*"
+    ],
+    "table": {
+     "head": [
+      "Câu hỏi",
+      "Gigi",
+      "Farès",
+      "Armelle"
+     ],
+     "rows": [
+      [
+       "a Vous vous appelez comment ?",
+       "Gina (Gigi)",
+       "Farès",
+       "Armelle"
+      ],
+      [
+       "b Vous avez quel âge ?",
+       "82 ans (năm 2009)",
+       "25 ans",
+       "45 ans"
+      ],
+      [
+       "c Où êtes-vous né(e) ?",
+       "en Italie",
+       "à Paris",
+       "en Bretagne"
+      ],
+      [
+       "d Où habitez-vous ? Et avec qui ?",
+       "dans un studio, seule",
+       "avec ses parents et ses sœurs",
+       "dans un petit appartement, avec ses fils"
+      ],
+      [
+       "e Vous êtes marié(e), célibataire… ?",
+       "không rõ",
+       "célibataire",
+       "divorcée"
+      ],
+      [
+       "f Combien gagnez-vous par mois ?",
+       "600 €",
+       "1 038 €",
+       "795 €"
+      ],
+      [
+       "g Qu'aimez-vous faire dans la vie ?",
+       "parler avec les autres",
+       "la moto",
+       "rester chez elle, tranquille"
+      ],
+      [
+       "h Qu'est-ce que vous faites dans la vie ?",
+       "à la retraite",
+       "mécanicien",
+       "au chômage"
+      ]
+     ]
+    },
+    "examples": [
+     {
+      "fr": "Où êtes-vous née ? — Je suis née en Italie.",
+      "vi": "Bà sinh ở đâu? — Tôi sinh ở Ý."
+     },
+     {
+      "fr": "Combien gagnez-vous par mois ? — 1 038 €.",
+      "vi": "Mỗi tháng anh kiếm được bao nhiêu? — 1 038 €."
+     },
+     {
+      "fr": "Qu'est-ce que vous faites dans la vie ? — Je suis mécanicien.",
+      "vi": "Anh làm nghề gì? — Tôi là thợ máy."
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "title": "Ngữ pháp: đại từ quan hệ qui và que",
+    "say": [
+     "**Bài 2 (Gina, Farès ou Armelle ?)** của sách: *a* là Armelle, *b* là Gigi, *c* là Farès. Ba câu đó cho thấy quy tắc: **qui** thay cho danh từ và làm **chủ ngữ** của động từ sau nó; **que / qu'** thay cho danh từ và làm **bổ ngữ trực tiếp**.",
+     "Mở chủ đề để xem cách tìm nhanh: sau **qui** là **động từ**; sau **que** là **một chủ ngữ** (je, il, Farès…)."
+    ],
+    "grammar": "a2.grammar.quique"
+   },
+   {
+    "id": "s6",
+    "title": "Luyện tập: qui hay que",
+    "practice": {
+     "grammar": "a2.grammar.quique"
+    },
+    "say": [
+     "Xem hai ví dụ mẫu rồi làm. Nhìn từ ngay sau chỗ trống: động từ thì **qui**, chủ ngữ thì **que** (trước nguyên âm thành **qu'**)."
+    ]
+   },
+   {
+    "id": "s7",
+    "title": "Ngữ pháp: đại từ chỉ định celui-ci, celle-ci",
+    "say": [
+     "**Bài 3** của sách: tìm mọi từ chỉ Farès trong bài báo. Đáp án: **celui-ci** (est né), il (habite), **ses** (parents, sœurs), il (ne peut pas), **son** (appartement), **sa** (passion). Với Armelle: **cette mère**, elle, son, ses, elle, mon, chez moi.",
+     "**Celui-ci** thay cho một danh từ giống đực số ít đã nói trước đó, để khỏi lặp lại. Mở chủ đề để xem đủ bốn dạng và cách chọn giữa hai vật: *celle-ci ou celle-là ?*"
+    ],
+    "grammar": "a2.grammar.celuici"
+   },
+   {
+    "id": "s8",
+    "title": "Luyện tập: celui-ci, celle-ci, ceux-ci, celles-ci",
+    "practice": {
+     "grammar": "a2.grammar.celuici"
+    },
+    "say": [
+     "Xem hai ví dụ mẫu rồi làm. Nhìn danh từ được thay: giống đực hay giống cái, số ít hay số nhiều."
+    ]
+   },
+   {
+    "id": "s9",
+    "title": "Bài 3 của sách: Ils sont tous dans le même quartier",
+    "say": [
+     "Nối hai câu thành một bằng **qui, que** hoặc **qu'**. Ví dụ: *Ils ont un fils. Il habite rue Ramponeau.* → **Ils ont un fils qui habite rue Ramponeau.**",
+     "Cách làm: tìm danh từ có mặt ở cả hai câu, bỏ nó ở câu thứ hai, thay bằng qui (nếu nó là chủ ngữ) hoặc que (nếu nó là bổ ngữ). Đại từ **les, l', le** ở câu thứ hai cũng biến mất."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.5",
+     "set": "b3"
+    }
+   },
+   {
+    "id": "s10",
+    "title": "Bài 4 của sách: Reportage à Belleville",
+    "say": [
+     "Điền đoạn văn của nhà báo bằng các từ: **ce lieu, un lieu qui, celui-ci, ses** (3 lần), **sa, là, le, l'**. Đáp án của sách theo thứ tự: celui-ci, sa, ses, ses, ses, Ce lieu, l', le, un lieu qui, là.",
+     "Đoạn văn đầy đủ: *J'aime tous les quartiers de Paris, mais je préfère* **celui-ci**. *Il faut découvrir* **sa** *vie de quartier,* **ses** *magasins,* **ses** *habitants de différents pays et* **ses** *restaurants !* **Ce lieu**, *on* **l'**adore *ou on* **le** *déteste mais c'est* **un lieu qui** *est intéressant. Je trouve aussi que les gens qui vivent* **là** *sont sympas.*"
+    ],
+    "practice": {
+     "lesson": "a2.lesson.5",
+     "set": "b4"
+    }
+   },
+   {
+    "id": "s11",
+    "title": "Nói và viết: Présentations",
+    "say": [
+     "**Bài 5**: như bài báo của Tapage, bạn viết chân dung hai người trong lớp (hoặc trong gia đình) cho tờ báo của trường. Dùng tám câu hỏi ở bước Mẫu để phỏng vấn, rồi viết 5 đến 6 câu cho mỗi người.",
+     "Trong mỗi chân dung, cố dùng ít nhất một câu với **qui**, một câu với **que** và một lần **celui-ci / celle-ci**. Đoạn mẫu bên dưới là gợi ý của app."
+    ],
+    "lines": [
+     {
+      "who": "Mẫu",
+      "fr": "Minh a 30 ans. Il est né à Huế, une ville qu'il adore, mais il habite à Hanoï depuis dix ans.",
+      "vi": "Minh 30 tuổi. Anh sinh ở Huế, thành phố anh rất yêu, nhưng anh sống ở Hà Nội đã mười năm."
+     },
+     {
+      "who": "Mẫu",
+      "fr": "Il est infirmier dans un hôpital qui se trouve près du lac. Il gagne 900 € par mois.",
+      "vi": "Anh là điều dưỡng ở một bệnh viện nằm gần hồ. Anh kiếm 900 € mỗi tháng."
+     },
+     {
+      "who": "Mẫu",
+      "fr": "Il a une sœur qui est étudiante. Celle-ci habite avec lui dans un petit appartement.",
+      "vi": "Anh có một em gái là sinh viên. Cô ấy sống cùng anh trong một căn hộ nhỏ."
+     },
+     {
+      "who": "Mẫu",
+      "fr": "Sa passion, c'est la photo : les photos qu'il prend sont magnifiques !",
+      "vi": "Niềm đam mê của anh là chụp ảnh: những bức ảnh anh chụp thật tuyệt!"
+     }
+    ],
+    "checklist": [
+     "Mình hỏi được tám câu để làm chân dung",
+     "Mình viết được hai chân dung, có qui, que và celui-ci"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Nghe: Prononcez, qui l' hay qu'il, qu'il hay qu'elle",
+    "say": [
+     "**Bài 1**: nghe và chọn câu bạn nghe được. Đáp án của sách: **a** C'est son fils **qui l'attend**. **b** Le studio **qu'il** achète est là. **c** C'est sa fille **qu'elle** aime. **d** Voilà l'argent **qu'elle** gagne. **e** C'est le taxi **qu'il** appelle.",
+     "Chỗ khó là âm [i] của **qu'il** [kil] và âm [ε] của **qu'elle** [kεl]: miệng hé dẹt cho [i], mở rộng hơn cho [ε].",
+     "**Bài 2**: *C'est son fils qui l'attend* và *C'est son fils qu'il attend* đọc **giống hệt nhau** [kilatɑ̃]. Chỉ ngữ cảnh mới cho biết nghĩa: con trai đang đợi người đó, hay người đó đang đợi con trai.",
+     "**Bài 3**: đọc to năm câu của bài 1."
+    ],
+    "audios": [
+     {
+      "label": "Bài 1: chọn câu nghe được",
+      "audio": "a2/l05/c1-16.mp3"
+     },
+     {
+      "label": "Bài 2: giống hay khác?",
+      "audio": "a2/l05/c1-17.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "a",
+      "fr": "C'est son fils qui l'attend.",
+      "vi": "Chính con trai cô ấy đang đợi cô ấy."
+     },
+     {
+      "who": "b",
+      "fr": "Le studio qu'il achète est là.",
+      "vi": "Căn hộ một phòng anh ấy mua ở đó."
+     },
+     {
+      "who": "c",
+      "fr": "C'est sa fille qu'elle aime.",
+      "vi": "Chính con gái mà bà ấy yêu thương."
+     },
+     {
+      "who": "d",
+      "fr": "Voilà l'argent qu'elle gagne.",
+      "vi": "Đây là số tiền cô ấy kiếm được."
+     },
+     {
+      "who": "e",
+      "fr": "C'est le taxi qu'il appelle.",
+      "vi": "Đó là chiếc taxi anh ấy gọi."
+     }
+    ]
+   },
+   {
+    "id": "s12",
+    "title": "Tổng kết",
+    "say": [
+     "Bạn đã học: đọc và viết chân dung một người, tám câu hỏi về gốc gác, nghề và thu nhập, **qui / que / qu'** để nối câu, **celui-ci, celle-ci, ceux-ci, celles-ci** để khỏi lặp từ, phân biệt [kil] và [kεl] khi nghe.",
+     "Bấm **Bắt đầu tự luyện** ở trang tổng quan của bài để kiểm tra lại."
+    ],
+    "checklist": [
+     "Mình kể được Gigi, Farès, Armelle là ai",
+     "Mình biết khi nào dùng qui, khi nào dùng que",
+     "Mình nối được hai câu thành một",
+     "Mình dùng được celui-ci, celle-ci, ceux-ci, celles-ci",
+     "Mình nghe phân biệt được qu'il và qu'elle"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.quique",
+   "title_vi": "Đại từ quan hệ qui và que: nối hai câu thành một",
+   "title_fr": "Les pronoms relatifs qui et que",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Dùng để làm gì?",
+     "p": [
+      "**Qui** và **que** nối hai câu có chung một danh từ, để khỏi lặp danh từ đó. Danh từ có thể là **người hoặc vật**.",
+      "*Elle a un fils. Il vit à Strasbourg.* → **Elle a un fils qui vit à Strasbourg.** (Bà có một người con trai sống ở Strasbourg.)",
+      ":idea: Tiếng Việt thường dịch là **mà, là người, là cái**, hoặc bỏ hẳn: *người con trai (mà) sống ở Strasbourg*."
+     ]
+    },
+    {
+     "h": "2. Qui: thay cho chủ ngữ",
+     "p": [
+      "**Qui** làm **chủ ngữ** của động từ đứng sau nó. Vì vậy ngay sau **qui** thường là **động từ** (hoặc ne, đại từ bổ ngữ: *qui ne parle pas, qui l'attend*).",
+      "**Qui** {đỏ:không bao giờ rút gọn}: *un ami* **qui** *habite…*, *une ville* **qui** *est belle*. Không viết *qu'habite*."
+     ],
+     "examples": [
+      {
+       "fr": "C'est une personne qui aime parler aux autres.",
+       "vi": "Đó là một người thích nói chuyện với người khác."
+      },
+      {
+       "fr": "J'ai une voisine qui a une chienne.",
+       "vi": "Tôi có một bà hàng xóm nuôi một con chó cái."
+      },
+      {
+       "fr": "C'est un quartier qui est très vivant.",
+       "vi": "Đó là một khu phố rất sôi động."
+      }
+     ]
+    },
+    {
+     "h": "3. Que: thay cho bổ ngữ trực tiếp",
+     "p": [
+      "**Que** làm **bổ ngữ trực tiếp** (cái/người mà ai đó làm gì): ngay sau **que** là **một chủ ngữ** (je, tu, il, elle, on, nous, Farès, mes parents…).",
+      "*L'Algérie est un pays. Je ne connais pas ce pays.* → **L'Algérie est un pays que je ne connais pas.**",
+      "Trước nguyên âm hoặc h câm, **que** thành **qu'**: *un fils* **qu'elle** *adore*, *l'argent* **qu'il** *gagne*, *un pays* **qu'on** *aime*."
+     ],
+     "examples": [
+      {
+       "fr": "Le pays que ses parents ont quitté est au nord de l'Afrique.",
+       "vi": "Đất nước mà bố mẹ anh ấy đã rời bỏ ở phía bắc châu Phi."
+      },
+      {
+       "fr": "L'argent qu'elle gagne, elle l'utilise pour son loyer.",
+       "vi": "Số tiền chị kiếm được, chị dùng để trả tiền thuê nhà."
+      },
+      {
+       "fr": "C'est un film que j'adore.",
+       "vi": "Đó là một bộ phim tôi rất thích."
+      }
+     ]
+    },
+    {
+     "h": "4. Cách chọn nhanh",
+     "table": {
+      "head": [
+       "Từ ngay sau chỗ trống",
+       "Chọn",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "động từ (vit, est, habite…)",
+        "qui",
+        "un fils **qui vit** à Strasbourg"
+       ],
+       [
+        "ne / me / te / le / la / l' / les + động từ",
+        "qui",
+        "un fils **qui l'attend**"
+       ],
+       [
+        "chủ ngữ (je, il, elle, on, Farès…)",
+        "que",
+        "un pays **que je** connais"
+       ],
+       [
+        "chủ ngữ bắt đầu bằng nguyên âm",
+        "qu'",
+        "un fils **qu'elle** adore"
+       ]
+      ]
+     },
+     "p": [
+      ":warn: Đừng dịch theo tiếng Việt *người mà / cái mà*: cả qui và que đều có thể dịch là *mà*. Hãy nhìn chức năng: danh từ đó **làm** hành động (qui) hay **chịu** hành động (que)?"
+     ]
+    },
+    {
+     "h": "5. Câu phủ định, câu ở passé composé",
+     "p": [
+      "Phủ định nằm ở vế sau, quanh động từ của vế đó: *un pays* **que je ne connais pas**, *une personne* **qui ne parle pas** *français*.",
+      "Với passé composé, **que** đứng trước cả trợ động từ: *la maison* **que mon frère a louée**. (Ở A2 bạn chỉ cần biết thứ tự; quy tắc hợp giống quá khứ phân từ sau que sẽ học sau.)"
+     ],
+     "examples": [
+      {
+       "fr": "C'est une ville que je n'aime pas beaucoup.",
+       "vi": "Đó là một thành phố tôi không thích lắm."
+      },
+      {
+       "fr": "J'ai un ami qui n'a pas de voiture.",
+       "vi": "Tôi có một người bạn không có xe hơi."
+      }
+     ]
+    },
+    {
+     "h": "6. Nhấn mạnh với c'est… qui / c'est… que",
+     "p": [
+      "**C'est … qui** nhấn mạnh người làm: **C'est Farès qui** *répare ma moto.* (Chính Farès sửa xe máy của tôi.)",
+      "**C'est … que** nhấn mạnh người/vật chịu hành động hoặc nơi chốn: **C'est dans ce quartier que** *Farès est né.* (Chính ở khu này Farès đã sinh ra.)"
+     ],
+     "examples": [
+      {
+       "fr": "C'est sa fille qu'elle aime.",
+       "vi": "Chính con gái mà bà ấy thương."
+      },
+      {
+       "fr": "C'est son fils qui l'attend.",
+       "vi": "Chính con trai đang đợi cô ấy."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2.grammar.celuici",
+   "title_vi": "Đại từ chỉ định celui-ci, celle-ci, ceux-ci, celles-ci",
+   "title_fr": "Les pronoms démonstratifs (1)",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Dùng để làm gì?",
+     "p": [
+      "**Celui-ci** thay cho một danh từ **đã nói trước đó**, để khỏi lặp lại: *Elle habite dans un studio mais* **celui-ci** *n'est pas très grand.* (**celui-ci** = ce studio).",
+      "Nó hợp **giống và số** với danh từ được thay."
+     ],
+     "table": {
+      "head": [
+       "",
+       "Số ít",
+       "Số nhiều"
+      ],
+      "rows": [
+       [
+        "Giống đực",
+        "celui-ci",
+        "ceux-ci"
+       ],
+       [
+        "Giống cái",
+        "celle-ci",
+        "celles-ci"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "2. Bốn dạng",
+     "p": [
+      "**celui-ci** [səlɥisi] thay cho le studio, le quartier, le garçon…",
+      "**celle-ci** [sεlsi] thay cho la rue, la maison, la femme…",
+      "**ceux-ci** [søsi] thay cho les parents, les magasins…",
+      "**celles-ci** [sεlsi] thay cho les sœurs, les chaussures… (đọc giống celle-ci)."
+     ],
+     "examples": [
+      {
+       "fr": "Les parents de Farès sont arrivés à Paris en 1962. Celui-ci est né dans le 20e.",
+       "vi": "Bố mẹ Farès đến Paris năm 1962. Anh ấy (Farès) sinh ở quận 20."
+      },
+      {
+       "fr": "Il a deux sœurs ; celles-ci habitent avec lui.",
+       "vi": "Anh có hai chị em gái; họ sống cùng anh."
+      }
+     ]
+    },
+    {
+     "h": "3. Celui-ci hay celui-là: chọn giữa hai thứ",
+     "p": [
+      "Khi đứng trước mặt hai vật hoặc hai người, **-ci** chỉ cái gần, **-là** chỉ cái xa hơn (hoặc chỉ cái kia): *On va à quelle boulangerie ?* **Celle-ci ou celle-là ?**",
+      "Khi nói thân mật, người Pháp hay dùng **celui-là** cho cả cái gần: *Je prends celui-là.* (Tôi lấy cái này.)"
+     ],
+     "examples": [
+      {
+       "fr": "Quel pull tu préfères ? Celui-ci ou celui-là ?",
+       "vi": "Bạn thích áo len nào? Cái này hay cái kia?"
+      },
+      {
+       "fr": "Ces chaussures sont jolies, mais celles-là sont moins chères.",
+       "vi": "Đôi giày này đẹp, nhưng đôi kia rẻ hơn."
+      }
+     ]
+    },
+    {
+     "h": "4. Phân biệt với tính từ chỉ định",
+     "p": [
+      "**ce, cet, cette, ces** (Taxi 1!) luôn đi **kèm danh từ**: *ce quartier, cette femme*.",
+      "**celui-ci, celle-ci…** đứng **một mình**, thay cho danh từ: *Je préfère* **celui-ci**. {đỏ:Không nói} *Je préfère ce.*",
+      ":warn: Không viết *celui-ci quartier*. Hoặc **ce quartier**, hoặc **celui-ci** một mình."
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.quique.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.quique",
+   "demo": true,
+   "prompt_vi": "Điền qui hoặc que: Elle a un fils … vit à Strasbourg.",
+   "answers": [
+    "qui"
+   ],
+   "explain": "Sau chỗ trống là động từ **vit**, nên cần chủ ngữ: **qui**. Le fils vit à Strasbourg."
+  },
+  {
+   "id": "a2.ex.quique.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.quique",
+   "demo": true,
+   "prompt_vi": "Điền qui, que hoặc qu': C'est un fils … elle adore.",
+   "answers": [
+    "qu'"
+   ],
+   "explain": "Sau chỗ trống là chủ ngữ **elle**, nên dùng que; trước nguyên âm rút gọn thành **qu'**: un fils qu'elle adore."
+  },
+  {
+   "id": "a2.ex.quique.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.quique",
+   "prompt_vi": "Điền qui, que hoặc qu': Gigi est une femme … aime parler.",
+   "answers": [
+    "qui"
+   ],
+   "wrong": {
+    "que": {
+     "kind": "grammar",
+     "why": "Sau chỗ trống là động từ aime, chưa có chủ ngữ. Gigi là người thích nói chuyện, nên dùng qui."
+    }
+   },
+   "explain": "**qui** + động từ: une femme qui aime parler."
+  },
+  {
+   "id": "a2.ex.quique.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.quique",
+   "prompt_vi": "Điền qui, que hoặc qu': C'est un pays … je ne connais pas.",
+   "answers": [
+    "que"
+   ],
+   "wrong": {
+    "qui": {
+     "kind": "grammar",
+     "why": "Sau chỗ trống đã có chủ ngữ je. Pays là bổ ngữ (je ne connais pas ce pays) nên dùng que."
+    }
+   },
+   "explain": "**que** + chủ ngữ: un pays que je ne connais pas."
+  },
+  {
+   "id": "a2.ex.quique.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.quique",
+   "prompt_vi": "Điền qui, que hoặc qu': Voilà l'argent … il gagne.",
+   "answers": [
+    "qu'"
+   ],
+   "wrong": {
+    "que": {
+     "kind": "spelling",
+     "why": "Đúng là que, nhưng trước il (nguyên âm) phải rút gọn: qu'il."
+    },
+    "qui": {
+     "kind": "grammar",
+     "why": "Sau chỗ trống là chủ ngữ il, nên cần que (rút gọn thành qu')."
+    }
+   },
+   "explain": "l'argent **qu'il** gagne: que + il = qu'il."
+  },
+  {
+   "id": "a2.ex.quique.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.quique",
+   "prompt_vi": "Điền qui, que hoặc qu': J'ai un ami … habite à Belleville.",
+   "answers": [
+    "qui"
+   ],
+   "wrong": {
+    "qu'": {
+     "kind": "grammar",
+     "why": "Qui không bao giờ rút gọn. Sau chỗ trống là động từ habite nên dùng qui."
+    }
+   },
+   "explain": "un ami **qui** habite…: qui giữ nguyên trước nguyên âm."
+  },
+  {
+   "id": "a2.ex.quique.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.quique",
+   "prompt_vi": "Điền qui, que hoặc qu': C'est son fils … l'attend.",
+   "answers": [
+    "qui"
+   ],
+   "wrong": {
+    "qu'": {
+     "kind": "grammar",
+     "why": "l' là đại từ bổ ngữ, không phải chủ ngữ. Người đợi là con trai, nên dùng qui: qui l'attend."
+    }
+   },
+   "explain": "Sau qui có thể là đại từ bổ ngữ rồi mới tới động từ: qui **l'**attend."
+  },
+  {
+   "id": "a2.ex.quique.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.quique",
+   "prompt_vi": "Nối thành một câu: J'ai une voisine. Elle a une chienne.",
+   "answers": [
+    "J'ai une voisine qui a une chienne."
+   ],
+   "explain": "Voisine là chủ ngữ của câu thứ hai (elle a), nên thay bằng **qui**."
+  },
+  {
+   "id": "a2.ex.quique.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.quique",
+   "prompt_vi": "Nối thành một câu: C'est un film. J'adore ce film.",
+   "answers": [
+    "C'est un film que j'adore."
+   ],
+   "wrong": {
+    "C'est un film qui j'adore.": {
+     "kind": "grammar",
+     "why": "Film là bổ ngữ của j'adore, nên dùng que."
+    }
+   },
+   "explain": "Bỏ ce film ở câu sau, thay bằng **que** đặt ngay sau film: un film que j'adore."
+  },
+  {
+   "id": "a2.ex.quique.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.quique",
+   "prompt_vi": "Nối thành một câu: Farès a une moto. Il l'adore.",
+   "answers": [
+    "Farès a une moto qu'il adore."
+   ],
+   "wrong": {
+    "Farès a une moto qu'il l'adore.": {
+     "kind": "grammar",
+     "why": "Que đã thay cho la moto, nên phải bỏ đại từ l'. Không lặp hai lần."
+    }
+   },
+   "explain": "**qu'il adore**: que thay cho la moto, đại từ l' biến mất."
+  },
+  {
+   "id": "a2.ex.quique.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.quique",
+   "prompt_vi": "Dịch: Đó là một thành phố tôi không thích lắm.",
+   "answers": [
+    "C'est une ville que je n'aime pas beaucoup.",
+    "C'est une ville que je n'aime pas trop."
+   ],
+   "explain": "Ville là bổ ngữ → **que**. Phủ định quanh động từ của vế sau: que je **n'**aime **pas** beaucoup."
+  },
+  {
+   "id": "a2.ex.quique.10",
+   "topic": "verbs",
+   "grammar": "a2.grammar.quique",
+   "prompt_vi": "Nhấn mạnh người làm: Farès répare ma moto. → C'est Farès …",
+   "answers": [
+    "C'est Farès qui répare ma moto."
+   ],
+   "explain": "**C'est … qui** nhấn mạnh chủ ngữ: chính Farès sửa xe của tôi."
+  },
+  {
+   "id": "a2.ex.celuici.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.celuici",
+   "demo": true,
+   "prompt_vi": "Thay danh từ in nghiêng: Elle habite dans un studio, mais *ce studio* n'est pas grand.",
+   "answers": [
+    "celui-ci"
+   ],
+   "explain": "Studio là giống đực số ít → **celui-ci**."
+  },
+  {
+   "id": "a2.ex.celuici.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.celuici",
+   "demo": true,
+   "prompt_vi": "Chọn: On va à quelle boulangerie ? … ou celle-là ?",
+   "answers": [
+    "Celle-ci",
+    "celle-ci"
+   ],
+   "explain": "Boulangerie là giống cái số ít → **celle-ci** (cái này) đối với **celle-là** (cái kia)."
+  },
+  {
+   "id": "a2.ex.celuici.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.celuici",
+   "prompt_vi": "Điền: Il a deux sœurs ; … habitent avec lui.",
+   "answers": [
+    "celles-ci"
+   ],
+   "wrong": {
+    "ceux-ci": {
+     "kind": "grammar",
+     "why": "Sœurs là giống cái số nhiều, nên dùng celles-ci."
+    },
+    "celle-ci": {
+     "kind": "grammar",
+     "why": "Có hai chị em (số nhiều): celles-ci, có s."
+    }
+   },
+   "explain": "sœurs: giống cái, số nhiều → **celles-ci**."
+  },
+  {
+   "id": "a2.ex.celuici.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.celuici",
+   "prompt_vi": "Điền: J'aime tous les quartiers de Paris, mais je préfère …",
+   "answers": [
+    "celui-ci"
+   ],
+   "explain": "quartier: giống đực số ít → **celui-ci** (khu này)."
+  },
+  {
+   "id": "a2.ex.celuici.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.celuici",
+   "prompt_vi": "Điền: Ses parents sont arrivés en 1962 ; … habitent toujours rue Ramponeau.",
+   "answers": [
+    "ceux-ci"
+   ],
+   "wrong": {
+    "celles-ci": {
+     "kind": "grammar",
+     "why": "Parents là giống đực (hoặc hỗn hợp) số nhiều → ceux-ci."
+    }
+   },
+   "explain": "parents: số nhiều, giống đực → **ceux-ci**."
+  },
+  {
+   "id": "a2.ex.celuici.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.celuici",
+   "prompt_vi": "Điền: Regarde ces deux robes. Tu préfères celle-ci ou … ?",
+   "answers": [
+    "celle-là"
+   ],
+   "explain": "Chọn giữa hai thứ: **celle-ci** (cái này) / **celle-là** (cái kia)."
+  },
+  {
+   "id": "a2.ex.celuici.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.celuici",
+   "prompt_vi": "Chọn đúng: Je préfère (ce / celui-ci).",
+   "answers": [
+    "celui-ci"
+   ],
+   "wrong": {
+    "ce": {
+     "kind": "grammar",
+     "why": "Ce là tính từ, luôn đi kèm danh từ (ce studio). Đứng một mình phải dùng celui-ci."
+    }
+   },
+   "explain": "Không có danh từ theo sau → dùng đại từ **celui-ci**."
+  },
+  {
+   "id": "a2.ex.celuici.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.celuici",
+   "prompt_vi": "Điền: Ces chaussures sont jolies, mais … sont moins chères.",
+   "answers": [
+    "celles-là",
+    "celles-ci"
+   ],
+   "explain": "chaussures: giống cái số nhiều → **celles-là** (đôi kia) hoặc celles-ci."
+  },
+  {
+   "id": "a2.ex.celuici.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.celuici",
+   "prompt_vi": "Dịch: Tôi có một cái máy tính nhưng cái này chạy chậm quá.",
+   "answers": [
+    "J'ai un ordinateur mais celui-ci est trop lent.",
+    "J'ai un ordinateur, mais celui-ci est trop lent."
+   ],
+   "explain": "ordinateur: giống đực số ít → **celui-ci**. Trop lent = quá chậm."
+  },
+  {
+   "id": "a2.ex.celuici.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.celuici",
+   "prompt_vi": "Viết lại cho khỏi lặp: Farès travaille dans un garage. Ce garage est rue de Ménilmontant.",
+   "answers": [
+    "Farès travaille dans un garage. Celui-ci est rue de Ménilmontant.",
+    "Farès travaille dans un garage ; celui-ci est rue de Ménilmontant.",
+    "Farès travaille dans un garage qui est rue de Ménilmontant."
+   ],
+   "explain": "Ce garage → **celui-ci**. (Cũng có thể nối bằng qui: un garage qui est…)"
+  },
+  {
+   "id": "a2.ex.l5.b3.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.5",
+   "set": "b3",
+   "demo": true,
+   "prompt_vi": "Nối thành một câu: Ils ont un fils. Il habite rue Ramponeau.",
+   "answers": [
+    "Ils ont un fils qui habite rue Ramponeau."
+   ],
+   "explain": "Fils là chủ ngữ của câu sau (il habite) → **qui**."
+  },
+  {
+   "id": "a2.ex.l5.b3.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.5",
+   "set": "b3",
+   "prompt_vi": "Nối bằng qui hoặc que: Dans la maison d'à côté, il y a Franck et Olivia. Tu les connais. (Bắt đầu bằng Tu connais…)",
+   "answers": [
+    "Tu connais Franck et Olivia qui habitent dans la maison d'à côté."
+   ],
+   "explain": "Đáp án của sách: Tu connais Franck et Olivia **qui habitent** dans la maison d'à côté. Franck et Olivia là chủ ngữ của habiter → qui, động từ chia số nhiều."
+  },
+  {
+   "id": "a2.ex.l5.b3.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.5",
+   "set": "b3",
+   "prompt_vi": "Nối bằng qui hoặc que: Fabrice travaille rue de Tourtille dans un salon de coiffure. Le salon s'appelle Créa'tifs.",
+   "answers": [
+    "Fabrice travaille rue de Tourtille dans un salon de coiffure qui s'appelle Créa'tifs."
+   ],
+   "explain": "Le salon là chủ ngữ của s'appelle → **qui s'appelle**."
+  },
+  {
+   "id": "a2.ex.l5.b3.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.5",
+   "set": "b3",
+   "prompt_vi": "Nối bằng qui hoặc que: Marielle est née rue du Pressoir dans la grande maison bleue. Mon frère loue cette maison aujourd'hui.",
+   "answers": [
+    "Marielle est née rue du Pressoir dans la grande maison bleue que mon frère loue aujourd'hui."
+   ],
+   "wrong": {
+    "Marielle est née rue du Pressoir dans la grande maison bleue qui mon frère loue aujourd'hui.": {
+     "kind": "grammar",
+     "why": "Sau chỗ nối có chủ ngữ mon frère; la maison là bổ ngữ của loue → que."
+    }
+   },
+   "explain": "La maison là bổ ngữ (mon frère loue cette maison) → **que mon frère loue**."
+  },
+  {
+   "id": "a2.ex.l5.b3.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.5",
+   "set": "b3",
+   "prompt_vi": "Nối bằng qui hoặc que: Au coin de l'avenue, il y a un boulanger. Il allait à l'école avec Max et Alain.",
+   "answers": [
+    "Au coin de l'avenue, il y a un boulanger qui allait à l'école avec Max et Alain.",
+    "Au coin de l'avenue, il y a un boulanger qui était à l'école avec Max et Alain."
+   ],
+   "explain": "Le boulanger là chủ ngữ của allait → **qui allait**."
+  },
+  {
+   "id": "a2.ex.l5.b3.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.5",
+   "set": "b3",
+   "prompt_vi": "Nối bằng qui hoặc que: Et Aline, elle a acheté un appartement rue Dénoyez. Elle l'adore.",
+   "answers": [
+    "Et Aline, elle a acheté un appartement qu'elle adore rue Dénoyez.",
+    "Et Aline, elle a acheté rue Dénoyez un appartement qu'elle adore.",
+    "Aline a acheté un appartement qu'elle adore rue Dénoyez."
+   ],
+   "wrong": {
+    "Et Aline, elle a acheté un appartement qu'elle l'adore rue Dénoyez.": {
+     "kind": "grammar",
+     "why": "Que đã thay cho l'appartement nên bỏ l'."
+    }
+   },
+   "explain": "Đáp án của sách: un appartement **qu'elle adore** rue Dénoyez. Que + elle = qu'elle, bỏ l'."
+  },
+  {
+   "id": "a2.ex.l5.b4.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.5",
+   "set": "b4",
+   "demo": true,
+   "prompt_vi": "Reportage à Belleville, chỗ trống 1: J'aime tous les quartiers de Paris, mais je préfère …",
+   "answers": [
+    "celui-ci"
+   ],
+   "explain": "Thay cho quartier (giống đực số ít) → **celui-ci**."
+  },
+  {
+   "id": "a2.ex.l5.b4.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.5",
+   "set": "b4",
+   "prompt_vi": "Chỗ trống 2: Il faut découvrir … vie de quartier.",
+   "answers": [
+    "sa"
+   ],
+   "explain": "Vie là giống cái số ít, của khu phố → **sa** vie de quartier."
+  },
+  {
+   "id": "a2.ex.l5.b4.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.5",
+   "set": "b4",
+   "prompt_vi": "Chỗ trống 3: … magasins, … habitants de différents pays et … restaurants ! (cùng một từ)",
+   "answers": [
+    "ses"
+   ],
+   "explain": "Danh từ số nhiều → **ses** (của khu phố): ses magasins, ses habitants, ses restaurants."
+  },
+  {
+   "id": "a2.ex.l5.b4.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.5",
+   "set": "b4",
+   "prompt_vi": "Chỗ trống 4: …, on l'adore ou on le déteste. (chọn trong: ce lieu, un lieu qui, là)",
+   "answers": [
+    "Ce lieu",
+    "ce lieu"
+   ],
+   "explain": "Đầu câu, nhắc lại khu phố: **Ce lieu**, on l'adore… (Nơi này, người ta hoặc mê hoặc ghét.)"
+  },
+  {
+   "id": "a2.ex.l5.b4.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.5",
+   "set": "b4",
+   "prompt_vi": "Chỗ trống 5 và 6: Ce lieu, on … adore ou on … déteste. (viết hai từ, cách nhau bằng dấu phẩy)",
+   "answers": [
+    "l', le",
+    "l',le"
+   ],
+   "explain": "Trước nguyên âm (adore) dùng **l'**; trước phụ âm (déteste) dùng **le**."
+  },
+  {
+   "id": "a2.ex.l5.b4.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.5",
+   "set": "b4",
+   "prompt_vi": "Chỗ trống 7: …mais c'est … est intéressant.",
+   "answers": [
+    "un lieu qui"
+   ],
+   "explain": "Sau chỗ trống là động từ est → cần **qui**: c'est un lieu qui est intéressant."
+  },
+  {
+   "id": "a2.ex.l5.b4.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.5",
+   "set": "b4",
+   "prompt_vi": "Chỗ trống cuối: Je trouve aussi que les gens qui vivent … sont sympas.",
+   "answers": [
+    "là"
+   ],
+   "explain": "**là** = ở đó, chỉ nơi chốn: les gens qui vivent là (những người sống ở đó)."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.quartier",
+   "fr": "quartier",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "khu phố",
+   "example": {
+    "fr": "Belleville est un quartier de Paris.",
+    "vi": "Belleville là một khu của Paris."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L5"
+  },
+  {
+   "id": "a2.vocab.habitant",
+   "fr": "habitant",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "cư dân",
+   "example": {
+    "fr": "Tapage propose le portrait de trois habitants.",
+    "vi": "Tapage giới thiệu chân dung ba cư dân."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L5"
+  },
+  {
+   "id": "a2.vocab.arrondissement",
+   "fr": "arrondissement",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "quận (của Paris)",
+   "example": {
+    "fr": "Farès est né dans le 20e arrondissement.",
+    "vi": "Farès sinh ở quận 20."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L5"
+  },
+  {
+   "id": "a2.vocab.retraite",
+   "fr": "retraite",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "sự nghỉ hưu; lương hưu",
+   "example": {
+    "fr": "Gigi est à la retraite.",
+    "vi": "Gigi đã nghỉ hưu."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L5"
+  },
+  {
+   "id": "a2.vocab.femmedemenage",
+   "fr": "femme de ménage",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "người giúp việc, lao công",
+   "example": {
+    "fr": "Elle était femme de ménage.",
+    "vi": "Bà từng là người giúp việc."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L5"
+  },
+  {
+   "id": "a2.vocab.mecanicien",
+   "fr": "mécanicien",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "thợ máy, thợ sửa xe",
+   "example": {
+    "fr": "Farès est mécanicien dans un garage.",
+    "vi": "Farès là thợ máy ở một xưởng sửa xe."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L5"
+  },
+  {
+   "id": "a2.vocab.garage",
+   "fr": "garage",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "xưởng sửa xe; nhà để xe",
+   "example": {
+    "fr": "Le garage est rue de Ménilmontant.",
+    "vi": "Xưởng sửa xe ở phố Ménilmontant."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L5"
+  },
+  {
+   "id": "a2.vocab.chomage",
+   "fr": "chômage",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "sự thất nghiệp",
+   "example": {
+    "fr": "Armelle est au chômage.",
+    "vi": "Armelle đang thất nghiệp."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L5"
+  },
+  {
+   "id": "a2.vocab.diplome",
+   "fr": "diplôme",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "bằng cấp",
+   "example": {
+    "fr": "J'ai 45 ans et pas de diplôme.",
+    "vi": "Tôi 45 tuổi và không có bằng cấp."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L5"
+  },
+  {
+   "id": "a2.vocab.loyer",
+   "fr": "loyer",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "tiền thuê nhà",
+   "example": {
+    "fr": "Elle paie d'abord le loyer.",
+    "vi": "Trước hết chị trả tiền thuê nhà."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L5"
+  },
+  {
+   "id": "a2.vocab.studio",
+   "fr": "studio",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "căn hộ một phòng",
+   "example": {
+    "fr": "Gigi habite dans un petit studio de 25 m².",
+    "vi": "Gigi sống trong căn hộ một phòng 25 m²."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L5"
+  },
+  {
+   "id": "a2.vocab.divorce",
+   "fr": "divorcé",
+   "pos": "adj",
+   "vi": "đã ly hôn",
+   "example": {
+    "fr": "Armelle est divorcée.",
+    "vi": "Armelle đã ly hôn."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L5"
+  },
+  {
+   "id": "a2.vocab.chienne",
+   "fr": "chienne",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "con chó cái",
+   "example": {
+    "fr": "Elle parle à sa chienne, Capucine.",
+    "vi": "Bà nói chuyện với con chó cái của bà, Capucine."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L5"
+  },
+  {
+   "id": "a2.vocab.guerre",
+   "fr": "guerre",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "chiến tranh",
+   "example": {
+    "fr": "Elle est arrivée après la guerre.",
+    "vi": "Bà đến sau chiến tranh."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L5"
+  },
+  {
+   "id": "a2.vocab.moto",
+   "fr": "moto",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "xe mô tô",
+   "example": {
+    "fr": "Il voudrait acheter une moto.",
+    "vi": "Anh ấy muốn mua một chiếc mô tô."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L5"
+  },
+  {
+   "id": "a2.vocab.passion",
+   "fr": "passion",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "niềm đam mê",
+   "example": {
+    "fr": "La moto, c'est sa passion.",
+    "vi": "Mô tô là niềm đam mê của anh."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L5"
+  },
+  {
+   "id": "a2.vocab.plaisir",
+   "fr": "plaisir",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "niềm vui, sự thích thú",
+   "example": {
+    "fr": "Mon plaisir, c'est de rester chez moi.",
+    "vi": "Niềm vui của tôi là ở nhà."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L5"
+  },
+  {
+   "id": "a2.vocab.tranquille",
+   "fr": "tranquille",
+   "pos": "adj",
+   "vi": "yên tĩnh, yên ổn",
+   "example": {
+    "fr": "Je reste chez moi, tranquille.",
+    "vi": "Tôi ở nhà, yên tĩnh."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L5"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.gagner",
+   "inf": "gagner",
+   "vi": "kiếm được (tiền); thắng",
+   "examples": {
+    "present": {
+     "fr": "Elle gagne 795 € par mois.",
+     "vi": "Chị kiếm được 795 € mỗi tháng."
+    },
+    "futur_proche": {
+     "fr": "Il va gagner plus avec ce travail.",
+     "vi": "Anh ấy sắp kiếm được nhiều hơn với công việc này."
+    },
+    "passe_compose": {
+     "fr": "Nous avons gagné le match.",
+     "vi": "Chúng tôi đã thắng trận đấu."
+    },
+    "imparfait": {
+     "fr": "Gigi gagnait peu quand elle était femme de ménage.",
+     "vi": "Gigi kiếm được ít khi còn làm giúp việc."
+    },
+    "futur_simple": {
+     "fr": "Tu gagneras ta vie.",
+     "vi": "Bạn sẽ tự kiếm sống được."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "gagne",
+     "tu": "gagnes",
+     "il": "gagne",
+     "nous": "gagnons",
+     "vous": "gagnez",
+     "ils": "gagnent"
+    },
+    "passe_compose": {
+     "je": "ai gagné",
+     "tu": "as gagné",
+     "il": "a gagné",
+     "nous": "avons gagné",
+     "vous": "avez gagné",
+     "ils": "ont gagné"
+    },
+    "imparfait": {
+     "je": "gagnais",
+     "tu": "gagnais",
+     "il": "gagnait",
+     "nous": "gagnions",
+     "vous": "gagniez",
+     "ils": "gagnaient"
+    },
+    "futur_simple": {
+     "je": "gagnerai",
+     "tu": "gagneras",
+     "il": "gagnera",
+     "nous": "gagnerons",
+     "vous": "gagnerez",
+     "ils": "gagneront"
+    },
+    "futur_proche": {
+     "je": "vais gagner",
+     "tu": "vas gagner",
+     "il": "va gagner",
+     "nous": "allons gagner",
+     "vous": "allez gagner",
+     "ils": "vont gagner"
+    }
+   },
+   "pp": "gagné",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.quitter",
+   "inf": "quitter",
+   "vi": "rời đi, rời bỏ",
+   "examples": {
+    "present": {
+     "fr": "Je quitte le bureau à six heures.",
+     "vi": "Tôi rời văn phòng lúc sáu giờ."
+    },
+    "futur_proche": {
+     "fr": "Ils vont quitter Paris.",
+     "vi": "Họ sắp rời Paris."
+    },
+    "passe_compose": {
+     "fr": "Ses parents ont quitté Alger en 1962.",
+     "vi": "Bố mẹ anh ấy đã rời Alger năm 1962."
+    },
+    "imparfait": {
+     "fr": "Elle quittait la maison très tôt.",
+     "vi": "Cô ấy thường rời nhà rất sớm."
+    },
+    "futur_simple": {
+     "fr": "Nous quitterons l'hôtel demain.",
+     "vi": "Ngày mai chúng tôi sẽ trả phòng khách sạn."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "quitte",
+     "tu": "quittes",
+     "il": "quitte",
+     "nous": "quittons",
+     "vous": "quittez",
+     "ils": "quittent"
+    },
+    "passe_compose": {
+     "je": "ai quitté",
+     "tu": "as quitté",
+     "il": "a quitté",
+     "nous": "avons quitté",
+     "vous": "avez quitté",
+     "ils": "ont quitté"
+    },
+    "imparfait": {
+     "je": "quittais",
+     "tu": "quittais",
+     "il": "quittait",
+     "nous": "quittions",
+     "vous": "quittiez",
+     "ils": "quittaient"
+    },
+    "futur_simple": {
+     "je": "quitterai",
+     "tu": "quitteras",
+     "il": "quittera",
+     "nous": "quitterons",
+     "vous": "quitterez",
+     "ils": "quitteront"
+    },
+    "futur_proche": {
+     "je": "vais quitter",
+     "tu": "vas quitter",
+     "il": "va quitter",
+     "nous": "allons quitter",
+     "vous": "allez quitter",
+     "ils": "vont quitter"
+    }
+   },
+   "pp": "quitté",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.utiliser",
+   "inf": "utiliser",
+   "vi": "dùng, sử dụng",
+   "examples": {
+    "present": {
+     "fr": "Elle utilise cet argent pour ses fils.",
+     "vi": "Chị dùng số tiền đó cho các con trai."
+    },
+    "futur_proche": {
+     "fr": "Je vais utiliser ton ordinateur.",
+     "vi": "Tôi sẽ dùng máy tính của bạn."
+    },
+    "passe_compose": {
+     "fr": "Tu as utilisé mon téléphone ?",
+     "vi": "Bạn đã dùng điện thoại của tôi à?"
+    },
+    "imparfait": {
+     "fr": "On utilisait un vieux plan de Paris.",
+     "vi": "Hồi đó chúng tôi dùng một tấm bản đồ Paris cũ."
+    },
+    "futur_simple": {
+     "fr": "Vous utiliserez ce formulaire.",
+     "vi": "Bạn sẽ dùng mẫu đơn này."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "utilise",
+     "tu": "utilises",
+     "il": "utilise",
+     "nous": "utilisons",
+     "vous": "utilisez",
+     "ils": "utilisent"
+    },
+    "passe_compose": {
+     "je": "ai utilisé",
+     "tu": "as utilisé",
+     "il": "a utilisé",
+     "nous": "avons utilisé",
+     "vous": "avez utilisé",
+     "ils": "ont utilisé"
+    },
+    "imparfait": {
+     "je": "utilisais",
+     "tu": "utilisais",
+     "il": "utilisait",
+     "nous": "utilisions",
+     "vous": "utilisiez",
+     "ils": "utilisaient"
+    },
+    "futur_simple": {
+     "je": "utiliserai",
+     "tu": "utiliseras",
+     "il": "utilisera",
+     "nous": "utiliserons",
+     "vous": "utiliserez",
+     "ils": "utiliseront"
+    },
+    "futur_proche": {
+     "je": "vais utiliser",
+     "tu": "vas utiliser",
+     "il": "va utiliser",
+     "nous": "allons utiliser",
+     "vous": "allez utiliser",
+     "ils": "vont utiliser"
+    }
+   },
+   "pp": "utilisé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.toucher",
+   "inf": "toucher",
+   "vi": "chạm vào; lĩnh (lương, trợ cấp)",
+   "examples": {
+    "present": {
+     "fr": "Elle touche 600 € de retraite.",
+     "vi": "Bà lĩnh 600 € lương hưu."
+    },
+    "futur_proche": {
+     "fr": "Il va toucher son salaire lundi.",
+     "vi": "Thứ Hai anh ấy sẽ lĩnh lương."
+    },
+    "passe_compose": {
+     "fr": "Ne touche pas, j'ai déjà touché le plat : il est chaud !",
+     "vi": "Đừng chạm, tôi đã chạm vào đĩa rồi: nóng lắm!"
+    },
+    "imparfait": {
+     "fr": "Elle touchait peu d'argent.",
+     "vi": "Bà ấy lĩnh được ít tiền."
+    },
+    "futur_simple": {
+     "fr": "Vous toucherez une aide.",
+     "vi": "Bạn sẽ được nhận một khoản trợ cấp."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "touche",
+     "tu": "touches",
+     "il": "touche",
+     "nous": "touchons",
+     "vous": "touchez",
+     "ils": "touchent"
+    },
+    "passe_compose": {
+     "je": "ai touché",
+     "tu": "as touché",
+     "il": "a touché",
+     "nous": "avons touché",
+     "vous": "avez touché",
+     "ils": "ont touché"
+    },
+    "imparfait": {
+     "je": "touchais",
+     "tu": "touchais",
+     "il": "touchait",
+     "nous": "touchions",
+     "vous": "touchiez",
+     "ils": "touchaient"
+    },
+    "futur_simple": {
+     "je": "toucherai",
+     "tu": "toucheras",
+     "il": "touchera",
+     "nous": "toucherons",
+     "vous": "toucherez",
+     "ils": "toucheront"
+    },
+    "futur_proche": {
+     "je": "vais toucher",
+     "tu": "vas toucher",
+     "il": "va toucher",
+     "nous": "allons toucher",
+     "vous": "allez toucher",
+     "ils": "vont toucher"
+    }
+   },
+   "pp": "touché",
+   "aux": "avoir"
+  }
+ ]
+}

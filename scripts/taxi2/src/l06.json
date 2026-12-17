@@ -1,0 +1,1422 @@
+{
+ "lesson": {
+  "id": "a2.lesson.6",
+  "tag": "Leçon 6 (Taxi 2!)",
+  "title_vi": "Leçon 6 (Taxi 2!): Chuyện thời trang",
+  "title_fr": "Leçon 6 : Question de mode",
+  "minutes": 70,
+  "summary": "Người Pháp chọn quần áo để **thể hiện cá tính**: người thích đồ cổ điển, người muốn cho thấy mình thuộc một nhóm, người hay đổi phong cách. Học **từ vựng quần áo và phong cách** (classique, élégant, sportif, branché, décontracté), **vị trí của tính từ** (trước hay sau danh từ), **celui qui, celle que, ceux qui…** và cách **nói mỉa** bằng ngữ điệu.",
+  "goals": [
+   "Tả phong cách ăn mặc: **classique, élégant, sportif, branché (à la mode), décontracté**",
+   "Nói ý kiến về một mốt: **c'est une bonne idée, ça fait mauvais garçon, c'est un truc amusant**",
+   "Đặt tính từ đúng chỗ: **un pull bleu, un magazine français** nhưng **un joli tatouage, une grande enquête**",
+   "Dùng **celui qui / celle que / ceux qui / celles que** để chỉ người hoặc vật: **Je préfère ceux que tu portes.**",
+   "Nghe và nói được câu khen thật lòng và câu mỉa: **Il est classique, ton pull rouge !**"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen với bài học",
+    "say": [
+     "**Leçon 6** nói về **thời trang**. Mở đầu là một quảng cáo ngân hàng: cùng một đôi giày nhưng ở mỗi nơi lại có ý nghĩa khác. Rồi bạn nghe một bản tin của *Sud Radio* về thói quen ăn mặc của người Pháp.",
+     "Việc nhỏ đầu tiên: nhìn bộ đồ bạn đang mặc và nói một câu: **Aujourd'hui, je porte un jean bleu et un tee-shirt blanc. C'est décontracté.**"
+    ],
+    "checklist": [
+     "Mình biết bài này về quần áo, phong cách và thời trang"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: phong cách và thời trang",
+    "say": [
+     "Năm từ tả phong cách của **bài 1** sách: **sportif** (thể thao), **élégant** (thanh lịch), **branché / à la mode** (hợp mốt, sành điệu), **classique** (cổ điển), **décontracté** (thoải mái, giản dị).",
+     "**Les habitudes vestimentaires** = thói quen ăn mặc. **L'appartenance à un groupe** = việc thuộc về một nhóm. **S'intéresser à la mode** = quan tâm đến thời trang.",
+     "Sách giáo viên gợi ý: giày cao gót đi với đồ **classique, élégant**; giày thể thao đi với đồ **sportif, décontracté**; bốt thì **branché**; dép tông thì **décontracté**."
+    ],
+    "words": [
+     {
+      "fr": "la mode",
+      "vi": "thời trang",
+      "note": "à la mode = hợp mốt"
+     },
+     {
+      "fr": "les vêtements",
+      "vi": "quần áo"
+     },
+     {
+      "fr": "les habitudes vestimentaires",
+      "vi": "thói quen ăn mặc"
+     },
+     {
+      "fr": "s'habiller",
+      "vi": "mặc quần áo, ăn mặc"
+     },
+     {
+      "fr": "porter (un pull)",
+      "vi": "mặc, mang (áo len)"
+     },
+     {
+      "fr": "sportif / sportive",
+      "vi": "kiểu thể thao"
+     },
+     {
+      "fr": "élégant(e)",
+      "vi": "thanh lịch"
+     },
+     {
+      "fr": "branché(e)",
+      "vi": "sành điệu, hợp mốt"
+     },
+     {
+      "fr": "classique",
+      "vi": "cổ điển"
+     },
+     {
+      "fr": "décontracté(e)",
+      "vi": "thoải mái, giản dị"
+     },
+     {
+      "fr": "des chaussures à hauts talons",
+      "vi": "giày cao gót"
+     },
+     {
+      "fr": "des baskets",
+      "vi": "giày thể thao"
+     },
+     {
+      "fr": "des bottes",
+      "vi": "bốt"
+     },
+     {
+      "fr": "des tongs",
+      "vi": "dép tông (dép xỏ ngón)"
+     },
+     {
+      "fr": "un tatouage",
+      "vi": "hình xăm"
+     },
+     {
+      "fr": "un piercing",
+      "vi": "khuyên xỏ trên người"
+     },
+     {
+      "fr": "la personnalité",
+      "vi": "cá tính"
+     },
+     {
+      "fr": "l'appartenance à un groupe",
+      "vi": "việc thuộc về một nhóm"
+     },
+     {
+      "fr": "un surfeur / une surfeuse",
+      "vi": "người lướt sóng"
+     },
+     {
+      "fr": "s'intéresser à",
+      "vi": "quan tâm đến"
+     },
+     {
+      "fr": "une enquête",
+      "vi": "cuộc điều tra, khảo sát"
+     },
+     {
+      "fr": "un point de vue",
+      "vi": "quan điểm, góc nhìn"
+     },
+     {
+      "fr": "ça fait mauvais garçon",
+      "vi": "trông như trai hư"
+     },
+     {
+      "fr": "un truc amusant",
+      "vi": "một thứ vui vui (thân mật)"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "title": "Đọc: quảng cáo Double face",
+    "say": [
+     "**Bài 1, phần 2** của sách: đọc khẩu hiệu của quảng cáo ngân hàng: *Être ouvert sur le monde, c'est comprendre les différences de points de vue.*",
+     "Ý nghĩa (theo sách giáo viên): cởi mở với thế giới nghĩa là hiểu khác biệt văn hóa giữa các nước. Cùng một đồ vật, như một đôi giày, có thể được dùng và hiểu khác nhau tùy nơi. Hình ảnh thương hiệu muốn đưa ra: **sự bao dung và tôn trọng khác biệt**."
+    ],
+    "lines": [
+     {
+      "who": "Khẩu hiệu",
+      "fr": "Être ouvert sur le monde, c'est comprendre les différences de points de vue.",
+      "vi": "Cởi mở với thế giới là hiểu được những khác biệt về góc nhìn."
+     },
+     {
+      "who": "Câu hỏi a",
+      "fr": "Que signifie ici le slogan ?",
+      "vi": "Ở đây khẩu hiệu có nghĩa gì?"
+     },
+     {
+      "who": "Câu hỏi b",
+      "fr": "Quelle image cette marque veut-elle donner ?",
+      "vi": "Thương hiệu này muốn tạo hình ảnh gì?"
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: Sud Radio nói về cách ăn mặc",
+    "say": [
+     "**Bài 3** của sách: nghe và nói đúng hay sai. **a** Phóng sự nói về một cuộc khảo sát người Pháp và quần áo. **b** Sud Radio làm khảo sát này. **c** Người ta ăn mặc trước hết để thể hiện cá tính. **d** Mốt hiện nay là đồ lướt sóng. **e** Ăn mặc đôi khi là cho thấy mình thuộc một nhóm. **f** Đàn ông không quan tâm nhiều đến thời trang.",
+     "Đáp án của sách: **đúng a, c, e**; **sai b, d, f**. Khảo sát là của một tạp chí, không phải của Sud Radio; người lướt sóng chỉ là ví dụ về một nhóm; ngày nay nhiều đàn ông quan tâm thời trang, có cả tạp chí riêng cho họ.",
+     "Để ý cách người nói dùng **ceux qui, celles qui**: *ceux ou celles qui préfèrent les vêtements classiques*."
+    ],
+    "audios": [
+     {
+      "label": "Sud Radio",
+      "audio": "a2/l06/c1-18.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Pierre",
+      "fr": "Brigitte Cauchy, vous nous parlez ce matin des habitudes vestimentaires des Français. C'est ça ?",
+      "vi": "Brigitte Cauchy, sáng nay chị nói với chúng ta về thói quen ăn mặc của người Pháp, đúng không?"
+     },
+     {
+      "who": "Brigitte",
+      "fr": "Oui, Pierre, j'ai trouvé une enquête très intéressante dans un magazine.",
+      "vi": "Vâng, Pierre, tôi tìm thấy một cuộc khảo sát rất thú vị trong một tạp chí."
+     },
+     {
+      "who": "Pierre",
+      "fr": "Ah bon ! Racontez-nous.",
+      "vi": "Thế à! Chị kể đi."
+     },
+     {
+      "who": "Brigitte",
+      "fr": "Eh bien, aujourd'hui on choisit ses vêtements pour montrer sa personnalité. Eh oui ! Il y a ceux ou celles qui préfèrent les vêtements classiques, ceux qui aiment montrer leur appartenance à un groupe, les surfeurs, par exemple, et puis les autres, ceux ou celles qui changent souvent d'habitudes vestimentaires.",
+      "vi": "Ngày nay người ta chọn quần áo để thể hiện cá tính. Đúng vậy! Có những người thích đồ cổ điển, những người thích cho thấy mình thuộc một nhóm, ví dụ dân lướt sóng, và những người khác, những người hay đổi cách ăn mặc."
+     },
+     {
+      "who": "Pierre",
+      "fr": "Et euh… alors, c'est vrai pour… pour les hommes aussi ?",
+      "vi": "Ờ… vậy điều đó cũng đúng với… với đàn ông chứ?"
+     },
+     {
+      "who": "Brigitte",
+      "fr": "Mais bien sûr ! Aujourd'hui, beaucoup d'hommes s'intéressent à la mode. Il y a même des magazines spécialement pour eux.",
+      "vi": "Tất nhiên rồi! Ngày nay nhiều đàn ông quan tâm đến thời trang. Thậm chí có cả tạp chí dành riêng cho họ."
+     },
+     {
+      "who": "Pierre",
+      "fr": "Et chez les jeunes, est-ce qu'il y a quelque chose de nouveau dans les habitudes vestimentaires ?",
+      "vi": "Còn giới trẻ, có gì mới trong cách ăn mặc không?"
+     },
+     {
+      "who": "Brigitte",
+      "fr": "Pour eux, c'est surtout la mode des tatouages et des piercings, pour montrer leur personnalité.",
+      "vi": "Với họ, chủ yếu là mốt xăm hình và xỏ khuyên, để thể hiện cá tính."
+     },
+     {
+      "who": "Pierre",
+      "fr": "Eh oui ! Merci, Brigitte. Et à demain !… Sud Radio, il est midi.",
+      "vi": "Đúng thế! Cảm ơn Brigitte. Hẹn mai nhé!… Sud Radio, bây giờ là mười hai giờ trưa."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Mẫu: Des goûts et des couleurs",
+    "say": [
+     "**Bài 2** của sách: chọn một câu để nói ý kiến của bạn về ba mốt: xỏ khuyên, giày thể thao màu hồng, tóc xanh đỏ cho con trai. Câu trả lời tự do.",
+     "Phần 2: tìm tính từ đứng **trước** danh từ và đứng **sau** danh từ. Đáp án của sách: trước danh từ là **bonne** (une bonne idée), **mauvais** (mauvais garçon); sau danh từ là **terrible, original, roses, pratiques, sympa, sportive, branchée, bleus, rouges, bruns, amusant**."
+    ],
+    "table": {
+     "head": [
+      "Mốt",
+      "Ba cách nói ý kiến"
+     ],
+     "rows": [
+      [
+       "Le piercing",
+       "c'est une chose terrible / c'est une bonne idée / c'est un cadeau original"
+      ],
+      [
+       "Les baskets roses",
+       "ce sont des chaussures pratiques / c'est bien pour une soirée sympa / ça montre une personne sportive et branchée"
+      ],
+      [
+       "Les cheveux bleus, rouges… pour les garçons",
+       "ça change des cheveux bruns / ça fait mauvais garçon / c'est un truc amusant"
+      ]
+     ]
+    },
+    "examples": [
+     {
+      "fr": "Le piercing, c'est une bonne idée.",
+      "vi": "Xỏ khuyên là một ý hay."
+     },
+     {
+      "fr": "Les baskets roses, c'est bien pour une soirée sympa.",
+      "vi": "Giày thể thao hồng thì hợp cho một buổi tối vui vẻ."
+     },
+     {
+      "fr": "Les cheveux bleus, ça fait mauvais garçon.",
+      "vi": "Tóc xanh trông như trai hư."
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "title": "Ngữ pháp: vị trí của tính từ",
+    "say": [
+     "Trong tiếng Pháp, tính từ **thường đứng sau** danh từ, như tiếng Việt: *les habitudes vestimentaires* (thói quen ăn mặc). Tính từ chỉ **màu sắc** và **quốc tịch** **luôn** đứng sau: *un pull bleu, un magazine français*.",
+     "Một nhóm tính từ ngắn, hay dùng, **đứng trước**: **beau, joli, jeune, vieux, petit, grand, gros, mauvais** (và bon). Mở chủ đề để xem mẹo nhớ và chỗ khó."
+    ],
+    "grammar": "a2.grammar.placeadj"
+   },
+   {
+    "id": "s6",
+    "title": "Luyện tập: vị trí của tính từ",
+    "practice": {
+     "grammar": "a2.grammar.placeadj"
+    },
+    "say": [
+     "Xem hai ví dụ mẫu rồi làm. Nhớ hợp giống và số của tính từ với danh từ."
+    ]
+   },
+   {
+    "id": "s7",
+    "title": "Ngữ pháp: celui qui, celle que, ceux qui…",
+    "say": [
+     "Ở Leçon 5 bạn đã gặp **celui-ci**. Bài này thêm **celui qui / celui que**: đại từ chỉ định + đại từ quan hệ. *Il y a* **ceux et celles qui** *portent des vêtements classiques* = những người đàn ông và đàn bà mặc đồ cổ điển.",
+     "**C'est celui que je préfère** = đó là cái (áo len) mà tôi thích nhất. Chọn **qui** hay **que** như Leçon 5: sau qui là động từ, sau que là chủ ngữ."
+    ],
+    "grammar": "a2.grammar.celuiqui"
+   },
+   {
+    "id": "s8",
+    "title": "Luyện tập: celui qui, celle que…",
+    "practice": {
+     "grammar": "a2.grammar.celuiqui"
+    },
+    "say": [
+     "Xem hai ví dụ mẫu rồi làm. Hai bước: chọn celui / celle / ceux / celles theo danh từ, rồi chọn qui hay que theo từ đứng sau."
+    ]
+   },
+   {
+    "id": "s9",
+    "title": "Bài 3 của sách: Encore des histoires de vêtements !",
+    "say": [
+     "Chọn tính từ hợp với **chỗ đứng** của nó. Ví dụ: *cette (vieille / bleue) chemise*: chỗ trống ở **trước** danh từ, nên chỉ tính từ đứng trước được, là **vieille**. Đáp án của sách: vieille, italiennes, originaux, grand, gris."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.6",
+     "set": "b3"
+    }
+   },
+   {
+    "id": "s10",
+    "title": "Bài 4 của sách: Vous préférez quoi ?",
+    "say": [
+     "Điền **celui / celle(s) / ceux** + **qui / que**. Đáp án của sách: **1** ceux que, **2** celles qui, **3** celui que, **4** ceux qui, **5** celle que."
+    ],
+    "practice": {
+     "lesson": "a2.lesson.6",
+     "set": "b4"
+    }
+   },
+   {
+    "id": "s11",
+    "title": "Nói: Les vêtements et vous",
+    "say": [
+     "**Bài 5**: trả lời sáu câu hỏi về quần áo, cùng người bên cạnh hoặc tự nói to. Trả lời ngắn nhưng đủ câu. Dưới đây là câu hỏi và câu trả lời mẫu theo sách giáo viên.",
+     "Cố dùng ít nhất một **celui / ceux que** và hai tính từ đặt đúng chỗ."
+    ],
+    "lines": [
+     {
+      "who": "1",
+      "fr": "Faites-vous attention aux vêtements que vous portez ? — Oui, j'y fais attention. / Non, pas vraiment.",
+      "vi": "Bạn có để ý quần áo mình mặc không? — Có, tôi để ý. / Không, không hẳn."
+     },
+     {
+      "who": "2",
+      "fr": "Quels vêtements portez-vous en général ? — En général, je porte un jean, un tee-shirt et un blouson.",
+      "vi": "Bạn thường mặc gì? — Thường thì tôi mặc quần bò, áo phông và áo khoác."
+     },
+     {
+      "who": "3",
+      "fr": "Achetez-vous vos vêtements seul(e) ? — En général, je vais acheter mes vêtements avec ma meilleure amie.",
+      "vi": "Bạn mua quần áo một mình à? — Thường tôi đi mua với bạn thân."
+     },
+     {
+      "who": "4",
+      "fr": "Lisez-vous des magazines de mode ? Pourquoi ? — Non, parce qu'il y a trop de publicité !",
+      "vi": "Bạn có đọc tạp chí thời trang không? Tại sao? — Không, vì có quá nhiều quảng cáo!"
+     },
+     {
+      "who": "5",
+      "fr": "Pour vous, les vêtements donnent-ils des informations sur la personnalité ? — Bien sûr ! Ceux qu'on porte montrent qui on est.",
+      "vi": "Với bạn, quần áo có cho biết về cá tính không? — Tất nhiên! Đồ ta mặc cho thấy ta là ai."
+     },
+     {
+      "who": "6",
+      "fr": "Aimez-vous la mode des tatouages et des piercings ? — J'aime bien les piercings, c'est sympa !",
+      "vi": "Bạn có thích mốt xăm hình và xỏ khuyên không? — Tôi khá thích xỏ khuyên, vui mà!"
+     }
+    ],
+    "checklist": [
+     "Mình trả lời được sáu câu hỏi về quần áo",
+     "Mình tả được bộ đồ mình đang mặc"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Nghe: Prononcez, thật lòng hay mỉa mai?",
+    "say": [
+     "**Bài 1**: nghe và nói câu nào là lời khen **thật lòng**, câu nào **mỉa mai**. Ví dụ: *Il est classique ton pull rouge !* là câu mỉa.",
+     "Đáp án của sách: **a** mỉa, **b** thật, **c** thật, **d** thật, **e** thật, **f** mỉa. Câu thật lòng **xuống giọng** ở cuối; câu mỉa **lên giọng mạnh ở chữ bị mỉa** (danh từ hoặc tính từ) rồi mới xuống.",
+     "**Bài 2**: đọc lại từng câu theo đúng ngữ điệu trong bài, rồi đổi ngữ điệu: câu thật thành câu mỉa và ngược lại. Chú ý: **c'est terrible** trong câu e là khen (tuyệt quá), cách nói thân mật."
+    ],
+    "audios": [
+     {
+      "label": "Sincérité ou ironie ?",
+      "audio": "a2/l06/c1-19.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Ví dụ (mỉa)",
+      "fr": "Il est classique ton pull rouge !",
+      "vi": "Áo len đỏ của bạn cổ điển ghê!"
+     },
+     {
+      "who": "a (mỉa)",
+      "fr": "Elle est très à la mode ta veste grise !",
+      "vi": "Áo khoác xám của bạn hợp mốt quá!"
+     },
+     {
+      "who": "b (thật)",
+      "fr": "Cette coiffure branchée est originale !",
+      "vi": "Kiểu tóc sành điệu này độc đáo thật!"
+     },
+     {
+      "who": "c (thật)",
+      "fr": "Tes grandes lunettes sont très amusantes !",
+      "vi": "Cặp kính to của bạn ngộ nghĩnh quá!"
+     },
+     {
+      "who": "d (thật)",
+      "fr": "Tes chaussures roses me plaisent beaucoup !",
+      "vi": "Tôi rất thích đôi giày hồng của bạn!"
+     },
+     {
+      "who": "e (thật)",
+      "fr": "Ce tatouage brillant, c'est terrible !",
+      "vi": "Hình xăm lấp lánh này, tuyệt quá!"
+     },
+     {
+      "who": "f (mỉa)",
+      "fr": "C'est très à la mode, ces cheveux rouges !",
+      "vi": "Mái tóc đỏ này hợp mốt quá cơ!"
+     }
+    ]
+   },
+   {
+    "id": "s12",
+    "title": "Tổng kết",
+    "say": [
+     "Bạn đã học: từ vựng phong cách và thời trang, cách nói ý kiến về một mốt, **vị trí của tính từ**, **celui qui / celle que / ceux qui / celles que**, ngữ điệu thật lòng và mỉa mai.",
+     "Bấm **Bắt đầu tự luyện** ở trang tổng quan của bài để kiểm tra lại."
+    ],
+    "checklist": [
+     "Mình tả được phong cách bằng năm tính từ classique, élégant, sportif, branché, décontracté",
+     "Mình biết tính từ nào đứng trước danh từ",
+     "Mình dùng được celui qui, celle que, ceux qui, celles que",
+     "Mình nghe phân biệt được câu khen thật và câu mỉa"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.placeadj",
+   "title_vi": "Vị trí của tính từ: trước hay sau danh từ",
+   "title_fr": "La place de l'adjectif",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Thông thường: sau danh từ",
+     "p": [
+      "Như tiếng Việt, tính từ tiếng Pháp **thường đứng sau** danh từ: *une enquête* **intéressante**, *des vêtements* **classiques**, *les habitudes* **vestimentaires**.",
+      "Tính từ vẫn **hợp giống và số** với danh từ: *un pull* **original** → *des pulls* **originaux**; *une veste* **grise**."
+     ],
+     "examples": [
+      {
+       "fr": "C'est une personne sportive et branchée.",
+       "vi": "Đó là một người kiểu thể thao và sành điệu."
+      },
+      {
+       "fr": "J'aime les vêtements décontractés.",
+       "vi": "Tôi thích quần áo thoải mái."
+      }
+     ]
+    },
+    {
+     "h": "2. Luôn đứng sau: màu sắc, quốc tịch, hình dáng",
+     "p": [
+      "Tính từ **màu sắc** và **quốc tịch** {xanh:luôn luôn} đứng sau: *un pull* **bleu**, *des chaussures* **italiennes**, *un magazine* **français**.",
+      "Tính từ dài, tính từ từ phân từ (*branché, décontracté*), tính từ chỉ hình dáng (*rond, carré*) cũng đứng sau."
+     ],
+     "examples": [
+      {
+       "fr": "Elle a acheté des chaussures italiennes.",
+       "vi": "Cô ấy đã mua giày Ý."
+      },
+      {
+       "fr": "Il porte une chemise blanche.",
+       "vi": "Anh ấy mặc sơ mi trắng."
+      }
+     ]
+    },
+    {
+     "h": "3. Đứng trước: nhóm tính từ ngắn hay dùng",
+     "p": [
+      "**beau, joli, jeune, vieux, petit, grand, gros, mauvais**, và **bon**, **nouveau** thường đứng **trước** danh từ: *un* **joli** *tatouage, une* **grande** *enquête, une* **bonne** *idée, un* **mauvais** *garçon*.",
+      ":idea: Mẹo nhớ: các tính từ nói về **vẻ đẹp, tuổi, kích cỡ, tốt xấu** (tiếng Anh gọi là nhóm BAGS: beauty, age, goodness, size)."
+     ],
+     "table": {
+      "head": [
+       "Ý nghĩa",
+       "Tính từ đứng trước",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "Vẻ đẹp",
+        "beau, joli",
+        "un **joli** pull, une **belle** robe"
+       ],
+       [
+        "Tuổi",
+        "jeune, vieux, nouveau",
+        "une **vieille** chemise, un **jeune** homme"
+       ],
+       [
+        "Tốt xấu",
+        "bon, mauvais",
+        "une **bonne** idée, un **mauvais** garçon"
+       ],
+       [
+        "Kích cỡ",
+        "petit, grand, gros",
+        "un **grand** manteau, un **gros** pull"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "4. Chỗ khó",
+     "p": [
+      "**beau, nouveau, vieux** có dạng riêng trước danh từ giống đực bắt đầu bằng nguyên âm: **un bel** *appartement*, **un nouvel** *ami*, **un vieil** *homme*.",
+      "Trước tính từ số nhiều đứng trước danh từ, **des** thường thành **de**: *de jolies chaussures* (văn viết), nói thân mật vẫn nghe *des jolies chaussures*.",
+      ":warn: Hai tính từ cùng tả một danh từ: mỗi cái đứng đúng chỗ của nó: *une* **petite** *voiture* **rouge**, *un* **joli** *pull* **gris**."
+     ],
+     "examples": [
+      {
+       "fr": "Ils habitent dans un bel appartement.",
+       "vi": "Họ sống trong một căn hộ đẹp."
+      },
+      {
+       "fr": "Elle a une petite voiture rouge.",
+       "vi": "Cô ấy có một chiếc xe nhỏ màu đỏ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2.grammar.celuiqui",
+   "title_vi": "Đại từ chỉ định celui qui, celle que, ceux qui, celles que",
+   "title_fr": "Les pronoms démonstratifs (2) : celui/celle(s)/ceux qui, que",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Cấu tạo",
+     "p": [
+      "**celui / celle / ceux / celles** + **qui** hoặc **que** = *người / cái mà…*. Phần đầu hợp giống và số với danh từ được thay; phần sau chọn như đại từ quan hệ ở Leçon 5.",
+      "*Il y a* **ceux et celles qui** *portent des vêtements classiques.* = những người (đàn ông và đàn bà) mặc đồ cổ điển. *C'est* **celui que** *je préfère.* = đó là cái (ce pull) mà tôi thích nhất."
+     ],
+     "table": {
+      "head": [
+       "",
+       "Số ít",
+       "Số nhiều"
+      ],
+      "rows": [
+       [
+        "Giống đực",
+        "celui qui / que",
+        "ceux qui / que"
+       ],
+       [
+        "Giống cái",
+        "celle qui / que",
+        "celles qui / que"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "2. Chọn qui hay que",
+     "p": [
+      "**qui** + động từ: *ceux* **qui changent** *souvent de style* (những người hay đổi phong cách).",
+      "**que / qu'** + chủ ngữ: *celle* **que je** *préfère*, *ceux* **qu'on** *porte*."
+     ],
+     "examples": [
+      {
+       "fr": "Je n'aime pas trop ses vêtements, je préfère ceux que tu portes.",
+       "vi": "Tôi không thích quần áo của cô ấy lắm, tôi thích đồ bạn mặc hơn."
+      },
+      {
+       "fr": "Je ne veux pas ces chaussures-là mais celles qui sont juste à côté.",
+       "vi": "Tôi không muốn đôi giày kia mà là đôi ngay bên cạnh."
+      }
+     ]
+    },
+    {
+     "h": "3. Nói về người nói chung",
+     "p": [
+      "**Ceux qui…** = những ai, những người…: **Ceux qui** *portent toujours la même chose m'ennuient.* (Những người lúc nào cũng mặc một kiểu làm tôi chán.)",
+      "**Celui qui…** = ai mà, người nào mà: **Celui qui** *arrive le premier gagne.* (Ai đến trước thì thắng.)"
+     ],
+     "examples": [
+      {
+       "fr": "Il y a ceux qui aiment la mode et ceux qui ne s'y intéressent pas.",
+       "vi": "Có những người thích thời trang và những người không quan tâm."
+      }
+     ]
+    },
+    {
+     "h": "4. Chỗ khó",
+     "p": [
+      ":warn: **ceux** (đọc [sø]) chỉ dùng cho số nhiều giống đực hoặc nhóm có cả nam và nữ; **celles** [sεl] chỉ dành cho nhóm toàn giống cái.",
+      "Câu kiểu *C'est … que* để nhấn mạnh: *De toutes les robes,* **celle que** *je préfère, c'est la bleue.* (Trong các váy, cái tôi thích nhất là cái màu xanh.)",
+      ":no: Không bỏ **celui**: {đỏ:sai} *Je préfère que tu portes* khi muốn nói *Tôi thích cái bạn mặc*. Phải nói **Je préfère celui que tu portes.**"
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.placeadj.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.placeadj",
+   "demo": true,
+   "prompt_vi": "Đặt tính từ đúng chỗ: un pull (bleu)",
+   "answers": [
+    "un pull bleu"
+   ],
+   "explain": "Tính từ màu sắc luôn đứng **sau** danh từ: un pull bleu."
+  },
+  {
+   "id": "a2.ex.placeadj.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.placeadj",
+   "demo": true,
+   "prompt_vi": "Đặt tính từ đúng chỗ: une enquête (grand)",
+   "answers": [
+    "une grande enquête"
+   ],
+   "explain": "grand thuộc nhóm đứng **trước** danh từ (kích cỡ); hợp giống cái: une **grande** enquête."
+  },
+  {
+   "id": "a2.ex.placeadj.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.placeadj",
+   "prompt_vi": "Đặt tính từ đúng chỗ: un tatouage (joli)",
+   "answers": [
+    "un joli tatouage"
+   ],
+   "wrong": {
+    "un tatouage joli": {
+     "kind": "grammar",
+     "why": "joli thuộc nhóm tính từ ngắn chỉ vẻ đẹp, đứng trước danh từ."
+    }
+   },
+   "explain": "joli đứng trước: un **joli** tatouage."
+  },
+  {
+   "id": "a2.ex.placeadj.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.placeadj",
+   "prompt_vi": "Đặt tính từ đúng chỗ: un magazine (français)",
+   "answers": [
+    "un magazine français"
+   ],
+   "wrong": {
+    "un français magazine": {
+     "kind": "grammar",
+     "why": "Tính từ quốc tịch luôn đứng sau danh từ."
+    }
+   },
+   "explain": "Quốc tịch đứng sau, viết thường: un magazine **français**."
+  },
+  {
+   "id": "a2.ex.placeadj.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.placeadj",
+   "prompt_vi": "Đặt tính từ đúng chỗ và hợp giống: une chemise (vieux)",
+   "answers": [
+    "une vieille chemise"
+   ],
+   "wrong": {
+    "une vieux chemise": {
+     "kind": "grammar",
+     "why": "Chemise là giống cái: vieux → vieille."
+    },
+    "une chemise vieille": {
+     "kind": "grammar",
+     "why": "vieux (tuổi) đứng trước danh từ."
+    }
+   },
+   "explain": "vieux → giống cái **vieille**, đứng trước: une vieille chemise."
+  },
+  {
+   "id": "a2.ex.placeadj.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.placeadj",
+   "prompt_vi": "Đặt tính từ đúng chỗ: des vêtements (décontracté)",
+   "answers": [
+    "des vêtements décontractés"
+   ],
+   "explain": "Tính từ dạng phân từ đứng sau, thêm s số nhiều: des vêtements **décontractés**."
+  },
+  {
+   "id": "a2.ex.placeadj.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.placeadj",
+   "prompt_vi": "Viết: một căn hộ đẹp (beau, appartement)",
+   "answers": [
+    "un bel appartement"
+   ],
+   "wrong": {
+    "un beau appartement": {
+     "kind": "spelling",
+     "why": "Trước danh từ giống đực bắt đầu bằng nguyên âm, beau thành bel."
+    }
+   },
+   "explain": "beau → **bel** trước nguyên âm: un bel appartement."
+  },
+  {
+   "id": "a2.ex.placeadj.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.placeadj",
+   "prompt_vi": "Đặt hai tính từ đúng chỗ: une voiture (petit, rouge)",
+   "answers": [
+    "une petite voiture rouge"
+   ],
+   "explain": "petit đứng trước, rouge (màu) đứng sau: une **petite** voiture **rouge**."
+  },
+  {
+   "id": "a2.ex.placeadj.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.placeadj",
+   "prompt_vi": "Dịch: Đó là một ý hay.",
+   "answers": [
+    "C'est une bonne idée.",
+    "C'est une bonne idée !"
+   ],
+   "explain": "bon đứng trước, giống cái **bonne**: une bonne idée."
+  },
+  {
+   "id": "a2.ex.placeadj.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.placeadj",
+   "prompt_vi": "Đặt tính từ đúng chỗ và số nhiều: des pulls (original)",
+   "answers": [
+    "des pulls originaux"
+   ],
+   "explain": "original đứng sau; số nhiều -al → **-aux**: des pulls originaux."
+  },
+  {
+   "id": "a2.ex.placeadj.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.placeadj",
+   "prompt_vi": "Dịch: Anh ấy có một người bạn mới. (nouveau, ami)",
+   "answers": [
+    "Il a un nouvel ami."
+   ],
+   "wrong": {
+    "Il a un nouveau ami.": {
+     "kind": "spelling",
+     "why": "Trước nguyên âm, nouveau thành nouvel."
+    }
+   },
+   "explain": "nouveau → **nouvel** trước nguyên âm: un nouvel ami."
+  },
+  {
+   "id": "a2.ex.celuiqui.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.celuiqui",
+   "demo": true,
+   "prompt_vi": "Điền: Ce pull ? C'est … je préfère.",
+   "answers": [
+    "celui que"
+   ],
+   "explain": "pull: giống đực số ít → celui; sau là chủ ngữ je → **que**."
+  },
+  {
+   "id": "a2.ex.celuiqui.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.celuiqui",
+   "demo": true,
+   "prompt_vi": "Điền: Il y a ceux et … préfèrent les vêtements classiques.",
+   "answers": [
+    "celles qui"
+   ],
+   "explain": "Những người phụ nữ: giống cái số nhiều → celles; sau là động từ préfèrent → **qui**."
+  },
+  {
+   "id": "a2.ex.celuiqui.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.celuiqui",
+   "prompt_vi": "Điền: Ta robe est jolie, mais … tu portais hier était plus belle.",
+   "answers": [
+    "celle que"
+   ],
+   "wrong": {
+    "celle qui": {
+     "kind": "grammar",
+     "why": "Sau chỗ trống là chủ ngữ tu, nên dùng que."
+    },
+    "celui que": {
+     "kind": "grammar",
+     "why": "Robe là giống cái: celle."
+    }
+   },
+   "explain": "robe → **celle**; + chủ ngữ tu → **que**."
+  },
+  {
+   "id": "a2.ex.celuiqui.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.celuiqui",
+   "prompt_vi": "Điền: Les jeunes … changent souvent de style sont amusants.",
+   "answers": [
+    "qui"
+   ],
+   "explain": "Đây là đại từ quan hệ thường: les jeunes **qui** changent. (Không có celui vì đã có danh từ les jeunes.)"
+  },
+  {
+   "id": "a2.ex.celuiqui.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.celuiqui",
+   "prompt_vi": "Điền: J'aime bien les magazines de mode, surtout … parlent des hommes.",
+   "answers": [
+    "ceux qui"
+   ],
+   "wrong": {
+    "ceux que": {
+     "kind": "grammar",
+     "why": "Sau chỗ trống là động từ parlent, nên dùng qui."
+    },
+    "celles qui": {
+     "kind": "grammar",
+     "why": "Magazine là giống đực: ceux."
+    }
+   },
+   "explain": "magazines (giống đực, số nhiều) → **ceux**; + động từ → **qui**."
+  },
+  {
+   "id": "a2.ex.celuiqui.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.celuiqui",
+   "prompt_vi": "Điền: Quelles chaussures tu prends ? … sont en promotion.",
+   "answers": [
+    "Celles qui",
+    "celles qui"
+   ],
+   "explain": "chaussures: giống cái số nhiều → **celles**; + động từ sont → **qui**."
+  },
+  {
+   "id": "a2.ex.celuiqui.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.celuiqui",
+   "prompt_vi": "Điền: Ce tatouage n'est pas … Lou a fait.",
+   "answers": [
+    "celui que"
+   ],
+   "explain": "tatouage → **celui**; + chủ ngữ Lou → **que**."
+  },
+  {
+   "id": "a2.ex.celuiqui.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.celuiqui",
+   "prompt_vi": "Dịch: Những người thích thời trang đọc tạp chí này.",
+   "answers": [
+    "Ceux qui aiment la mode lisent ce magazine.",
+    "Les gens qui aiment la mode lisent ce magazine."
+   ],
+   "explain": "**Ceux qui** = những người mà; động từ lisent chia theo ceux (số nhiều)."
+  },
+  {
+   "id": "a2.ex.celuiqui.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.celuiqui",
+   "prompt_vi": "Điền: De ses deux frères, … j'aime le plus, c'est Paul.",
+   "answers": [
+    "celui que"
+   ],
+   "explain": "frère → **celui**; + chủ ngữ je → **que**: celui que j'aime (je đã rút gọn thành j', còn que giữ nguyên vì j là phụ âm)."
+  },
+  {
+   "id": "a2.ex.celuiqui.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.celuiqui",
+   "prompt_vi": "Điền: Ces lunettes ? Ce sont … on voit dans la publicité.",
+   "answers": [
+    "celles qu'",
+    "celles que"
+   ],
+   "explain": "lunettes: giống cái số nhiều → **celles**; + chủ ngữ on → que, trước nguyên âm thành **qu'**: celles qu'on voit."
+  },
+  {
+   "id": "a2.ex.l6.b3.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.6",
+   "set": "b3",
+   "demo": true,
+   "prompt_vi": "Chọn tính từ hợp chỗ: Je porte toujours cette (vieille / bleue) chemise.",
+   "answers": [
+    "vieille"
+   ],
+   "explain": "Chỗ trống ở **trước** chemise; bleue (màu) phải đứng sau, nên chọn **vieille**."
+  },
+  {
+   "id": "a2.ex.l6.b3.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.6",
+   "set": "b3",
+   "prompt_vi": "Chọn: Elle a acheté des chaussures (jolies / italiennes), elles sont super !",
+   "answers": [
+    "italiennes"
+   ],
+   "wrong": {
+    "jolies": {
+     "kind": "grammar",
+     "why": "Chỗ trống ở sau danh từ; joli thường đứng trước. Italiennes (quốc tịch) đứng sau."
+    }
+   },
+   "explain": "Sau danh từ → tính từ quốc tịch **italiennes**."
+  },
+  {
+   "id": "a2.ex.l6.b3.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.6",
+   "set": "b3",
+   "prompt_vi": "Chọn: Tu as vu ? Il a toujours des vêtements (originaux / beaux).",
+   "answers": [
+    "originaux"
+   ],
+   "wrong": {
+    "beaux": {
+     "kind": "grammar",
+     "why": "beau đứng trước danh từ; chỗ trống ở sau vêtements."
+    }
+   },
+   "explain": "Sau danh từ → **originaux**."
+  },
+  {
+   "id": "a2.ex.l6.b3.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.6",
+   "set": "b3",
+   "prompt_vi": "Chọn: Est-ce que vous avez un (grand / noir) manteau pour aller avec cette robe ?",
+   "answers": [
+    "grand"
+   ],
+   "wrong": {
+    "noir": {
+     "kind": "grammar",
+     "why": "Màu sắc luôn đứng sau danh từ: un manteau noir."
+    }
+   },
+   "explain": "Trước danh từ → **grand**."
+  },
+  {
+   "id": "a2.ex.l6.b3.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.6",
+   "set": "b3",
+   "prompt_vi": "Chọn: Ah non ! Pas ton pull (gris / gros) ! Je ne l'aime pas celui-là !",
+   "answers": [
+    "gris"
+   ],
+   "wrong": {
+    "gros": {
+     "kind": "grammar",
+     "why": "gros đứng trước danh từ (un gros pull); chỗ trống ở sau."
+    }
+   },
+   "explain": "Sau danh từ → màu **gris**."
+  },
+  {
+   "id": "a2.ex.l6.b4.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.6",
+   "set": "b4",
+   "demo": true,
+   "prompt_vi": "Điền celui/celle(s)/ceux qui/que: Je n'aime pas trop ses vêtements, je préfère … tu portes.",
+   "answers": [
+    "ceux que"
+   ],
+   "explain": "vêtements → **ceux**; + chủ ngữ tu → **que**."
+  },
+  {
+   "id": "a2.ex.l6.b4.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.6",
+   "set": "b4",
+   "prompt_vi": "Điền: Non, je ne veux pas ces chaussures-là mais … sont juste à côté.",
+   "answers": [
+    "celles qui"
+   ],
+   "explain": "chaussures → **celles**; + động từ sont → **qui**."
+  },
+  {
+   "id": "a2.ex.l6.b4.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.6",
+   "set": "b4",
+   "prompt_vi": "Điền: D'accord, son tatouage est très beau ; mais … Lou vient de faire est magnifique.",
+   "answers": [
+    "celui que"
+   ],
+   "explain": "tatouage → **celui**; + chủ ngữ Lou → **que**."
+  },
+  {
+   "id": "a2.ex.l6.b4.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.6",
+   "set": "b4",
+   "prompt_vi": "Điền: J'adore les jeunes qui changent de style ; … portent toujours la même chose m'ennuient.",
+   "answers": [
+    "ceux qui"
+   ],
+   "explain": "les jeunes → **ceux**; + động từ portent → **qui**."
+  },
+  {
+   "id": "a2.ex.l6.b4.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.6",
+   "set": "b4",
+   "prompt_vi": "Điền: De toutes les robes, … je préfère, c'est la bleue.",
+   "answers": [
+    "celle que"
+   ],
+   "explain": "robe → **celle**; + chủ ngữ je → **que**."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.mode",
+   "fr": "mode",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "thời trang",
+   "example": {
+    "fr": "Beaucoup d'hommes s'intéressent à la mode.",
+    "vi": "Nhiều đàn ông quan tâm thời trang."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L6"
+  },
+  {
+   "id": "a2.vocab.vestimentaire",
+   "fr": "vestimentaire",
+   "pos": "adj",
+   "vi": "thuộc về ăn mặc",
+   "example": {
+    "fr": "Les habitudes vestimentaires des Français.",
+    "vi": "Thói quen ăn mặc của người Pháp."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L6"
+  },
+  {
+   "id": "a2.vocab.habitude",
+   "fr": "habitude",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "thói quen",
+   "example": {
+    "fr": "Il change souvent d'habitudes.",
+    "vi": "Anh ấy hay đổi thói quen."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L6"
+  },
+  {
+   "id": "a2.vocab.elegant",
+   "fr": "élégant",
+   "pos": "adj",
+   "vi": "thanh lịch",
+   "example": {
+    "fr": "Elle porte une robe élégante.",
+    "vi": "Cô ấy mặc một chiếc váy thanh lịch."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L6"
+  },
+  {
+   "id": "a2.vocab.branche",
+   "fr": "branché",
+   "pos": "adj",
+   "vi": "sành điệu, hợp mốt",
+   "example": {
+    "fr": "Une personne sportive et branchée.",
+    "vi": "Một người kiểu thể thao và sành điệu."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L6"
+  },
+  {
+   "id": "a2.vocab.decontracte",
+   "fr": "décontracté",
+   "pos": "adj",
+   "vi": "thoải mái, giản dị",
+   "example": {
+    "fr": "Le week-end, je suis décontracté.",
+    "vi": "Cuối tuần tôi mặc thoải mái."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L6"
+  },
+  {
+   "id": "a2.vocab.classique",
+   "fr": "classique",
+   "pos": "adj",
+   "vi": "cổ điển",
+   "example": {
+    "fr": "Il préfère les vêtements classiques.",
+    "vi": "Anh ấy thích đồ cổ điển."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L6"
+  },
+  {
+   "id": "a2.vocab.tatouage",
+   "fr": "tatouage",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "hình xăm",
+   "example": {
+    "fr": "Lou vient de faire un tatouage.",
+    "vi": "Lou vừa xăm một hình."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L6"
+  },
+  {
+   "id": "a2.vocab.personnalite",
+   "fr": "personnalité",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "cá tính, tính cách",
+   "example": {
+    "fr": "On s'habille pour montrer sa personnalité.",
+    "vi": "Người ta ăn mặc để thể hiện cá tính."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L6"
+  },
+  {
+   "id": "a2.vocab.appartenance",
+   "fr": "appartenance",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "sự thuộc về (một nhóm)",
+   "example": {
+    "fr": "Ils montrent leur appartenance à un groupe.",
+    "vi": "Họ cho thấy mình thuộc một nhóm."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L6"
+  },
+  {
+   "id": "a2.vocab.enquete",
+   "fr": "enquête",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "cuộc khảo sát, điều tra",
+   "example": {
+    "fr": "J'ai trouvé une enquête très intéressante.",
+    "vi": "Tôi tìm thấy một cuộc khảo sát rất thú vị."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L6"
+  },
+  {
+   "id": "a2.vocab.pointdevue",
+   "fr": "point de vue",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "quan điểm",
+   "example": {
+    "fr": "Comprendre les différences de points de vue.",
+    "vi": "Hiểu những khác biệt về quan điểm."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L6"
+  },
+  {
+   "id": "a2.vocab.baskets",
+   "fr": "baskets",
+   "article": "les",
+   "gender": "f",
+   "pos": "n",
+   "vi": "giày thể thao",
+   "example": {
+    "fr": "Les baskets roses, c'est sympa !",
+    "vi": "Giày thể thao hồng, dễ thương ghê!"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L6"
+  },
+  {
+   "id": "a2.vocab.coiffure",
+   "fr": "coiffure",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "kiểu tóc",
+   "example": {
+    "fr": "Cette coiffure branchée est originale !",
+    "vi": "Kiểu tóc sành điệu này độc đáo thật!"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L6"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.s_interesser",
+   "inf": "s'intéresser",
+   "vi": "quan tâm, hứng thú (với)",
+   "examples": {
+    "present": {
+     "fr": "Beaucoup d'hommes s'intéressent à la mode.",
+     "vi": "Nhiều đàn ông quan tâm đến thời trang."
+    },
+    "futur_proche": {
+     "fr": "Tu vas t'intéresser à la politique ?",
+     "vi": "Bạn sẽ quan tâm đến chính trị à?"
+    },
+    "passe_compose": {
+     "fr": "Elle s'est intéressée à cette enquête.",
+     "vi": "Cô ấy đã quan tâm đến cuộc khảo sát này."
+    },
+    "imparfait": {
+     "fr": "Je m'intéressais au surf.",
+     "vi": "Hồi đó tôi thích lướt sóng."
+    },
+    "futur_simple": {
+     "fr": "Vous vous intéresserez à ce livre.",
+     "vi": "Bạn sẽ thấy hứng thú với cuốn sách này."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "m'intéresse",
+     "tu": "t'intéresses",
+     "il": "s'intéresse",
+     "nous": "nous intéressons",
+     "vous": "vous intéressez",
+     "ils": "s'intéressent"
+    },
+    "passe_compose": {
+     "je": "me suis intéressé",
+     "tu": "t'es intéressé",
+     "il": "s'est intéressé",
+     "nous": "nous sommes intéressés",
+     "vous": "vous êtes intéressés",
+     "ils": "se sont intéressés"
+    },
+    "imparfait": {
+     "je": "m'intéressais",
+     "tu": "t'intéressais",
+     "il": "s'intéressait",
+     "nous": "nous intéressions",
+     "vous": "vous intéressiez",
+     "ils": "s'intéressaient"
+    },
+    "futur_simple": {
+     "je": "m'intéresserai",
+     "tu": "t'intéresseras",
+     "il": "s'intéressera",
+     "nous": "nous intéresserons",
+     "vous": "vous intéresserez",
+     "ils": "s'intéresseront"
+    },
+    "futur_proche": {
+     "je": "vais m'intéresser",
+     "tu": "vas t'intéresser",
+     "il": "va s'intéresser",
+     "nous": "allons nous intéresser",
+     "vous": "allez vous intéresser",
+     "ils": "vont s'intéresser"
+    }
+   },
+   "pp": "intéressé",
+   "aux": "etre",
+   "reflexive": true,
+   "sort": "intéresser"
+  },
+  {
+   "id": "a2.verb.montrer",
+   "inf": "montrer",
+   "vi": "cho thấy, chỉ",
+   "examples": {
+    "present": {
+     "fr": "On montre sa personnalité.",
+     "vi": "Người ta thể hiện cá tính."
+    },
+    "futur_proche": {
+     "fr": "Je vais te montrer mes photos.",
+     "vi": "Tôi sẽ cho bạn xem ảnh của tôi."
+    },
+    "passe_compose": {
+     "fr": "Il m'a montré le chemin.",
+     "vi": "Anh ấy đã chỉ đường cho tôi."
+    },
+    "imparfait": {
+     "fr": "Elle montrait toujours ses tatouages.",
+     "vi": "Cô ấy luôn khoe hình xăm."
+    },
+    "futur_simple": {
+     "fr": "Nous vous montrerons la ville.",
+     "vi": "Chúng tôi sẽ dẫn bạn xem thành phố."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "montre",
+     "tu": "montres",
+     "il": "montre",
+     "nous": "montrons",
+     "vous": "montrez",
+     "ils": "montrent"
+    },
+    "passe_compose": {
+     "je": "ai montré",
+     "tu": "as montré",
+     "il": "a montré",
+     "nous": "avons montré",
+     "vous": "avez montré",
+     "ils": "ont montré"
+    },
+    "imparfait": {
+     "je": "montrais",
+     "tu": "montrais",
+     "il": "montrait",
+     "nous": "montrions",
+     "vous": "montriez",
+     "ils": "montraient"
+    },
+    "futur_simple": {
+     "je": "montrerai",
+     "tu": "montreras",
+     "il": "montrera",
+     "nous": "montrerons",
+     "vous": "montrerez",
+     "ils": "montreront"
+    },
+    "futur_proche": {
+     "je": "vais montrer",
+     "tu": "vas montrer",
+     "il": "va montrer",
+     "nous": "allons montrer",
+     "vous": "allez montrer",
+     "ils": "vont montrer"
+    }
+   },
+   "pp": "montré",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.ennuyer",
+   "inf": "ennuyer",
+   "vi": "làm chán, làm phiền",
+   "examples": {
+    "present": {
+     "fr": "Ces gens m'ennuient.",
+     "vi": "Những người này làm tôi chán."
+    },
+    "futur_proche": {
+     "fr": "Ce film va t'ennuyer.",
+     "vi": "Bộ phim này sẽ làm bạn chán."
+    },
+    "passe_compose": {
+     "fr": "Le cours m'a ennuyé.",
+     "vi": "Buổi học đã làm tôi chán."
+    },
+    "imparfait": {
+     "fr": "Il nous ennuyait avec ses histoires.",
+     "vi": "Anh ta làm chúng tôi chán với mấy câu chuyện."
+    },
+    "futur_simple": {
+     "fr": "Je ne vous ennuierai pas longtemps.",
+     "vi": "Tôi sẽ không làm phiền bạn lâu."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "ennuie",
+     "tu": "ennuies",
+     "il": "ennuie",
+     "nous": "ennuyons",
+     "vous": "ennuyez",
+     "ils": "ennuient"
+    },
+    "passe_compose": {
+     "je": "ai ennuyé",
+     "tu": "as ennuyé",
+     "il": "a ennuyé",
+     "nous": "avons ennuyé",
+     "vous": "avez ennuyé",
+     "ils": "ont ennuyé"
+    },
+    "imparfait": {
+     "je": "ennuyais",
+     "tu": "ennuyais",
+     "il": "ennuyait",
+     "nous": "ennuyions",
+     "vous": "ennuyiez",
+     "ils": "ennuyaient"
+    },
+    "futur_simple": {
+     "je": "ennuierai",
+     "tu": "ennuieras",
+     "il": "ennuiera",
+     "nous": "ennuierons",
+     "vous": "ennuierez",
+     "ils": "ennuieront"
+    },
+    "futur_proche": {
+     "je": "vais ennuyer",
+     "tu": "vas ennuyer",
+     "il": "va ennuyer",
+     "nous": "allons ennuyer",
+     "vous": "allez ennuyer",
+     "ils": "vont ennuyer"
+    }
+   },
+   "pp": "ennuyé",
+   "aux": "avoir"
+  }
+ ]
+}

@@ -1,0 +1,1288 @@
+{
+ "lesson": {
+  "id": "a2.lesson.30",
+  "tag": "Leçon 30 (Taxi 2!)",
+  "title_vi": "Leçon 30 (Taxi 2!): Kỷ niệm chuyến đi",
+  "title_fr": "Leçon 30 : Souvenir de voyage",
+  "minutes": 80,
+  "summary": "Trên chuyến tàu đi **Nîmes**, một phụ nữ trò chuyện với hai người lạ; người lớn tuổi mang cuốn sách của bà đi. Bài đọc kể tiếp: gặp lại, rồi **cưới nhau**. Ngữ pháp: **từ chỉ trình tự** và **en, depuis, pendant**. Phát âm: **[e] / [ɛ]**.",
+  "goals": [
+   "Hiểu hội thoại làm quen trên tàu",
+   "Kể lại một kỷ niệm",
+   "Dùng từ chỉ trình tự",
+   "Nói thời lượng với en, depuis, pendant",
+   "Phân biệt [e] và [ɛ]"
+  ],
+  "steps": [
+   {
+    "id": "au1",
+    "title": "Nghe: Rencontre",
+    "say": [
+     "Trong khoang tàu một chiều tháng giêng, một chàng trai hỏi chuyện một phụ nữ; một người đàn ông lớn tuổi hỏi về **cuốn sách** bà đang đọc.",
+     "**Bài 1**, đáp án sách: a tháng giêng, cuối chiều, **trong khoang tàu**; b **ba người**: một phụ nữ, hai đàn ông; c tất cả đi **Nîmes**. **Bài 2**: họ nói về **văn học, thời tiết, giờ tàu, công việc** (a, c, d, f)."
+    ],
+    "audios": [
+     {
+      "label": "Rencontre",
+      "audio": "a2/l30/c2-24.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Chàng trai",
+      "fr": "Pardon, Madame, est-ce que vous savez à quelle heure on arrive à Nîmes ?",
+      "vi": "Xin lỗi chị, chị có biết mấy giờ tới Nîmes không?"
+     },
+     {
+      "who": "Người phụ nữ",
+      "fr": "Oui, bien sûr. À 17 h 32.",
+      "vi": "Có chứ. 17 giờ 32."
+     },
+     {
+      "who": "Chàng trai",
+      "fr": "Merci. Il fait pas chaud, en ce moment, hein !",
+      "vi": "Cảm ơn. Dạo này lạnh nhỉ!"
+     },
+     {
+      "who": "Người phụ nữ",
+      "fr": "Hum, hum… C'est l'hiver.",
+      "vi": "Ừm… Mùa đông mà."
+     },
+     {
+      "who": "Chàng trai",
+      "fr": "Ouais. C'est vrai. Mais bon. Et vous habitez à Nîmes vous aussi ?",
+      "vi": "Ừ, đúng thế. Mà chị cũng sống ở Nîmes à?"
+     },
+     {
+      "who": "Người phụ nữ",
+      "fr": "Oui, pas très loin.",
+      "vi": "Vâng, gần đó."
+     },
+     {
+      "who": "Chàng trai",
+      "fr": "Et vous faites quoi dans la vie ?",
+      "vi": "Chị làm nghề gì?"
+     },
+     {
+      "who": "Người phụ nữ",
+      "fr": "Je travaille dans un hôpital.",
+      "vi": "Tôi làm ở bệnh viện."
+     },
+     {
+      "who": "Chàng trai",
+      "fr": "Ah ! Et qu'est-ce que vous faites, exactement ?",
+      "vi": "À! Chính xác thì chị làm gì?"
+     },
+     {
+      "who": "Người phụ nữ",
+      "fr": "Rien de très intéressant.",
+      "vi": "Chẳng có gì thú vị lắm."
+     },
+     {
+      "who": "Chàng trai",
+      "fr": "Ah ouais, d'accord. Hum, hum…",
+      "vi": "À, vâng. Ừm…"
+     },
+     {
+      "who": "Ông lớn tuổi",
+      "fr": "Euh… je peux vous demander le titre de votre livre, s'il vous plaît ?",
+      "vi": "Ờ… cho tôi hỏi tên cuốn sách của bà được không?"
+     },
+     {
+      "who": "Người phụ nữ",
+      "fr": "Oui, bien sûr. Il s'agit de L'Enfant d'Aurigny, de Catherine Axelrade.",
+      "vi": "Vâng. Đó là L'Enfant d'Aurigny của Catherine Axelrade."
+     },
+     {
+      "who": "Ông lớn tuổi",
+      "fr": "Ah ? Et… ça parle de quoi ?",
+      "vi": "Thế à? Sách nói về gì?"
+     },
+     {
+      "who": "Người phụ nữ",
+      "fr": "De Victor Hugo. D'une histoire d'amour que Victor Hugo a eue avec une jeune femme quand il habitait à Guernesey.",
+      "vi": "Về Victor Hugo. Một chuyện tình của Victor Hugo với một cô gái trẻ khi ông sống ở Guernesey."
+     },
+     {
+      "who": "Ông lớn tuổi",
+      "fr": "Il adorait les femmes, hein, je crois ?",
+      "vi": "Ông ấy mê phụ nữ lắm thì phải?"
+     },
+     {
+      "who": "Người phụ nữ",
+      "fr": "Oh oui ! Un peu trop même. Mais bon… c'était un grand écrivain. Et puis, quel homme politique aussi ! Je trouve sa vie passionnante !",
+      "vi": "Ồ vâng! Có khi quá nữa. Nhưng mà… ông là nhà văn lớn. Lại còn là chính khách đáng nể! Tôi thấy đời ông thật cuốn hút!"
+     },
+     {
+      "who": "Ông lớn tuổi",
+      "fr": "Et… et ce livre, il est… comment ?… il est passionnant ?",
+      "vi": "Còn cuốn sách này… thế nào?… có hay không?"
+     },
+     {
+      "who": "Người phụ nữ",
+      "fr": "Oui, très ! Tenez, lisez ce passage. Vous verrez.",
+      "vi": "Hay lắm! Đây, ông đọc đoạn này. Ông sẽ thấy."
+     },
+     {
+      "who": "Ông lớn tuổi",
+      "fr": "Oh ! merci…",
+      "vi": "Ồ! Cảm ơn…"
+     },
+     {
+      "who": "Loa",
+      "fr": "Mesdames et messieurs, notre train arrive en gare de Nîmes. Nîmes, terminus de ce train.",
+      "vi": "Thưa quý khách, tàu đang vào ga Nîmes. Nîmes, ga cuối của chuyến tàu."
+     },
+     {
+      "who": "Ông lớn tuổi",
+      "fr": "Ah ! Ben, je crois que le moment est venu de nous quitter… Écoutez, Madame, j'ai été très heureux de vous rencontrer. Vraiment ! À bientôt peut-être.",
+      "vi": "À! Tôi nghĩ đã đến lúc chia tay… Thưa bà, tôi rất vui được gặp bà. Thật đấy! Có lẽ hẹn gặp lại."
+     },
+     {
+      "who": "Người phụ nữ",
+      "fr": "Je… euh… mon… Au revoir, oui, oui.",
+      "vi": "Tôi… ờ… cuốn… Tạm biệt, vâng, vâng."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.30",
+     "set": "b2"
+    }
+   },
+   {
+    "id": "s1",
+    "title": "Đọc: Je me souviens",
+    "say": [
+     "Bà C. Hinault kể chuyện gặp gỡ trên tàu: người đàn ông lớn tuổi **cầm cuốn sách của bà** rồi xuống tàu không giải thích; một tháng sau ông xuất hiện ở bệnh viện, vài tháng sau gặp lại trên tàu, **hai năm sau họ cưới nhau**.",
+     "Sách giáo viên: chuyện nhỏ nhặt bà nói là **giờ tàu, thời tiết, cuốn sách**; chuyện riêng hơn là **nơi ở, nghề nghiệp, niềm say mê**."
+    ],
+    "lines": [
+     {
+      "who": "C. Hinault",
+      "fr": "C'était entre Avignon et Nîmes, juste après les fêtes de Noël. Je rentrais des sports d'hiver pour retrouver mon travail, à l'hôpital. J'étais seule dans le compartiment mais, au moment où le train quittait la gare, deux messieurs sont entrés. L'un d'eux était jeune, l'autre plus âgé.",
+      "vi": "Chuyện xảy ra giữa Avignon và Nîmes, ngay sau lễ Noël. Tôi đi trượt tuyết về để trở lại làm ở bệnh viện. Tôi ngồi một mình trong khoang, nhưng đúng lúc tàu rời ga thì hai ông bước vào. Một người trẻ, người kia lớn tuổi hơn."
+     },
+     {
+      "who": "C. Hinault",
+      "fr": "Le premier a commencé à me parler. Des questions banales d'abord, puis plus personnelles. Un peu énervée par ses questions, je répondais à chaque fois de manière très vague. À un moment, pour arrêter la discussion, j'ai sorti un livre de mon sac.",
+      "vi": "Người thứ nhất bắt đầu bắt chuyện. Lúc đầu là câu hỏi bình thường, rồi riêng tư hơn. Hơi bực vì bị hỏi, lần nào tôi cũng trả lời rất mơ hồ. Có lúc, để dừng câu chuyện, tôi lấy một cuốn sách trong túi ra."
+     },
+     {
+      "who": "C. Hinault",
+      "fr": "Le plus âgé m'a alors demandé le titre du livre, son sujet. Cette question moins personnelle m'a détendue, je suis devenue plus bavarde et je lui ai même proposé de lire un passage du livre. Puis le train s'est arrêté à Nîmes.",
+      "vi": "Lúc đó người lớn tuổi hỏi tên sách, nội dung. Câu hỏi ít riêng tư ấy làm tôi thoải mái, tôi nói nhiều hơn và còn mời ông đọc một đoạn. Rồi tàu dừng ở Nîmes."
+     },
+     {
+      "who": "C. Hinault",
+      "fr": "À ma grande surprise, il a mis le livre dans son sac et est descendu du train sans explication. Je n'arrivais pas à le croire… Un mois plus tard, je l'ai vu apparaître sur mon lieu de travail. Un de ses amis était à l'hôpital. Il m'a reconnue, a sorti mon livre de sa poche.",
+      "vi": "Tôi rất ngạc nhiên: ông bỏ cuốn sách vào túi rồi xuống tàu không một lời giải thích. Tôi không tin nổi… Một tháng sau, tôi thấy ông xuất hiện ở nơi tôi làm. Một người bạn của ông nằm viện. Ông nhận ra tôi, lấy cuốn sách của tôi từ trong túi áo."
+     },
+     {
+      "who": "C. Hinault",
+      "fr": "Pourquoi avait-il mon livre sur lui ? Je ne le sais toujours pas. Nous avons parlé pendant une minute ou deux. Il m'a redonné mon livre et nous nous sommes quittés.",
+      "vi": "Sao ông lại mang sách của tôi theo người? Đến giờ tôi vẫn không biết. Chúng tôi nói chuyện một hai phút. Ông trả sách cho tôi rồi chúng tôi chia tay."
+     },
+     {
+      "who": "C. Hinault",
+      "fr": "Quelques mois plus tard, je suis retournée en Haute-Savoie et, dans le train, je l'ai vu réapparaître ! Nous avons profité de ce voyage pour mieux nous connaître… Deux ans plus tard, nous nous sommes mariés. Depuis cette rencontre, nous n'avons jamais arrêté de prendre le train ensemble…",
+      "vi": "Vài tháng sau tôi quay lại Haute-Savoie và trên tàu, tôi lại thấy ông xuất hiện! Chúng tôi tranh thủ chuyến đi để hiểu nhau hơn… Hai năm sau chúng tôi cưới nhau. Từ lần gặp ấy, chúng tôi chưa bao giờ thôi đi tàu cùng nhau…"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.30",
+     "set": "r1"
+    }
+   },
+   {
+    "id": "s2",
+    "title": "Ngữ pháp: trình tự và thời lượng",
+    "say": [
+     "Trình tự: **d'abord, puis, alors, à un moment, au moment où, à, quand, après, … plus tard**. Thời lượng: **en** (mất bao lâu), **depuis** (từ lúc… đến giờ), **pendant** (trong suốt).",
+     "Bài 4, đáp án sách: **1c, 2b, 3ab, 4ac, 5bc**. Bài 5: **d'abord, puis, au moment où, plus tard, à, pendant, à un moment, alors, depuis**."
+    ],
+    "grammar": "a2.grammar.chrono_duree",
+    "practice": {
+     "grammar": "a2.grammar.chrono_duree"
+    }
+   },
+   {
+    "id": "s3",
+    "title": "Nói: Retrouvailles, Souvenir de voyage",
+    "say": [
+     "**Bài 6**: tưởng tượng cuộc trò chuyện khi hai người gặp lại trên tàu vài tháng sau. **Bài 7**: kể một chuyện vui, lạ, đáng sợ hay tuyệt vời xảy ra khi bạn đi du lịch. Câu mẫu theo sách giáo viên."
+    ],
+    "lines": [
+     {
+      "who": "Người phụ nữ",
+      "fr": "C'est vous ? Mais qu'est-ce que vous faites là ?",
+      "vi": "Là ông à? Ông làm gì ở đây?"
+     },
+     {
+      "who": "Người đàn ông",
+      "fr": "Ben, comme vous, je crois, je prends le train !",
+      "vi": "Thì cũng như bà thôi, tôi đi tàu!"
+     },
+     {
+      "who": "Người phụ nữ",
+      "fr": "Oui, mais… c'est étrange, non ?",
+      "vi": "Vâng, nhưng… lạ nhỉ?"
+     },
+     {
+      "who": "Người đàn ông",
+      "fr": "Vous savez, moi, le train me mène partout !",
+      "vi": "Bà biết không, tàu đưa tôi đi khắp nơi!"
+     },
+     {
+      "who": "Người phụ nữ",
+      "fr": "Ça veut dire quoi, exactement, partout ? Ça veut dire vers moi ?",
+      "vi": "Khắp nơi là sao? Nghĩa là đến chỗ tôi à?"
+     },
+     {
+      "who": "Người đàn ông",
+      "fr": "Oui ! Ça veut dire que le destin nous a réunis.",
+      "vi": "Phải! Nghĩa là số phận đã đưa chúng ta gặp nhau."
+     }
+    ],
+    "checklist": [
+     "Mình kể được chuyện theo trình tự",
+     "Mình dùng đúng en, depuis, pendant"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Phát âm: Rencontre imaginaire",
+    "say": [
+     "Phân biệt **[e]** (é đóng) và **[ɛ]** (è mở).",
+     "Đáp án sách: [e]: **glissé, cahier, cacher, trouvée, rencontré, dirigé, pied, enfilé, plongée, retourner**. [ɛ]: **lettre, l'ai, ouverte, s'est, près, mer, après, vers, baie, lunettes, est**.",
+     "Quy tắc: tận cùng **é, er, ed** đọc [e]; từ có **phụ âm cuối được đọc** (lettre, mer, vers) và các chữ **ès, est, ai** đọc [ɛ]."
+    ],
+    "audios": [
+     {
+      "label": "Rencontre imaginaire",
+      "audio": "a2/l30/c2-25.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Bài thơ",
+      "fr": "Il a glissé une lettre dans mon cahier pour la cacher.",
+      "vi": "Anh ấy kẹp một lá thư vào vở tôi để giấu đi."
+     },
+     {
+      "who": "Bài thơ",
+      "fr": "Je l'ai ouverte quand je l'ai trouvée.",
+      "vi": "Tôi mở thư khi tìm thấy nó."
+     },
+     {
+      "who": "Bài thơ",
+      "fr": "On s'est rencontré près de la mer deux jours après.",
+      "vi": "Hai ngày sau chúng tôi gặp nhau gần biển."
+     },
+     {
+      "who": "Bài thơ",
+      "fr": "On s'est dirigé vers la baie à pied.",
+      "vi": "Chúng tôi đi bộ về phía vịnh."
+     },
+     {
+      "who": "Bài thơ",
+      "fr": "Il a enfilé ses lunettes de plongée",
+      "vi": "Anh ấy đeo kính lặn"
+     },
+     {
+      "who": "Bài thơ",
+      "fr": "Et il est parti vers la mer sans se retourner.",
+      "vi": "Rồi ra biển không ngoảnh lại."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.30",
+     "set": "p1"
+    }
+   },
+   {
+    "id": "s4",
+    "title": "Tổng kết",
+    "say": [
+     "Bài này: gặp gỡ trên tàu; **kể lại kỷ niệm theo trình tự**; **en, depuis, pendant**; phân biệt **[e] / [ɛ]**."
+    ],
+    "checklist": [
+     "Mình hiểu hội thoại trên tàu",
+     "Mình kể chuyện với d'abord, puis, au moment où",
+     "Mình nói thời lượng với en, depuis, pendant",
+     "Mình phân biệt é và è"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.chrono_duree",
+   "title_vi": "Từ chỉ trình tự và thời lượng: d'abord, puis, au moment où; en, depuis, pendant",
+   "title_fr": "Les marqueurs chronologiques, l'expression de la durée",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Từ chỉ trình tự",
+     "p": [
+      "**d'abord** (trước hết), **puis** (rồi), **alors** (thế là, lúc đó), **à un moment** (có lúc), **au moment où** + mệnh đề (đúng lúc), **à** + giờ, ngày lễ, **quand** (khi), **après** (sau), **… plus tard** (… sau đó).",
+      "*Il m'a* **d'abord** *parlé de sujets banals,* **puis** *plus personnels.* *Je l'ai vu* **au moment où** *le train quittait la gare.* **Deux ans plus tard**, *nous nous sommes mariés.*"
+     ]
+    },
+    {
+     "h": "2. Nói thời lượng",
+     "p": [
+      "**en** + thời gian: thời gian **cần để làm xong** việc. *Nous avons fait le voyage* **en** *deux heures seulement.*",
+      "**depuis**: mốc **bắt đầu** của việc **vẫn còn tiếp diễn**. **Depuis** *notre rencontre, nous avons toujours pris le train ensemble.*",
+      "**pendant**: một **khoảng thời gian** (đã kết thúc hoặc trọn vẹn). *Nous avons parlé* **pendant** *une minute ou deux.*"
+     ],
+     "table": {
+      "head": [
+       "Từ",
+       "Nghĩa",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "en",
+        "mất bao lâu để xong",
+        "Je l'ai acheté en cinq minutes."
+       ],
+       [
+        "depuis",
+        "từ … đến giờ",
+        "J'y vais depuis que je suis mariée."
+       ],
+       [
+        "pendant",
+        "trong suốt",
+        "J'y suis resté pendant cinq mois."
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.chrono_duree.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chrono_duree",
+   "demo": true,
+   "prompt_vi": "Bài 3 ví dụ: Tu as pu acheter ton billet rapidement ? → Oui, je l'ai acheté … cinq minutes à la gare.",
+   "answers": [
+    "en"
+   ],
+   "wrong": {
+    "pendant": {
+     "kind": "grammar",
+     "why": "Thời gian cần để làm xong việc dùng en, không dùng pendant."
+    }
+   },
+   "explain": "**en** + thời gian cần để làm xong."
+  },
+  {
+   "id": "a2.ex.chrono_duree.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chrono_duree",
+   "demo": true,
+   "prompt_vi": "Nous avons parlé … une minute ou deux.",
+   "answers": [
+    "pendant"
+   ],
+   "explain": "Một khoảng thời gian: **pendant**."
+  },
+  {
+   "id": "a2.ex.chrono_duree.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chrono_duree",
+   "prompt_vi": "Bài 3: Vous êtes restés longtemps à Nîmes ? → Oui, j'y suis resté … cinq mois.",
+   "answers": [
+    "pendant"
+   ],
+   "explain": "Gợi ý sách: *Oui, j'y suis resté* **pendant** *cinq mois.*"
+  },
+  {
+   "id": "a2.ex.chrono_duree.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chrono_duree",
+   "prompt_vi": "Bài 3: Il y a longtemps que tu es allé aux sports d'hiver ? → Je n'y suis pas allé … 20 ans !",
+   "answers": [
+    "depuis"
+   ],
+   "explain": "Gợi ý sách: *Je n'y suis pas allé* **depuis** *20 ans !*"
+  },
+  {
+   "id": "a2.ex.chrono_duree.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chrono_duree",
+   "prompt_vi": "Bài 3: Elle a trouvé facilement un hôtel ? → Elle en a trouvé un … deux heures.",
+   "answers": [
+    "en"
+   ],
+   "explain": "Gợi ý sách: *Elle en a trouvé un* **en** *deux heures.*"
+  },
+  {
+   "id": "a2.ex.chrono_duree.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chrono_duree",
+   "prompt_vi": "Bài 3: Le train s'est arrêté combien de temps ? → Il s'est arrêté … quatre minutes.",
+   "answers": [
+    "pendant"
+   ],
+   "explain": "Gợi ý sách: *Il s'est arrêté* **pendant** *quatre minutes.*"
+  },
+  {
+   "id": "a2.ex.chrono_duree.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chrono_duree",
+   "prompt_vi": "Bài 3: Depuis quand vas-tu en Haute-Savoie à Noël ? → … que je suis mariée.",
+   "answers": [
+    "depuis",
+    "Depuis"
+   ],
+   "explain": "Gợi ý sách: **Depuis** *que je suis mariée.*"
+  },
+  {
+   "id": "a2.ex.chrono_duree.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chrono_duree",
+   "prompt_vi": "Bài 4: J'ai … acheté mon billet de train. (a alors, b au moment où, c d'abord)",
+   "answers": [
+    "c"
+   ],
+   "explain": "Đáp án sách: **c d'abord**."
+  },
+  {
+   "id": "a2.ex.chrono_duree.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chrono_duree",
+   "prompt_vi": "Bài 4: J'ai attendu un peu et … je suis monté dans le train. (a à un moment, b puis, c à)",
+   "answers": [
+    "b"
+   ],
+   "explain": "Đáp án sách: **b puis**."
+  },
+  {
+   "id": "a2.ex.chrono_duree.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chrono_duree",
+   "prompt_vi": "Bài 4: Le train est arrivé deux heures … à Nîmes. (a après, b plus tard, c puis) Viết các chữ đúng, ví dụ a b",
+   "answers": [
+    "a b",
+    "ab",
+    "a, b",
+    "a,b"
+   ],
+   "explain": "Đáp án sách: **a, b**: *deux heures après / plus tard*."
+  },
+  {
+   "id": "a2.ex.chrono_duree.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chrono_duree",
+   "prompt_vi": "Bài 4: Je l'ai vue … je sortais de la gare. (a au moment où, b à un moment, c quand)",
+   "answers": [
+    "a c",
+    "ac",
+    "a, c",
+    "a,c"
+   ],
+   "explain": "Đáp án sách: **a, c**: theo sau là mệnh đề nên dùng *au moment où* hoặc *quand*."
+  },
+  {
+   "id": "a2.ex.chrono_duree.10",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chrono_duree",
+   "prompt_vi": "Bài 4: Nous nous sommes revus … Noël. (a quand, b après, c à)",
+   "answers": [
+    "b c",
+    "bc",
+    "b, c",
+    "b,c"
+   ],
+   "explain": "Đáp án sách: **b, c**: *après Noël*, *à Noël*."
+  },
+  {
+   "id": "a2.ex.chrono_duree.11",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chrono_duree",
+   "prompt_vi": "Bài 5: Nous avons … parlé de théâtre, de cinéma et … de musique. (hai từ, cách nhau bằng dấu phẩy)",
+   "answers": [
+    "d'abord, puis",
+    "d'abord puis"
+   ],
+   "explain": "Đáp án sách: **d'abord**, **puis**."
+  },
+  {
+   "id": "a2.ex.chrono_duree.12",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chrono_duree",
+   "prompt_vi": "Bài 5: … le train est arrivé à Chambéry, il m'a laissé son numéro. Quelques jours …, je l'ai appelé.",
+   "answers": [
+    "au moment où, plus tard",
+    "au moment où plus tard",
+    "Au moment où, plus tard"
+   ],
+   "explain": "Đáp án sách: **Au moment où**, **plus tard**."
+  },
+  {
+   "id": "a2.ex.chrono_duree.13",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chrono_duree",
+   "prompt_vi": "Bài 5: Nous nous sommes retrouvés … 16 heures, … nous avons discuté … des heures.",
+   "answers": [
+    "à, pendant",
+    "à pendant",
+    "à … pendant"
+   ],
+   "explain": "Đáp án sách: **à** 16 heures, **pendant** des heures."
+  },
+  {
+   "id": "a2.ex.chrono_duree.14",
+   "topic": "verbs",
+   "grammar": "a2.grammar.chrono_duree",
+   "prompt_vi": "Bài 5: … , le serveur nous a dit que le café fermait. Nous nous sommes … quittés. … ce jour, je ne l'ai jamais revu.",
+   "answers": [
+    "à un moment, alors, depuis",
+    "à un moment alors depuis",
+    "À un moment, alors, depuis"
+   ],
+   "explain": "Đáp án sách: **À un moment**, **alors**, **Depuis**."
+  },
+  {
+   "id": "a2.ex.l30.b2.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "b2",
+   "demo": true,
+   "prompt_vi": "Ví dụ: cảnh diễn ra ở đâu? (dans le … d'un train)",
+   "answers": [
+    "compartiment",
+    "le compartiment"
+   ],
+   "explain": "Đáp án sách: một ngày **tháng giêng**, cuối buổi chiều, trong **khoang tàu**."
+  },
+  {
+   "id": "a2.ex.l30.b2.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "b2",
+   "prompt_vi": "Có bao nhiêu người?",
+   "answers": [
+    "3",
+    "trois"
+   ],
+   "explain": "Đáp án sách: **ba** người: một phụ nữ và hai người đàn ông."
+  },
+  {
+   "id": "a2.ex.l30.b2.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "b2",
+   "prompt_vi": "Mọi người đi đâu?",
+   "answers": [
+    "Nîmes",
+    "à Nîmes",
+    "Nimes"
+   ],
+   "explain": "Đáp án sách: tất cả đi **Nîmes**."
+  },
+  {
+   "id": "a2.ex.l30.b2.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "b2",
+   "prompt_vi": "Tàu đến Nîmes lúc mấy giờ?",
+   "answers": [
+    "17 h 32",
+    "17h32",
+    "17:32"
+   ],
+   "explain": "*À* **17 h 32**."
+  },
+  {
+   "id": "a2.ex.l30.b2.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "b2",
+   "prompt_vi": "Họ nói những chủ đề nào? (a văn học, b con cái, c thời tiết, d giờ tàu, e kỳ nghỉ ở Guernesey, f công việc, g nơi ở) Viết các chữ",
+   "answers": [
+    "a c d f",
+    "acdf",
+    "a, c, d, f",
+    "a,c,d,f"
+   ],
+   "explain": "Đáp án sách: **a, c, d, f**. Có nói nơi ở (« pas très loin ») nhưng sách không tính g."
+  },
+  {
+   "id": "a2.ex.l30.b2.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "b2",
+   "prompt_vi": "Người phụ nữ làm việc ở đâu?",
+   "answers": [
+    "hôpital",
+    "un hôpital",
+    "dans un hôpital",
+    "bệnh viện"
+   ],
+   "explain": "*Je travaille dans un* **hôpital**."
+  },
+  {
+   "id": "a2.ex.l30.b2.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "b2",
+   "prompt_vi": "Cuốn sách nói về nhà văn nào?",
+   "answers": [
+    "Victor Hugo",
+    "Hugo"
+   ],
+   "explain": "*L'Enfant d'Aurigny* kể chuyện tình của **Victor Hugo** khi ông sống ở Guernesey."
+  },
+  {
+   "id": "a2.ex.l30.b2.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "b2",
+   "prompt_vi": "Theo bài đọc, vì sao cuối cùng bà ấy trả lời lạ? Người đàn ông bỏ … của bà vào túi.",
+   "answers": [
+    "livre",
+    "le livre",
+    "son livre",
+    "sách"
+   ],
+   "explain": "Sách giáo viên: người đàn ông lớn tuổi **cầm luôn cuốn sách** của bà rồi xuống tàu, nên bà ngạc nhiên."
+  },
+  {
+   "id": "a2.ex.l30.r1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "r1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: hai người đàn ông vào khoang lúc nào? (au moment où le train …)",
+   "answers": [
+    "quittait la gare"
+   ],
+   "explain": "Đáp án sách: *Ils sont entrés au moment où le train* **quittait la gare**."
+  },
+  {
+   "id": "a2.ex.l30.r1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "r1",
+   "prompt_vi": "Người trẻ hỏi những câu gì? (questions … d'abord, puis plus personnelles)",
+   "answers": [
+    "banales"
+   ],
+   "explain": "Đáp án sách: câu hỏi **banales** trước, rồi riêng tư hơn."
+  },
+  {
+   "id": "a2.ex.l30.r1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "r1",
+   "prompt_vi": "Bao lâu sau bà thấy người đàn ông xuất hiện lại?",
+   "answers": [
+    "un mois plus tard",
+    "un mois",
+    "1 mois"
+   ],
+   "explain": "Đáp án sách: **un mois plus tard**, ở bệnh viện."
+  },
+  {
+   "id": "a2.ex.l30.r1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "r1",
+   "prompt_vi": "Lúc đó họ nói chuyện bao lâu?",
+   "answers": [
+    "une minute ou deux",
+    "pendant une minute ou deux"
+   ],
+   "explain": "Đáp án sách: *pendant* **une minute ou deux**."
+  },
+  {
+   "id": "a2.ex.l30.r1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "r1",
+   "prompt_vi": "Khi nào bà gặp lại ông lần nữa, ở đâu? (quelques mois plus tard, dans un train pour la …)",
+   "answers": [
+    "Haute-Savoie",
+    "haute-savoie",
+    "Haute Savoie"
+   ],
+   "explain": "Đáp án sách: vài tháng sau, trên chuyến tàu đi **Haute-Savoie**."
+  },
+  {
+   "id": "a2.ex.l30.r1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "r1",
+   "prompt_vi": "Bao lâu sau họ cưới?",
+   "answers": [
+    "deux ans plus tard",
+    "deux ans",
+    "2 ans"
+   ],
+   "explain": "**Deux ans plus tard**, *nous nous sommes mariés*."
+  },
+  {
+   "id": "a2.ex.l30.r1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "r1",
+   "prompt_vi": "Đoạn hội thoại ứng với phần nào của bài đọc? Từ « Le premier a commencé à me parler » đến « Puis le train s'est arrêté à … »",
+   "answers": [
+    "Nîmes",
+    "Nimes"
+   ],
+   "explain": "Đáp án sách: từ dòng 9 đến dòng 24, *Puis le train s'est arrêté à* **Nîmes**."
+  },
+  {
+   "id": "a2.ex.l30.p1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "p1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: Từ « glissé » đọc [e] (é đóng) hay [ɛ] (è mở)?",
+   "answers": [
+    "e",
+    "[e]",
+    "é",
+    "e"
+   ],
+   "explain": "Đáp án sách: **[e]**. Tận cùng é, er, ed đọc [e]."
+  },
+  {
+   "id": "a2.ex.l30.p1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "p1",
+   "prompt_vi": "Từ « lettre » đọc [e] (é đóng) hay [ɛ] (è mở)?",
+   "answers": [
+    "ɛ",
+    "[ɛ]",
+    "è",
+    "ɛ",
+    "è",
+    "ε",
+    "[ε]"
+   ],
+   "explain": "Đáp án sách: **[ɛ]**. Phụ âm cuối được đọc, hoặc viết ès, est, ai: đọc [ɛ]."
+  },
+  {
+   "id": "a2.ex.l30.p1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "p1",
+   "prompt_vi": "Từ « cahier » đọc [e] (é đóng) hay [ɛ] (è mở)?",
+   "answers": [
+    "e",
+    "[e]",
+    "é",
+    "e"
+   ],
+   "explain": "Đáp án sách: **[e]**. Tận cùng é, er, ed đọc [e]."
+  },
+  {
+   "id": "a2.ex.l30.p1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "p1",
+   "prompt_vi": "Từ « ouverte » đọc [e] (é đóng) hay [ɛ] (è mở)?",
+   "answers": [
+    "ɛ",
+    "[ɛ]",
+    "è",
+    "ɛ",
+    "è",
+    "ε",
+    "[ε]"
+   ],
+   "explain": "Đáp án sách: **[ɛ]**. Phụ âm cuối được đọc, hoặc viết ès, est, ai: đọc [ɛ]."
+  },
+  {
+   "id": "a2.ex.l30.p1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "p1",
+   "prompt_vi": "Từ « trouvée » đọc [e] (é đóng) hay [ɛ] (è mở)?",
+   "answers": [
+    "e",
+    "[e]",
+    "é",
+    "e"
+   ],
+   "explain": "Đáp án sách: **[e]**. Tận cùng é, er, ed đọc [e]."
+  },
+  {
+   "id": "a2.ex.l30.p1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "p1",
+   "prompt_vi": "Từ « près » đọc [e] (é đóng) hay [ɛ] (è mở)?",
+   "answers": [
+    "ɛ",
+    "[ɛ]",
+    "è",
+    "ɛ",
+    "è",
+    "ε",
+    "[ε]"
+   ],
+   "explain": "Đáp án sách: **[ɛ]**. Phụ âm cuối được đọc, hoặc viết ès, est, ai: đọc [ɛ]."
+  },
+  {
+   "id": "a2.ex.l30.p1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "p1",
+   "prompt_vi": "Từ « mer » đọc [e] (é đóng) hay [ɛ] (è mở)?",
+   "answers": [
+    "ɛ",
+    "[ɛ]",
+    "è",
+    "ɛ",
+    "è",
+    "ε",
+    "[ε]"
+   ],
+   "explain": "Đáp án sách: **[ɛ]**. Phụ âm cuối được đọc, hoặc viết ès, est, ai: đọc [ɛ]."
+  },
+  {
+   "id": "a2.ex.l30.p1.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "p1",
+   "prompt_vi": "Từ « pied » đọc [e] (é đóng) hay [ɛ] (è mở)?",
+   "answers": [
+    "e",
+    "[e]",
+    "é",
+    "e"
+   ],
+   "explain": "Đáp án sách: **[e]**. Tận cùng é, er, ed đọc [e]."
+  },
+  {
+   "id": "a2.ex.l30.p1.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "p1",
+   "prompt_vi": "Từ « baie » đọc [e] (é đóng) hay [ɛ] (è mở)?",
+   "answers": [
+    "ɛ",
+    "[ɛ]",
+    "è",
+    "ɛ",
+    "è",
+    "ε",
+    "[ε]"
+   ],
+   "explain": "Đáp án sách: **[ɛ]**. Phụ âm cuối được đọc, hoặc viết ès, est, ai: đọc [ɛ]."
+  },
+  {
+   "id": "a2.ex.l30.p1.09",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "p1",
+   "prompt_vi": "Từ « lunettes » đọc [e] (é đóng) hay [ɛ] (è mở)?",
+   "answers": [
+    "ɛ",
+    "[ɛ]",
+    "è",
+    "ɛ",
+    "è",
+    "ε",
+    "[ε]"
+   ],
+   "explain": "Đáp án sách: **[ɛ]**. Phụ âm cuối được đọc, hoặc viết ès, est, ai: đọc [ɛ]."
+  },
+  {
+   "id": "a2.ex.l30.p1.10",
+   "topic": "verbs",
+   "lesson": "a2.lesson.30",
+   "set": "p1",
+   "prompt_vi": "Từ « retourner » đọc [e] (é đóng) hay [ɛ] (è mở)?",
+   "answers": [
+    "e",
+    "[e]",
+    "é",
+    "e"
+   ],
+   "explain": "Đáp án sách: **[e]**. Tận cùng é, er, ed đọc [e]."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.compartiment",
+   "fr": "compartiment",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "khoang tàu",
+   "example": {
+    "fr": "seule dans le compartiment",
+    "vi": "một mình trong khoang"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L30"
+  },
+  {
+   "id": "a2.vocab.terminus",
+   "fr": "terminus",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "ga cuối",
+   "example": {
+    "fr": "Nîmes, terminus de ce train",
+    "vi": "Nîmes, ga cuối của tàu"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L30"
+  },
+  {
+   "id": "a2.vocab.recit",
+   "fr": "récit",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "câu chuyện kể",
+   "example": {
+    "fr": "vos récits de voyages",
+    "vi": "chuyện du lịch của bạn"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L30"
+  },
+  {
+   "id": "a2.vocab.passage",
+   "fr": "passage",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "đoạn (văn)",
+   "example": {
+    "fr": "lire un passage du livre",
+    "vi": "đọc một đoạn sách"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L30"
+  },
+  {
+   "id": "a2.vocab.explication",
+   "fr": "explication",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "lời giải thích",
+   "example": {
+    "fr": "sans explication",
+    "vi": "không giải thích"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L30"
+  },
+  {
+   "id": "a2.vocab.banal",
+   "fr": "banal",
+   "pos": "adj",
+   "vi": "bình thường, nhạt",
+   "example": {
+    "fr": "des questions banales",
+    "vi": "những câu hỏi thông thường"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L30"
+  },
+  {
+   "id": "a2.vocab.personnel",
+   "fr": "personnel",
+   "pos": "adj",
+   "vi": "riêng tư",
+   "example": {
+    "fr": "des questions plus personnelles",
+    "vi": "câu hỏi riêng tư hơn"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L30"
+  },
+  {
+   "id": "a2.vocab.vague",
+   "fr": "vague",
+   "pos": "adj",
+   "vi": "mơ hồ",
+   "example": {
+    "fr": "de manière très vague",
+    "vi": "một cách rất mơ hồ"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L30"
+  },
+  {
+   "id": "a2.vocab.bavard",
+   "fr": "bavard",
+   "pos": "adj",
+   "vi": "nói nhiều",
+   "example": {
+    "fr": "je suis devenue plus bavarde",
+    "vi": "tôi nói nhiều hơn"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L30"
+  },
+  {
+   "id": "a2.vocab.enerve",
+   "fr": "énervé",
+   "pos": "adj",
+   "vi": "bực",
+   "example": {
+    "fr": "un peu énervée",
+    "vi": "hơi bực"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L30"
+  },
+  {
+   "id": "a2.vocab.age",
+   "fr": "âgé",
+   "pos": "adj",
+   "vi": "lớn tuổi",
+   "example": {
+    "fr": "l'autre plus âgé",
+    "vi": "người kia lớn tuổi hơn"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L30"
+  },
+  {
+   "id": "a2.vocab.politique",
+   "fr": "politique",
+   "pos": "adj",
+   "vi": "(thuộc) chính trị",
+   "example": {
+    "fr": "un homme politique",
+    "vi": "một chính khách"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L30"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.reconnaître",
+   "inf": "reconnaître",
+   "vi": "nhận ra",
+   "examples": {
+    "present": {
+     "fr": "Je reconnais cette voix.",
+     "vi": "Tôi nhận ra giọng này."
+    },
+    "futur_proche": {
+     "fr": "Tu vas me reconnaître ?",
+     "vi": "Bạn sẽ nhận ra tôi chứ?"
+    },
+    "passe_compose": {
+     "fr": "Il m'a reconnue tout de suite.",
+     "vi": "Ông ấy nhận ra tôi ngay."
+    },
+    "imparfait": {
+     "fr": "Je ne le reconnaissais plus.",
+     "vi": "Tôi không còn nhận ra anh ấy."
+    },
+    "futur_simple": {
+     "fr": "Vous le reconnaîtrez facilement.",
+     "vi": "Anh chị sẽ dễ nhận ra ông ấy."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "reconnais",
+     "tu": "reconnais",
+     "il": "reconnaît",
+     "nous": "reconnaissons",
+     "vous": "reconnaissez",
+     "ils": "reconnaissent"
+    },
+    "passe_compose": {
+     "je": "ai reconnu",
+     "tu": "as reconnu",
+     "il": "a reconnu",
+     "nous": "avons reconnu",
+     "vous": "avez reconnu",
+     "ils": "ont reconnu"
+    },
+    "imparfait": {
+     "je": "reconnaissais",
+     "tu": "reconnaissais",
+     "il": "reconnaissait",
+     "nous": "reconnaissions",
+     "vous": "reconnaissiez",
+     "ils": "reconnaissaient"
+    },
+    "futur_simple": {
+     "je": "reconnaîtrai",
+     "tu": "reconnaîtras",
+     "il": "reconnaîtra",
+     "nous": "reconnaîtrons",
+     "vous": "reconnaîtrez",
+     "ils": "reconnaîtront"
+    },
+    "futur_proche": {
+     "je": "vais reconnaître",
+     "tu": "vas reconnaître",
+     "il": "va reconnaître",
+     "nous": "allons reconnaître",
+     "vous": "allez reconnaître",
+     "ils": "vont reconnaître"
+    }
+   },
+   "pp": "reconnu",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.apparaître",
+   "inf": "apparaître",
+   "vi": "xuất hiện",
+   "examples": {
+    "present": {
+     "fr": "Le soleil apparaît.",
+     "vi": "Mặt trời xuất hiện."
+    },
+    "futur_proche": {
+     "fr": "Le titre va apparaître à l'écran.",
+     "vi": "Tựa sẽ hiện trên màn hình."
+    },
+    "passe_compose": {
+     "fr": "Il est apparu sur mon lieu de travail.",
+     "vi": "Ông ấy xuất hiện ở nơi tôi làm."
+    },
+    "imparfait": {
+     "fr": "La mer apparaissait au loin.",
+     "vi": "Biển hiện ra ở đằng xa."
+    },
+    "futur_simple": {
+     "fr": "Les étoiles apparaîtront ce soir.",
+     "vi": "Tối nay sao sẽ hiện ra."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "apparais",
+     "tu": "apparais",
+     "il": "apparaît",
+     "nous": "apparaissons",
+     "vous": "apparaissez",
+     "ils": "apparaissent"
+    },
+    "passe_compose": {
+     "je": "suis apparu(e)",
+     "tu": "es apparu(e)",
+     "il": "est apparu",
+     "nous": "sommes apparu(e)s",
+     "vous": "êtes apparu(e)(s)",
+     "ils": "sont apparus"
+    },
+    "imparfait": {
+     "je": "apparaissais",
+     "tu": "apparaissais",
+     "il": "apparaissait",
+     "nous": "apparaissions",
+     "vous": "apparaissiez",
+     "ils": "apparaissaient"
+    },
+    "futur_simple": {
+     "je": "apparaîtrai",
+     "tu": "apparaîtras",
+     "il": "apparaîtra",
+     "nous": "apparaîtrons",
+     "vous": "apparaîtrez",
+     "ils": "apparaîtront"
+    },
+    "futur_proche": {
+     "je": "vais apparaître",
+     "tu": "vas apparaître",
+     "il": "va apparaître",
+     "nous": "allons apparaître",
+     "vous": "allez apparaître",
+     "ils": "vont apparaître"
+    }
+   },
+   "pp": "apparu",
+   "aux": "être"
+  },
+  {
+   "id": "a2.verb.quitter",
+   "inf": "quitter",
+   "vi": "rời, chia tay",
+   "examples": {
+    "present": {
+     "fr": "Le train quitte la gare.",
+     "vi": "Tàu rời ga."
+    },
+    "futur_proche": {
+     "fr": "Je vais quitter Paris.",
+     "vi": "Tôi sẽ rời Paris."
+    },
+    "passe_compose": {
+     "fr": "Nous nous sommes quittés à Nîmes.",
+     "vi": "Chúng tôi chia tay ở Nîmes."
+    },
+    "imparfait": {
+     "fr": "Au moment où le train quittait la gare, ils sont entrés.",
+     "vi": "Đúng lúc tàu rời ga, họ bước vào."
+    },
+    "futur_simple": {
+     "fr": "Vous quitterez l'hôtel à midi.",
+     "vi": "Anh chị sẽ trả phòng lúc trưa."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "quitte",
+     "tu": "quittes",
+     "il": "quitte",
+     "nous": "quittons",
+     "vous": "quittez",
+     "ils": "quittent"
+    },
+    "passe_compose": {
+     "je": "ai quitté",
+     "tu": "as quitté",
+     "il": "a quitté",
+     "nous": "avons quitté",
+     "vous": "avez quitté",
+     "ils": "ont quitté"
+    },
+    "imparfait": {
+     "je": "quittais",
+     "tu": "quittais",
+     "il": "quittait",
+     "nous": "quittions",
+     "vous": "quittiez",
+     "ils": "quittaient"
+    },
+    "futur_simple": {
+     "je": "quitterai",
+     "tu": "quitteras",
+     "il": "quittera",
+     "nous": "quitterons",
+     "vous": "quitterez",
+     "ils": "quitteront"
+    },
+    "futur_proche": {
+     "je": "vais quitter",
+     "tu": "vas quitter",
+     "il": "va quitter",
+     "nous": "allons quitter",
+     "vous": "allez quitter",
+     "ils": "vont quitter"
+    }
+   },
+   "pp": "quitté",
+   "aux": "avoir"
+  }
+ ]
+}

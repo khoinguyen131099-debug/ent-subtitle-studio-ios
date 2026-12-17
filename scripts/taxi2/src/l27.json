@@ -1,0 +1,1179 @@
+{
+ "lesson": {
+  "id": "a2.lesson.27",
+  "tag": "Leçon 27 (Taxi 2!)",
+  "title_vi": "Leçon 27 (Taxi 2!): Khủng hoảng",
+  "title_fr": "Leçon 27 : Situation de crise",
+  "minutes": 70,
+  "summary": "Bài báo **người trẻ ít đọc báo ngày** và cuộc trò chuyện ở sạp báo của **bà Quincampoix**: dậy sớm, lương theo số tờ bán, Internet cạnh tranh, sạp đóng cửa hàng loạt. Ngữ pháp: **nói hệ quả** (si… que, tellement de… que, donc, alors). Phát âm: ngữ điệu nhấn mạnh.",
+  "goals": [
+   "Hiểu bài báo về người trẻ và báo chí",
+   "Hiểu hội thoại ở sạp báo",
+   "Nói hệ quả có mức độ",
+   "Dùng từ nối donc, alors, c'est pourquoi",
+   "Than phiền về điều kiện làm việc",
+   "Nhấn mạnh bằng ngữ điệu"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Đọc: Les jeunes et la presse quotidienne",
+    "say": [
+     "Một báo cáo của chính phủ: người trẻ **ít đọc báo ngày** vì ba lý do: **giá quá cao**, báo **không có ở nơi người trẻ hay đến**, và **chưa hợp** với họ. Báo còn bị tạp chí, radio, TV và Internet cạnh tranh. Đề xuất: tặng **hai tháng báo miễn phí** khi tròn 18 tuổi, bán báo ở trường.",
+     "**Bài 1**, đáp án sách: 1 vrai, 2 faux, 3 faux, 4 vrai, 5 vrai, 6 không nói, 7 faux."
+    ],
+    "lines": [
+     {
+      "who": "Bài báo",
+      "fr": "Un récent rapport du gouvernement montre que les jeunes lisent peu la presse quotidienne. Il y a trois raisons à cela : son prix est trop élevé, elle n'est pas présente dans les lieux fréquentés par les jeunes et elle est souvent peu adaptée à cette population.",
+      "vi": "Một báo cáo gần đây của chính phủ cho thấy người trẻ ít đọc báo ngày. Có ba lý do: giá quá cao, báo không có ở những nơi người trẻ hay đến, và thường chưa hợp với họ."
+     },
+     {
+      "who": "Bài báo",
+      "fr": "Cette presse est aussi concurrencée par les magazines, la radio, la télévision et depuis quelques années par Internet.",
+      "vi": "Báo ngày còn bị tạp chí, radio, truyền hình và từ vài năm nay là Internet cạnh tranh."
+     },
+     {
+      "who": "Bài báo",
+      "fr": "Plusieurs propositions sont présentées pour développer la lecture de la presse chez les 15-25 ans : proposer par exemple à chaque jeune qui fête ses 18 ans un abonnement gratuit de deux mois à un quotidien ou vendre des journaux dans les lycées ou les universités.",
+      "vi": "Nhiều đề xuất được đưa ra để người 15 đến 25 tuổi đọc báo nhiều hơn: chẳng hạn tặng mỗi người tròn 18 tuổi hai tháng đặt báo miễn phí, hoặc bán báo trong trường trung học, đại học."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.27",
+     "set": "r1"
+    }
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: báo chí",
+    "say": [
+     "Từ mới theo sách: **l'abonnement** (đặt báo dài hạn), **baisser** (giảm), **le client**, **concurrencer** (cạnh tranh), **la crise** (khủng hoảng), **décider**, **développer**, **élevé** (cao), **éloigné** (xa), **l'exemplaire** (bản, tờ), **fréquenter** (hay lui tới), **le gouvernement**, **le kiosque** (sạp báo), **la presse**, **la proposition** (đề xuất), **le quotidien** (báo ngày), **le rapport** (báo cáo)."
+    ],
+    "words": [
+     {
+      "fr": "la presse quotidienne",
+      "vi": "báo ngày"
+     },
+     {
+      "fr": "un quotidien",
+      "vi": "một tờ báo ngày"
+     },
+     {
+      "fr": "un magazine, un hebdomadaire",
+      "vi": "tạp chí, tuần báo"
+     },
+     {
+      "fr": "un kiosque à journaux",
+      "vi": "sạp báo"
+     },
+     {
+      "fr": "un abonnement",
+      "vi": "đặt báo dài hạn"
+     },
+     {
+      "fr": "un exemplaire",
+      "vi": "một bản, một tờ"
+     },
+     {
+      "fr": "les ventes ont baissé",
+      "vi": "doanh số đã giảm"
+     },
+     {
+      "fr": "être concurrencé par",
+      "vi": "bị … cạnh tranh"
+     },
+     {
+      "fr": "un prix élevé",
+      "vi": "giá cao"
+     },
+     {
+      "fr": "les lieux fréquentés",
+      "vi": "những nơi hay lui tới"
+     },
+     {
+      "fr": "un rapport du gouvernement",
+      "vi": "báo cáo của chính phủ"
+     },
+     {
+      "fr": "gagner sa vie",
+      "vi": "kiếm sống"
+     },
+     {
+      "fr": "par tous les temps",
+      "vi": "mưa nắng gì cũng vậy"
+     },
+     {
+      "fr": "la crise",
+      "vi": "khủng hoảng"
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: Un travail difficile",
+    "say": [
+     "**Bài 2.1**, đáp án sách: a ở **sạp báo**; b **bà bán báo** và **một sinh viên**; c chủ đề: **báo bán ở sạp ngày càng ít**.",
+     "**Bài 2.2**: vấn đề: **giờ giấc, lương, cạnh tranh (Internet), lạnh**. Lương thấp vì bà được trả **theo số tờ bán được** mà bán **ngày càng ít**.",
+     "**Bài 2.3**: thành phố Paris quyết định hành động vì *il y a tellement de kiosques qui ont fermé*. Câu **1 và 3** cùng nghĩa."
+    ],
+    "audios": [
+     {
+      "label": "Un travail difficile",
+      "audio": "a2/l27/c2-18.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Julie",
+      "fr": "Bonjour Madame Quincampoix !",
+      "vi": "Chào bà Quincampoix!"
+     },
+     {
+      "who": "Mme Quincampoix",
+      "fr": "Bonjour Julie ! Comment ça va ? Vous n'êtes pas à la fac ?",
+      "vi": "Chào Julie! Cháu khỏe không? Không ở trường à?"
+     },
+     {
+      "who": "Julie",
+      "fr": "Non, j'ai fini mes cours… Et vous ? Comment allez-vous ?",
+      "vi": "Dạ không, cháu học xong rồi… Còn bà? Bà khỏe không?"
+     },
+     {
+      "who": "Mme Quincampoix",
+      "fr": "Oh ! Je suis très fatiguée en ce moment !",
+      "vi": "Ôi! Dạo này bà mệt lắm!"
+     },
+     {
+      "who": "Julie",
+      "fr": "Ah bon ? Qu'est-ce qui vous arrive ?",
+      "vi": "Thế ạ? Bà sao vậy?"
+     },
+     {
+      "who": "Mme Quincampoix",
+      "fr": "Vous savez, ma petite Julie, on n'a pas un travail facile ! Si on veut gagner sa vie correctement, on doit arriver très tôt et partir très tard. Moi, par exemple, j'arrive le matin, il est six heures vingt, six heures et demie, j'ouvre le kiosque, je compte tous les quotidiens, tous les magazines. Et, en même temps, bien sûr, je sers les clients.",
+      "vi": "Cháu biết đấy, nghề này chẳng dễ! Muốn kiếm sống đàng hoàng thì phải đến rất sớm, về rất muộn. Bà đây, sáng ra lúc sáu giờ hai mươi, sáu rưỡi, mở sạp, đếm hết báo ngày, hết tạp chí. Cùng lúc đó tất nhiên vẫn phải bán cho khách."
+     },
+     {
+      "who": "Mme Quincampoix",
+      "fr": "Tout ça pour gagner un salaire ridicule : on est payé au nombre d'exemplaires vendus, et on en vend de moins en moins ! Avec Internet et tout ça, les ventes de journaux ont beaucoup baissé.",
+      "vi": "Tất cả chỉ để nhận đồng lương bèo bọt: được trả theo số tờ bán được, mà bán ngày càng ít! Có Internet các thứ, báo bán giảm hẳn."
+     },
+     {
+      "who": "Mme Quincampoix",
+      "fr": "Et puis, vous savez, on travaille par tous les temps, même quand il fait très froid comme en ce moment. C'est pour ça que beaucoup de gens arrêtent ce métier ! C'est difficile. Alors, ils font autre chose.",
+      "vi": "Rồi mưa nắng gì cũng làm, kể cả khi rét như bây giờ. Vì thế nhiều người bỏ nghề! Khó lắm. Thế là họ làm việc khác."
+     },
+     {
+      "who": "Julie",
+      "fr": "Vous n'allez pas arrêter, Madame Quincampoix ? Où est-ce que j'achèterai mon magazine toutes les semaines, moi ? Et avec qui est-ce que je pourrai parler ?",
+      "vi": "Bà không bỏ nghề chứ ạ? Thế cháu mua tạp chí hằng tuần ở đâu? Rồi cháu nói chuyện với ai?"
+     },
+     {
+      "who": "Mme Quincampoix",
+      "fr": "Bah non, vous inquiétez pas, ma petite Julie ! C'est pas demain que je vais arrêter. Mais vous voyez, sans nous, c'est un peu de vie qui disparaît dans le quartier. Il y a tellement de kiosques qui ont fermé ces dernières années que la ville de Paris a décidé de faire quelque chose. Mais quoi ? Ça, je sais pas encore… Bon, en attendant, ce sera le Télé 7 Jours de cette semaine, comme d'habitude ?",
+      "vi": "Không đâu, cháu đừng lo! Chưa phải mai bà nghỉ đâu. Nhưng cháu thấy đấy, không có bọn bà thì khu phố mất đi chút sức sống. Mấy năm nay nhiều sạp đóng cửa đến nỗi thành phố Paris quyết định phải làm gì đó. Mà làm gì? Bà chưa biết… Thôi, trong lúc chờ, vẫn tờ Télé 7 Jours tuần này như mọi khi nhé?"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.27",
+     "set": "b2"
+    }
+   },
+   {
+    "id": "s3",
+    "title": "Ngữ pháp: nói hệ quả",
+    "say": [
+     "**si / tellement + tính từ, trạng từ + que**; **tellement de + danh từ + que**; **động từ + tellement que**. Từ nối: **donc, alors, c'est pourquoi, c'est pour ça que**."
+    ],
+    "grammar": "a2.grammar.consequence"
+   },
+   {
+    "id": "s4",
+    "title": "Luyện tập: Ça va mal ! Discussion au kiosque",
+    "say": [
+     "Bài 3 (Ça va mal !) và bài 4 (Discussion autour du kiosque à journaux) của sách, chấm từng câu.",
+     "Bài 4, gợi ý sách giáo viên: 1 *Non, il y avait tellement peu de personnes qui l'achetaient que j'ai dû arrêter.* 2 *Oui, il y a si peu de clients que nous devons fermer.* 3 *Si, il fait si froid que je ne sens plus mes doigts.* 4 *Oui, j'ai eu tellement de demandes que je n'en ai plus.* 5 *Si, c'est tellement fatigant que je pense changer de travail.*"
+    ],
+    "practice": {
+     "grammar": "a2.grammar.consequence"
+    }
+   },
+   {
+    "id": "s5",
+    "title": "Nói: Et vous ? Rien ne va plus !",
+    "say": [
+     "**Bài 5**: bạn dùng loại phương tiện nào để biết tin? Lúc nào trong ngày? Nước bạn có báo miễn phí không? Câu mẫu theo sách giáo viên.",
+     "**Bài 6**: đóng vai nhân viên than phiền về điều kiện làm việc và giám đốc giải thích không thay đổi được vì **cạnh tranh**. Câu mẫu theo sách giáo viên."
+    ],
+    "lines": [
+     {
+      "who": "Trả lời mẫu",
+      "fr": "J'utilise la radio car c'est plus rapide et, le matin, je peux me préparer en écoutant les nouvelles.",
+      "vi": "Tôi nghe radio vì nhanh hơn, và buổi sáng vừa chuẩn bị vừa nghe tin được."
+     },
+     {
+      "who": "Trả lời mẫu",
+      "fr": "Il existe beaucoup de journaux gratuits. Ils sont financés par la publicité et je ne crois pas beaucoup à leur objectivité.",
+      "vi": "Có nhiều báo miễn phí. Họ sống nhờ quảng cáo nên tôi không tin lắm vào sự khách quan của họ."
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "Je suis si stressé que je ne dors plus. Mon salaire n'a pas augmenté depuis trois ans.",
+      "vi": "Tôi căng thẳng đến mức không ngủ được nữa. Lương tôi ba năm nay không tăng."
+     },
+     {
+      "who": "Giám đốc",
+      "fr": "Je suis vraiment désolé. Mais nous avons tellement de concurrence que nous ne pouvons pas diminuer le rythme de travail.",
+      "vi": "Tôi rất tiếc. Nhưng chúng ta bị cạnh tranh nhiều đến nỗi không thể giảm nhịp làm việc."
+     },
+     {
+      "who": "Giám đốc",
+      "fr": "La situation est si difficile que tout le monde doit faire un effort. Je suis certain que tout ira mieux bientôt.",
+      "vi": "Tình hình khó khăn đến mức ai cũng phải cố gắng. Tôi chắc rằng mọi việc sẽ sớm khá hơn."
+     }
+    ],
+    "checklist": [
+     "Mình nói được cách mình theo dõi tin tức",
+     "Mình than phiền và trả lời được bằng câu hệ quả"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Phát âm: Tu plaisantes !",
+    "say": [
+     "Nghe ngữ điệu **hào hứng** hay **bực bội**, rồi tập giọng **nhấn mạnh** bằng cách tách âm tiết: *C'est incroyable, in-croy-able !*",
+     "**Bài 1**, đáp án sách: hào hứng **b, e**; bực bội **a, c, d, f**. **Bài 2**: *C'est drôle, mais drôle ! C'est inadmissible, i-nad-mi-ssible ! C'est impossible, im-po-ssible ! C'est formidable, for-mi-dable ! C'est incompréhensible, in-com-pré-hen-sible !*"
+    ],
+    "audios": [
+     {
+      "label": "Bài 1: sáu hội thoại",
+      "audio": "a2/l27/c2-19.mp3"
+     },
+     {
+      "label": "Bài 2: nhấn mạnh",
+      "audio": "a2/l27/c2-20.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Hội thoại a",
+      "fr": "J'ai tellement froid que je ne sens plus mes pieds ! — Oh, il ne fait pas si froid… — Mais je te dis que si ! C'est incroyable, in-croy-able !",
+      "vi": "Mình lạnh đến mức không còn cảm thấy chân! Ồ, đâu có lạnh thế. Mình nói là lạnh mà! Không thể tin được!"
+     },
+     {
+      "who": "Hội thoại b",
+      "fr": "Tu devrais voir ce film, j'ai tellement ri ! — Ah bon ?! — C'est drôle ! Drôle, mais drôle !",
+      "vi": "Cậu nên xem phim này, mình cười quá chừng! Thế à? Buồn cười lắm, buồn cười cực!"
+     },
+     {
+      "who": "Hội thoại c",
+      "fr": "Vous avez bien encore un numéro de ce quotidien ! — Mais non, je n'en ai plus, ce n'est pas si difficile à comprendre ! — C'est inadmissible, i-nad-mi-ssible !",
+      "vi": "Chắc chị còn một số báo này chứ! Không, hết rồi, có gì khó hiểu đâu! Không thể chấp nhận được!"
+     },
+     {
+      "who": "Hội thoại d",
+      "fr": "C'est beaucoup trop cher ! — Oh, ce n'est pas si cher que ça ! — Vous plaisantez ! C'est impossible, im-po-ssible !",
+      "vi": "Đắt quá! Ồ, đâu đắt đến thế! Anh đùa à! Không thể nào!"
+     },
+     {
+      "who": "Hội thoại e",
+      "fr": "C'est vraiment beau, tu sais ! — Je voudrais tellement venir avec toi ! — C'est vrai, tu veux venir ? C'est formidable, for-mi-dable !",
+      "vi": "Đẹp thật đấy! Mình muốn đi cùng cậu quá! Thật à, cậu muốn đi? Tuyệt vời!"
+     },
+     {
+      "who": "Hội thoại f",
+      "fr": "Je te dis que c'est un article intéressant ! — Ça ne m'intéresse pas donc je ne le lirai pas ! — C'est incompréhensible ! In-com-pré-hen-sible !",
+      "vi": "Mình bảo đây là bài báo hay mà! Mình không quan tâm nên sẽ không đọc! Không hiểu nổi!"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.27",
+     "set": "p1"
+    }
+   },
+   {
+    "id": "s6",
+    "title": "Tổng kết",
+    "say": [
+     "Bài này: người trẻ và báo ngày, nghề bán báo ở Paris; **nói hệ quả** với si / tellement… que, donc, alors, c'est pourquoi; ngữ điệu **nhấn mạnh**."
+    ],
+    "checklist": [
+     "Mình hiểu bài báo về người trẻ và báo chí",
+     "Mình dùng được si… que, tellement de… que",
+     "Mình nối hệ quả bằng donc, alors, c'est pourquoi",
+     "Mình nghe ra giọng hào hứng và bực bội"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.consequence",
+   "title_vi": "Nói hệ quả: si… que, tellement… que, donc, alors",
+   "title_fr": "L'expression de la conséquence",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Hệ quả có mức độ (… đến nỗi …)",
+     "p": [
+      "**si / tellement + tính từ / trạng từ + que**: *La situation est* **si** *difficile* **que** *la ville a décidé de faire quelque chose.*",
+      "**tellement de + danh từ + que**: *J'ai* **tellement de** *travail* **que** *je suis très fatigué en ce moment.*",
+      "**động từ + tellement + que**: *Je travaille* **tellement que** *je ne vois plus mes amis.*",
+      ":idea: Không dùng **si** trước danh từ hay sau động từ: phải là *tellement de travail*, *je travaille tellement*."
+     ],
+     "table": {
+      "head": [
+       "Cấu trúc",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "si + adj. + que",
+        "Ce travail est si dur qu'il n'attire plus personne."
+       ],
+       [
+        "tellement + adv. + que",
+        "Ils se vendaient tellement mal qu'ils ont disparu."
+       ],
+       [
+        "tellement de + nom + que",
+        "Il y a tellement de kiosques qui ont fermé que la ville a réagi."
+       ],
+       [
+        "verbe + tellement que",
+        "Il a tellement ri qu'il a pleuré."
+       ]
+      ]
+     }
+    },
+    {
+     "h": "2. Từ nối hệ quả",
+     "p": [
+      "**donc, alors, c'est pourquoi, c'est pour ça que**: *C'est trop difficile,* **alors** *ils changent de travail.* *Beaucoup de kiosques ont fermé.* **C'est pourquoi** *la ville de Paris a décidé de faire quelque chose.*",
+      "**donc** thường đứng sau động từ: *La ville de Paris a* **donc** *décidé de réagir.*"
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.consequence.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.consequence",
+   "demo": true,
+   "prompt_vi": "Viết lại với si… que: Les journaux sont devenus trop chers alors ils se vendent moins bien. → Les journaux sont devenus …",
+   "answers": [
+    "si chers qu'ils se vendent moins bien"
+   ],
+   "explain": "Ví dụ của sách: *Les journaux sont devenus* **si chers qu'**ils se vendent moins bien."
+  },
+  {
+   "id": "a2.ex.consequence.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.consequence",
+   "demo": true,
+   "prompt_vi": "Điền si, tellement hoặc tellement de: J'ai … travail que je suis très fatigué.",
+   "answers": [
+    "tellement de"
+   ],
+   "wrong": {
+    "si": {
+     "kind": "grammar",
+     "why": "Trước danh từ không dùng si: tellement de travail."
+    }
+   },
+   "explain": "Trước danh từ: **tellement de**."
+  },
+  {
+   "id": "a2.ex.consequence.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.consequence",
+   "prompt_vi": "Viết lại: Ce travail est vraiment dur ; c'est pour ça qu'il n'attire plus personne. → Ce travail est …",
+   "answers": [
+    "si dur qu'il n'attire plus personne",
+    "tellement dur qu'il n'attire plus personne"
+   ],
+   "explain": "Đáp án sách: *Ce travail est* **si dur qu'**il n'attire plus personne."
+  },
+  {
+   "id": "a2.ex.consequence.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.consequence",
+   "prompt_vi": "Viết lại: Il y a beaucoup d'autres types de médias ; la presse a donc moins de succès. → Il y a …",
+   "answers": [
+    "tellement d'autres types de médias que la presse a moins de succès"
+   ],
+   "explain": "Đáp án sách: *Il y a* **tellement d'**autres types de médias **que** la presse a moins de succès."
+  },
+  {
+   "id": "a2.ex.consequence.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.consequence",
+   "prompt_vi": "Viết lại: Certains journaux se vendaient très mal ; c'est pourquoi ils ont disparu. → Certains journaux se vendaient …",
+   "answers": [
+    "si mal qu'ils ont disparu",
+    "tellement mal qu'ils ont disparu"
+   ],
+   "explain": "Đáp án sách: … **si mal qu'**ils ont disparu."
+  },
+  {
+   "id": "a2.ex.consequence.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.consequence",
+   "prompt_vi": "Viết lại: L'installation des journaux est très longue ; alors, elle commence très tôt. → Le matin, l'installation des journaux est …",
+   "answers": [
+    "si longue qu'elle commence très tôt",
+    "tellement longue qu'elle commence très tôt"
+   ],
+   "explain": "Đáp án sách: … **si longue qu'**elle commence très tôt."
+  },
+  {
+   "id": "a2.ex.consequence.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.consequence",
+   "prompt_vi": "Viết lại: La situation est difficile ; le gouvernement a donc décidé de faire quelque chose. → La situation est …",
+   "answers": [
+    "si difficile que le gouvernement a décidé de faire quelque chose",
+    "tellement difficile que le gouvernement a décidé de faire quelque chose"
+   ],
+   "explain": "Đáp án sách: … **si difficile que** le gouvernement a décidé de faire quelque chose."
+  },
+  {
+   "id": "a2.ex.consequence.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.consequence",
+   "prompt_vi": "Điền si, tellement hoặc tellement de: Je travaille … que je ne vois plus mes amis.",
+   "answers": [
+    "tellement"
+   ],
+   "wrong": {
+    "si": {
+     "kind": "grammar",
+     "why": "Sau động từ dùng tellement, không dùng si."
+    }
+   },
+   "explain": "Sau động từ: **tellement**."
+  },
+  {
+   "id": "a2.ex.consequence.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.consequence",
+   "prompt_vi": "Điền si, tellement hoặc tellement de: Il fait … froid que je ne sens plus mes doigts.",
+   "answers": [
+    "si",
+    "tellement"
+   ],
+   "explain": "Trước tính từ *froid*: **si** hoặc **tellement**."
+  },
+  {
+   "id": "a2.ex.consequence.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.consequence",
+   "prompt_vi": "Điền: Il y a … clients que nous devons fermer. (rất ít khách)",
+   "answers": [
+    "si peu de",
+    "tellement peu de"
+   ],
+   "explain": "Sách giáo viên: *Il y a* **si peu de** *clients que nous devons fermer.*"
+  },
+  {
+   "id": "a2.ex.consequence.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.consequence",
+   "prompt_vi": "Trả lời với hệ quả: Pardon Madame, vous ne vendez plus Voilà ? → Non, il y avait tellement peu de personnes qui l'achetaient que …",
+   "answers": [
+    "j'ai dû arrêter",
+    "j'ai arrêté"
+   ],
+   "explain": "Sách giáo viên: … **que j'ai dû arrêter**."
+  },
+  {
+   "id": "a2.ex.consequence.10",
+   "topic": "verbs",
+   "grammar": "a2.grammar.consequence",
+   "prompt_vi": "Chọn câu cùng nghĩa với « Beaucoup de kiosques ont fermé. C'est pourquoi la ville a décidé de faire quelque chose. » (1 … La ville a donc décidé de réagir. 2 La ville a décidé de faire quelque chose en fermant les kiosques.)",
+   "answers": [
+    "1"
+   ],
+   "explain": "Đáp án sách: câu **1** và **3** cùng nghĩa; câu 2 sai nghĩa (thành phố đóng kiosque)."
+  },
+  {
+   "id": "a2.ex.l27.r1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "r1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: Ở Pháp người trẻ ít đọc báo ngày. (vrai / faux / pas dit)",
+   "answers": [
+    "vrai"
+   ],
+   "explain": "Đáp án sách: **vrai**."
+  },
+  {
+   "id": "a2.ex.l27.r1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "r1",
+   "prompt_vi": "Báo ngày thường miễn phí cho người trẻ.",
+   "answers": [
+    "faux"
+   ],
+   "explain": "Đáp án sách: **faux** (*son prix est trop élevé*)."
+  },
+  {
+   "id": "a2.ex.l27.r1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "r1",
+   "prompt_vi": "Có báo bán ở cổng hầu hết các trường trung học và đại học.",
+   "answers": [
+    "faux"
+   ],
+   "explain": "Đáp án sách: **faux**: bán ở trường chỉ là một đề xuất."
+  },
+  {
+   "id": "a2.ex.l27.r1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "r1",
+   "prompt_vi": "Bài báo chưa hợp với người trẻ.",
+   "answers": [
+    "vrai"
+   ],
+   "explain": "Đáp án sách: **vrai** (*peu adaptée à cette population*)."
+  },
+  {
+   "id": "a2.ex.l27.r1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "r1",
+   "prompt_vi": "Internet ảnh hưởng đến doanh số báo ngày từ vài năm nay.",
+   "answers": [
+    "vrai"
+   ],
+   "explain": "Đáp án sách: **vrai** (*concurrencée… depuis quelques années par Internet*)."
+  },
+  {
+   "id": "a2.ex.l27.r1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "r1",
+   "prompt_vi": "Tạp chí gặp cùng vấn đề với báo ngày.",
+   "answers": [
+    "pas dit",
+    "cela n'est pas dit",
+    "n'est pas dit"
+   ],
+   "explain": "Đáp án sách: **cela n'est pas dit**."
+  },
+  {
+   "id": "a2.ex.l27.r1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "r1",
+   "prompt_vi": "Ngày tròn 18 tuổi, người trẻ nào cũng nhận hai tháng báo miễn phí.",
+   "answers": [
+    "faux"
+   ],
+   "explain": "Đáp án sách: **faux**: đó chỉ là **đề xuất** (*proposer par exemple…*)."
+  },
+  {
+   "id": "a2.ex.l27.b2.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "b2",
+   "demo": true,
+   "prompt_vi": "Ví dụ: cảnh diễn ra ở đâu?",
+   "answers": [
+    "kiosque",
+    "dans un kiosque",
+    "dans un kiosque à journaux",
+    "un kiosque à journaux"
+   ],
+   "explain": "Đáp án sách: **dans un kiosque à journaux**."
+  },
+  {
+   "id": "a2.ex.l27.b2.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "b2",
+   "prompt_vi": "Ai nói chuyện? Một người bán báo và một …",
+   "answers": [
+    "étudiante",
+    "une étudiante",
+    "sinh viên"
+   ],
+   "explain": "Đáp án sách: bà bán báo Quincampoix và **une étudiante**, Julie."
+  },
+  {
+   "id": "a2.ex.l27.b2.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "b2",
+   "prompt_vi": "Bà Quincampoix đến kiosque lúc mấy giờ? (six heures …)",
+   "answers": [
+    "vingt",
+    "six heures vingt",
+    "6h20",
+    "six heures et demie",
+    "6h30"
+   ],
+   "explain": "*il est six heures vingt, six heures et demie*."
+  },
+  {
+   "id": "a2.ex.l27.b2.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "b2",
+   "prompt_vi": "Vấn đề nghề của bà (1 giờ giấc, 2 tiếng ồn, 3 khối lượng việc, 4 lương, 5 cạnh tranh, 6 lạnh). Viết các số, ví dụ 1 2",
+   "answers": [
+    "1 4 5 6",
+    "1456",
+    "1, 4, 5, 6",
+    "1,4,5,6"
+   ],
+   "explain": "Đáp án sách: **1, 4, 5, 6** (cạnh tranh là Internet)."
+  },
+  {
+   "id": "a2.ex.l27.b2.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "b2",
+   "prompt_vi": "Vì sao lương thấp? Bà được trả theo số … bán được.",
+   "answers": [
+    "exemplaires",
+    "exemplaire"
+   ],
+   "explain": "*on est payé au nombre d'* **exemplaires** *vendus, et on en vend de moins en moins*."
+  },
+  {
+   "id": "a2.ex.l27.b2.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "b2",
+   "prompt_vi": "Vì sao doanh số báo giảm? (Avec …)",
+   "answers": [
+    "Internet",
+    "internet"
+   ],
+   "explain": "*Avec* **Internet** *et tout ça, les ventes de journaux ont beaucoup baissé*."
+  },
+  {
+   "id": "a2.ex.l27.b2.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "b2",
+   "prompt_vi": "Julie mua tạp chí nào mỗi tuần?",
+   "answers": [
+    "Télé 7 Jours",
+    "Télé 7 jours",
+    "tele 7 jours"
+   ],
+   "explain": "*ce sera le* **Télé 7 Jours** *de cette semaine, comme d'habitude ?*"
+  },
+  {
+   "id": "a2.ex.l27.b2.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "b2",
+   "prompt_vi": "Vì sao thành phố Paris quyết định làm gì đó? (Il y a tellement de … qui ont fermé)",
+   "answers": [
+    "kiosques"
+   ],
+   "explain": "Đáp án sách: *Il y a tellement de* **kiosques** *qui ont fermé ces dernières années…*"
+  },
+  {
+   "id": "a2.ex.l27.p1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "p1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: Hội thoại a: « J'ai tellement froid… C'est incroyable, in-croy-able ! » người nói cuối hào hứng (enthousiaste) hay bực bội (énervé)?",
+   "answers": [
+    "énervée",
+    "énervé",
+    "bực bội"
+   ],
+   "explain": "Đáp án sách: **bực bội** (énervée)."
+  },
+  {
+   "id": "a2.ex.l27.p1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "p1",
+   "prompt_vi": "Hội thoại b: « Tu devrais voir ce film… C'est drôle ! Drôle, mais drôle ! » người nói cuối hào hứng (enthousiaste) hay bực bội (énervé)?",
+   "answers": [
+    "enthousiaste",
+    "enthousiaste",
+    "hào hứng"
+   ],
+   "explain": "Đáp án sách: **hào hứng** (enthousiaste)."
+  },
+  {
+   "id": "a2.ex.l27.p1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "p1",
+   "prompt_vi": "Hội thoại c: « Je n'en ai plus… C'est inadmissible, i-nad-mi-ssible ! » người nói cuối hào hứng (enthousiaste) hay bực bội (énervé)?",
+   "answers": [
+    "énervée",
+    "énervé",
+    "bực bội"
+   ],
+   "explain": "Đáp án sách: **bực bội** (énervée)."
+  },
+  {
+   "id": "a2.ex.l27.p1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "p1",
+   "prompt_vi": "Hội thoại d: « C'est beaucoup trop cher ! … C'est impossible, im-po-ssible ! » người nói cuối hào hứng (enthousiaste) hay bực bội (énervé)?",
+   "answers": [
+    "énervée",
+    "énervé",
+    "bực bội"
+   ],
+   "explain": "Đáp án sách: **bực bội** (énervée)."
+  },
+  {
+   "id": "a2.ex.l27.p1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "p1",
+   "prompt_vi": "Hội thoại e: « Tu veux venir ? C'est formidable, for-mi-dable ! » người nói cuối hào hứng (enthousiaste) hay bực bội (énervé)?",
+   "answers": [
+    "enthousiaste",
+    "enthousiaste",
+    "hào hứng"
+   ],
+   "explain": "Đáp án sách: **hào hứng** (enthousiaste)."
+  },
+  {
+   "id": "a2.ex.l27.p1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.27",
+   "set": "p1",
+   "prompt_vi": "Hội thoại f: « Je ne le lirai pas… C'est incompréhensible ! In-com-pré-hen-sible ! » người nói cuối hào hứng (enthousiaste) hay bực bội (énervé)?",
+   "answers": [
+    "énervée",
+    "énervé",
+    "bực bội"
+   ],
+   "explain": "Đáp án sách: **bực bội** (énervée)."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.kiosque",
+   "fr": "kiosque",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "sạp báo",
+   "example": {
+    "fr": "un kiosque à journaux",
+    "vi": "sạp báo"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L27"
+  },
+  {
+   "id": "a2.vocab.quotidien",
+   "fr": "quotidien",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "báo ngày",
+   "example": {
+    "fr": "un abonnement à un quotidien",
+    "vi": "đặt một tờ báo ngày"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L27"
+  },
+  {
+   "id": "a2.vocab.abonnement",
+   "fr": "abonnement",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "đặt mua dài hạn",
+   "example": {
+    "fr": "un abonnement gratuit de deux mois",
+    "vi": "hai tháng đặt báo miễn phí"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L27"
+  },
+  {
+   "id": "a2.vocab.exemplaire",
+   "fr": "exemplaire",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "bản, tờ",
+   "example": {
+    "fr": "payé au nombre d'exemplaires vendus",
+    "vi": "trả theo số tờ bán được"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L27"
+  },
+  {
+   "id": "a2.vocab.presse",
+   "fr": "presse",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "báo chí",
+   "example": {
+    "fr": "la presse quotidienne",
+    "vi": "báo ngày"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L27"
+  },
+  {
+   "id": "a2.vocab.crise",
+   "fr": "crise",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "khủng hoảng",
+   "example": {
+    "fr": "une situation de crise",
+    "vi": "tình trạng khủng hoảng"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L27"
+  },
+  {
+   "id": "a2.vocab.rapport",
+   "fr": "rapport",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "báo cáo",
+   "example": {
+    "fr": "un rapport du gouvernement",
+    "vi": "báo cáo của chính phủ"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L27"
+  },
+  {
+   "id": "a2.vocab.proposition",
+   "fr": "proposition",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "đề xuất",
+   "example": {
+    "fr": "plusieurs propositions",
+    "vi": "nhiều đề xuất"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L27"
+  },
+  {
+   "id": "a2.vocab.eleve",
+   "fr": "élevé",
+   "pos": "adj",
+   "vi": "cao",
+   "example": {
+    "fr": "Son prix est trop élevé.",
+    "vi": "Giá quá cao."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L27"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.baisser",
+   "inf": "baisser",
+   "vi": "giảm",
+   "examples": {
+    "present": {
+     "fr": "Les ventes baissent.",
+     "vi": "Doanh số giảm."
+    },
+    "futur_proche": {
+     "fr": "Les prix vont baisser.",
+     "vi": "Giá sẽ giảm."
+    },
+    "passe_compose": {
+     "fr": "Les ventes ont beaucoup baissé.",
+     "vi": "Doanh số đã giảm nhiều."
+    },
+    "imparfait": {
+     "fr": "Le nombre de lecteurs baissait.",
+     "vi": "Số người đọc giảm dần."
+    },
+    "futur_simple": {
+     "fr": "Le chômage baissera.",
+     "vi": "Thất nghiệp sẽ giảm."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "baisse",
+     "tu": "baisses",
+     "il": "baisse",
+     "nous": "baissons",
+     "vous": "baissez",
+     "ils": "baissent"
+    },
+    "passe_compose": {
+     "je": "ai baissé",
+     "tu": "as baissé",
+     "il": "a baissé",
+     "nous": "avons baissé",
+     "vous": "avez baissé",
+     "ils": "ont baissé"
+    },
+    "imparfait": {
+     "je": "baissais",
+     "tu": "baissais",
+     "il": "baissait",
+     "nous": "baissions",
+     "vous": "baissiez",
+     "ils": "baissaient"
+    },
+    "futur_simple": {
+     "je": "baisserai",
+     "tu": "baisseras",
+     "il": "baissera",
+     "nous": "baisserons",
+     "vous": "baisserez",
+     "ils": "baisseront"
+    },
+    "futur_proche": {
+     "je": "vais baisser",
+     "tu": "vas baisser",
+     "il": "va baisser",
+     "nous": "allons baisser",
+     "vous": "allez baisser",
+     "ils": "vont baisser"
+    }
+   },
+   "pp": "baissé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.concurrencer",
+   "inf": "concurrencer",
+   "vi": "cạnh tranh với",
+   "examples": {
+    "present": {
+     "fr": "Internet concurrence la presse.",
+     "vi": "Internet cạnh tranh với báo chí."
+    },
+    "futur_proche": {
+     "fr": "Ce site va concurrencer les journaux.",
+     "vi": "Trang này sẽ cạnh tranh với báo."
+    },
+    "passe_compose": {
+     "fr": "La télé a concurrencé la radio.",
+     "vi": "TV đã cạnh tranh với radio."
+    },
+    "imparfait": {
+     "fr": "Les magazines concurrençaient les quotidiens.",
+     "vi": "Tạp chí từng cạnh tranh với báo ngày."
+    },
+    "futur_simple": {
+     "fr": "Les journaux gratuits concurrenceront les autres.",
+     "vi": "Báo miễn phí sẽ cạnh tranh với báo khác."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "concurrence",
+     "tu": "concurrences",
+     "il": "concurrence",
+     "nous": "concurrençons",
+     "vous": "concurrencez",
+     "ils": "concurrencent"
+    },
+    "passe_compose": {
+     "je": "ai concurrencé",
+     "tu": "as concurrencé",
+     "il": "a concurrencé",
+     "nous": "avons concurrencé",
+     "vous": "avez concurrencé",
+     "ils": "ont concurrencé"
+    },
+    "imparfait": {
+     "je": "concurrençais",
+     "tu": "concurrençais",
+     "il": "concurrençait",
+     "nous": "concurrencions",
+     "vous": "concurrenciez",
+     "ils": "concurrençaient"
+    },
+    "futur_simple": {
+     "je": "concurrencerai",
+     "tu": "concurrenceras",
+     "il": "concurrencera",
+     "nous": "concurrencerons",
+     "vous": "concurrencerez",
+     "ils": "concurrenceront"
+    },
+    "futur_proche": {
+     "je": "vais concurrencer",
+     "tu": "vas concurrencer",
+     "il": "va concurrencer",
+     "nous": "allons concurrencer",
+     "vous": "allez concurrencer",
+     "ils": "vont concurrencer"
+    }
+   },
+   "pp": "concurrencé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.fréquenter",
+   "inf": "fréquenter",
+   "vi": "hay lui tới",
+   "examples": {
+    "present": {
+     "fr": "Les jeunes fréquentent ce café.",
+     "vi": "Người trẻ hay lui tới quán này."
+    },
+    "futur_proche": {
+     "fr": "Tu vas fréquenter cette école ?",
+     "vi": "Bạn sẽ học trường này à?"
+    },
+    "passe_compose": {
+     "fr": "J'ai fréquenté ce kiosque pendant dix ans.",
+     "vi": "Tôi đã lui tới sạp báo này mười năm."
+    },
+    "imparfait": {
+     "fr": "Elle fréquentait la bibliothèque.",
+     "vi": "Cô ấy từng hay đến thư viện."
+    },
+    "futur_simple": {
+     "fr": "Nous fréquenterons ce quartier.",
+     "vi": "Chúng tôi sẽ hay đến khu này."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "fréquente",
+     "tu": "fréquentes",
+     "il": "fréquente",
+     "nous": "fréquentons",
+     "vous": "fréquentez",
+     "ils": "fréquentent"
+    },
+    "passe_compose": {
+     "je": "ai fréquenté",
+     "tu": "as fréquenté",
+     "il": "a fréquenté",
+     "nous": "avons fréquenté",
+     "vous": "avez fréquenté",
+     "ils": "ont fréquenté"
+    },
+    "imparfait": {
+     "je": "fréquentais",
+     "tu": "fréquentais",
+     "il": "fréquentait",
+     "nous": "fréquentions",
+     "vous": "fréquentiez",
+     "ils": "fréquentaient"
+    },
+    "futur_simple": {
+     "je": "fréquenterai",
+     "tu": "fréquenteras",
+     "il": "fréquentera",
+     "nous": "fréquenterons",
+     "vous": "fréquenterez",
+     "ils": "fréquenteront"
+    },
+    "futur_proche": {
+     "je": "vais fréquenter",
+     "tu": "vas fréquenter",
+     "il": "va fréquenter",
+     "nous": "allons fréquenter",
+     "vous": "allez fréquenter",
+     "ils": "vont fréquenter"
+    }
+   },
+   "pp": "fréquenté",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.décider",
+   "inf": "décider",
+   "vi": "quyết định",
+   "examples": {
+    "present": {
+     "fr": "Je décide de partir.",
+     "vi": "Tôi quyết định đi."
+    },
+    "futur_proche": {
+     "fr": "On va décider demain.",
+     "vi": "Mai mình sẽ quyết định."
+    },
+    "passe_compose": {
+     "fr": "La ville a décidé de faire quelque chose.",
+     "vi": "Thành phố đã quyết định làm gì đó."
+    },
+    "imparfait": {
+     "fr": "Il décidait toujours seul.",
+     "vi": "Anh ấy luôn tự quyết."
+    },
+    "futur_simple": {
+     "fr": "Vous déciderez plus tard.",
+     "vi": "Anh chị sẽ quyết định sau."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "décide",
+     "tu": "décides",
+     "il": "décide",
+     "nous": "décidons",
+     "vous": "décidez",
+     "ils": "décident"
+    },
+    "passe_compose": {
+     "je": "ai décidé",
+     "tu": "as décidé",
+     "il": "a décidé",
+     "nous": "avons décidé",
+     "vous": "avez décidé",
+     "ils": "ont décidé"
+    },
+    "imparfait": {
+     "je": "décidais",
+     "tu": "décidais",
+     "il": "décidait",
+     "nous": "décidions",
+     "vous": "décidiez",
+     "ils": "décidaient"
+    },
+    "futur_simple": {
+     "je": "déciderai",
+     "tu": "décideras",
+     "il": "décidera",
+     "nous": "déciderons",
+     "vous": "déciderez",
+     "ils": "décideront"
+    },
+    "futur_proche": {
+     "je": "vais décider",
+     "tu": "vas décider",
+     "il": "va décider",
+     "nous": "allons décider",
+     "vous": "allez décider",
+     "ils": "vont décider"
+    }
+   },
+   "pp": "décidé",
+   "aux": "avoir"
+  }
+ ]
+}

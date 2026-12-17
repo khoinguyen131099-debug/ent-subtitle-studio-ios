@@ -39,6 +39,8 @@ struct ENTSubtitleStudioApp: App {
         for url in items { try? fm.removeItem(at: url) }
     }
 
+    @StateObject private var look = AppLook.shared
+
     var body: some Scene {
         WindowGroup {
             MainView()
@@ -46,7 +48,9 @@ struct ENTSubtitleStudioApp: App {
                 .environmentObject(engine)
                 .environmentObject(keys)
                 .environmentObject(media)
-                .preferredColorScheme(.light)
+                // Giao diện app luôn sáng như cũ; chỉ thanh trạng thái theo AppLook (tối ở mục 7, mục 8).
+                .environment(\.colorScheme, .light)
+                .preferredColorScheme(look.dark ? .dark : .light)
                 .tint(Theme.primary)
         }
     }

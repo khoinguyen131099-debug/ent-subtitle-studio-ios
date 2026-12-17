@@ -193,6 +193,9 @@ final class FrenchWeb: NSObject, ObservableObject, WKScriptMessageHandler, WKNav
         uc.removeAllUserScripts()
         uc.addUserScript(WKUserScript(source: Self.shim(installed: FrenchSpeech.shared.installed),
                                       injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        // Giao diện tối kiểu Netflix cho mọi trang trong mục 8.
+        uc.addUserScript(WKUserScript(source: FrenchTheme.early, injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        uc.addUserScript(WKUserScript(source: FrenchTheme.late, injectionTime: .atDocumentEnd, forMainFrameOnly: true))
     }
 
     /// Thay speechSynthesis của trang: thêm giọng "Piper · Siwis" vào danh sách giọng; chọn giọng này
@@ -441,5 +444,8 @@ struct FrenchView: View {
                 FrenchHome().transition(.opacity)
             }
         }
+        .background(Color.black)
+        .environment(\.colorScheme, .dark)
+        .foregroundColor(.white)
     }
 }

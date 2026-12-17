@@ -62,7 +62,6 @@ struct MainView: View {
     @EnvironmentObject var project: ProjectModel
     @EnvironmentObject var engine: TranslationEngine
     @ObservedObject private var fullScreen = FullScreenPresenter.shared
-    @ObservedObject private var french = FrenchNav.shared
     @State private var step: AppStep = .translate
     @State private var showKeys = false
     @State private var showAbout = false
@@ -71,8 +70,8 @@ struct MainView: View {
     @State private var menuOpen = false
     @State private var drag: CGFloat = 0
 
-    /// Mục Video và trang đầu mục Tiếng Pháp nền tối kiểu Netflix.
-    private var darkStep: Bool { step == .videos || (step == .french && french.onHome) }
+    /// Mục Video và cả mục Tiếng Pháp nền tối kiểu Netflix.
+    private var darkStep: Bool { step == .videos || step == .french }
 
     var body: some View {
         // Đọc vùng an toàn (tai thỏ, thanh Home) rồi vẽ toàn màn hình: nội dung chạy dưới tai thỏ,
@@ -121,6 +120,9 @@ struct MainView: View {
             }
         }
         .statusBarHidden(fullScreen.content != nil)
+        // Trang nền tối thì giờ, sóng, pin ở thanh trạng thái chuyển sang màu sáng.
+        .onAppear { AppLook.shared.dark = darkStep }
+        .onChange(of: darkStep) { AppLook.shared.dark = $0 }
         .background(Color(hex: 0xEDEAE4).ignoresSafeArea())
         .foregroundColor(Theme.text)
         .onChange(of: step) { s in
@@ -427,4 +429,11 @@ struct MainView: View {
         .foregroundColor(darkStep ? .white : Theme.text)
         .environment(\.colorScheme, darkStep ? .dark : .light)
     }
+}
+
+
+/// Màu thanh trạng thái theo trang đang mở (nền tối thì chữ sáng).
+final class AppLook: ObservableObject {
+    static let shared = AppLook()
+    @Published var dark = false
 }

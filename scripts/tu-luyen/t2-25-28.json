@@ -1,0 +1,673 @@
+[
+ {
+  "lesson": "a2.lesson.25",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Demain, je ___ à Lyon. (chắc chắn, gần)",
+    "o": [
+     "vais aller",
+     "allais",
+     "suis allé",
+     "irais"
+    ],
+    "a": 0,
+    "fr": "Demain, je vais aller à Lyon.",
+    "vi": "Mai tôi sẽ đi Lyon.",
+    "why": "Tương lai gần, chắc chắn: aller + động từ nguyên mẫu."
+   },
+   {
+    "t": "chon",
+    "q": "Dans dix ans, nous ___ des télés en 3D. (dự đoán)",
+    "o": [
+     "aurons",
+     "avons eu",
+     "avions",
+     "ayons"
+    ],
+    "a": 0,
+    "fr": "Dans dix ans, nous aurons des télés en 3D.",
+    "vi": "Mười năm nữa chúng ta sẽ có TV 3D.",
+    "why": "Dự đoán xa: futur simple, avoir → aur-."
+   },
+   {
+    "t": "chon",
+    "q": "Futur simple của « être » với « ils »:",
+    "o": [
+     "ils seront",
+     "ils seraient",
+     "ils étaient",
+     "ils sont été"
+    ],
+    "a": 0,
+    "fr": "Ils seront contents.",
+    "vi": "Họ sẽ vui.",
+    "why": "être → ser- + ont."
+   },
+   {
+    "t": "chon",
+    "q": "Futur simple của « pouvoir » với « je »:",
+    "o": [
+     "je pourrai",
+     "je pouvrai",
+     "je pourrais",
+     "je peux rai"
+    ],
+    "a": 0,
+    "fr": "Je pourrai regarder la télé sur mon portable.",
+    "vi": "Tôi sẽ xem được TV trên điện thoại.",
+    "why": "pouvoir → pourr- + ai (gấp đôi r)."
+   },
+   {
+    "t": "chon",
+    "q": "Futur simple của « recevoir » với « vous »:",
+    "o": [
+     "vous recevrez",
+     "vous recevoirez",
+     "vous reçevez",
+     "vous recevriez"
+    ],
+    "a": 0,
+    "fr": "Vous recevrez le programme par e-mail.",
+    "vi": "Anh chị sẽ nhận chương trình qua e-mail.",
+    "why": "recevoir → recevr- + ez."
+   },
+   {
+    "t": "chon",
+    "q": "Câu nào chắc chắn nhất?",
+    "o": [
+     "Je suis sûre que la télé changera.",
+     "La télé changera probablement.",
+     "La télé changera peut-être.",
+     "Je pense que la télé changera."
+    ],
+    "a": 0,
+    "fr": "Je suis sûre que la télé changera.",
+    "vi": "Tôi chắc chắn TV sẽ thay đổi.",
+    "why": "je suis sûr(e) que = chắc chắn; probablement, peut-être yếu hơn."
+   },
+   {
+    "t": "viet",
+    "q": "Chia futur simple: Bientôt, on (faire) tout sur Internet. → Bientôt, on …",
+    "a": [
+     "Bientôt, on fera tout sur Internet.",
+     "on fera tout sur Internet",
+     "Bientôt, on fera tout sur Internet",
+     "bientôt, on fera tout sur internet"
+    ],
+    "fr": "Bientôt, on fera tout sur Internet.",
+    "vi": "Sắp tới người ta sẽ làm mọi thứ trên Internet.",
+    "why": "faire → fer- + a."
+   },
+   {
+    "t": "viet",
+    "q": "Chia futur simple: L'année prochaine, je (voir) mes amis plus souvent. → L'année prochaine, je …",
+    "a": [
+     "L'année prochaine, je verrai mes amis plus souvent.",
+     "je verrai mes amis plus souvent",
+     "L'année prochaine, je verrai mes amis plus souvent",
+     "l'année prochaine, je verrai mes amis plus souvent"
+    ],
+    "fr": "L'année prochaine, je verrai mes amis plus souvent.",
+    "vi": "Năm sau tôi sẽ gặp bạn bè thường hơn.",
+    "why": "voir → verr- + ai."
+   },
+   {
+    "t": "viet",
+    "q": "Chia futur simple: Les enfants (venir) ce week-end. → Les enfants …",
+    "a": [
+     "Les enfants viendront ce week-end.",
+     "Les enfants viendront ce week-end",
+     "viendront ce week-end",
+     "les enfants viendront ce week-end"
+    ],
+    "fr": "Les enfants viendront ce week-end.",
+    "vi": "Cuối tuần này bọn trẻ sẽ đến.",
+    "why": "venir → viendr- + ont."
+   },
+   {
+    "t": "viet",
+    "q": "Viết lại với aller + nguyên mẫu: Je partirai dans cinq minutes. → Je …",
+    "a": [
+     "Je vais partir dans cinq minutes.",
+     "je vais partir dans cinq minutes",
+     "Je vais partir dans cinq minutes"
+    ],
+    "fr": "Je vais partir dans cinq minutes.",
+    "vi": "Năm phút nữa tôi đi.",
+    "why": "Việc sắp xảy ra rất gần: aller + nguyên mẫu."
+   },
+   {
+    "t": "chon",
+    "q": "« Dans cinq ans » chỉ gì?",
+    "o": [
+     "một mốc trong tương lai",
+     "một việc đã qua",
+     "thói quen",
+     "thời lượng trong quá khứ"
+    ],
+    "a": 0,
+    "fr": "Dans cinq ans, j'habiterai à Paris.",
+    "vi": "Năm năm nữa tôi sẽ sống ở Paris.",
+    "why": "dans + khoảng thời gian = sau từng ấy thời gian nữa."
+   },
+   {
+    "t": "chon",
+    "q": "Phát âm: từ nào có âm [r] ở đầu?",
+    "o": [
+     "respirer",
+     "lire",
+     "ville",
+     "lait"
+    ],
+    "a": 0,
+    "fr": "respirer",
+    "vi": "thở",
+    "why": "respirer bắt đầu bằng [r]; các từ khác bắt đầu bằng [l] hoặc có [l]."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.26",
+  "items": [
+   {
+    "t": "chon",
+    "q": "___ partir, je ferme la porte.",
+    "o": [
+     "Avant de",
+     "Après",
+     "Avant",
+     "Après de"
+    ],
+    "a": 0,
+    "fr": "Avant de partir, je ferme la porte.",
+    "vi": "Trước khi đi, tôi đóng cửa.",
+    "why": "avant de + động từ nguyên mẫu."
+   },
+   {
+    "t": "chon",
+    "q": "___ avoir dîné, il regarde la télé.",
+    "o": [
+     "Après",
+     "Avant de",
+     "Après de",
+     "Avant d'"
+    ],
+    "a": 0,
+    "fr": "Après avoir dîné, il regarde la télé.",
+    "vi": "Ăn tối xong anh ấy xem TV.",
+    "why": "après + nguyên mẫu quá khứ (avoir + quá khứ phân từ)."
+   },
+   {
+    "t": "chon",
+    "q": "Après ___ arrivée, elle m'a appelé.",
+    "o": [
+     "être",
+     "avoir",
+     "été",
+     "ayant"
+    ],
+    "a": 0,
+    "fr": "Après être arrivée, elle m'a appelé.",
+    "vi": "Đến nơi xong, cô ấy gọi tôi.",
+    "why": "arriver dùng trợ động từ être: après être arrivé(e)."
+   },
+   {
+    "t": "chon",
+    "q": "« Éteignez votre portable ! » là gì?",
+    "o": [
+     "un ordre",
+     "un conseil",
+     "une incitation",
+     "une mise en garde"
+    ],
+    "a": 0,
+    "fr": "Éteignez votre portable !",
+    "vi": "Hãy tắt điện thoại!",
+    "why": "Mệnh lệnh trực tiếp: ordre."
+   },
+   {
+    "t": "chon",
+    "q": "« Attention, la batterie est presque vide ! » là gì?",
+    "o": [
+     "une mise en garde",
+     "un ordre",
+     "un conseil",
+     "une incitation"
+    ],
+    "a": 0,
+    "fr": "Attention, la batterie est presque vide !",
+    "vi": "Cẩn thận, pin gần hết!",
+    "why": "Attention… = cảnh báo (mise en garde)."
+   },
+   {
+    "t": "chon",
+    "q": "« Tu devrais raccrocher, c'est cher. » là gì?",
+    "o": [
+     "un conseil",
+     "un ordre",
+     "une mise en garde",
+     "une incitation"
+    ],
+    "a": 0,
+    "fr": "Tu devrais raccrocher, c'est cher.",
+    "vi": "Bạn nên cúp máy, đắt lắm.",
+    "why": "devoir ở conditionnel = lời khuyên."
+   },
+   {
+    "t": "viet",
+    "q": "Nối bằng après: Je décroche. Puis je dis « Allô ». → Je dis « Allô » …",
+    "a": [
+     "Je dis « Allô » après avoir décroché.",
+     "après avoir décroché",
+     "Après avoir décroché, je dis « Allô ».",
+     "je dis allô après avoir décroché",
+     "Je dis « Allô » après avoir décroché",
+     "je dis « allô » après avoir décroché"
+    ],
+    "fr": "Je dis « Allô » après avoir décroché.",
+    "vi": "Tôi nói « A lô » sau khi nhấc máy.",
+    "why": "Việc trước dùng après + avoir + quá khứ phân từ."
+   },
+   {
+    "t": "viet",
+    "q": "Nối bằng avant de: Je réfléchis. Ensuite je réponds. → Je réfléchis …",
+    "a": [
+     "Je réfléchis avant de répondre.",
+     "avant de répondre",
+     "Je réfléchis avant de répondre",
+     "je réfléchis avant de répondre"
+    ],
+    "fr": "Je réfléchis avant de répondre.",
+    "vi": "Tôi suy nghĩ trước khi trả lời.",
+    "why": "avant de + nguyên mẫu (cùng chủ ngữ)."
+   },
+   {
+    "t": "viet",
+    "q": "Viết nguyên mẫu quá khứ của « sortir »: Après …, elle a pris un taxi.",
+    "a": [
+     "Après être sortie, elle a pris un taxi.",
+     "être sortie",
+     "être sorti",
+     "Après être sortie, elle a pris un taxi",
+     "après être sortie, elle a pris un taxi"
+    ],
+    "fr": "Après être sortie, elle a pris un taxi.",
+    "vi": "Ra khỏi nhà xong, cô ấy bắt taxi.",
+    "why": "sortir dùng être; giống cái thêm e."
+   },
+   {
+    "t": "viet",
+    "q": "Viết từ: nhấc máy (động từ)",
+    "a": [
+     "décrocher"
+    ],
+    "fr": "décrocher",
+    "vi": "nhấc máy",
+    "why": "décrocher ↔ raccrocher (cúp máy)."
+   },
+   {
+    "t": "chon",
+    "q": "Chọn câu đúng:",
+    "o": [
+     "Avant de manger, je me lave les mains.",
+     "Avant manger, je me lave les mains.",
+     "Avant de mangé, je me lave les mains.",
+     "Avant que manger, je me lave les mains."
+    ],
+    "a": 0,
+    "fr": "Avant de manger, je me lave les mains.",
+    "vi": "Trước khi ăn tôi rửa tay.",
+    "why": "avant de + nguyên mẫu, không có avant + nguyên mẫu."
+   },
+   {
+    "t": "chon",
+    "q": "« Réduire » ở passé composé:",
+    "o": [
+     "j'ai réduit",
+     "j'ai réduisé",
+     "je suis réduit",
+     "j'ai réduis"
+    ],
+    "a": 0,
+    "fr": "J'ai réduit mes appels.",
+    "vi": "Tôi đã giảm bớt cuộc gọi.",
+    "why": "réduire → quá khứ phân từ réduit."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.27",
+  "items": [
+   {
+    "t": "chon",
+    "q": "Il fait ___ froid que je reste à la maison.",
+    "o": [
+     "si",
+     "tellement de",
+     "tant de",
+     "si de"
+    ],
+    "a": 0,
+    "fr": "Il fait si froid que je reste à la maison.",
+    "vi": "Trời lạnh đến nỗi tôi ở nhà.",
+    "why": "si + tính từ + que."
+   },
+   {
+    "t": "chon",
+    "q": "J'ai ___ travail que je ne sors plus.",
+    "o": [
+     "tellement de",
+     "si",
+     "tellement",
+     "si de"
+    ],
+    "a": 0,
+    "fr": "J'ai tellement de travail que je ne sors plus.",
+    "vi": "Tôi nhiều việc đến nỗi không ra ngoài nữa.",
+    "why": "tellement de + danh từ."
+   },
+   {
+    "t": "chon",
+    "q": "Il a ___ couru qu'il est fatigué.",
+    "o": [
+     "tellement",
+     "si",
+     "tellement de",
+     "si de"
+    ],
+    "a": 0,
+    "fr": "Il a tellement couru qu'il est fatigué.",
+    "vi": "Anh ấy chạy nhiều đến mức mệt.",
+    "why": "Sau động từ: tellement."
+   },
+   {
+    "t": "chon",
+    "q": "Il pleut, ___ je prends mon parapluie.",
+    "o": [
+     "donc",
+     "parce que",
+     "car",
+     "pourtant"
+    ],
+    "a": 0,
+    "fr": "Il pleut, donc je prends mon parapluie.",
+    "vi": "Trời mưa nên tôi mang ô.",
+    "why": "donc chỉ hệ quả; parce que, car chỉ nguyên nhân."
+   },
+   {
+    "t": "chon",
+    "q": "Les ventes ont baissé. ___ les kiosques ferment.",
+    "o": [
+     "C'est pourquoi",
+     "Parce que",
+     "Bien que",
+     "Pourtant"
+    ],
+    "a": 0,
+    "fr": "Les ventes ont baissé. C'est pourquoi les kiosques ferment.",
+    "vi": "Doanh số giảm. Vì thế các sạp đóng cửa.",
+    "why": "c'est pourquoi = vì thế, chỉ hệ quả."
+   },
+   {
+    "t": "chon",
+    "q": "« un quotidien » là gì?",
+    "o": [
+     "báo ngày",
+     "tuần báo",
+     "nguyệt san",
+     "sạp báo"
+    ],
+    "a": 0,
+    "fr": "Je lis un quotidien chaque matin.",
+    "vi": "Sáng nào tôi cũng đọc một tờ báo ngày.",
+    "why": "quotidien = hằng ngày; hebdomadaire = hằng tuần."
+   },
+   {
+    "t": "viet",
+    "q": "Viết lại với si… que: Le film est très long ; je m'endors. → Le film est …",
+    "a": [
+     "Le film est si long que je m'endors.",
+     "si long que je m'endors",
+     "tellement long que je m'endors",
+     "Le film est si long que je m'endors",
+     "le film est si long que je m'endors"
+    ],
+    "fr": "Le film est si long que je m'endors.",
+    "vi": "Phim dài đến nỗi tôi ngủ gật.",
+    "why": "si + tính từ + que + hệ quả."
+   },
+   {
+    "t": "viet",
+    "q": "Viết lại với tellement de… que: Il y a beaucoup de bruit ; je ne dors pas. → Il y a …",
+    "a": [
+     "Il y a tellement de bruit que je ne dors pas.",
+     "tellement de bruit que je ne dors pas",
+     "Il y a tellement de bruit que je ne dors pas",
+     "il y a tellement de bruit que je ne dors pas"
+    ],
+    "fr": "Il y a tellement de bruit que je ne dors pas.",
+    "vi": "Ồn đến mức tôi không ngủ được.",
+    "why": "beaucoup de + danh từ → tellement de + danh từ."
+   },
+   {
+    "t": "viet",
+    "q": "Viết lại với tellement: Elle parle beaucoup ; on ne peut rien dire. → Elle parle …",
+    "a": [
+     "Elle parle tellement qu'on ne peut rien dire.",
+     "tellement qu'on ne peut rien dire",
+     "tellement que l'on ne peut rien dire",
+     "Elle parle tellement qu'on ne peut rien dire",
+     "elle parle tellement qu'on ne peut rien dire"
+    ],
+    "fr": "Elle parle tellement qu'on ne peut rien dire.",
+    "vi": "Cô ấy nói nhiều đến nỗi không ai nói được gì.",
+    "why": "động từ + tellement que; que + on → qu'on."
+   },
+   {
+    "t": "viet",
+    "q": "Viết từ: sạp báo (danh từ, có mạo từ un)",
+    "a": [
+     "un kiosque",
+     "kiosque"
+    ],
+    "fr": "un kiosque",
+    "vi": "sạp báo",
+    "why": "un kiosque à journaux."
+   },
+   {
+    "t": "chon",
+    "q": "« Le prix est trop élevé » nghĩa là:",
+    "o": [
+     "giá quá cao",
+     "giá quá thấp",
+     "giá vừa phải",
+     "giá đã giảm"
+    ],
+    "a": 0,
+    "fr": "Le prix est trop élevé.",
+    "vi": "Giá quá cao.",
+    "why": "élevé = cao."
+   },
+   {
+    "t": "chon",
+    "q": "Giọng « C'est in-croy-able ! » tách âm tiết để làm gì?",
+    "o": [
+     "nhấn mạnh",
+     "đặt câu hỏi",
+     "nói nhỏ",
+     "kết thúc câu"
+    ],
+    "a": 0,
+    "fr": "C'est in-croy-able !",
+    "vi": "Không thể tin được!",
+    "why": "Tách âm tiết là ngữ điệu nhấn mạnh."
+   }
+  ]
+ },
+ {
+  "lesson": "a2.lesson.28",
+  "items": [
+   {
+    "t": "chon",
+    "q": "« un hebdomadaire » ra:",
+    "o": [
+     "mỗi tuần một số",
+     "mỗi ngày một số",
+     "mỗi tháng một số",
+     "mỗi năm một số"
+    ],
+    "a": 0,
+    "fr": "Télé Poche est un hebdomadaire.",
+    "vi": "Télé Poche là tuần báo.",
+    "why": "hebdomadaire = hằng tuần."
+   },
+   {
+    "t": "chon",
+    "q": "« un mensuel » ra:",
+    "o": [
+     "mỗi tháng một số",
+     "mỗi tuần một số",
+     "mỗi ngày một số",
+     "hai tháng một số"
+    ],
+    "a": 0,
+    "fr": "Questions de femmes est un mensuel.",
+    "vi": "Questions de femmes là nguyệt san.",
+    "why": "mensuel = hằng tháng."
+   },
+   {
+    "t": "chon",
+    "q": "Je voudrais ___ à ce magazine.",
+    "o": [
+     "m'abonner",
+     "abonner",
+     "m'abonne",
+     "abonné"
+    ],
+    "a": 0,
+    "fr": "Je voudrais m'abonner à ce magazine.",
+    "vi": "Tôi muốn đặt mua tạp chí này.",
+    "why": "s'abonner à + tên báo; sau vouloir dùng nguyên mẫu."
+   },
+   {
+    "t": "chon",
+    "q": "Le Point thuộc mục nào?",
+    "o": [
+     "Actualité",
+     "Cinéma",
+     "Jeunesse",
+     "Télévision"
+    ],
+    "a": 0,
+    "fr": "Le Point est un magazine d'actualité.",
+    "vi": "Le Point là tạp chí thời sự.",
+    "why": "Sách xếp Le Point vào mục Actualité."
+   },
+   {
+    "t": "chon",
+    "q": "La presse « people » nói về:",
+    "o": [
+     "đời tư ngôi sao",
+     "kinh tế",
+     "khoa học",
+     "chính trị"
+    ],
+    "a": 0,
+    "fr": "La presse people s'intéresse à la vie privée des stars.",
+    "vi": "Báo people quan tâm đời tư ngôi sao.",
+    "why": "Theo mẩu báo Presse people."
+   },
+   {
+    "t": "chon",
+    "q": "Mở đầu e-mail khiếu nại gửi một công ty:",
+    "o": [
+     "Madame, Monsieur,",
+     "Salut !",
+     "Coucou,",
+     "Bisous,"
+    ],
+    "a": 0,
+    "fr": "Madame, Monsieur,",
+    "vi": "Kính gửi quý ông bà,",
+    "why": "Thư trang trọng mở đầu Madame, Monsieur."
+   },
+   {
+    "t": "viet",
+    "q": "Viết lại câu: Je veux arrêter mon abonnement et je vous demande de me rembourser. (dùng « je vous prie de ») → Je souhaite arrêter mon abonnement et je vous prie …",
+    "a": [
+     "Je souhaite arrêter mon abonnement et je vous prie de me rembourser.",
+     "de me rembourser",
+     "Je souhaite arrêter mon abonnement et je vous prie de me rembourser",
+     "je souhaite arrêter mon abonnement et je vous prie de me rembourser"
+    ],
+    "fr": "Je souhaite arrêter mon abonnement et je vous prie de me rembourser.",
+    "vi": "Tôi muốn dừng đặt báo và đề nghị quý vị hoàn tiền.",
+    "why": "je vous prie de + nguyên mẫu: cách đề nghị lịch sự."
+   },
+   {
+    "t": "viet",
+    "q": "Viết từ: bìa tạp chí (danh từ, la …)",
+    "a": [
+     "la couverture",
+     "couverture"
+    ],
+    "fr": "la couverture",
+    "vi": "bìa",
+    "why": "la couverture du magazine."
+   },
+   {
+    "t": "viet",
+    "q": "Viết từ: người đọc (danh từ giống đực, un …)",
+    "a": [
+     "un lecteur",
+     "lecteur"
+    ],
+    "fr": "un lecteur",
+    "vi": "người đọc",
+    "why": "lecteur, lectrice."
+   },
+   {
+    "t": "viet",
+    "q": "Hoàn thành: Cela fait plusieurs semaines que je n'ai … reçu. (không nhận được gì)",
+    "a": [
+     "Cela fait plusieurs semaines que je n'ai rien reçu.",
+     "rien",
+     "Cela fait plusieurs semaines que je n'ai rien reçu",
+     "cela fait plusieurs semaines que je n'ai rien reçu"
+    ],
+    "fr": "Cela fait plusieurs semaines que je n'ai rien reçu.",
+    "vi": "Đã nhiều tuần tôi không nhận được gì.",
+    "why": "ne… rien: rien đứng giữa trợ động từ và quá khứ phân từ."
+   },
+   {
+    "t": "chon",
+    "q": "Mỗi ngày bao nhiêu người Pháp đọc ít nhất một tạp chí?",
+    "o": [
+     "30 millions",
+     "2 500",
+     "3 millions",
+     "10 millions"
+    ],
+    "a": 0,
+    "fr": "Trente millions de personnes lisent au moins un magazine.",
+    "vi": "Ba mươi triệu người đọc ít nhất một tạp chí.",
+    "why": "Theo mẩu Les magazines ont du succès; 2 500 là số tạp chí ở sạp."
+   },
+   {
+    "t": "chon",
+    "q": "Kết thư trang trọng:",
+    "o": [
+     "Sentiments distingués.",
+     "À plus !",
+     "Grosses bises.",
+     "Ciao !"
+    ],
+    "a": 0,
+    "fr": "Sentiments distingués.",
+    "vi": "Trân trọng.",
+    "why": "Kết thư hành chính: (Veuillez agréer mes) sentiments distingués."
+   }
+  ]
+ }
+]

@@ -1,0 +1,1043 @@
+{
+ "lesson": {
+  "id": "a2.lesson.28",
+  "tag": "Leçon 28 (Taxi 2!)",
+  "title_vi": "Leçon 28 (Taxi 2!): Báo tạp chí",
+  "title_fr": "Leçon 28 : La presse magazine",
+  "minutes": 60,
+  "summary": "Bài đọc: trang đặt tạp chí **monmagazine.com** và ba mẩu báo về **tạp chí ở Pháp** (30 triệu người đọc mỗi ngày, tuần báo truyền hình đứng đầu, báo people). Nói: khuyên bạn chọn tạp chí. Viết: **e-mail khiếu nại** xin dừng đặt báo và hoàn tiền.",
+  "goals": [
+   "Đọc hiểu trang đặt tạp chí trên mạng",
+   "Xếp tạp chí vào đúng mục",
+   "Hiểu số liệu về tạp chí ở Pháp",
+   "Khuyên bạn chọn tạp chí",
+   "Viết e-mail khiếu nại"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Đọc: Abonnement en ligne",
+    "say": [
+     "Trang **monmagazine.com**: bên trái là danh sách **mục** (rubriques), rồi danh sách **bán chạy nhất**. Bấm tên tạp chí để xem bìa, giá và **đặt mua ngay**. Đặt trên mạng **rẻ hơn** mua ở sạp.",
+     "**Bài 1.2**, đáp án sách: Le Point **Actualité**, Télé Poche **Télévision**, Première **Cinéma**, Questions de femmes **Féminins**, Beaux Arts **Culture**, L'Étudiant **Jeunesse**."
+    ],
+    "words": [
+     {
+      "fr": "Le Point · 6 mois",
+      "vi": "sạp 91 € · Mon Mag 49 €"
+     },
+     {
+      "fr": "Questions de femmes · 12 mois",
+      "vi": "sạp 20 € · Mon Mag 17 €"
+     },
+     {
+      "fr": "Télé Poche · 12 mois",
+      "vi": "sạp 52 € · Mon Mag 39 €"
+     },
+     {
+      "fr": "Beaux Arts · 12 mois",
+      "vi": "sạp 81,80 € · Mon Mag 59 €"
+     },
+     {
+      "fr": "Première · 12 mois",
+      "vi": "sạp 49,50 € · Mon Mag 35 €"
+     },
+     {
+      "fr": "L'Étudiant · 12 mois",
+      "vi": "sạp 59 € · Mon Mag 27 €"
+     },
+     {
+      "fr": "Je m'abonne",
+      "vi": "Tôi đặt mua"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.28",
+     "set": "r1"
+    }
+   },
+   {
+    "id": "s2",
+    "title": "Đọc: Revue de presse",
+    "say": [
+     "Ba mẩu báo về tạp chí ở Pháp. Người Pháp **có lẽ đọc tạp chí nhiều nhất thế giới**: mỗi ngày **30 triệu** người đọc ít nhất một tờ, sạp báo có hơn **2 500** tạp chí. **Tuần báo truyền hình** đứng đầu; báo **people** về đời tư ngôi sao ngày càng ăn khách.",
+     "**Bài 2**, đáp án sách: hai loại bán chạy nhất là **tạp chí truyền hình** và **tạp chí phụ nữ**; mẩu **La télé, numéro un** xác nhận điều đó."
+    ],
+    "lines": [
+     {
+      "who": "Les magazines ont du succès !",
+      "fr": "Les Français sont probablement les plus gros lecteurs de magazines au monde. Chaque jour, trente millions de personnes en lisent au moins un et on trouve plus de 2 500 magazines dans les kiosques français.",
+      "vi": "Người Pháp có lẽ là những người đọc tạp chí nhiều nhất thế giới. Mỗi ngày ba mươi triệu người đọc ít nhất một tờ, và sạp báo Pháp có hơn 2 500 tạp chí."
+     },
+     {
+      "who": "La télé, numéro un",
+      "fr": "Les hebdomadaires de télévision vont bien. Sur les dix magazines les plus vendus en France, on trouve sept magazines de télé, deux magazines féminins et un magazine people.",
+      "vi": "Tuần báo truyền hình bán tốt. Trong mười tạp chí bán chạy nhất ở Pháp có bảy tạp chí truyền hình, hai tạp chí phụ nữ và một tạp chí người nổi tiếng."
+     },
+     {
+      "who": "Presse people",
+      "fr": "Les revues comme Choc, Public ou Voici qui s'intéressent à la vie privée des stars ont de plus en plus de succès en France. On retrouve aussi des articles de ce type dans des magazines d'information comme VSD ou Paris-Match.",
+      "vi": "Các tạp chí như Choc, Public hay Voici, chuyên chuyện đời tư ngôi sao, ngày càng ăn khách ở Pháp. Loại bài này cũng có trong tạp chí thời sự như VSD hay Paris-Match."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.28",
+     "set": "r2"
+    }
+   },
+   {
+    "id": "s3",
+    "title": "Từ vựng: tạp chí",
+    "say": [
+     "Từ mới theo sách: **s'abonner** (đặt mua dài hạn), **l'actualité** (thời sự), **la couverture** (bìa), **la culture**, **destiner** (dành cho), **l'économie**, **l'hebdomadaire** (tuần báo), **la jeunesse** (giới trẻ), **le lecteur** (người đọc), **la revue** (tạp chí), **la science**, **le titre** (tựa bài)."
+    ],
+    "words": [
+     {
+      "fr": "un hebdomadaire",
+      "vi": "tuần báo"
+     },
+     {
+      "fr": "un mensuel",
+      "vi": "nguyệt san"
+     },
+     {
+      "fr": "un magazine féminin",
+      "vi": "tạp chí phụ nữ"
+     },
+     {
+      "fr": "la presse people",
+      "vi": "báo người nổi tiếng"
+     },
+     {
+      "fr": "la couverture",
+      "vi": "bìa"
+     },
+     {
+      "fr": "le titre",
+      "vi": "tựa bài"
+     },
+     {
+      "fr": "une rubrique",
+      "vi": "mục, chuyên mục"
+     },
+     {
+      "fr": "les plus vendus",
+      "vi": "bán chạy nhất"
+     },
+     {
+      "fr": "le prix kiosque",
+      "vi": "giá ở sạp"
+     },
+     {
+      "fr": "s'abonner à un magazine",
+      "vi": "đặt mua một tạp chí"
+     },
+     {
+      "fr": "un magazine destiné aux jeunes",
+      "vi": "tạp chí dành cho người trẻ"
+     },
+     {
+      "fr": "se tenir au courant",
+      "vi": "cập nhật tin tức"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "title": "Nói: Quel magazine choisir ?",
+    "say": [
+     "**Bài 3**: một người bạn muốn đặt một tạp chí Pháp. Bạn giới thiệu các tạp chí, hỏi sở thích và ngân sách để khuyên. Câu mẫu theo sách giáo viên."
+    ],
+    "lines": [
+     {
+      "who": "Người khuyên",
+      "fr": "Qu'est-ce que tu souhaiterais lire ? Quels sont tes goûts ?",
+      "vi": "Bạn muốn đọc gì? Bạn thích gì?"
+     },
+     {
+      "who": "Người khuyên",
+      "fr": "Tout d'abord voici Le Point, si tu veux des informations détaillées sur l'actualité française et internationale, l'économie, la société.",
+      "vi": "Trước hết là Le Point, nếu bạn muốn tin chi tiết về thời sự Pháp và quốc tế, kinh tế, xã hội."
+     },
+     {
+      "who": "Người khuyên",
+      "fr": "Ensuite, je te conseille L'Étudiant, un magazine spécialisé dans la vie étudiante, les jobs et surtout l'orientation.",
+      "vi": "Rồi mình khuyên L'Étudiant, tạp chí chuyên về đời sinh viên, việc làm thêm và nhất là hướng nghiệp."
+     },
+     {
+      "who": "Người khuyên",
+      "fr": "Si tu veux de l'aide pour choisir des programmes de télé, je te conseille Télé Poche. Achète Beaux Arts si tu veux savoir quelles expositions tu peux aller voir.",
+      "vi": "Nếu cần chọn chương trình TV thì đọc Télé Poche. Mua Beaux Arts nếu muốn biết có triển lãm nào để xem."
+     },
+     {
+      "who": "Người khuyên",
+      "fr": "Quel est ton budget ? Tu préfères un magazine toutes les semaines ou une fois par mois ?",
+      "vi": "Ngân sách của bạn bao nhiêu? Bạn thích tạp chí hằng tuần hay mỗi tháng một lần?"
+     },
+     {
+      "who": "Người muốn đặt",
+      "fr": "J'aimerais lire quelque chose sur la vie contemporaine française. Questions de femmes a l'air sympa, je pourrais apprendre beaucoup de vocabulaire pratique.",
+      "vi": "Mình muốn đọc về đời sống Pháp hiện nay. Questions de femmes có vẻ hay, mình học được nhiều từ thực tế."
+     },
+     {
+      "who": "Người muốn đặt",
+      "fr": "Je crois que je vais m'abonner à Questions de femmes qui est beaucoup moins cher. D'un autre côté, Télé Poche est hebdomadaire, alors que Questions de femmes est mensuel.",
+      "vi": "Chắc mình đặt Questions de femmes vì rẻ hơn nhiều. Mặt khác, Télé Poche ra hằng tuần, còn Questions de femmes ra hằng tháng."
+     }
+    ],
+    "checklist": [
+     "Mình giới thiệu được vài tạp chí",
+     "Mình hỏi được sở thích và ngân sách"
+    ]
+   },
+   {
+    "id": "s5",
+    "title": "Viết: e-mail khiếu nại",
+    "say": [
+     "**Bài 4**: bạn đặt một tạp chí trên monmagazine.com nhưng nhận không đều, lại trễ nhiều tuần. Viết e-mail để **nêu vấn đề** và **xin dừng, hoàn tiền**. Bài mẫu theo sách giáo viên."
+    ],
+    "lines": [
+     {
+      "who": "E-mail mẫu",
+      "fr": "Madame, Monsieur,",
+      "vi": "Kính gửi quý ông bà,"
+     },
+     {
+      "who": "E-mail mẫu",
+      "fr": "Je me suis abonné il y a quelques mois à Télé Poche par l'intermédiaire de votre site monmagazine.com. Pendant les deux premières semaines, j'ai reçu ma revue à la date prévue.",
+      "vi": "Vài tháng trước tôi đặt Télé Poche qua trang monmagazine.com của quý vị. Hai tuần đầu tôi nhận báo đúng hẹn."
+     },
+     {
+      "who": "E-mail mẫu",
+      "fr": "Malheureusement, les choses se sont vite dégradées et cela fait maintenant plusieurs semaines que je n'ai rien reçu.",
+      "vi": "Tiếc là mọi chuyện nhanh chóng tệ đi, đến nay đã nhiều tuần tôi không nhận được gì."
+     },
+     {
+      "who": "E-mail mẫu",
+      "fr": "Je souhaite donc arrêter mon abonnement et je vous prie de me rembourser les 39 € que je vous ai versés.",
+      "vi": "Vì vậy tôi muốn dừng đặt báo và đề nghị quý vị hoàn lại 39 € tôi đã trả."
+     },
+     {
+      "who": "E-mail mẫu",
+      "fr": "Sentiments distingués. Michel Mareau",
+      "vi": "Trân trọng. Michel Mareau"
+     }
+    ],
+    "checklist": [
+     "Mình nêu được vấn đề",
+     "Mình xin dừng và hoàn tiền",
+     "Mình mở đầu, kết thúc e-mail đúng phép"
+    ]
+   },
+   {
+    "id": "s6",
+    "title": "Tổng kết",
+    "say": [
+     "Bài này: tạp chí ở Pháp, đặt báo trên mạng, các mục báo; khuyên bạn chọn tạp chí; viết e-mail khiếu nại xin hoàn tiền."
+    ],
+    "checklist": [
+     "Mình đọc hiểu trang đặt tạp chí",
+     "Mình biết các loại tạp chí bán chạy ở Pháp",
+     "Mình viết được e-mail khiếu nại"
+    ]
+   },
+   {
+    "id": "sf1",
+    "title": "Savoir-faire Unité 7: Réagissez !",
+    "say": [
+     "Tạp chí *Télé-Hebdo* mời độc giả nói điều họ thích hay không thích ở truyền hình. Giống Michaël, Corinne, bạn viết vài bình luận khen hoặc chê. Dùng **si / tellement… que** của Leçon 27."
+    ],
+    "lines": [
+     {
+      "who": "Michaël, 27 ans",
+      "fr": "Il y a tellement de chaînes différentes que l'on peut toujours trouver des programmes intéressants à la télé. Ceux qui n'aiment pas la télé peuvent l'éteindre, non ?",
+      "vi": "Có nhiều kênh đến nỗi lúc nào cũng tìm được chương trình hay. Ai không thích TV thì tắt đi, đúng không?"
+     },
+     {
+      "who": "Corinne, 45 ans",
+      "fr": "Les émissions vraiment intéressantes sont toujours très tard le soir et je dois me lever tôt le matin. Alors, je ne peux jamais les regarder.",
+      "vi": "Chương trình thật hay luôn chiếu rất khuya mà sáng tôi phải dậy sớm. Thế nên tôi chẳng bao giờ xem được."
+     },
+     {
+      "who": "Gợi ý",
+      "fr": "Il y a tellement de publicités que je change de chaîne toutes les cinq minutes !",
+      "vi": "Quảng cáo nhiều đến mức năm phút tôi lại đổi kênh!"
+     }
+    ],
+    "checklist": [
+     "Mình viết được một bình luận khen",
+     "Mình viết được một bình luận chê có hệ quả"
+    ]
+   },
+   {
+    "id": "sf2",
+    "title": "Savoir-faire Unité 7: Le téléphone portable de demain",
+    "say": [
+     "Đóng vai: **A** muốn mua điện thoại SIMSAM 2000 và hỏi người bán; **B** là người bán, nhấn mạnh mọi thứ khách **sẽ làm được** (futur simple của Leçon 25). Máy có: SMS, lịch, ảnh, máy ảnh, TV, thời tiết, giờ, nhạc, điện thoại, radio, Internet."
+    ],
+    "lines": [
+     {
+      "who": "A",
+      "fr": "Est-ce que je pourrai regarder la télé avec ce téléphone ?",
+      "vi": "Với điện thoại này tôi xem TV được không?"
+     },
+     {
+      "who": "B",
+      "fr": "Bien sûr ! Vous pourrez regarder la télé, écouter la radio et aller sur Internet.",
+      "vi": "Tất nhiên! Anh chị sẽ xem TV, nghe radio và vào Internet được."
+     },
+     {
+      "who": "A",
+      "fr": "Et pour les photos ?",
+      "vi": "Còn chụp ảnh thì sao?"
+     },
+     {
+      "who": "B",
+      "fr": "Vous prendrez des photos et vous les enverrez par SMS. Vous aurez aussi la météo et votre agenda.",
+      "vi": "Anh chị sẽ chụp ảnh và gửi qua tin nhắn. Còn có cả thời tiết và lịch."
+     }
+    ],
+    "checklist": [
+     "Mình hỏi được máy làm được gì",
+     "Mình trả lời bằng thì tương lai"
+    ]
+   },
+   {
+    "id": "sf3",
+    "title": "Savoir-faire Unité 7: J'abonne mon enfant",
+    "say": [
+     "Bạn là giáo viên trung học cơ sở. Cha mẹ một học sinh 11 tuổi muốn đặt báo cho con, bạn khuyên **Le Monde des ados**: **24 số 60 €**, **mỗi tháng 2 số**, dành cho **10-14 tuổi**, quà là **ba lô**, trả bằng thẻ ngân hàng. Đáp án ở đây do mình rút từ tờ quảng cáo."
+    ],
+    "words": [
+     {
+      "fr": "Offre spéciale abonnement !",
+      "vi": "Ưu đãi đặc biệt khi đặt báo!"
+     },
+     {
+      "fr": "24 n° pour 60 € seulement",
+      "vi": "24 số chỉ 60 €"
+     },
+     {
+      "fr": "c'est 2 fois par mois",
+      "vi": "mỗi tháng hai số"
+     },
+     {
+      "fr": "le grand dossier de Fred et Jamy",
+      "vi": "hồ sơ lớn của Fred và Jamy"
+     },
+     {
+      "fr": "des bons conseils : musique, cinéma, livres",
+      "vi": "lời khuyên hay: nhạc, phim, sách"
+     },
+     {
+      "fr": "Ton cadeau : un magnifique sac à dos",
+      "vi": "Quà của em: một ba lô đẹp"
+     },
+     {
+      "fr": "Pour des jeunes ouverts sur le monde",
+      "vi": "Cho người trẻ cởi mở với thế giới"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.28",
+     "set": "sf3"
+    }
+   },
+   {
+    "id": "u7",
+    "title": "Tổng kết Unité 7: L'air du temps",
+    "say": [
+     "Unité 7 đã học: **truyền hình tương lai** và nói về tương lai (Leçon 25), **điện thoại** và **avant de, après** (Leçon 26), **khủng hoảng báo chí** và **nói hệ quả** (Leçon 27), **tạp chí** và **e-mail khiếu nại** (Leçon 28)."
+    ],
+    "checklist": [
+     "Mình nói được dự định và dự đoán",
+     "Mình sắp xếp được trình tự hành động",
+     "Mình nói được hệ quả với si, tellement",
+     "Mình viết được e-mail khiếu nại"
+    ]
+   }
+  ]
+ },
+ "grammar": [],
+ "exercises": [
+  {
+   "id": "a2.ex.l28.r1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "r1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: trang web tên là gì?",
+   "answers": [
+    "monmagazine.com",
+    "monmagazine",
+    "mon magazine"
+   ],
+   "explain": "Đáp án sách: **monmagazine.com**."
+  },
+  {
+   "id": "a2.ex.l28.r1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "r1",
+   "prompt_vi": "Trên trang này đặt mua (s'abonner) rẻ hơn hay đắt hơn mua ở sạp báo? (moins cher / plus cher)",
+   "answers": [
+    "moins cher",
+    "rẻ hơn"
+   ],
+   "explain": "Đáp án sách: *L'abonnement en ligne est* **moins cher** *que dans un kiosque.*"
+  },
+  {
+   "id": "a2.ex.l28.r1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "r1",
+   "prompt_vi": "Trang cho so sánh giá sạp báo với giá gì?",
+   "answers": [
+    "abonnement",
+    "le prix de l'abonnement",
+    "prix de l'abonnement",
+    "l'abonnement en ligne",
+    "abonnement en ligne"
+   ],
+   "explain": "Đáp án sách: so sánh **giá ở sạp** với **giá đặt mua trên mạng**, và nội dung, giá của các tạp chí khác nhau."
+  },
+  {
+   "id": "a2.ex.l28.r1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "r1",
+   "prompt_vi": "Le Point thuộc mục (rubrique) nào?",
+   "answers": [
+    "Actualité",
+    "actualité"
+   ],
+   "explain": "Đáp án sách: **Actualité**: bìa có chân dung Nicolas Sarkozy và tựa « Ce qu'il ne peut pas dire et ce qu'il va faire »."
+  },
+  {
+   "id": "a2.ex.l28.r1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "r1",
+   "prompt_vi": "Télé Poche thuộc mục nào?",
+   "answers": [
+    "Télévision",
+    "télévision"
+   ],
+   "explain": "Đáp án sách: **Télévision**: tên tạp chí đã đủ nói lên."
+  },
+  {
+   "id": "a2.ex.l28.r1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "r1",
+   "prompt_vi": "Première thuộc mục nào?",
+   "answers": [
+    "Cinéma",
+    "cinéma"
+   ],
+   "explain": "Đáp án sách: **Cinéma**: chân dung Catherine Deneuve và Liên hoan phim Cannes."
+  },
+  {
+   "id": "a2.ex.l28.r1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "r1",
+   "prompt_vi": "Questions de femmes thuộc mục nào?",
+   "answers": [
+    "Féminins",
+    "féminins",
+    "Féminin"
+   ],
+   "explain": "Đáp án sách: **Féminins**: tựa về thời trang, trang trí."
+  },
+  {
+   "id": "a2.ex.l28.r1.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "r1",
+   "prompt_vi": "Beaux Arts thuộc mục nào?",
+   "answers": [
+    "Culture",
+    "culture"
+   ],
+   "explain": "Đáp án sách: **Culture**: số đặc biệt về triển lãm mùa hè."
+  },
+  {
+   "id": "a2.ex.l28.r1.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "r1",
+   "prompt_vi": "L'Étudiant thuộc mục nào?",
+   "answers": [
+    "Jeunesse",
+    "jeunesse"
+   ],
+   "explain": "Đáp án sách: **Jeunesse**: tựa « Pour quelles études êtes-vous fait ? »."
+  },
+  {
+   "id": "a2.ex.l28.r1.09",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "r1",
+   "prompt_vi": "Đặt Télé Poche 12 tháng trên Mon Mag giá bao nhiêu euro?",
+   "answers": [
+    "39",
+    "39 €",
+    "39€"
+   ],
+   "explain": "Giá sạp **52 €**, Mon Mag **39 €**."
+  },
+  {
+   "id": "a2.ex.l28.r1.10",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "r1",
+   "prompt_vi": "Tạp chí nào được giảm nhiều nhất (giá sạp 59 €, Mon Mag 27 €)?",
+   "answers": [
+    "L'Étudiant",
+    "l'étudiant",
+    "L'étudiant",
+    "Letudiant"
+   ],
+   "explain": "**L'Étudiant**: 59 € còn 27 €, rẻ hơn 32 €."
+  },
+  {
+   "id": "a2.ex.l28.r2.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "r2",
+   "demo": true,
+   "prompt_vi": "Ví dụ: hai loại tạp chí bán chạy nhất ở Pháp là tạp chí truyền hình và tạp chí …",
+   "answers": [
+    "féminins",
+    "féminin",
+    "magazines féminins",
+    "phụ nữ"
+   ],
+   "explain": "Đáp án sách: **les magazines de télévision et les magazines féminins**."
+  },
+  {
+   "id": "a2.ex.l28.r2.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "r2",
+   "prompt_vi": "Mẩu báo nào xác nhận điều đó? (1 Les magazines ont du succès, 2 La télé numéro un, 3 Presse people)",
+   "answers": [
+    "2"
+   ],
+   "explain": "Đáp án sách: mẩu **2**, *La télé, numéro un*."
+  },
+  {
+   "id": "a2.ex.l28.r2.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "r2",
+   "prompt_vi": "« 2 sur 10 »: 2 trên 10 tạp chí bán chạy nhất là tạp chí …",
+   "answers": [
+    "féminins",
+    "féminin",
+    "phụ nữ"
+   ],
+   "explain": "Đáp án sách: **2 magazines sur 10 sont des magazines féminins**."
+  },
+  {
+   "id": "a2.ex.l28.r2.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "r2",
+   "prompt_vi": "« 2 500 »: có hơn 2 500 tạp chí ở đâu?",
+   "answers": [
+    "dans les kiosques",
+    "kiosques",
+    "dans les kiosques français",
+    "sạp báo"
+   ],
+   "explain": "Đáp án sách: *Il existe 2 500 magazines* **dans les kiosques français**."
+  },
+  {
+   "id": "a2.ex.l28.r2.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "r2",
+   "prompt_vi": "« n° 1 »: loại báo nào đứng đầu? Les hebdomadaires de …",
+   "answers": [
+    "télé",
+    "télévision"
+   ],
+   "explain": "Đáp án sách: **les hebdomadaires de télé** đứng số 1."
+  },
+  {
+   "id": "a2.ex.l28.r2.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "r2",
+   "prompt_vi": "« 30 millions »: bao nhiêu người đọc ít nhất một tạp chí mỗi ngày?",
+   "answers": [
+    "30 millions",
+    "trente millions",
+    "30 triệu"
+   ],
+   "explain": "Đáp án sách: **30 millions** de personnes lisent au moins un magazine."
+  },
+  {
+   "id": "a2.ex.l28.r2.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "r2",
+   "prompt_vi": "Trong 10 tạp chí bán chạy nhất có mấy tạp chí truyền hình?",
+   "answers": [
+    "7",
+    "sept"
+   ],
+   "explain": "*on trouve* **sept** *magazines de télé, deux magazines féminins et un magazine people*."
+  },
+  {
+   "id": "a2.ex.l28.r2.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "r2",
+   "prompt_vi": "Các tạp chí như Choc, Public, Voici quan tâm đến chuyện gì? (la vie … des stars)",
+   "answers": [
+    "privée",
+    "la vie privée"
+   ],
+   "explain": "*qui s'intéressent à la vie* **privée** *des stars*."
+  },
+  {
+   "id": "a2.ex.l28.sf3.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "sf3",
+   "demo": true,
+   "prompt_vi": "Ví dụ: con 11 tuổi có quá nhỏ để đọc báo này không? (oui / non)",
+   "answers": [
+    "non",
+    "không"
+   ],
+   "explain": "**Non**: báo dành cho **10-14 ans**."
+  },
+  {
+   "id": "a2.ex.l28.sf3.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "sf3",
+   "prompt_vi": "Le Monde des ados có ra hằng tuần không? (oui / non)",
+   "answers": [
+    "non",
+    "không"
+   ],
+   "explain": "**Non**: *c'est 2 fois par mois*, mỗi tháng hai số."
+  },
+  {
+   "id": "a2.ex.l28.sf3.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "sf3",
+   "prompt_vi": "Đặt báo bao nhiêu tiền và được mấy số? (… € pour … numéros)",
+   "answers": [
+    "60 € pour 24 numéros",
+    "60 pour 24",
+    "60€ pour 24 numéros",
+    "60 € 24 numéros"
+   ],
+   "explain": "**60 €** cho **24 số**."
+  },
+  {
+   "id": "a2.ex.l28.sf3.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "sf3",
+   "prompt_vi": "Giá ở sạp có giống vậy không? (oui / non / on ne sait pas)",
+   "answers": [
+    "on ne sait pas",
+    "pas dit",
+    "không biết",
+    "le document ne le dit pas"
+   ],
+   "explain": "Tờ quảng cáo **không nói** giá ở sạp, nên ta không biết."
+  },
+  {
+   "id": "a2.ex.l28.sf3.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "sf3",
+   "prompt_vi": "Người đặt mới có quà gì? (un magnifique …)",
+   "answers": [
+    "sac à dos",
+    "un sac à dos",
+    "ba lô"
+   ],
+   "explain": "*Ton cadeau : un magnifique* **sac à dos** !"
+  },
+  {
+   "id": "a2.ex.l28.sf3.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "sf3",
+   "prompt_vi": "Trong báo có gì? Một hồ sơ lớn của Fred và Jamy, bài về …",
+   "answers": [
+    "l'actualité",
+    "actualité",
+    "thời sự"
+   ],
+   "explain": "Hồ sơ của Fred và Jamy (khoa học, sức khỏe, kinh tế…), bài về **thời sự**, lời khuyên nhạc, phim, sách, và trò chơi."
+  },
+  {
+   "id": "a2.ex.l28.sf3.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.28",
+   "set": "sf3",
+   "prompt_vi": "Đặt báo trả bằng gì? (Abonnement par … seulement)",
+   "answers": [
+    "carte bancaire",
+    "carte"
+   ],
+   "explain": "Điền phiếu (tên, địa chỉ, ngày sinh…) rồi trả bằng **carte bancaire** (*cliquer ici*)."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.hebdomadaire",
+   "fr": "hebdomadaire",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "tuần báo",
+   "example": {
+    "fr": "les hebdomadaires de télévision",
+    "vi": "tuần báo truyền hình"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L28"
+  },
+  {
+   "id": "a2.vocab.revue",
+   "fr": "revue",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "tạp chí",
+   "example": {
+    "fr": "une revue people",
+    "vi": "tạp chí người nổi tiếng"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L28"
+  },
+  {
+   "id": "a2.vocab.couverture",
+   "fr": "couverture",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "bìa",
+   "example": {
+    "fr": "la couverture du magazine",
+    "vi": "bìa tạp chí"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L28"
+  },
+  {
+   "id": "a2.vocab.titre",
+   "fr": "titre",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "tựa",
+   "example": {
+    "fr": "un titre accrocheur",
+    "vi": "một tựa hấp dẫn"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L28"
+  },
+  {
+   "id": "a2.vocab.lecteur",
+   "fr": "lecteur",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "người đọc",
+   "example": {
+    "fr": "les plus gros lecteurs de magazines",
+    "vi": "những người đọc tạp chí nhiều nhất"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L28"
+  },
+  {
+   "id": "a2.vocab.actualite",
+   "fr": "actualité",
+   "article": "l'",
+   "gender": "f",
+   "pos": "n",
+   "vi": "thời sự",
+   "example": {
+    "fr": "l'actualité internationale",
+    "vi": "thời sự quốc tế"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L28"
+  },
+  {
+   "id": "a2.vocab.jeunesse",
+   "fr": "jeunesse",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "giới trẻ",
+   "example": {
+    "fr": "la rubrique Jeunesse",
+    "vi": "mục Giới trẻ"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L28"
+  },
+  {
+   "id": "a2.vocab.economie",
+   "fr": "économie",
+   "article": "l'",
+   "gender": "f",
+   "pos": "n",
+   "vi": "kinh tế",
+   "example": {
+    "fr": "un magazine d'économie",
+    "vi": "tạp chí kinh tế"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L28"
+  },
+  {
+   "id": "a2.vocab.science",
+   "fr": "science",
+   "article": "la",
+   "gender": "f",
+   "pos": "n",
+   "vi": "khoa học",
+   "example": {
+    "fr": "les sciences",
+    "vi": "các ngành khoa học"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L28"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.sabonner",
+   "inf": "s'abonner",
+   "vi": "đặt mua dài hạn",
+   "examples": {
+    "present": {
+     "fr": "Je m'abonne à ce magazine.",
+     "vi": "Tôi đặt mua tạp chí này."
+    },
+    "futur_proche": {
+     "fr": "Tu vas t'abonner en ligne ?",
+     "vi": "Bạn sẽ đặt trên mạng à?"
+    },
+    "passe_compose": {
+     "fr": "Je me suis abonné à Télé Poche.",
+     "vi": "Tôi đã đặt Télé Poche."
+    },
+    "imparfait": {
+     "fr": "Elle s'abonnait chaque année.",
+     "vi": "Năm nào cô ấy cũng đặt."
+    },
+    "futur_simple": {
+     "fr": "Nous nous abonnerons en septembre.",
+     "vi": "Tháng chín chúng tôi sẽ đặt."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "m'abonne",
+     "tu": "t'abonnes",
+     "il": "s'abonne",
+     "nous": "nous abonnons",
+     "vous": "vous abonnez",
+     "ils": "s'abonnent"
+    },
+    "passe_compose": {
+     "je": "me suis abonné",
+     "tu": "t'es abonné",
+     "il": "s'est abonné",
+     "nous": "nous sommes abonnés",
+     "vous": "vous êtes abonnés",
+     "ils": "se sont abonnés"
+    },
+    "imparfait": {
+     "je": "m'abonnais",
+     "tu": "t'abonnais",
+     "il": "s'abonnait",
+     "nous": "nous abonnions",
+     "vous": "vous abonniez",
+     "ils": "s'abonnaient"
+    },
+    "futur_simple": {
+     "je": "m'abonnerai",
+     "tu": "t'abonneras",
+     "il": "s'abonnera",
+     "nous": "nous abonnerons",
+     "vous": "vous abonnerez",
+     "ils": "s'abonneront"
+    },
+    "futur_proche": {
+     "je": "vais m'abonner",
+     "tu": "vas t'abonner",
+     "il": "va s'abonner",
+     "nous": "allons nous abonner",
+     "vous": "allez vous abonner",
+     "ils": "vont s'abonner"
+    }
+   },
+   "pp": "abonné",
+   "aux": "etre",
+   "reflexive": true,
+   "sort": "abonner"
+  },
+  {
+   "id": "a2.verb.destiner",
+   "inf": "destiner",
+   "vi": "dành cho",
+   "examples": {
+    "present": {
+     "fr": "Ce magazine est destiné aux jeunes.",
+     "vi": "Tạp chí này dành cho người trẻ."
+    },
+    "futur_proche": {
+     "fr": "Ils vont destiner ce numéro aux étudiants.",
+     "vi": "Họ sẽ dành số này cho sinh viên."
+    },
+    "passe_compose": {
+     "fr": "On a destiné cette rubrique aux femmes.",
+     "vi": "Người ta đã dành mục này cho phụ nữ."
+    },
+    "imparfait": {
+     "fr": "Cette revue était destinée aux enfants.",
+     "vi": "Tạp chí này từng dành cho trẻ em."
+    },
+    "futur_simple": {
+     "fr": "Le site destinera une page aux lecteurs.",
+     "vi": "Trang web sẽ dành một trang cho độc giả."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "destine",
+     "tu": "destines",
+     "il": "destine",
+     "nous": "destinons",
+     "vous": "destinez",
+     "ils": "destinent"
+    },
+    "passe_compose": {
+     "je": "ai destiné",
+     "tu": "as destiné",
+     "il": "a destiné",
+     "nous": "avons destiné",
+     "vous": "avez destiné",
+     "ils": "ont destiné"
+    },
+    "imparfait": {
+     "je": "destinais",
+     "tu": "destinais",
+     "il": "destinait",
+     "nous": "destinions",
+     "vous": "destiniez",
+     "ils": "destinaient"
+    },
+    "futur_simple": {
+     "je": "destinerai",
+     "tu": "destineras",
+     "il": "destinera",
+     "nous": "destinerons",
+     "vous": "destinerez",
+     "ils": "destineront"
+    },
+    "futur_proche": {
+     "je": "vais destiner",
+     "tu": "vas destiner",
+     "il": "va destiner",
+     "nous": "allons destiner",
+     "vous": "allez destiner",
+     "ils": "vont destiner"
+    }
+   },
+   "pp": "destiné",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.rembourser",
+   "inf": "rembourser",
+   "vi": "hoàn tiền",
+   "examples": {
+    "present": {
+     "fr": "Le site rembourse les clients.",
+     "vi": "Trang web hoàn tiền cho khách."
+    },
+    "futur_proche": {
+     "fr": "Ils vont me rembourser.",
+     "vi": "Họ sẽ hoàn tiền cho tôi."
+    },
+    "passe_compose": {
+     "fr": "Ils m'ont remboursé 39 €.",
+     "vi": "Họ đã hoàn tôi 39 €."
+    },
+    "imparfait": {
+     "fr": "Avant, on remboursait tout.",
+     "vi": "Trước đây người ta hoàn hết."
+    },
+    "futur_simple": {
+     "fr": "Nous vous rembourserons.",
+     "vi": "Chúng tôi sẽ hoàn tiền cho quý vị."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "rembourse",
+     "tu": "rembourses",
+     "il": "rembourse",
+     "nous": "remboursons",
+     "vous": "remboursez",
+     "ils": "remboursent"
+    },
+    "passe_compose": {
+     "je": "ai remboursé",
+     "tu": "as remboursé",
+     "il": "a remboursé",
+     "nous": "avons remboursé",
+     "vous": "avez remboursé",
+     "ils": "ont remboursé"
+    },
+    "imparfait": {
+     "je": "remboursais",
+     "tu": "remboursais",
+     "il": "remboursait",
+     "nous": "remboursions",
+     "vous": "remboursiez",
+     "ils": "remboursaient"
+    },
+    "futur_simple": {
+     "je": "rembourserai",
+     "tu": "rembourseras",
+     "il": "remboursera",
+     "nous": "rembourserons",
+     "vous": "rembourserez",
+     "ils": "rembourseront"
+    },
+    "futur_proche": {
+     "je": "vais rembourser",
+     "tu": "vas rembourser",
+     "il": "va rembourser",
+     "nous": "allons rembourser",
+     "vous": "allez rembourser",
+     "ils": "vont rembourser"
+    }
+   },
+   "pp": "remboursé",
+   "aux": "avoir"
+  }
+ ]
+}

@@ -1,0 +1,1291 @@
+{
+ "lesson": {
+  "id": "a2.lesson.21",
+  "tag": "Leçon 21 (Taxi 2!)",
+  "title_vi": "Leçon 21 (Taxi 2!): Internet và bạn",
+  "title_fr": "Leçon 21 : Internet et vous",
+  "minutes": 70,
+  "summary": "Mở đầu **Unité 6, Temps libre**. Trả lời một phiếu khảo sát về Internet, nghe năm người kể họ dùng mạng ra sao (tải nhạc, tìm tài liệu, mua nhà, gửi ảnh, không dùng). Ngữ pháp: **phủ định** với *ne… pas encore, jamais, plus, rien, personne*. Phát âm: **e câm**.",
+  "goals": [
+   "Nói mình làm gì trên Internet",
+   "Hiểu năm lời kể và lợi ích của Internet",
+   "Phủ định với pas encore, jamais, plus, rien, personne",
+   "Đặt đúng vị trí phủ định ở passé composé",
+   "Nuốt e câm khi nói"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Làm quen: Quel internaute êtes-vous ?",
+    "say": [
+     "Unité 6 có chủ đề **Temps libre** (thời gian rảnh). Bài đầu là một **phiếu khảo sát** trên mạng: *Quelles opérations réalisez-vous le plus sur Internet ?* (Bạn làm gì nhiều nhất trên mạng?).",
+     "**Bài 1**: đánh dấu câu trả lời của bạn, rồi so với người bên cạnh. Sách giáo viên ghi: trả lời tự do. Một **internaute** là người dùng Internet; **cocher** là đánh dấu vào ô."
+    ],
+    "lines": [
+     {
+      "who": "Khảo sát",
+      "fr": "Acheter (des livres, des CD, des billets d'avion ou de train…)",
+      "vi": "Mua sắm (sách, đĩa CD, vé máy bay hay tàu…)"
+     },
+     {
+      "who": "Khảo sát",
+      "fr": "Dialoguer en direct",
+      "vi": "Trò chuyện trực tuyến"
+     },
+     {
+      "who": "Khảo sát",
+      "fr": "Écouter la radio",
+      "vi": "Nghe đài"
+     },
+     {
+      "who": "Khảo sát",
+      "fr": "Jouer à des jeux",
+      "vi": "Chơi game"
+     },
+     {
+      "who": "Khảo sát",
+      "fr": "Lire et envoyer des e-mails",
+      "vi": "Đọc và gửi e-mail"
+     },
+     {
+      "who": "Khảo sát",
+      "fr": "Rechercher des informations",
+      "vi": "Tìm thông tin"
+     },
+     {
+      "who": "Khảo sát",
+      "fr": "Regarder (la télévision, des films…)",
+      "vi": "Xem (ti vi, phim…)"
+     },
+     {
+      "who": "Khảo sát",
+      "fr": "Télécharger (des jeux, de la musique, des vidéos…)",
+      "vi": "Tải về (game, nhạc, video…)"
+     },
+     {
+      "who": "Khảo sát",
+      "fr": "Je n'utilise jamais Internet.",
+      "vi": "Tôi không bao giờ dùng Internet."
+     },
+     {
+      "who": "Câu trả lời mẫu",
+      "fr": "Moi, je lis et j'envoie des e-mails, et je regarde des films. Je ne joue jamais à des jeux.",
+      "vi": "Tôi đọc và gửi e-mail, và xem phim. Tôi không bao giờ chơi game."
+     }
+    ],
+    "checklist": [
+     "Mình đọc hiểu chín dòng của phiếu khảo sát",
+     "Mình nói được mình làm gì trên mạng"
+    ]
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: Internet",
+    "say": [
+     "Từ mới theo sách giáo viên: **l'achat** (việc mua), **cocher** (đánh dấu), **en direct** (trực tiếp), **l'internaute**, **le jeu** (trò chơi), **enregistrer** (lưu, ghi), **le film**, **financièrement** (về mặt tài chính), **le lecteur MP3** (máy nghe nhạc), **l'opération** (thao tác), **rapidement**, **la recherche** (việc tìm kiếm), **spécialisé** (chuyên ngành), **télécharger** (tải về), **la webcam**."
+    ],
+    "words": [
+     {
+      "fr": "l'internaute",
+      "vi": "người dùng Internet"
+     },
+     {
+      "fr": "surfer sur le Net",
+      "vi": "lướt mạng"
+     },
+     {
+      "fr": "télécharger",
+      "vi": "tải về"
+     },
+     {
+      "fr": "enregistrer",
+      "vi": "lưu, ghi lại"
+     },
+     {
+      "fr": "le lecteur MP3",
+      "vi": "máy nghe nhạc MP3"
+     },
+     {
+      "fr": "rechercher des informations",
+      "vi": "tìm thông tin"
+     },
+     {
+      "fr": "la recherche",
+      "vi": "việc tìm kiếm, bài nghiên cứu"
+     },
+     {
+      "fr": "faire des achats",
+      "vi": "mua sắm"
+     },
+     {
+      "fr": "un site spécialisé",
+      "vi": "trang web chuyên ngành"
+     },
+     {
+      "fr": "financièrement",
+      "vi": "về mặt tài chính"
+     },
+     {
+      "fr": "dialoguer en direct",
+      "vi": "trò chuyện trực tuyến"
+     },
+     {
+      "fr": "la webcam",
+      "vi": "webcam"
+     },
+     {
+      "fr": "cocher",
+      "vi": "đánh dấu vào ô"
+     },
+     {
+      "fr": "le jeu",
+      "vi": "trò chơi",
+      "note": "số nhiều: les jeux"
+     },
+     {
+      "fr": "l'opération",
+      "vi": "thao tác, việc làm"
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: năm người dùng Internet",
+    "say": [
+     "**Bài 2.1**: nghe và nối mỗi lời kể với một dòng của khảo sát. Đáp án của sách: **người 1** télécharger; **người 2** rechercher des informations; **người 3** acheter; **người 4** lire et envoyer des e-mails, dialoguer en direct; **người 5** n'utilise jamais Internet.",
+     "**Bài 2.2**: (a) việc họ làm: tải nhạc; tìm thông tin nhanh; mua nhà; gửi e-mail, ảnh và trò chuyện; không dùng Internet ở nhà, chỉ ở văn phòng. (b) lợi ích: rẻ hơn và nhanh hơn; khỏi mất thời gian ở thư viện; lợi hơn về tài chính; tiện và nhanh, nói chuyện trực tiếp được. (c) người 5 không dùng vì Internet là **công cụ làm việc**, lúc rảnh họ muốn **gặp người thật**.",
+     "**Bài 2.3**: các câu trong sách cố ý sai, tìm câu đúng trong bản ghi: **a** Je n'achète plus de CD. **b** C'est parfait pour trouver des informations rapidement. **c** Cela ne coûte rien sur le site. **d** Je n'ai pas encore de webcam. **e** Je n'utilise jamais Internet. **f** Je ne vois personne."
+    ],
+    "audios": [
+     {
+      "label": "Témoignages",
+      "audio": "a2/l21/c2-01.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Người 1",
+      "fr": "Moi, je suis un fan de musique mais aujourd'hui, je n'achète plus de CD. Je préfère acheter et télécharger les albums sur Internet.",
+      "vi": "Tôi mê âm nhạc nhưng giờ tôi không mua đĩa CD nữa. Tôi thích mua và tải album trên mạng hơn."
+     },
+     {
+      "who": "Người 1",
+      "fr": "C'est moins cher et c'est plus rapide. Et après, j'enregistre tout sur mon lecteur MP3.",
+      "vi": "Rẻ hơn và nhanh hơn. Sau đó tôi lưu hết vào máy nghe nhạc."
+     },
+     {
+      "who": "Người 2",
+      "fr": "Internet, c'est parfait pour trouver des informations rapidement. Avant, les étudiants comme moi passaient beaucoup de temps dans les bibliothèques.",
+      "vi": "Internet rất tuyệt để tìm thông tin nhanh. Trước đây sinh viên như tôi mất nhiều thời gian ở thư viện."
+     },
+     {
+      "who": "Người 2",
+      "fr": "Aujourd'hui, c'est différent : on trouve tout sur Internet.",
+      "vi": "Giờ thì khác: cái gì cũng tìm được trên mạng."
+     },
+     {
+      "who": "Người 3",
+      "fr": "Pour faire des achats, c'est super ! Avec mon mari, nous avons trouvé notre nouvelle maison sur un site spécialisé.",
+      "vi": "Để mua sắm thì tuyệt! Vợ chồng tôi tìm được nhà mới trên một trang chuyên về nhà đất."
+     },
+     {
+      "who": "Người 3",
+      "fr": "Nous avons contacté directement les anciens propriétaires. Nous avons visité la maison. Et voilà ! Financièrement, c'est plus intéressant. Pour celui qui achète, cela ne coûte rien sur le site.",
+      "vi": "Chúng tôi liên hệ thẳng với chủ cũ. Chúng tôi đi xem nhà. Thế là xong! Về tiền bạc thì lợi hơn. Người mua không mất đồng nào trên trang đó."
+     },
+     {
+      "who": "Người 4",
+      "fr": "Mes enfants habitent aux États-Unis et ils m'envoient souvent des photos des petits par mail. C'est pratique, je trouve.",
+      "vi": "Các con tôi sống ở Mỹ và hay gửi ảnh các cháu qua mail. Tôi thấy tiện lắm."
+     },
+     {
+      "who": "Người 4",
+      "fr": "Et pour discuter, c'est mieux : on peut se voir. Je n'ai pas encore de webcam mais je vais en acheter une.",
+      "vi": "Và để trò chuyện thì hay hơn: nhìn thấy nhau được. Tôi chưa có webcam nhưng sắp mua một cái."
+     },
+     {
+      "who": "Người 5",
+      "fr": "Moi, je n'utilise jamais Internet à la maison parce que, vous comprenez, je suis toujours devant mon ordinateur au bureau et je ne vois personne.",
+      "vi": "Tôi không bao giờ dùng Internet ở nhà vì anh hiểu đấy, ở văn phòng tôi lúc nào cũng ngồi trước máy tính và chẳng gặp ai."
+     },
+     {
+      "who": "Người 5",
+      "fr": "Alors, pendant mon temps libre, j'ai besoin de rencontrer des gens.",
+      "vi": "Nên lúc rảnh tôi cần gặp gỡ mọi người."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.21",
+     "set": "b2"
+    }
+   },
+   {
+    "id": "s3",
+    "title": "Ngữ pháp: phủ định",
+    "say": [
+     "Năm cách phủ định thay cho **ne… pas**: **ne… pas encore** (chưa), **ne… jamais** (không bao giờ), **ne… plus** (không còn), **ne… rien** (không gì), **ne… personne** (không ai).",
+     ":warn: Ở passé composé, **personne** đứng **sau** phân từ, các từ còn lại đứng **trước**: *Je n'ai rien vu* nhưng *Je n'ai vu personne*."
+    ],
+    "grammar": "a2.grammar.negation2"
+   },
+   {
+    "id": "s4",
+    "title": "Luyện tập: phủ định",
+    "say": [
+     "Tìm từ khóa trong câu hỏi để chọn cặp phủ định: **déjà** → pas encore hoặc jamais; **encore, toujours** → plus; **quelque chose, tout** → rien; **quelqu'un** → personne."
+    ],
+    "practice": {
+     "grammar": "a2.grammar.negation2"
+    }
+   },
+   {
+    "id": "s5",
+    "title": "Bài 3: Besoin d'aide",
+    "say": [
+     "Điền phủ định vào đoạn hội thoại. Đáp án của sách giáo viên (có thể có nhiều cách):",
+     "**1** Non, je **ne fais rien** / je **n'ai rien** à faire. **2** Ah ! non, je **n'en ai jamais installé** / je **n'en ai pas encore installé**. **3** Non, je suis désolé, je **ne connais personne** qui pourrait t'aider. **4** Il est parti à la Réunion et il **n'y connaît rien** en informatique. **5** Lisa ? Elle **n'habite plus** là."
+    ],
+    "lines": [
+     {
+      "who": "A",
+      "fr": "Tu fais quelque chose cet après-midi ? J'ai besoin d'aide.",
+      "vi": "Chiều nay cậu có làm gì không? Mình cần giúp."
+     },
+     {
+      "who": "B",
+      "fr": "Non, je ne fais rien. Qu'est-ce que tu veux faire ?",
+      "vi": "Không, mình chẳng làm gì. Cậu muốn làm gì?"
+     },
+     {
+      "who": "A",
+      "fr": "Tu as déjà installé un ordinateur ?",
+      "vi": "Cậu đã bao giờ lắp máy tính chưa?"
+     },
+     {
+      "who": "B",
+      "fr": "Ah ! non, je n'en ai jamais installé. Tu sais, je suis très mauvais en informatique !",
+      "vi": "Ôi không, mình chưa lắp bao giờ. Cậu biết đấy, mình dốt tin học lắm!"
+     },
+     {
+      "who": "A",
+      "fr": "Hum, hum. Tu connais peut-être quelqu'un qui pourrait m'aider ?",
+      "vi": "Ừm. Có lẽ cậu biết ai giúp được mình không?"
+     },
+     {
+      "who": "B",
+      "fr": "Non, je suis désolé, je ne connais personne qui pourrait t'aider.",
+      "vi": "Không, xin lỗi, mình không biết ai giúp được cậu."
+     },
+     {
+      "who": "A",
+      "fr": "Et Marc, il est là en ce moment ?",
+      "vi": "Còn Marc, lúc này cậu ấy có ở đây không?"
+     },
+     {
+      "who": "B",
+      "fr": "Ben non, il est parti à la Réunion et il n'y connaît rien en informatique.",
+      "vi": "Không, cậu ấy đi đảo Réunion rồi, mà cậu ấy cũng chẳng biết gì về tin học."
+     },
+     {
+      "who": "A",
+      "fr": "Bon, eh bien, je vais demander à Lisa ; elle aime bien surfer sur le Net.",
+      "vi": "Thôi, mình sẽ hỏi Lisa; cô ấy thích lướt mạng."
+     },
+     {
+      "who": "B",
+      "fr": "Lisa ? Elle n'habite plus là. Elle habite à Nantes depuis trois semaines. Tu ne savais pas ?",
+      "vi": "Lisa à? Cô ấy không ở đây nữa. Cô ấy sống ở Nantes ba tuần nay rồi. Cậu không biết à?"
+     }
+    ],
+    "checklist": [
+     "Mình điền được năm chỗ trống bằng năm cách phủ định"
+    ]
+   },
+   {
+    "id": "s6",
+    "title": "Bài 4, 5: Nói ngược lại, trả lời phủ định",
+    "say": [
+     "**Bài 4**, đáp án của sách: **1** Je n'utilise jamais ce site. **2** Nous n'avons trouvé personne pour installer l'ordinateur. **3** Elle n'achète rien sur Internet. **4** Non, il n'a pas encore fini ses recherches. **5** Moi, je n'achète plus mes CD dans les magasins : c'est moins bien que sur Internet.",
+     "**Bài 5**, đáp án của sách: **1** Non, je ne travaille plus pour cette entreprise. **2** Non, je n'y suis jamais allée. **3** Non, elle n'a rien trouvé. **4** Non, je ne réserve jamais mes billets sur le site SNCF. **5** Non, il n'a appelé personne.",
+     "Các câu này đã có trong phần luyện tập ngữ pháp ở trên, kèm chấm điểm từng câu."
+    ],
+    "practice": {
+     "grammar": "a2.grammar.negation2"
+    }
+   },
+   {
+    "id": "s7",
+    "title": "Bài 6: Internet et vous",
+    "say": [
+     "Trả lời năm câu với bạn bên cạnh. Gợi ý của sách giáo viên: **1** khoảng ba tiếng; **2** cho công việc; **3** chưa, nhưng sắp làm; **4** không, tôi không thể thiếu nó; **5** Internet rất có ích để tìm tài liệu, mua sắm, liên lạc tức thì với bạn bè ở đầu kia thế giới, nhưng có thể làm người ta cô đơn hơn vì ngồi hàng giờ không nói với ai."
+    ],
+    "lines": [
+     {
+      "who": "1. Combien de temps utilisez-vous Internet par jour ?",
+      "fr": "Environ trois heures par jour, surtout le soir.",
+      "vi": "Khoảng ba tiếng mỗi ngày, chủ yếu buổi tối."
+     },
+     {
+      "who": "2. Pour votre travail ou vos études ?",
+      "fr": "Pour mon travail : je cherche des articles médicaux et je regarde des vidéos de chirurgie.",
+      "vi": "Cho công việc: tôi tìm bài báo y khoa và xem video phẫu thuật."
+     },
+     {
+      "who": "3. Avez-vous déjà créé un blog ?",
+      "fr": "Non, je n'ai pas encore créé de blog, mais je vais le faire.",
+      "vi": "Chưa, tôi chưa lập blog nào, nhưng tôi sẽ làm."
+     },
+     {
+      "who": "4. Pourriez-vous vivre sans Internet ?",
+      "fr": "Non, je ne peux pas m'en passer.",
+      "vi": "Không, tôi không thể thiếu nó."
+     },
+     {
+      "who": "5. Avantages et inconvénients ?",
+      "fr": "C'est très utile pour faire des recherches et parler avec des amis à l'autre bout du monde. Mais on peut passer des heures sans parler à personne.",
+      "vi": "Rất có ích để tìm tài liệu và nói chuyện với bạn bè ở đầu kia thế giới. Nhưng người ta có thể ngồi hàng giờ mà không nói với ai."
+     }
+    ],
+    "checklist": [
+     "Mình trả lời được năm câu về Internet",
+     "Mình dùng được ít nhất ba cách phủ định khi nói"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Phát âm: Pas d'problèmes !",
+    "say": [
+     "Âm **e câm** (*e caduc*). Quy tắc của sách giáo viên: e **ở cuối từ** không đọc; trong từ hay cụm từ, e **không đọc** nếu trước nó chỉ có **một phụ âm** được đọc; nếu trước nó có **hai phụ âm** trở lên thì e **được đọc**; khi nhiều e liền nhau thì đọc một, bỏ một.",
+     "**Bài 1**: nghe và tìm e không đọc. Đáp án: *d(e) réaliser, r(e)portage, n(e) veux, v(e)nir, d(e) l'informatique, c(e) week-end, d(e) problèmes, seul(e)ment, général(e)ment, j(e) préfère, prom(e)ner, j(e) m'occupe, m(e) détend, ach(e)té, j(e) l'ai, dév(e)loppé, c(e) nouveau, maint(e)nant, j(e) peux*.",
+     "**Bài 2**: đọc lại cả đoạn, nuốt các chữ e trong ngoặc."
+    ],
+    "audios": [
+     {
+      "label": "Dialogue",
+      "audio": "a2/l21/c2-02.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "A",
+      "fr": "J'ai décidé d(e) réaliser un r(e)portage sur Internet, ou bien « Les Français et les sites ». Tu n(e) veux pas v(e)nir avec moi, au Salon d(e) l'Informatique, c'est c(e) week-end, Porte de Versailles ?",
+      "vi": "Mình quyết định làm một phóng sự về Internet, hay là « Người Pháp và các trang web ». Cậu không muốn đi với mình đến Hội chợ Tin học à, cuối tuần này ở Porte de Versailles?"
+     },
+     {
+      "who": "B",
+      "fr": "Pas d(e) problèmes, seul(e)ment… Moi, pendant mon temps libre, général(e)ment, j(e) préfère me prom(e)ner à pied ou à vélo ou j(e) m'occupe de mon jardin.",
+      "vi": "Không vấn đề gì, chỉ có điều… Lúc rảnh mình thường thích đi dạo bộ hay đạp xe, hoặc chăm vườn."
+     },
+     {
+      "who": "A",
+      "fr": "Ah bon ! Moi, surfer sur le Net, ça m(e) détend. Et puis quand j'ai ach(e)té mon appartement, j(e) l'ai trouvé sur un site.",
+      "vi": "Thế à! Mình thì lướt mạng thấy thư giãn. Rồi khi mua căn hộ, mình tìm thấy nó trên một trang web."
+     },
+     {
+      "who": "A",
+      "fr": "J'ai dév(e)loppé c(e) nouveau passe-temps et maint(e)nant j(e) peux faire plein d'achats.",
+      "vi": "Mình đã có thú vui mới này và giờ mình mua sắm được đủ thứ."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.21",
+     "set": "p1"
+    }
+   },
+   {
+    "id": "s8",
+    "title": "Tổng kết",
+    "say": [
+     "Bài này: nói mình dùng Internet thế nào, lợi và hại của Internet, và năm cách **phủ định**: *pas encore, jamais, plus, rien, personne*. Phát âm: **e câm**."
+    ],
+    "checklist": [
+     "Mình trả lời được câu hỏi bằng năm cách phủ định",
+     "Mình đặt đúng personne sau phân từ",
+     "Mình nói được lợi và hại của Internet",
+     "Mình nuốt được e câm khi đọc"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.negation2",
+   "title_vi": "Phủ định: ne… pas encore, jamais, plus, rien, personne",
+   "title_fr": "La négation",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Năm cặp phủ định",
+     "p": [
+      "Ở Taxi 1 bạn đã học **ne… pas**. Ở bài này **pas** được thay bằng một từ khác để nói rõ hơn ý phủ định. Mỗi cặp trả lời cho một từ trong câu hỏi."
+     ],
+     "table": {
+      "head": [
+       "Câu hỏi có",
+       "Trả lời phủ định",
+       "Nghĩa"
+      ],
+      "rows": [
+       [
+        "déjà",
+        "ne… pas encore",
+        "chưa"
+       ],
+       [
+        "déjà, souvent, toujours (luôn luôn)",
+        "ne… jamais",
+        "không bao giờ, chưa bao giờ"
+       ],
+       [
+        "encore, toujours (vẫn còn)",
+        "ne… plus",
+        "không còn nữa"
+       ],
+       [
+        "quelque chose",
+        "ne… rien",
+        "không gì cả"
+       ],
+       [
+        "quelqu'un",
+        "ne… personne",
+        "không ai cả"
+       ]
+      ]
+     },
+     "examples": [
+      {
+       "fr": "– Tu as déjà acheté ton nouvel ordinateur ? – Non, je ne l'ai pas encore acheté.",
+       "vi": "– Bạn mua máy tính mới chưa? – Chưa, tôi chưa mua."
+      },
+      {
+       "fr": "– Vous avez déjà fait des achats sur Internet ? – Non, je n'en ai jamais fait.",
+       "vi": "– Anh đã từng mua hàng trên mạng chưa? – Chưa, tôi chưa bao giờ mua."
+      },
+      {
+       "fr": "– Ils ont encore des problèmes avec leur ordinateur ? – Non, ils n'en ont plus.",
+       "vi": "– Họ vẫn còn trục trặc với máy tính à? – Không, hết rồi."
+      }
+     ]
+    },
+    {
+     "h": "2. Vị trí ở thì đơn",
+     "p": [
+      "**ne** đứng trước động từ (và trước đại từ *le, en, y*), từ thứ hai đứng ngay sau động từ: *Je* **n'**utilise **jamais** *Internet.* *Elle* **n'**habite **plus** *là.*",
+      "**personne** và **rien** cũng làm chủ ngữ được: **Personne ne** *m'aide.* **Rien ne** *marche.*"
+     ]
+    },
+    {
+     "h": "3. Vị trí ở passé composé",
+     "p": [
+      "**pas encore, jamais, plus, rien** đứng giữa trợ động từ và phân từ: *Nous* **n'**avons **rien** *acheté.* *Je* **ne** *l'ai* **pas encore** *acheté.*",
+      ":warn: **personne** đứng **sau phân từ**: *Il* **n'**a appelé **personne**. Không viết *il n'a personne appelé*."
+     ]
+    },
+    {
+     "h": "4. Sau phủ định: de thay un, une, des",
+     "p": [
+      "Như với ne… pas, sau phủ định **un, une, des, du, de la** đổi thành **de (d')**: *J'achète des CD* → *Je n'achète* **plus de** *CD.* *J'ai une webcam* → *Je n'ai* **pas encore de** *webcam.*",
+      ":idea: Khi nói, người Pháp hay bỏ **ne**: *J'ai jamais fait ça.* Khi viết vẫn phải có **ne**."
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.negation2.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.negation2",
+   "demo": true,
+   "prompt_vi": "Trả lời phủ định: Tu as déjà mangé ? (chưa)",
+   "answers": [
+    "Non, je n'ai pas encore mangé.",
+    "je n'ai pas encore mangé",
+    "n'ai pas encore mangé"
+   ],
+   "explain": "déjà → **ne… pas encore**, đặt giữa *ai* và *mangé*."
+  },
+  {
+   "id": "a2.ex.negation2.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.negation2",
+   "demo": true,
+   "prompt_vi": "Trả lời phủ định: Il y a quelqu'un dans le bureau ?",
+   "answers": [
+    "Non, il n'y a personne.",
+    "il n'y a personne",
+    "n'y a personne"
+   ],
+   "explain": "quelqu'un → **ne… personne**: *il n'y a personne*."
+  },
+  {
+   "id": "a2.ex.negation2.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.negation2",
+   "prompt_vi": "Trả lời phủ định: Tu travailles toujours pour une entreprise d'informatique ? (không còn)",
+   "answers": [
+    "Non, je ne travaille plus pour cette entreprise.",
+    "je ne travaille plus pour cette entreprise",
+    "je ne travaille plus pour une entreprise d'informatique",
+    "ne travaille plus"
+   ],
+   "explain": "toujours (vẫn còn) → **ne… plus**."
+  },
+  {
+   "id": "a2.ex.negation2.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.negation2",
+   "prompt_vi": "Trả lời phủ định: Vous êtes déjà allée sur son site ? (chưa bao giờ)",
+   "answers": [
+    "Non, je n'y suis jamais allée.",
+    "je n'y suis jamais allée",
+    "n'y suis jamais allée"
+   ],
+   "wrong": {
+    "je ne suis jamais allée": {
+     "kind": "grammar",
+     "why": "Cần đại từ y thay cho « sur son site »: je n'y suis jamais allée."
+    }
+   },
+   "explain": "*ne* đứng trước *y*; *jamais* giữa *suis* và *allée*: **je n'y suis jamais allée**."
+  },
+  {
+   "id": "a2.ex.negation2.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.negation2",
+   "prompt_vi": "Trả lời phủ định: Est-ce qu'elle a trouvé quelque chose sur Internet ?",
+   "answers": [
+    "Non, elle n'a rien trouvé.",
+    "elle n'a rien trouvé",
+    "n'a rien trouvé"
+   ],
+   "wrong": {
+    "elle n'a trouvé rien": {
+     "kind": "grammar",
+     "why": "Ở passé composé, rien đứng trước phân từ: elle n'a rien trouvé."
+    }
+   },
+   "explain": "quelque chose → **ne… rien**, đặt giữa *a* và *trouvé*."
+  },
+  {
+   "id": "a2.ex.negation2.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.negation2",
+   "prompt_vi": "Trả lời phủ định: Tu réserves souvent tes billets sur le site SNCF ?",
+   "answers": [
+    "Non, je ne réserve jamais mes billets sur le site SNCF.",
+    "je ne réserve jamais mes billets sur le site SNCF",
+    "je ne réserve jamais mes billets sur le site de la SNCF",
+    "ne réserve jamais"
+   ],
+   "explain": "souvent → **ne… jamais**. *tes* đổi thành *mes* khi trả lời."
+  },
+  {
+   "id": "a2.ex.negation2.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.negation2",
+   "prompt_vi": "Trả lời phủ định: Il a appelé quelqu'un pour son problème d'ordinateur ?",
+   "answers": [
+    "Non, il n'a appelé personne.",
+    "il n'a appelé personne",
+    "n'a appelé personne"
+   ],
+   "wrong": {
+    "il n'a personne appelé": {
+     "kind": "grammar",
+     "why": "personne đứng sau phân từ: il n'a appelé personne."
+    }
+   },
+   "explain": "**personne** đứng **sau phân từ**: *il n'a appelé personne*."
+  },
+  {
+   "id": "a2.ex.negation2.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.negation2",
+   "prompt_vi": "Nói điều ngược lại: J'utilise très souvent ce site.",
+   "answers": [
+    "Je n'utilise jamais ce site.",
+    "je n'utilise jamais ce site"
+   ],
+   "explain": "souvent ↔ **ne… jamais**. Bỏ *très*."
+  },
+  {
+   "id": "a2.ex.negation2.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.negation2",
+   "prompt_vi": "Nói điều ngược lại: Nous avons trouvé quelqu'un pour installer l'ordinateur.",
+   "answers": [
+    "Nous n'avons trouvé personne pour installer l'ordinateur.",
+    "nous n'avons trouvé personne pour installer l'ordinateur"
+   ],
+   "explain": "quelqu'un ↔ **personne**, đứng sau phân từ *trouvé*."
+  },
+  {
+   "id": "a2.ex.negation2.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.negation2",
+   "prompt_vi": "Nói điều ngược lại: Elle achète tout sur Internet.",
+   "answers": [
+    "Elle n'achète rien sur Internet.",
+    "elle n'achète rien sur Internet"
+   ],
+   "wrong": {
+    "elle n'achète pas tout sur internet": {
+     "kind": "grammar",
+     "why": "Đây là « không phải tất cả ». Điều ngược lại của tout là rien: elle n'achète rien."
+    }
+   },
+   "explain": "tout ↔ **ne… rien**."
+  },
+  {
+   "id": "a2.ex.negation2.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.negation2",
+   "prompt_vi": "Nói điều ngược lại: Oui, il a déjà fini ses recherches pour son exposé.",
+   "answers": [
+    "Non, il n'a pas encore fini ses recherches pour son exposé.",
+    "Non, il n'a pas encore fini ses recherches.",
+    "il n'a pas encore fini ses recherches pour son exposé",
+    "il n'a pas encore fini ses recherches"
+   ],
+   "explain": "déjà ↔ **pas encore**, giữa *a* và *fini*."
+  },
+  {
+   "id": "a2.ex.negation2.10",
+   "topic": "verbs",
+   "grammar": "a2.grammar.negation2",
+   "prompt_vi": "Đổi sang phủ định: J'achète des CD. (không còn)",
+   "answers": [
+    "Je n'achète plus de CD.",
+    "je n'achète plus de CD"
+   ],
+   "wrong": {
+    "je n'achète plus des cd": {
+     "kind": "grammar",
+     "why": "Sau phủ định, des đổi thành de: plus de CD."
+    }
+   },
+   "explain": "Sau phủ định, *des* đổi thành **de**: *je n'achète plus* **de** *CD*."
+  },
+  {
+   "id": "a2.ex.l21.b2.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.21",
+   "set": "b2",
+   "demo": true,
+   "prompt_vi": "Ví dụ: người 1 (fan âm nhạc) làm gì trên mạng? Viết động từ nguyên mẫu.",
+   "answers": [
+    "télécharger"
+   ],
+   "explain": "*Je préfère acheter et* **télécharger** *les albums sur Internet.*"
+  },
+  {
+   "id": "a2.ex.l21.b2.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.21",
+   "set": "b2",
+   "prompt_vi": "Người 2 (sinh viên) dùng Internet để làm gì? rechercher des …",
+   "answers": [
+    "informations",
+    "des informations"
+   ],
+   "explain": "*Internet, c'est parfait pour trouver des* **informations** *rapidement.*"
+  },
+  {
+   "id": "a2.ex.l21.b2.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.21",
+   "set": "b2",
+   "prompt_vi": "Người 3 đã mua gì trên một trang chuyên ngành?",
+   "answers": [
+    "une maison",
+    "notre nouvelle maison",
+    "leur nouvelle maison",
+    "maison"
+   ],
+   "explain": "*nous avons trouvé notre nouvelle* **maison** *sur un site spécialisé.*"
+  },
+  {
+   "id": "a2.ex.l21.b2.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.21",
+   "set": "b2",
+   "prompt_vi": "Con của người 4 sống ở nước nào?",
+   "answers": [
+    "les États-Unis",
+    "aux États-Unis",
+    "États-Unis"
+   ],
+   "explain": "*Mes enfants habitent* **aux États-Unis**."
+  },
+  {
+   "id": "a2.ex.l21.b2.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.21",
+   "set": "b2",
+   "prompt_vi": "Người 4 sắp mua gì để nói chuyện qua mạng?",
+   "answers": [
+    "une webcam",
+    "webcam"
+   ],
+   "explain": "*Je n'ai pas encore de webcam mais je vais en acheter une.*"
+  },
+  {
+   "id": "a2.ex.l21.b2.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.21",
+   "set": "b2",
+   "prompt_vi": "Lợi ích của Internet với người 1: c'est moins … et plus rapide.",
+   "answers": [
+    "cher"
+   ],
+   "explain": "*C'est moins* **cher** *et c'est plus rapide.*"
+  },
+  {
+   "id": "a2.ex.l21.b2.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.21",
+   "set": "b2",
+   "prompt_vi": "Người 5 có dùng Internet ở nhà không? Trả lời bằng câu phủ định của bản ghi: Je n'utilise … Internet à la maison.",
+   "answers": [
+    "jamais"
+   ],
+   "explain": "*Je n'utilise* **jamais** *Internet à la maison*: cả ngày ở văn phòng đã ngồi trước máy tính."
+  },
+  {
+   "id": "a2.ex.l21.b2.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.21",
+   "set": "b2",
+   "prompt_vi": "Ở văn phòng người 5 gặp ai? Viết câu phủ định của bản ghi: Je ne vois …",
+   "answers": [
+    "personne"
+   ],
+   "explain": "*je suis toujours devant mon ordinateur au bureau et je ne vois* **personne**."
+  },
+  {
+   "id": "a2.ex.l21.b2.08",
+   "topic": "verbs",
+   "lesson": "a2.lesson.21",
+   "set": "b2",
+   "prompt_vi": "Câu sai trong bài 2.3 « Cela coûte 5 € par mois » thật ra là: Cela ne coûte … sur le site.",
+   "answers": [
+    "rien"
+   ],
+   "explain": "*Pour celui qui achète, cela ne coûte* **rien** *sur le site.*"
+  },
+  {
+   "id": "a2.ex.l21.p1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.21",
+   "set": "p1",
+   "demo": true,
+   "prompt_vi": "Ví dụ: trong « J'ai décidé de réaliser », chữ e nào không đọc? Viết từ chứa nó.",
+   "answers": [
+    "de",
+    "d(e)"
+   ],
+   "explain": "*J'ai décidé* **d(e)** *réaliser*: chỉ một phụ âm [d] đứng trước nên e bị nuốt."
+  },
+  {
+   "id": "a2.ex.l21.p1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.21",
+   "set": "p1",
+   "prompt_vi": "Trong « un reportage », chữ e đầu có đọc không? (oui / non)",
+   "answers": [
+    "non"
+   ],
+   "explain": "**r(e)portage**: e sau một phụ âm [r] thì bỏ."
+  },
+  {
+   "id": "a2.ex.l21.p1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.21",
+   "set": "p1",
+   "prompt_vi": "Trong « seulement », e ở giữa có đọc không? (oui / non)",
+   "answers": [
+    "non"
+   ],
+   "explain": "**seul(e)ment**: e sau một phụ âm [l] thì bỏ, đọc [sœlmɑ̃]."
+  },
+  {
+   "id": "a2.ex.l21.p1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.21",
+   "set": "p1",
+   "prompt_vi": "Trong « généralement », e trước -ment có đọc không? (oui / non)",
+   "answers": [
+    "non"
+   ],
+   "explain": "**général(e)ment** [ʒeneʁalmɑ̃]."
+  },
+  {
+   "id": "a2.ex.l21.p1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.21",
+   "set": "p1",
+   "prompt_vi": "Trong « me promener », e của « pro-me-ner » có đọc không? (oui / non)",
+   "answers": [
+    "non"
+   ],
+   "explain": "**prom(e)ner**: một phụ âm [m] đứng trước nên e bị nuốt."
+  },
+  {
+   "id": "a2.ex.l21.p1.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.21",
+   "set": "p1",
+   "prompt_vi": "Trong « mercredi », chữ e giữa « merc » và « di » có đọc không? (oui / non)",
+   "answers": [
+    "oui"
+   ],
+   "explain": "Trước e có **hai phụ âm** [k] và [ʁ] được đọc, nên e **phải đọc**: [mɛʁkʁədi]."
+  },
+  {
+   "id": "a2.ex.l21.p1.06",
+   "topic": "verbs",
+   "lesson": "a2.lesson.21",
+   "set": "p1",
+   "prompt_vi": "Trong « maintenant », e ở giữa có đọc không? (oui / non)",
+   "answers": [
+    "non"
+   ],
+   "explain": "**maint(e)nant** [mɛ̃tnɑ̃]."
+  },
+  {
+   "id": "a2.ex.l21.p1.07",
+   "topic": "verbs",
+   "lesson": "a2.lesson.21",
+   "set": "p1",
+   "prompt_vi": "Chữ e ở cuối từ (như *problème, site*) có đọc không? (oui / non)",
+   "answers": [
+    "non"
+   ],
+   "explain": "e ở cuối từ không bao giờ đọc."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.internaute",
+   "fr": "internaute",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "người dùng Internet",
+   "example": {
+    "fr": "Quel internaute êtes-vous ?",
+    "vi": "Bạn là người dùng mạng kiểu nào?"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L21"
+  },
+  {
+   "id": "a2.vocab.achat",
+   "fr": "achat",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "việc mua, món mua",
+   "example": {
+    "fr": "faire des achats sur Internet",
+    "vi": "mua sắm trên mạng"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L21"
+  },
+  {
+   "id": "a2.vocab.lecteurmp3",
+   "fr": "lecteur MP3",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "máy nghe nhạc MP3",
+   "example": {
+    "fr": "J'enregistre tout sur mon lecteur MP3.",
+    "vi": "Tôi lưu hết vào máy nghe nhạc."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L21"
+  },
+  {
+   "id": "a2.vocab.webcam",
+   "fr": "webcam",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "webcam",
+   "example": {
+    "fr": "Je vais acheter une webcam.",
+    "vi": "Tôi sắp mua một cái webcam."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L21"
+  },
+  {
+   "id": "a2.vocab.recherche",
+   "fr": "recherche",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "việc tìm kiếm",
+   "example": {
+    "fr": "Il a fini ses recherches.",
+    "vi": "Anh ấy đã tìm tài liệu xong."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L21"
+  },
+  {
+   "id": "a2.vocab.operation",
+   "fr": "opération",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "thao tác, việc làm",
+   "example": {
+    "fr": "les opérations réalisées sur Internet",
+    "vi": "những việc làm trên mạng"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L21"
+  },
+  {
+   "id": "a2.vocab.jeu",
+   "fr": "jeu",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "trò chơi",
+   "example": {
+    "fr": "jouer à des jeux",
+    "vi": "chơi game"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L21"
+  },
+  {
+   "id": "a2.vocab.specialise",
+   "fr": "spécialisé",
+   "pos": "adj",
+   "vi": "chuyên ngành",
+   "example": {
+    "fr": "un site spécialisé",
+    "vi": "một trang web chuyên ngành"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L21"
+  },
+  {
+   "id": "a2.vocab.financierement",
+   "fr": "financièrement",
+   "pos": "adv",
+   "vi": "về mặt tài chính",
+   "example": {
+    "fr": "Financièrement, c'est plus intéressant.",
+    "vi": "Về tiền bạc thì lợi hơn."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L21"
+  },
+  {
+   "id": "a2.vocab.endirect",
+   "fr": "en direct",
+   "pos": "adv",
+   "vi": "trực tiếp",
+   "example": {
+    "fr": "dialoguer en direct",
+    "vi": "trò chuyện trực tuyến"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L21"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.télécharger",
+   "inf": "télécharger",
+   "vi": "tải về",
+   "examples": {
+    "present": {
+     "fr": "Je télécharge les albums sur Internet.",
+     "vi": "Tôi tải album trên mạng."
+    },
+    "futur_proche": {
+     "fr": "Il va télécharger un jeu.",
+     "vi": "Cậu ấy sẽ tải một trò chơi."
+    },
+    "passe_compose": {
+     "fr": "Nous avons téléchargé ce film.",
+     "vi": "Chúng tôi đã tải bộ phim này."
+    },
+    "imparfait": {
+     "fr": "Avant, je ne téléchargeais rien.",
+     "vi": "Trước đây tôi chẳng tải gì."
+    },
+    "futur_simple": {
+     "fr": "Vous téléchargerez le document demain.",
+     "vi": "Mai anh chị sẽ tải tài liệu."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "télécharge",
+     "tu": "télécharges",
+     "il": "télécharge",
+     "nous": "téléchargeons",
+     "vous": "téléchargez",
+     "ils": "téléchargent"
+    },
+    "passe_compose": {
+     "je": "ai téléchargé",
+     "tu": "as téléchargé",
+     "il": "a téléchargé",
+     "nous": "avons téléchargé",
+     "vous": "avez téléchargé",
+     "ils": "ont téléchargé"
+    },
+    "imparfait": {
+     "je": "téléchargeais",
+     "tu": "téléchargeais",
+     "il": "téléchargeait",
+     "nous": "téléchargions",
+     "vous": "téléchargiez",
+     "ils": "téléchargeaient"
+    },
+    "futur_simple": {
+     "je": "téléchargerai",
+     "tu": "téléchargeras",
+     "il": "téléchargera",
+     "nous": "téléchargerons",
+     "vous": "téléchargerez",
+     "ils": "téléchargeront"
+    },
+    "futur_proche": {
+     "je": "vais télécharger",
+     "tu": "vas télécharger",
+     "il": "va télécharger",
+     "nous": "allons télécharger",
+     "vous": "allez télécharger",
+     "ils": "vont télécharger"
+    }
+   },
+   "pp": "téléchargé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.enregistrer",
+   "inf": "enregistrer",
+   "vi": "lưu, ghi lại",
+   "examples": {
+    "present": {
+     "fr": "J'enregistre tout sur mon lecteur MP3.",
+     "vi": "Tôi lưu hết vào máy nghe nhạc."
+    },
+    "futur_proche": {
+     "fr": "Je vais enregistrer l'émission.",
+     "vi": "Tôi sẽ ghi lại chương trình."
+    },
+    "passe_compose": {
+     "fr": "Elle a enregistré un message.",
+     "vi": "Cô ấy đã ghi một lời nhắn."
+    },
+    "imparfait": {
+     "fr": "Il enregistrait ses chansons à la maison.",
+     "vi": "Anh ấy hay thu âm bài hát ở nhà."
+    },
+    "futur_simple": {
+     "fr": "Nous enregistrerons la réunion.",
+     "vi": "Chúng tôi sẽ ghi âm buổi họp."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "enregistre",
+     "tu": "enregistres",
+     "il": "enregistre",
+     "nous": "enregistrons",
+     "vous": "enregistrez",
+     "ils": "enregistrent"
+    },
+    "passe_compose": {
+     "je": "ai enregistré",
+     "tu": "as enregistré",
+     "il": "a enregistré",
+     "nous": "avons enregistré",
+     "vous": "avez enregistré",
+     "ils": "ont enregistré"
+    },
+    "imparfait": {
+     "je": "enregistrais",
+     "tu": "enregistrais",
+     "il": "enregistrait",
+     "nous": "enregistrions",
+     "vous": "enregistriez",
+     "ils": "enregistraient"
+    },
+    "futur_simple": {
+     "je": "enregistrerai",
+     "tu": "enregistreras",
+     "il": "enregistrera",
+     "nous": "enregistrerons",
+     "vous": "enregistrerez",
+     "ils": "enregistreront"
+    },
+    "futur_proche": {
+     "je": "vais enregistrer",
+     "tu": "vas enregistrer",
+     "il": "va enregistrer",
+     "nous": "allons enregistrer",
+     "vous": "allez enregistrer",
+     "ils": "vont enregistrer"
+    }
+   },
+   "pp": "enregistré",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.rechercher",
+   "inf": "rechercher",
+   "vi": "tìm kiếm",
+   "examples": {
+    "present": {
+     "fr": "Je recherche des informations.",
+     "vi": "Tôi tìm thông tin."
+    },
+    "futur_proche": {
+     "fr": "Elle va rechercher un appartement.",
+     "vi": "Cô ấy sẽ tìm căn hộ."
+    },
+    "passe_compose": {
+     "fr": "Nous avons recherché le document partout.",
+     "vi": "Chúng tôi đã tìm tài liệu khắp nơi."
+    },
+    "imparfait": {
+     "fr": "Avant, on recherchait dans les bibliothèques.",
+     "vi": "Trước đây người ta tìm trong thư viện."
+    },
+    "futur_simple": {
+     "fr": "Je rechercherai la réponse.",
+     "vi": "Tôi sẽ tìm câu trả lời."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "recherche",
+     "tu": "recherches",
+     "il": "recherche",
+     "nous": "recherchons",
+     "vous": "recherchez",
+     "ils": "recherchent"
+    },
+    "passe_compose": {
+     "je": "ai recherché",
+     "tu": "as recherché",
+     "il": "a recherché",
+     "nous": "avons recherché",
+     "vous": "avez recherché",
+     "ils": "ont recherché"
+    },
+    "imparfait": {
+     "je": "recherchais",
+     "tu": "recherchais",
+     "il": "recherchait",
+     "nous": "recherchions",
+     "vous": "recherchiez",
+     "ils": "recherchaient"
+    },
+    "futur_simple": {
+     "je": "rechercherai",
+     "tu": "rechercheras",
+     "il": "recherchera",
+     "nous": "rechercherons",
+     "vous": "rechercherez",
+     "ils": "rechercheront"
+    },
+    "futur_proche": {
+     "je": "vais rechercher",
+     "tu": "vas rechercher",
+     "il": "va rechercher",
+     "nous": "allons rechercher",
+     "vous": "allez rechercher",
+     "ils": "vont rechercher"
+    }
+   },
+   "pp": "recherché",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.installer",
+   "inf": "installer",
+   "vi": "cài đặt, lắp đặt",
+   "examples": {
+    "present": {
+     "fr": "Il installe un nouveau logiciel.",
+     "vi": "Anh ấy cài phần mềm mới."
+    },
+    "futur_proche": {
+     "fr": "Je vais installer l'ordinateur.",
+     "vi": "Tôi sẽ lắp máy tính."
+    },
+    "passe_compose": {
+     "fr": "Tu as déjà installé un ordinateur ?",
+     "vi": "Bạn đã từng lắp máy tính chưa?"
+    },
+    "imparfait": {
+     "fr": "Mon père installait tout lui-même.",
+     "vi": "Bố tôi tự lắp mọi thứ."
+    },
+    "futur_simple": {
+     "fr": "Le technicien installera Internet lundi.",
+     "vi": "Kỹ thuật viên sẽ lắp mạng thứ hai."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "installe",
+     "tu": "installes",
+     "il": "installe",
+     "nous": "installons",
+     "vous": "installez",
+     "ils": "installent"
+    },
+    "passe_compose": {
+     "je": "ai installé",
+     "tu": "as installé",
+     "il": "a installé",
+     "nous": "avons installé",
+     "vous": "avez installé",
+     "ils": "ont installé"
+    },
+    "imparfait": {
+     "je": "installais",
+     "tu": "installais",
+     "il": "installait",
+     "nous": "installions",
+     "vous": "installiez",
+     "ils": "installaient"
+    },
+    "futur_simple": {
+     "je": "installerai",
+     "tu": "installeras",
+     "il": "installera",
+     "nous": "installerons",
+     "vous": "installerez",
+     "ils": "installeront"
+    },
+    "futur_proche": {
+     "je": "vais installer",
+     "tu": "vas installer",
+     "il": "va installer",
+     "nous": "allons installer",
+     "vous": "allez installer",
+     "ils": "vont installer"
+    }
+   },
+   "pp": "installé",
+   "aux": "avoir"
+  }
+ ]
+}

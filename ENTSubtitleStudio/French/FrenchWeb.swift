@@ -141,6 +141,7 @@ final class FrenchWeb: NSObject, ObservableObject, WKScriptMessageHandler, WKNav
         webView.navigationDelegate = self
         webView.uiDelegate = self
         webView.allowsBackForwardNavigationGestures = false
+        webView.overrideUserInterfaceStyle = FrenchLook.shared.light ? .light : .dark
         webView.isOpaque = false
         webView.backgroundColor = .clear
         webView.scrollView.backgroundColor = .clear
@@ -162,6 +163,13 @@ final class FrenchWeb: NSObject, ObservableObject, WKScriptMessageHandler, WKNav
         }
         #endif
         webView.load(URLRequest(url: start))
+    }
+
+    /// Đổi giao diện sáng, tối: trang đang mở đổi ngay, các trang mở sau cũng theo.
+    func applyLook(light: Bool) {
+        installScripts()
+        webView.overrideUserInterfaceStyle = light ? .light : .dark
+        webView.evaluateJavaScript("window.__entTheme && window.__entTheme(\(light)); 0", completionHandler: nil)
     }
 
     func reload() {
@@ -207,7 +215,7 @@ final class FrenchWeb: NSObject, ObservableObject, WKScriptMessageHandler, WKNav
         uc.addUserScript(WKUserScript(source: Self.shim(installed: FrenchSpeech.shared.installed),
                                       injectionTime: .atDocumentStart, forMainFrameOnly: true))
         // Giao diện tối kiểu Netflix cho mọi trang trong mục 8.
-        uc.addUserScript(WKUserScript(source: FrenchTheme.early, injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        uc.addUserScript(WKUserScript(source: FrenchTheme.early(light: FrenchLook.shared.light), injectionTime: .atDocumentStart, forMainFrameOnly: true))
         uc.addUserScript(WKUserScript(source: FrenchTheme.late, injectionTime: .atDocumentEnd, forMainFrameOnly: true))
         // Nút "Bắt đầu tự luyện" trong trang tổng quan và bước cuối của mỗi Leçon.
         uc.addUserScript(WKUserScript(source: TuLuyen.webScript, injectionTime: .atDocumentEnd, forMainFrameOnly: true))
@@ -440,6 +448,7 @@ struct FrenchWebContainer: UIViewRepresentable {
 
 struct FrenchView: View {
     @ObservedObject private var nav = FrenchNav.shared
+    @ObservedObject private var look = FrenchLook.shared
 
     var body: some View {
         ZStack {
@@ -455,6 +464,7 @@ struct FrenchView: View {
                     .buttonStyle(.plain)
                     .glass(Capsule(), interactive: true)
                     Spacer()
+                    FrenchLookButton().glass(Circle(), interactive: true)
                 }
                 .padding(.horizontal, 12).padding(.bottom, 6)
                 FrenchWebContainer()
@@ -466,9 +476,9 @@ struct FrenchView: View {
                 FrenchHome().transition(.opacity)
             }
         }
-        .background(Color.black)
-        .environment(\.colorScheme, .dark)
-        .foregroundColor(.white)
+        .background(FP.bg.ignoresSafeArea())
+        .environment(\.colorScheme, FP.scheme)
+        .foregroundColor(FP.fg)
         .fullScreenCover(item: $nav.practice, onDismiss: { FrenchNav.shared.practiceChanged() }) { t in
             if let l = FrenchCatalog.lessons.first(where: { $0.id == t.id }) {
                 FrenchPracticeView(lesson: l)

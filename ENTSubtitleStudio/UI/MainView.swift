@@ -62,6 +62,7 @@ struct MainView: View {
     @EnvironmentObject var project: ProjectModel
     @EnvironmentObject var engine: TranslationEngine
     @ObservedObject private var fullScreen = FullScreenPresenter.shared
+    @ObservedObject private var frenchLook = FrenchLook.shared
     @State private var step: AppStep = .translate
     @State private var showKeys = false
     @State private var showAbout = false
@@ -71,7 +72,7 @@ struct MainView: View {
     @State private var drag: CGFloat = 0
 
     /// Mục Video và cả mục Tiếng Pháp nền tối kiểu Netflix.
-    private var darkStep: Bool { step == .videos || step == .french }
+    private var darkStep: Bool { step == .videos || (step == .french && !frenchLook.light) }
 
     var body: some View {
         // Đọc vùng an toàn (tai thỏ, thanh Home) rồi vẽ toàn màn hình: nội dung chạy dưới tai thỏ,

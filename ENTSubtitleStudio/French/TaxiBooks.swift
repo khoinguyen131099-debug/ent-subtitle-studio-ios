@@ -34,8 +34,8 @@ enum TaxiBooks {
       css.textContent = '.ent-book{grid-column:1/-1;display:flex;align-items:baseline;gap:10px;margin:14px 0 2px;}' +
         '.ent-book:first-child{margin-top:4px;}' +
         '.ent-book{scroll-margin-top:calc(70px + env(safe-area-inset-top, 0px));}' +
-        '.ent-book b{font-size:1.35rem;font-weight:900;letter-spacing:.2px;color:#fff;}' +
-        '.ent-book span{color:rgba(255,255,255,.6);font-size:.92rem;}';
+        '.ent-book b{font-size:1.35rem;font-weight:900;letter-spacing:.2px;color:inherit;}' +
+        '.ent-book span{color:inherit;opacity:.6;font-size:.92rem;}';
       (document.head || document.documentElement).appendChild(css);
       var busy = false, doneTok = null, curTok = null;
       function head(name, n, key) {

@@ -214,6 +214,7 @@ struct FrenchFlag: View {
 }
 
 struct FrenchHome: View {
+    @ObservedObject private var look = FrenchLook.shared
     @ObservedObject private var nav = FrenchNav.shared
     @ObservedObject private var speech = FrenchSpeech.shared
     @Environment(\.horizontalSizeClass) private var hSize
@@ -224,7 +225,7 @@ struct FrenchHome: View {
 
     var body: some View {
         ZStack {
-            Color.black.ignoresSafeArea()
+            FP.bg.ignoresSafeArea()
             ScrollView {
                 VStack(alignment: .leading, spacing: 26) {
                     brand
@@ -257,8 +258,8 @@ struct FrenchHome: View {
                 .frame(maxWidth: .infinity)
             }
         }
-        .foregroundColor(.white)
-        .environment(\.colorScheme, .dark)
+        .foregroundColor(FP.fg)
+        .environment(\.colorScheme, FP.scheme)
         .onAppear { nav.refresh(); speech.refresh() }
     }
 
@@ -271,6 +272,7 @@ struct FrenchHome: View {
                 (Text("FRANÇAIS").foregroundColor(NetflixStyle.red) + Text(FrenchCatalog.lessons(book: 2).isEmpty ? " A1" : " A1·A2"))
                     .font(.system(size: 24, weight: .black))
                 Spacer()
+                FrenchLookButton()
                 Button { nav.open("#/"); FrenchWeb.shared.openSearch() } label: {
                     Image(systemName: "magnifyingglass").font(.system(size: 20, weight: .semibold))
                         .frame(width: 44, height: 44).contentShape(Rectangle())
@@ -290,7 +292,7 @@ struct FrenchHome: View {
                         Button { nav.practice = PracticeTarget(id: f.id) } label: {
                             Text("Tự luyện").font(.system(size: 14.5, weight: .medium))
                                 .padding(.horizontal, 14).frame(height: 34)
-                                .overlay(Capsule().strokeBorder(Color.white.opacity(0.6), lineWidth: 1))
+                                .overlay(Capsule().strokeBorder(FP.fg.opacity(0.55), lineWidth: 1))
                                 .contentShape(Capsule())
                         }
                         .buttonStyle(.plain)
@@ -306,7 +308,7 @@ struct FrenchHome: View {
         Button { nav.open(hash) } label: {
             Text(title).font(.system(size: 14.5, weight: .medium))
                 .padding(.horizontal, 14).frame(height: 34)
-                .overlay(Capsule().strokeBorder(Color.white.opacity(0.6), lineWidth: 1))
+                .overlay(Capsule().strokeBorder(FP.fg.opacity(0.55), lineWidth: 1))
                 .contentShape(Capsule())
         }
         .buttonStyle(.plain)
@@ -372,10 +374,12 @@ struct FrenchHome: View {
             }
             .padding(20)
         }
+        .foregroundColor(.white)
+        .environment(\.colorScheme, .dark)
         .frame(height: h)
         .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
         .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous).strokeBorder(Color.white.opacity(0.12), lineWidth: 1))
-        .shadow(color: .black, radius: 18, y: 8)
+        .shadow(color: FP.shadow, radius: 18, y: 8)
         .padding(.horizontal, 16)
     }
 
@@ -397,7 +401,7 @@ struct FrenchHome: View {
                 Text(title).font(.system(size: 19, weight: .bold))
                 if let more {
                     Button { nav.open(more, book: book) } label: {
-                        Text("Xem hết ›").font(.system(size: 13.5, weight: .semibold)).foregroundColor(NetflixStyle.secondary)
+                        Text("Xem hết ›").font(.system(size: 13.5, weight: .semibold)).foregroundColor(FP.secondary)
                     }
                     .buttonStyle(.plain)
                 }
@@ -428,13 +432,14 @@ struct FrenchHome: View {
                         .overlay(Circle().strokeBorder(Color.white, lineWidth: 1.5))
                         .frame(maxWidth: .infinity, maxHeight: .infinity)
                     VStack(alignment: .leading, spacing: 5) {
-                        Text("Bước \(d)/\(t)").font(.system(size: 11, weight: .semibold)).padding(.horizontal, 8)
+                        Text("Taxi \(l.book)! · Bước \(d)/\(t)").font(.system(size: 11, weight: .semibold)).padding(.horizontal, 8)
                         progressBar(Double(d) / Double(t))
                     }
                 }
+                .foregroundColor(.white)
                 .frame(width: w, height: w * 9 / 16)
                 .clipShape(RoundedRectangle(cornerRadius: 6, style: .continuous))
-                Text(l.titleVi).font(.system(size: 13, weight: .semibold)).foregroundColor(Color(white: 0.9))
+                Text(l.titleVi).font(.system(size: 13, weight: .semibold)).foregroundColor(FP.fg2)
                     .lineLimit(1).frame(width: w, alignment: .leading)
             }
         }
@@ -466,6 +471,7 @@ struct FrenchHome: View {
                     progressBar(Double(d) / Double(t)).frame(maxHeight: .infinity, alignment: .bottom)
                 }
             }
+            .foregroundColor(.white)
             .frame(width: w, height: w * 1.45)
             .clipShape(RoundedRectangle(cornerRadius: 8, style: .continuous))
             .overlay(RoundedRectangle(cornerRadius: 8, style: .continuous).strokeBorder(Color.white.opacity(0.1), lineWidth: 1))
@@ -485,9 +491,10 @@ struct FrenchHome: View {
                         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomTrailing).padding(.trailing, 8)
                     Text(t.titleFr).font(.system(size: 15, weight: .heavy)).lineLimit(3).padding(10)
                 }
+                .foregroundColor(.white)
                 .frame(width: w, height: w * 9 / 16)
                 .clipShape(RoundedRectangle(cornerRadius: 6, style: .continuous))
-                Text(t.titleVi).font(.system(size: 13, weight: .semibold)).foregroundColor(Color(white: 0.9))
+                Text(t.titleVi).font(.system(size: 13, weight: .semibold)).foregroundColor(FP.fg2)
                     .lineLimit(1).frame(width: w, alignment: .leading)
             }
         }
@@ -501,6 +508,7 @@ struct FrenchHome: View {
                 Text(v.inf).font(.system(size: 19, weight: .heavy)).lineLimit(1).minimumScaleFactor(0.6)
                 Text(v.vi).font(.system(size: 11, weight: .medium)).foregroundColor(Color(white: 0.82)).lineLimit(1)
             }
+            .foregroundColor(.white)
             .padding(.horizontal, 6)
             .frame(width: w, height: w * 0.78)
             .background(LinearGradient(colors: [Color(hex: FrenchStyle.pairs[i % FrenchStyle.pairs.count].0), Color(white: 0.05)],
@@ -541,13 +549,13 @@ struct FrenchHome: View {
                     .background(RoundedRectangle(cornerRadius: 9).fill(Color(hex: FrenchStyle.pairs[c % FrenchStyle.pairs.count].0)))
                 VStack(alignment: .leading, spacing: 2) {
                     Text(title).font(.system(size: 15, weight: .bold)).lineLimit(1)
-                    Text(sub).font(.system(size: 12, weight: .medium)).foregroundColor(NetflixStyle.secondary).lineLimit(1)
+                    Text(sub).font(.system(size: 12, weight: .medium)).foregroundColor(FP.secondary).lineLimit(1)
                 }
                 Spacer(minLength: 0)
             }
             .padding(12)
-            .background(RoundedRectangle(cornerRadius: 10).fill(Color(white: 0.11)))
-            .overlay(RoundedRectangle(cornerRadius: 10).strokeBorder(Color.white.opacity(0.09), lineWidth: 1))
+            .background(RoundedRectangle(cornerRadius: 10).fill(FP.panel))
+            .overlay(RoundedRectangle(cornerRadius: 10).strokeBorder(FP.line, lineWidth: 1))
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
@@ -569,13 +577,13 @@ struct FrenchHome: View {
                     Text("Giọng Piper tiếng Pháp").font(.system(size: 15, weight: .semibold))
                     if speech.downloading {
                         Text("Đang tải giọng Siwis… \(Int(speech.progress * 100))%. Giữ app mở đến khi xong.")
-                            .font(.system(size: 13.5)).foregroundColor(NetflixStyle.secondary)
+                            .font(.system(size: 13.5)).foregroundColor(FP.secondary)
                         ProgressView(value: speech.progress).tint(NetflixStyle.red)
                     } else if let err = speech.errorText {
                         Text(err).font(.system(size: 13.5)).foregroundColor(Color(hex: 0xFF8A80))
                     } else {
                         Text("Nút Nghe đang dùng giọng của máy. Tải giọng Siwis (khoảng \(speech.catalog.sizeMB) MB, một lần) để nghe bằng Piper, không cần mạng.")
-                            .font(.system(size: 13.5)).foregroundColor(NetflixStyle.secondary)
+                            .font(.system(size: 13.5)).foregroundColor(FP.secondary)
                             .fixedSize(horizontal: false, vertical: true)
                     }
                 }
@@ -589,7 +597,7 @@ struct FrenchHome: View {
                         bannerLater = true
                         UserDefaults.standard.set(true, forKey: "french.bannerLater")
                     }
-                    .buttonStyle(.bordered).tint(.white)
+                    .buttonStyle(.bordered).tint(FP.fg)
                     Button(speech.errorText == nil ? "Tải giọng" : "Thử lại") { speech.download() }
                         .buttonStyle(.borderedProminent).tint(NetflixStyle.red)
                 }
@@ -597,7 +605,7 @@ struct FrenchHome: View {
             }
         }
         .padding(14)
-        .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(Color(white: 0.11)))
-        .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous).strokeBorder(Color.white.opacity(0.1), lineWidth: 1))
+        .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(FP.panel))
+        .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous).strokeBorder(FP.line, lineWidth: 1))
     }
 }

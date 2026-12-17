@@ -1,14 +1,70 @@
-import Foundation
+import SwiftUI
+
+/// Mục 8 có hai giao diện: tối kiểu Netflix (mặc định) và sáng. Người dùng: "Bổ sung nút chuyển giao diện
+/// và thêm giao diện sáng (light) cho cả tab 8. tiếng pháp". Chọn ở nút mặt trời/mặt trăng, app nhớ lựa chọn.
+@MainActor
+final class FrenchLook: ObservableObject {
+    static let shared = FrenchLook()
+    @Published var light: Bool {
+        didSet {
+            UserDefaults.standard.set(light, forKey: "french.light")
+            FrenchWeb.shared.applyLook(light: light)
+        }
+    }
+    private init() {
+        var v = UserDefaults.standard.bool(forKey: "french.light")
+        #if DEBUG
+        // Máy ảo chụp thử giao diện sáng: -frlight (không lưu lại).
+        let a = ProcessInfo.processInfo.arguments
+        if a.contains("-frlight") { v = true } else if a.contains("-frdark") { v = false }
+        #endif
+        light = v
+    }
+    func toggle() { withAnimation(.easeInOut(duration: 0.25)) { light.toggle() } }
+}
+
+/// Màu các trang gốc của mục 8 theo giao diện đang chọn. Ảnh bìa, thẻ màu giữ chữ trắng ở cả hai giao diện.
+@MainActor
+enum FP {
+    static var light: Bool { FrenchLook.shared.light }
+    static var bg: Color { light ? Color(hex: 0xF3F3F5) : .black }
+    static var fg: Color { light ? Color(white: 0.07) : .white }
+    static var fg2: Color { light ? Color(white: 0.2) : Color(white: 0.9) }
+    static var secondary: Color { light ? Color(white: 0.42) : NetflixStyle.secondary }
+    static var panel: Color { light ? .white : Color(white: 0.11) }
+    static var line: Color { light ? Color.black.opacity(0.1) : Color.white.opacity(0.1) }
+    /// Chữ trên nền màu fg (nút chính: nền trắng chữ đen ở giao diện tối, ngược lại ở giao diện sáng).
+    static var onFg: Color { light ? .white : .black }
+    static var shadow: Color { light ? Color.black.opacity(0.18) : .black }
+    static var scheme: ColorScheme { light ? .light : .dark }
+}
+
+/// Nút chuyển giao diện sáng, tối của mục 8.
+struct FrenchLookButton: View {
+    @ObservedObject private var look = FrenchLook.shared
+    var body: some View {
+        Button { look.toggle() } label: {
+            Image(systemName: look.light ? "moon.fill" : "sun.max.fill").font(.system(size: 18, weight: .semibold))
+                .frame(width: 44, height: 44).contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(look.light ? "Chuyển giao diện tối" : "Chuyển giao diện sáng")
+    }
+}
 
 /// Giao diện tối kiểu Netflix cho mọi trang học trong mục 8 (Leçon, Học, Ngữ pháp, Động từ, Cài đặt…).
 /// Chèn vào trang khi mở, không sửa tệp gốc của french-a1 trong FrenchA1/.
 enum FrenchTheme {
     /// Chạy rất sớm: nền đen ngay từ đầu để không lóe trắng khi mở trang.
-    static let early = """
-    (function(){var s=document.createElement('style');s.id='ent-nf-early';
-    s.textContent='html,body{background:#000!important;color:#fff}';
-    document.documentElement.appendChild(s);})();
-    """
+    /// Giao diện sáng thì không chèn gì: trang dùng giao diện sáng gốc của french-a1.
+    static func early(light: Bool) -> String {
+        """
+        window.__entLight = \(light ? "true" : "false");
+        (function(){var s=document.createElement('style');s.id='ent-nf-early';
+        s.textContent='html,body{background:#000!important;color:#fff}';if(window.__entLight)s.media='not all';
+        document.documentElement.appendChild(s);})();
+        """
+    }
 
     /// Chạy khi trang đã dựng xong: thêm bảng màu tối vào cuối <head> để đè lên app.css.
     static var late: String {
@@ -16,7 +72,11 @@ enum FrenchTheme {
         return """
         (function(){if(document.getElementById('ent-nf'))return;var s=document.createElement('style');s.id='ent-nf';
         s.textContent=\(json)[0];(document.head||document.documentElement).appendChild(s);
-        var m=document.querySelector('meta[name=theme-color]');if(m)m.setAttribute('content','#000000');})();
+        var m=document.querySelector('meta[name=theme-color]');var old=m?m.getAttribute('content'):null;
+        window.__entTheme=function(light){window.__entLight=!!light;
+          ['ent-nf','ent-nf-early'].forEach(function(id){var e=document.getElementById(id);if(e)e.media=light?'not all':'all';});
+          if(m)m.setAttribute('content',light?(old||'#ffffff'):'#000000');};
+        window.__entTheme(window.__entLight);})();
         """
     }
 

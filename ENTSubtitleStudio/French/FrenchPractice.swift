@@ -143,6 +143,7 @@ struct FrenchPracticeView: View {
     let lesson: FrenchLesson
     @Environment(\.dismiss) private var dismiss
     @Environment(\.horizontalSizeClass) private var hSize
+    @ObservedObject private var look = FrenchLook.shared
 
     private struct Answer { var score: Double; var given: String; var note: String? }
 
@@ -168,12 +169,12 @@ struct FrenchPracticeView: View {
 
     var body: some View {
         ZStack {
-            Color.black.ignoresSafeArea()
+            FP.bg.ignoresSafeArea()
             VStack(spacing: 0) {
                 header
                 if items.isEmpty {
                     Spacer()
-                    Text("Leçon này chưa có bài tự luyện.").foregroundColor(NetflixStyle.secondary)
+                    Text("Leçon này chưa có bài tự luyện.").foregroundColor(FP.secondary)
                     Spacer()
                 } else if finished {
                     results
@@ -184,8 +185,8 @@ struct FrenchPracticeView: View {
             .frame(maxWidth: 760)
             .frame(maxWidth: .infinity)
         }
-        .foregroundColor(.white)
-        .environment(\.colorScheme, .dark)
+        .foregroundColor(FP.fg)
+        .environment(\.colorScheme, FP.scheme)
         .onAppear(perform: start)
         .onDisappear { FrenchSay.stop() }
     }
@@ -197,7 +198,7 @@ struct FrenchPracticeView: View {
             HStack(spacing: 10) {
                 Button { dismiss() } label: {
                     Image(systemName: "xmark").font(.system(size: 17, weight: .bold))
-                        .frame(width: 40, height: 40).background(Circle().fill(Color.white.opacity(0.14)))
+                        .frame(width: 40, height: 40).background(Circle().fill(FP.fg.opacity(0.14)))
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel("Đóng")
@@ -208,13 +209,13 @@ struct FrenchPracticeView: View {
                 Spacer()
                 if !finished, !queue.isEmpty {
                     Text("Câu \(min(pos + 1, queue.count))/\(queue.count)")
-                        .font(.system(size: 14, weight: .semibold)).foregroundColor(NetflixStyle.secondary)
+                        .font(.system(size: 14, weight: .semibold)).foregroundColor(FP.secondary)
                 }
             }
             if !finished, !queue.isEmpty {
                 GeometryReader { g in
                     ZStack(alignment: .leading) {
-                        Capsule().fill(Color.white.opacity(0.15))
+                        Capsule().fill(FP.fg.opacity(0.15))
                         Capsule().fill(NetflixStyle.red)
                             .frame(width: g.size.width * CGFloat(pos + (checked ? 1 : 0)) / CGFloat(max(1, queue.count)))
                     }
@@ -236,7 +237,7 @@ struct FrenchPracticeView: View {
                             .foregroundColor(Color(hex: 0xFFB74D))
                     }
                     Text(it.kind == .chon ? "Chọn đáp án đúng" : "Tự viết câu trả lời")
-                        .font(.system(size: 12.5, weight: .heavy)).kerning(0.8).foregroundColor(NetflixStyle.secondary)
+                        .font(.system(size: 12.5, weight: .heavy)).kerning(0.8).foregroundColor(FP.secondary)
                     Text(it.q).font(.system(size: wide ? 24 : 20, weight: .bold))
                         .fixedSize(horizontal: false, vertical: true)
                     if it.kind == .chon { options(it) } else { writing(it) }
@@ -264,7 +265,7 @@ struct FrenchPracticeView: View {
                         Text(String(UnicodeScalar(65 + i)!)).font(.system(size: 14, weight: .heavy))
                             .frame(width: 30, height: 30)
                             .background(Circle().fill(letterFill(it, i)))
-                            .foregroundColor(letterFill(it, i) == Color.white ? .black : .white)
+                            .foregroundColor(letterText(it, i))
                         Text(o).font(.system(size: 17, weight: .medium)).multilineTextAlignment(.leading)
                             .fixedSize(horizontal: false, vertical: true)
                         Spacer(minLength: 0)
@@ -285,18 +286,22 @@ struct FrenchPracticeView: View {
     }
 
     private func letterFill(_ it: TLItem, _ i: Int) -> Color {
-        if checked { return i == it.answerIndex ? Color(hex: 0x2E9E4F) : (i == picked ? NetflixStyle.red : Color.white.opacity(0.14)) }
-        return i == picked ? Color.white : Color.white.opacity(0.14)
+        if checked { return i == it.answerIndex ? Color(hex: 0x2E9E4F) : (i == picked ? NetflixStyle.red : FP.fg.opacity(0.14)) }
+        return i == picked ? FP.fg : FP.fg.opacity(0.14)
+    }
+    private func letterText(_ it: TLItem, _ i: Int) -> Color {
+        if checked { return (i == it.answerIndex || i == picked) ? .white : FP.fg }
+        return i == picked ? FP.onFg : FP.fg
     }
     private func rowFill(_ it: TLItem, _ i: Int) -> Color {
         if checked && i == it.answerIndex { return Color(hex: 0x46D369).opacity(0.16) }
         if checked && i == picked { return NetflixStyle.red.opacity(0.18) }
-        return Color(white: 0.11)
+        return FP.panel
     }
     private func rowBorder(_ it: TLItem, _ i: Int) -> Color {
         if checked && i == it.answerIndex { return Color(hex: 0x46D369) }
         if checked && i == picked { return NetflixStyle.red }
-        return i == picked ? Color.white : Color.white.opacity(0.1)
+        return i == picked ? FP.fg : FP.fg.opacity(0.1)
     }
 
     private func writing(_ it: TLItem) -> some View {
@@ -309,8 +314,8 @@ struct FrenchPracticeView: View {
                 .disabled(checked)
                 .lineLimit(1...4)
                 .padding(12)
-                .background(RoundedRectangle(cornerRadius: 10).fill(Color(white: 0.11)))
-                .overlay(RoundedRectangle(cornerRadius: 10).strokeBorder(typing ? Color.white : Color.white.opacity(0.15), lineWidth: 1.5))
+                .background(RoundedRectangle(cornerRadius: 10).fill(FP.panel))
+                .overlay(RoundedRectangle(cornerRadius: 10).strokeBorder(typing ? FP.fg : FP.fg.opacity(0.15), lineWidth: 1.5))
                 .onSubmit { if !checked { check(it) } }
             if !checked {
                 ScrollView(.horizontal, showsIndicators: false) {
@@ -319,14 +324,14 @@ struct FrenchPracticeView: View {
                             Button { typed += ch } label: {
                                 Text(ch).font(.system(size: 17, weight: .semibold))
                                     .frame(width: 38, height: 36)
-                                    .background(RoundedRectangle(cornerRadius: 8).fill(Color.white.opacity(0.12)))
+                                    .background(RoundedRectangle(cornerRadius: 8).fill(FP.fg.opacity(0.12)))
                             }
                             .buttonStyle(.plain)
                         }
                     }
                 }
                 Text("Không phân biệt chữ hoa, chữ thường và dấu câu. Đúng từ nhưng sai dấu được nửa điểm.")
-                    .font(.system(size: 12.5)).foregroundColor(NetflixStyle.secondary)
+                    .font(.system(size: 12.5)).foregroundColor(FP.secondary)
                     .fixedSize(horizontal: false, vertical: true)
             }
         }
@@ -344,21 +349,21 @@ struct FrenchPracticeView: View {
         return VStack(alignment: .leading, spacing: 12) {
             Label(title, systemImage: icon).font(.system(size: 17, weight: .heavy)).foregroundColor(color)
             if let note = a?.note {
-                Text(note).font(.system(size: 14)).foregroundColor(Color(white: 0.85))
+                Text(note).font(.system(size: 14)).foregroundColor(FP.fg2)
             }
             if s < 1 {
                 VStack(alignment: .leading, spacing: 3) {
-                    Text("ĐÁP ÁN ĐÚNG").font(.system(size: 11, weight: .heavy)).kerning(1).foregroundColor(NetflixStyle.secondary)
+                    Text("ĐÁP ÁN ĐÚNG").font(.system(size: 11, weight: .heavy)).kerning(1).foregroundColor(FP.secondary)
                     Text(it.shownAnswer).font(.system(size: 17, weight: .bold))
                     if it.kind == .viet, let given = a?.given, !given.isEmpty {
-                        Text("Bạn viết: \(given)").font(.system(size: 13.5)).foregroundColor(NetflixStyle.secondary)
+                        Text("Bạn viết: \(given)").font(.system(size: 13.5)).foregroundColor(FP.secondary)
                     }
                 }
             }
-            Divider().background(Color.white.opacity(0.15))
+            Divider().background(FP.fg.opacity(0.15))
             HStack(alignment: .top, spacing: 10) {
                 VStack(alignment: .leading, spacing: 4) {
-                    Text("CÂU TIẾNG PHÁP").font(.system(size: 11, weight: .heavy)).kerning(1).foregroundColor(NetflixStyle.secondary)
+                    Text("CÂU TIẾNG PHÁP").font(.system(size: 11, weight: .heavy)).kerning(1).foregroundColor(FP.secondary)
                     Text(it.fr).font(.system(size: 18, weight: .semibold)).italic()
                         .fixedSize(horizontal: false, vertical: true)
                 }
@@ -366,22 +371,22 @@ struct FrenchPracticeView: View {
                 Button { FrenchSay.say(it.fr) } label: {
                     Label("Nghe", systemImage: "speaker.wave.2.fill").font(.system(size: 14, weight: .bold))
                         .padding(.horizontal, 12).frame(height: 36)
-                        .background(Capsule().fill(Color.white.opacity(0.16)))
+                        .background(Capsule().fill(FP.fg.opacity(0.16)))
                 }
                 .buttonStyle(.plain)
             }
             VStack(alignment: .leading, spacing: 4) {
-                Text("DỊCH NGHĨA").font(.system(size: 11, weight: .heavy)).kerning(1).foregroundColor(NetflixStyle.secondary)
+                Text("DỊCH NGHĨA").font(.system(size: 11, weight: .heavy)).kerning(1).foregroundColor(FP.secondary)
                 Text(it.vi).font(.system(size: 16)).fixedSize(horizontal: false, vertical: true)
             }
             VStack(alignment: .leading, spacing: 4) {
-                Text("GIẢI THÍCH").font(.system(size: 11, weight: .heavy)).kerning(1).foregroundColor(NetflixStyle.secondary)
-                Text(it.why).font(.system(size: 15.5)).foregroundColor(Color(white: 0.92))
+                Text("GIẢI THÍCH").font(.system(size: 11, weight: .heavy)).kerning(1).foregroundColor(FP.secondary)
+                Text(it.why).font(.system(size: 15.5)).foregroundColor(FP.fg2)
                     .lineSpacing(3).fixedSize(horizontal: false, vertical: true)
             }
         }
         .padding(14)
-        .background(RoundedRectangle(cornerRadius: 12).fill(Color(white: 0.09)))
+        .background(RoundedRectangle(cornerRadius: 12).fill(FP.panel))
         .overlay(RoundedRectangle(cornerRadius: 12).strokeBorder(color.opacity(0.6), lineWidth: 1.5))
         .transition(.opacity)
     }
@@ -393,9 +398,9 @@ struct FrenchPracticeView: View {
         return Button {
             if checked { next() } else { check(it) }
         } label: {
-            Text(title).font(.system(size: 17, weight: .bold)).foregroundColor(.black)
+            Text(title).font(.system(size: 17, weight: .bold)).foregroundColor(FP.onFg)
                 .frame(maxWidth: .infinity).frame(height: 50)
-                .background(RoundedRectangle(cornerRadius: 8).fill(Color.white.opacity(checked || ready ? 1 : 0.35)))
+                .background(RoundedRectangle(cornerRadius: 8).fill(FP.fg.opacity(checked || ready ? 1 : 0.35)))
         }
         .buttonStyle(.plain)
         .disabled(!checked && !ready)
@@ -419,6 +424,7 @@ struct FrenchPracticeView: View {
                          + (best.map { String(format: ". Cao nhất: %.1f", $0).replacingOccurrences(of: ".", with: ",") } ?? ""))
                         .font(.system(size: 13.5)).foregroundColor(NetflixStyle.secondary).multilineTextAlignment(.center)
                 }
+                .foregroundColor(.white)
                 .frame(maxWidth: .infinity)
                 .padding(.vertical, 18)
                 .background(RoundedRectangle(cornerRadius: 14).fill(
@@ -428,16 +434,16 @@ struct FrenchPracticeView: View {
                     if !wrongIdx.isEmpty {
                         Button { retry(wrongIdx) } label: {
                             Label("Làm lại \(wrongIdx.count) câu chưa đúng", systemImage: "arrow.uturn.backward")
-                                .font(.system(size: 15, weight: .bold)).foregroundColor(.black)
+                                .font(.system(size: 15, weight: .bold)).foregroundColor(FP.onFg)
                                 .frame(maxWidth: .infinity).frame(height: 46)
-                                .background(RoundedRectangle(cornerRadius: 8).fill(Color.white))
+                                .background(RoundedRectangle(cornerRadius: 8).fill(FP.fg))
                         }
                     }
                     Button { start() } label: {
                         Label("Làm lại từ đầu", systemImage: "arrow.clockwise")
                             .font(.system(size: 15, weight: .bold))
                             .frame(maxWidth: .infinity).frame(height: 46)
-                            .background(RoundedRectangle(cornerRadius: 8).fill(Color.white.opacity(0.18)))
+                            .background(RoundedRectangle(cornerRadius: 8).fill(FP.fg.opacity(0.18)))
                     }
                 }
                 .buttonStyle(.plain)
@@ -470,11 +476,11 @@ struct FrenchPracticeView: View {
                     VStack(alignment: .leading, spacing: 3) {
                         Text("Câu \(i + 1). \(it.q)").font(.system(size: 14.5, weight: .semibold))
                             .multilineTextAlignment(.leading).fixedSize(horizontal: false, vertical: true)
-                        Text(it.fr).font(.system(size: 13.5)).italic().foregroundColor(NetflixStyle.secondary)
+                        Text(it.fr).font(.system(size: 13.5)).italic().foregroundColor(FP.secondary)
                     }
                     Spacer(minLength: 0)
                     Image(systemName: open ? "chevron.up" : "chevron.down").font(.system(size: 13, weight: .bold))
-                        .foregroundColor(NetflixStyle.secondary)
+                        .foregroundColor(FP.secondary)
                 }
                 .contentShape(Rectangle())
             }
@@ -486,7 +492,7 @@ struct FrenchPracticeView: View {
                     }
                     Text("Đáp án: \(it.shownAnswer)").font(.system(size: 14, weight: .bold))
                     Text(it.vi).font(.system(size: 14))
-                    Text(it.why).font(.system(size: 14)).foregroundColor(Color(white: 0.85)).lineSpacing(2)
+                    Text(it.why).font(.system(size: 14)).foregroundColor(FP.fg2).lineSpacing(2)
                         .fixedSize(horizontal: false, vertical: true)
                     Button { FrenchSay.say(it.fr) } label: {
                         Label("Nghe câu", systemImage: "speaker.wave.2.fill").font(.system(size: 13.5, weight: .bold))
@@ -497,7 +503,7 @@ struct FrenchPracticeView: View {
             }
         }
         .padding(12)
-        .background(RoundedRectangle(cornerRadius: 10).fill(Color(white: 0.1)))
+        .background(RoundedRectangle(cornerRadius: 10).fill(FP.panel))
     }
 
     // MARK: Xử lý
@@ -604,6 +610,7 @@ private extension View {
 
 struct FrenchPracticeRow: View {
     @ObservedObject private var nav = FrenchNav.shared
+    @ObservedObject private var look = FrenchLook.shared
     let wide: Bool
 
     var body: some View {
@@ -611,7 +618,7 @@ struct FrenchPracticeRow: View {
             HStack(alignment: .firstTextBaseline, spacing: 8) {
                 Text("Tự luyện từng Leçon").font(.system(size: 19, weight: .bold))
                 Text("\(TuLuyen.total) câu, chấm từng câu").font(.system(size: 13.5, weight: .semibold))
-                    .foregroundColor(NetflixStyle.secondary)
+                    .foregroundColor(FP.secondary)
             }
             .padding(.horizontal, 16)
             ScrollView(.horizontal, showsIndicators: false) {
@@ -648,9 +655,10 @@ struct FrenchPracticeRow: View {
                             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomLeading).padding(10)
                     }
                 }
+                .foregroundColor(.white)
                 .frame(width: w, height: w * 9 / 16)
                 .clipShape(RoundedRectangle(cornerRadius: 6, style: .continuous))
-                Text(l.shortVi).font(.system(size: 13, weight: .semibold)).foregroundColor(Color(white: 0.9))
+                Text(l.shortVi).font(.system(size: 13, weight: .semibold)).foregroundColor(FP.fg2)
                     .lineLimit(1).frame(width: w, alignment: .leading)
             }
         }

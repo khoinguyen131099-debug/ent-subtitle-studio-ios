@@ -1,0 +1,1289 @@
+{
+ "lesson": {
+  "id": "a2.lesson.18",
+  "tag": "Leçon 18 (Taxi 2!)",
+  "title_vi": "Leçon 18 (Taxi 2!): Làm nửa thời gian",
+  "title_fr": "Leçon 18 : À mi-temps",
+  "minutes": 70,
+  "summary": "Một quảng cáo xe hơi đảo vai vợ chồng, rồi phóng sự về **làm việc bán thời gian** ở châu Âu: Thomas, 36 tuổi, ba con, làm nửa thời gian để chăm con. Học **trạng từ đuôi -ment** (*seulement, régulièrement, différemment, suffisamment*) và **ne… que** (chỉ). Tập ngữ điệu **ngạc nhiên**.",
+  "goals": [
+   "Hiểu một khẩu hiệu quảng cáo có ne… plus que",
+   "Hiểu phóng sự về làm việc bán thời gian",
+   "Tạo trạng từ đuôi **-ment** đúng quy tắc",
+   "Diễn tả sự hạn chế bằng **ne… que**",
+   "Thuyết phục giám đốc cho mình làm nửa thời gian",
+   "Nói câu ngạc nhiên với giọng lên cao"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Le monde change…",
+    "say": [
+     "**Bài 1.1**: ảnh quảng cáo xe **KIAT Merida**. Sách giáo viên mô tả: một người đàn ông tựa vào bàn là quần áo, trông buồn, lo, thất vọng.",
+     "**Bài 1.2**: khẩu hiệu *Les femmes ne s'intéressent plus qu'à leur voiture.* Đáp án của sách: **b**, giờ phụ nữ **chỉ** quan tâm đến xe của họ. Chú ý: **ne… plus que** = giờ chỉ còn… (không phải *không còn quan tâm*).",
+     "**Bài 1.3**, gợi ý của sách: bức ảnh gây bất ngờ vì đó là kiểu ảnh người ta không nghĩ sẽ thấy đàn ông; thế giới thay đổi, phải biết thích nghi mà vẫn giữ những điểm mốc của mình."
+    ],
+    "lines": [
+     {
+      "who": "Khẩu hiệu",
+      "fr": "Les femmes ne s'intéressent plus qu'à leur voiture.",
+      "vi": "Giờ phụ nữ chỉ còn quan tâm đến xe của họ."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.18",
+     "set": "b1"
+    }
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: thời gian làm việc",
+    "say": [
+     "Từ mới theo sách giáo viên: **la bibliothèque**, **concrètement** (cụ thể), **le congé** (kỳ nghỉ phép), **expliquer**, **facilement**, **le mi-temps** (nửa thời gian), **la nourrice** (người giữ trẻ), **s'occuper de** (chăm sóc), **la réaction**, **réagir** (phản ứng), **reprendre** (làm lại), **la situation**, **le temps partiel** (bán thời gian), **le travailleur, la travailleuse**."
+    ],
+    "words": [
+     {
+      "fr": "à mi-temps",
+      "vi": "nửa thời gian"
+     },
+     {
+      "fr": "à temps partiel",
+      "vi": "bán thời gian"
+     },
+     {
+      "fr": "à temps plein",
+      "vi": "toàn thời gian"
+     },
+     {
+      "fr": "un travailleur, une travailleuse",
+      "vi": "người lao động"
+     },
+     {
+      "fr": "une nourrice",
+      "vi": "người giữ trẻ"
+     },
+     {
+      "fr": "s'occuper de",
+      "vi": "chăm sóc, lo cho"
+     },
+     {
+      "fr": "un congé",
+      "vi": "kỳ nghỉ phép",
+      "note": "prendre un congé de deux ans"
+     },
+     {
+      "fr": "les congés payés",
+      "vi": "nghỉ phép có lương"
+     },
+     {
+      "fr": "reprendre son travail",
+      "vi": "đi làm lại"
+     },
+     {
+      "fr": "réagir",
+      "vi": "phản ứng"
+     },
+     {
+      "fr": "une réaction",
+      "vi": "phản ứng"
+     },
+     {
+      "fr": "la durée du temps de travail",
+      "vi": "thời lượng làm việc"
+     },
+     {
+      "fr": "élever ses enfants",
+      "vi": "nuôi dạy con"
+     },
+     {
+      "fr": "les horaires",
+      "vi": "giờ giấc làm việc"
+     },
+     {
+      "fr": "concrètement",
+      "vi": "cụ thể là"
+     },
+     {
+      "fr": "les mentalités évoluent",
+      "vi": "nếp nghĩ thay đổi dần"
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: … et les mentalités évoluent",
+    "say": [
+     "**Bài 2.2**, đáp án của sách. **Không nói đến**: a, e, h. **Đúng**: b (Hà Lan, Anh, Thụy Điển), f (nghỉ hai năm sau khi Louise ra đời), g (đi làm lại khi Louise vào trường). **Sai**: c (đàn ông cũng chọn cách này), d (chỉ Thomas làm nửa thời gian), i (phản ứng nói chung là tốt).",
+     "**Bài 3a**, đáp án của sách: **1** régulièrement, seulement; **2** exactement. **3b**, các trạng từ khác: facilement, concrètement, vraiment, différemment."
+    ],
+    "audios": [
+     {
+      "label": "À mi-temps",
+      "audio": "a2/l18/c1-47.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Nhà báo",
+      "fr": "Depuis les années 80, le travail à temps partiel a régulièrement augmenté, non seulement en France, mais aussi dans presque tous les pays européens.",
+      "vi": "Từ những năm 80, làm việc bán thời gian tăng đều, không chỉ ở Pháp mà còn ở hầu hết các nước châu Âu."
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "C'est aux Pays-Bas, en Angleterre et en Suède qu'il y a le plus de travailleurs à temps partiel, ou plus exactement de travailleuses, parce qu'il y a plus de femmes que d'hommes dans cette situation.",
+      "vi": "Hà Lan, Anh và Thụy Điển là nơi có nhiều người làm bán thời gian nhất, chính xác hơn là nhiều phụ nữ, vì trong hoàn cảnh này phụ nữ đông hơn nam giới."
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Pour comprendre pourquoi certains hommes font aussi ce choix de vie, nous avons interrogé Thomas. Thomas a trente-six ans, il est marié, père de trois enfants et travaille à mi-temps. Il nous explique pourquoi.",
+      "vi": "Để hiểu vì sao một số đàn ông cũng chọn lối sống này, chúng tôi đã hỏi Thomas. Thomas 36 tuổi, đã có vợ, bố của ba con và làm nửa thời gian. Anh ấy giải thích lý do."
+     },
+     {
+      "who": "Thomas",
+      "fr": "Écoutez, ma femme et moi, nous avons pris cette décision quand nous avons eu notre troisième enfant. Pour ne pas payer de nourrice, c'était la meilleure solution. Alicia a un salaire plus important que le mien et, moi, je peux facilement travailler à mi-temps.",
+      "vi": "Vợ tôi và tôi quyết định như vậy khi có đứa con thứ ba. Để khỏi trả tiền người giữ trẻ, đó là cách tốt nhất. Alicia lương cao hơn tôi, còn tôi thì dễ dàng làm nửa thời gian."
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "Comment ça s'est passé concrètement ?",
+      "vi": "Cụ thể thì mọi việc diễn ra thế nào?"
+     },
+     {
+      "who": "Thomas",
+      "fr": "Eh bien… après la naissance de Louise, ma femme a repris son travail et moi, j'ai pris un congé de deux ans pour m'occuper de la petite, mais aussi des deux grandes, après l'école.",
+      "vi": "Sau khi Louise ra đời, vợ tôi đi làm lại, còn tôi nghỉ phép hai năm để chăm bé út và cả hai chị lớn sau giờ học."
+     },
+     {
+      "who": "Thomas",
+      "fr": "Et puis, quand Louise est rentrée à l'école, j'ai repris mon travail à temps partiel, à la bibliothèque. C'est vraiment bien parce que mes horaires sont les mêmes que ceux de l'école et je ne travaille que quatre jours par semaine.",
+      "vi": "Rồi khi Louise đi học, tôi đi làm lại bán thời gian ở thư viện. Thật sự rất tốt vì giờ làm của tôi trùng giờ học và tôi chỉ làm bốn ngày mỗi tuần."
+     },
+     {
+      "who": "Nhà báo",
+      "fr": "D'accord, quelle est la réaction des gens autour de vous ?",
+      "vi": "Vậy người xung quanh phản ứng thế nào?"
+     },
+     {
+      "who": "Thomas",
+      "fr": "Les gens réagissent différemment : beaucoup sont surpris mais, en général, les réactions sont bonnes.",
+      "vi": "Mỗi người phản ứng một kiểu: nhiều người ngạc nhiên nhưng nhìn chung phản ứng đều tốt."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.18",
+     "set": "b2"
+    }
+   },
+   {
+    "id": "s3",
+    "title": "Ngữ pháp: trạng từ đuôi -ment",
+    "say": [
+     "Quy tắc chung: **tính từ giống cái + -ment** (*seule → seulement*). Tính từ tận cùng bằng nguyên âm: **giống đực + -ment** (*vrai → vraiment*). **-ant → -amment**, **-ent → -emment**, cả hai đọc [amɑ̃]."
+    ],
+    "grammar": "a2.grammar.adverbesment"
+   },
+   {
+    "id": "s4",
+    "title": "Luyện tập: trạng từ -ment",
+    "practice": {
+     "grammar": "a2.grammar.adverbesment"
+    },
+    "say": [
+     "Bước 1: tính từ tận cùng thế nào? Bước 2: áp quy tắc."
+    ]
+   },
+   {
+    "id": "s5",
+    "title": "Ngữ pháp: ne… que",
+    "say": [
+     "**ne… que** = **seulement** (chỉ). *Je ne travaille que quatre jours par semaine.* **que** đứng ngay trước phần bị giới hạn."
+    ],
+    "grammar": "a2.grammar.neque"
+   },
+   {
+    "id": "s6",
+    "title": "Luyện tập: ne… que",
+    "practice": {
+     "grammar": "a2.grammar.neque"
+    },
+    "say": [
+     "Đặt **ne** trước động từ, **que** trước điều bị giới hạn."
+    ]
+   },
+   {
+    "id": "s7",
+    "title": "Bài 3 và 4 của sách",
+    "say": [
+     "**Bài 3, Interview**: trả lời bằng trạng từ -ment. Gợi ý của sách giáo viên: **1** facilement, **2** différemment, **3** vraiment, **4** suffisamment, **5** actuellement.",
+     "**Bài 4, Que ça !**: tìm câu hỏi với ne… que. Gợi ý của sách: **1** Vous ne les voyez que le soir ? **2** Elle ne gagne que 900 euros par mois ? **3** Vous n'avez qu'une semaine de vacances ? **4** Vous ne commencez à travailler qu'à 10 heures ? **5** Vous n'êtes que huit employés dans l'entreprise ?"
+    ],
+    "lines": [
+     {
+      "who": "Ví dụ",
+      "fr": "Maïté, vous travaillez à mi-temps. C'est récent ? Oui, j'ai choisi récemment de travailler à temps partiel.",
+      "vi": "Maïté, chị làm nửa thời gian. Mới đây à? Vâng, tôi mới chọn làm bán thời gian."
+     },
+     {
+      "who": "Câu 1",
+      "fr": "Ça a été facile d'obtenir un travail à mi-temps ? Oui, j'ai obtenu ce travail à mi-temps facilement.",
+      "vi": "Xin làm nửa thời gian có dễ không? Có, tôi xin được dễ dàng."
+     },
+     {
+      "who": "Câu 2",
+      "fr": "Au travail, vous vous organisez de manière différente ? Oui, c'est vrai que je m'organise différemment.",
+      "vi": "Ở chỗ làm chị sắp xếp khác đi à? Vâng, đúng là tôi sắp xếp khác đi."
+     },
+     {
+      "who": "Câu 3",
+      "fr": "Vous avez vu de vrais changements ? Oui, ma vie a vraiment changé !",
+      "vi": "Chị có thấy thay đổi thật sự không? Có, đời tôi thật sự đã thay đổi!"
+     },
+     {
+      "who": "Câu 4",
+      "fr": "Un salaire à temps partiel, c'est suffisant pour vivre ? Non, on ne gagne pas suffisamment d'argent pour vivre.",
+      "vi": "Lương bán thời gian có đủ sống không? Không, không kiếm đủ tiền để sống."
+     },
+     {
+      "who": "Câu 5",
+      "fr": "Vous n'aimeriez pas changer votre mode de vie actuel ? Non, j'aime beaucoup le mode de vie que j'ai actuellement.",
+      "vi": "Chị không muốn đổi lối sống hiện tại à? Không, tôi rất thích lối sống hiện giờ."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.18",
+     "set": "b4"
+    }
+   },
+   {
+    "id": "s8",
+    "title": "Nói: À vous ! và Pas d'accord",
+    "say": [
+     "**Bài 5**: ở nước bạn, một tuần làm bao nhiêu giờ, nhiều người làm bán thời gian không, có hay nghỉ việc để nuôi con không, được nghỉ phép bao nhiêu tuần? Ví dụ cho Việt Nam ở dưới (bạn tự kiểm tra số liệu hiện hành).",
+     "**Bài 6, đóng vai**: một người muốn làm nửa thời gian, giám đốc không đồng ý. Câu mẫu theo sách giáo viên: báo quyết định, đưa lý lẽ, giám đốc phản đối, rồi đề nghị thỏa hiệp."
+    ],
+    "lines": [
+     {
+      "who": "Việt Nam",
+      "fr": "Au Viêt Nam, on travaille en général quarante-huit heures par semaine dans le privé, et quarante heures dans le public.",
+      "vi": "Ở Việt Nam, khu vực tư thường làm 48 giờ mỗi tuần, khu vực nhà nước 40 giờ."
+     },
+     {
+      "who": "Việt Nam",
+      "fr": "Il n'y a pas beaucoup de personnes qui travaillent à temps partiel, parce que les salaires ne sont pas suffisants.",
+      "vi": "Không nhiều người làm bán thời gian vì lương không đủ."
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "J'ai décidé de travailler à mi-temps à partir de janvier prochain. Je voulais vous informer rapidement.",
+      "vi": "Tôi đã quyết định làm nửa thời gian từ tháng Giêng tới. Tôi muốn báo anh sớm."
+     },
+     {
+      "who": "Nhân viên",
+      "fr": "Je voudrais vivre différemment. Ma fille grandit et elle a besoin de moi plus fréquemment. J'aimerais m'occuper d'elle régulièrement, pas seulement le soir et le week-end.",
+      "vi": "Tôi muốn sống khác đi. Con gái tôi đang lớn và cần tôi thường xuyên hơn. Tôi muốn chăm con đều đặn, không chỉ buổi tối và cuối tuần."
+     },
+     {
+      "who": "Giám đốc",
+      "fr": "Je ne pense pas que cela soit une bonne idée. Vous avez un travail de responsabilité et personne ne peut vous remplacer.",
+      "vi": "Tôi không nghĩ đó là ý hay. Anh có công việc nhiều trách nhiệm và không ai thay anh được."
+     },
+     {
+      "who": "Giám đốc",
+      "fr": "Vous pourriez peut-être ne travailler que quatre jours au lieu de cinq par semaine ?",
+      "vi": "Có lẽ anh có thể chỉ làm bốn ngày thay vì năm ngày mỗi tuần?"
+     }
+    ],
+    "checklist": [
+     "Mình báo được quyết định và đưa ba lý lẽ",
+     "Mình dùng được ne… que khi thỏa hiệp"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Nghe: Quelle surprise !",
+    "say": [
+     "Phản ứng ngạc nhiên với từng câu nghe được, bằng câu cho sẵn. Trong câu cảm thán, **giọng lên cao ở âm tiết cuối**, còn cao hơn câu hỏi. Đáp án ghép của sách giáo viên ở dưới."
+    ],
+    "audios": [
+     {
+      "label": "Quelle surprise !",
+      "audio": "a2/l18/c1-48.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "1",
+      "fr": "Il faut que je rentre. – Tu veux partir tout de suite, vraiment ?!",
+      "vi": "Tôi phải về. – Bạn muốn đi ngay à, thật sao?!"
+     },
+     {
+      "who": "2",
+      "fr": "Nous allons partir une petite semaine à la montagne. – Vous avez une semaine seulement ?!",
+      "vi": "Chúng tôi sẽ lên núi một tuần ngắn. – Các bạn chỉ có một tuần thôi à?!"
+     },
+     {
+      "who": "3",
+      "fr": "Je suis encore là ! – Tu n'es pas parti finalement ?!",
+      "vi": "Tôi vẫn còn đây! – Rốt cuộc bạn không đi à?!"
+     },
+     {
+      "who": "4",
+      "fr": "Je me suis perdu trois fois ! – Avec mon plan, tu as trouvé difficilement ?!",
+      "vi": "Tôi lạc ba lần! – Có bản đồ của tôi mà bạn vẫn khó tìm à?!"
+     },
+     {
+      "who": "5",
+      "fr": "Je voudrais changer de vie ! – Tu voudrais vivre différemment ?!",
+      "vi": "Tôi muốn đổi đời! – Bạn muốn sống khác đi à?!"
+     },
+     {
+      "who": "6",
+      "fr": "Il a perdu son travail. – Il a été licencié récemment ?!",
+      "vi": "Anh ấy mất việc. – Anh ấy mới bị sa thải à?!"
+     },
+     {
+      "who": "7",
+      "fr": "Elle cherche un nouvel emploi. – Elle est au chômage actuellement ?!",
+      "vi": "Cô ấy đang tìm việc mới. – Hiện cô ấy đang thất nghiệp à?!"
+     },
+     {
+      "who": "8",
+      "fr": "Il me faut absolument mes comprimés. – Tu prends ces médicaments quotidiennement ?!",
+      "vi": "Tôi nhất định phải có thuốc viên của tôi. – Ngày nào bạn cũng uống thuốc này à?!"
+     },
+     {
+      "who": "9",
+      "fr": "Je vais me marier ! – Tu parles sérieusement ?!",
+      "vi": "Tôi sắp cưới! – Bạn nói thật đấy à?!"
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.18",
+     "set": "p1"
+    }
+   },
+   {
+    "id": "s9",
+    "title": "Tổng kết",
+    "say": [
+     "Bạn đã học: làm việc bán thời gian, **trạng từ -ment**, **ne… que**, ngữ điệu ngạc nhiên.",
+     "Bấm **Bắt đầu tự luyện** ở trang tổng quan của bài để kiểm tra lại."
+    ],
+    "checklist": [
+     "Mình kể được câu chuyện của Thomas",
+     "Mình viết đúng vraiment, différemment, suffisamment",
+     "Mình nói được Je ne travaille que…",
+     "Mình hiểu ne… plus que trong khẩu hiệu"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.adverbesment",
+   "title_vi": "Trạng từ đuôi -ment",
+   "title_fr": "La formation des adverbes en -ment",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Quy tắc chung: giống cái + -ment",
+     "p": [
+      "*seul → seule →* **seulement**; *régulier → régulière →* **régulièrement**; *facile →* **facilement**; *sérieux → sérieuse →* **sérieusement**; *doux → douce →* **doucement**."
+     ]
+    },
+    {
+     "h": "2. Tính từ tận cùng bằng -i, -é, -u: giống đực + -ment",
+     "p": [
+      "*vrai →* **vraiment**; *poli →* **poliment**; *absolu →* **absolument**; *spontané →* **spontanément**."
+     ]
+    },
+    {
+     "h": "3. -ant → -amment, -ent → -emment",
+     "p": [
+      "*suffisant →* **suffisamment**; *courant →* **couramment**; *différent →* **différemment**; *récent →* **récemment**; *fréquent →* **fréquemment**.",
+      ":warn: **-emment** đọc là [amɑ̃], giống **-amment**. Ngoại lệ: *lent →* **lentement**."
+     ],
+     "table": {
+      "head": [
+       "Tính từ",
+       "Quy tắc",
+       "Trạng từ"
+      ],
+      "rows": [
+       [
+        "exacte (gc)",
+        "+ ment",
+        "exactement"
+       ],
+       [
+        "vrai",
+        "+ ment",
+        "vraiment"
+       ],
+       [
+        "suffisant",
+        "-ant → -amment",
+        "suffisamment"
+       ],
+       [
+        "différent",
+        "-ent → -emment",
+        "différemment"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "4. Vị trí",
+     "p": [
+      "Thường đứng **sau động từ**: *Je travaille* **régulièrement**. Ở passé composé, thường đứng giữa trợ động từ và phân từ: *Le travail a* **régulièrement** *augmenté.* Có thể đứng đầu câu: **Actuellement**, *je suis au chômage.*"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2.grammar.neque",
+   "title_vi": "Ne… que: chỉ",
+   "title_fr": "Ne… que (la restriction)",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Nghĩa",
+     "p": [
+      "**ne… que** = **seulement**: *Je* **ne** *travaille* **que** *quatre jours par semaine.* = *Je travaille seulement quatre jours.* Đây **không** phải câu phủ định: anh ấy vẫn làm việc."
+     ]
+    },
+    {
+     "h": "2. Vị trí của que",
+     "p": [
+      "**ne** trước động từ, **que** ngay trước phần bị giới hạn: *Je ne les vois* **que le soir**. *Vous ne commencez* **qu'à dix heures** ?",
+      "Ở passé composé: *Je n'ai vu* **que** *deux films.*"
+     ]
+    },
+    {
+     "h": "3. Mạo từ không đổi",
+     "p": [
+      ":warn: Vì không phải phủ định, **un, une, des** giữ nguyên: *Vous n'avez qu'***une** *semaine.* (không thành *de*)."
+     ]
+    },
+    {
+     "h": "4. ne… plus que",
+     "p": [
+      "**ne… plus que** = giờ chỉ còn: *Les femmes ne s'intéressent* **plus qu'***à leur voiture.* (trước kia quan tâm nhiều thứ, giờ chỉ còn cái xe)."
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.adverbesment.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adverbesment",
+   "demo": true,
+   "prompt_vi": "Tạo trạng từ từ « régulier ».",
+   "answers": [
+    "régulièrement"
+   ],
+   "explain": "Giống cái *régulière* + ment → **régulièrement**."
+  },
+  {
+   "id": "a2.ex.adverbesment.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adverbesment",
+   "demo": true,
+   "prompt_vi": "Tạo trạng từ từ « différent ».",
+   "answers": [
+    "différemment"
+   ],
+   "explain": "-ent → **-emment**: différemment."
+  },
+  {
+   "id": "a2.ex.adverbesment.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adverbesment",
+   "prompt_vi": "Tạo trạng từ từ « vrai ».",
+   "answers": [
+    "vraiment"
+   ],
+   "wrong": {
+    "vraiement": {
+     "kind": "spelling",
+     "why": "Tính từ tận cùng bằng nguyên âm: giống đực + ment, không thêm e: vraiment."
+    }
+   },
+   "explain": "**vraiment**."
+  },
+  {
+   "id": "a2.ex.adverbesment.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adverbesment",
+   "prompt_vi": "Tạo trạng từ từ « suffisant ».",
+   "answers": [
+    "suffisamment"
+   ],
+   "wrong": {
+    "suffisemment": {
+     "kind": "spelling",
+     "why": "-ant thành -amment: suffisamment."
+    }
+   },
+   "explain": "**suffisamment**."
+  },
+  {
+   "id": "a2.ex.adverbesment.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adverbesment",
+   "prompt_vi": "Tạo trạng từ từ « récent ».",
+   "answers": [
+    "récemment"
+   ],
+   "explain": "-ent → **récemment**."
+  },
+  {
+   "id": "a2.ex.adverbesment.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adverbesment",
+   "prompt_vi": "Tạo trạng từ từ « sérieux ».",
+   "answers": [
+    "sérieusement"
+   ],
+   "explain": "Giống cái *sérieuse* + ment."
+  },
+  {
+   "id": "a2.ex.adverbesment.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adverbesment",
+   "prompt_vi": "Tạo trạng từ từ « doux ».",
+   "answers": [
+    "doucement"
+   ],
+   "explain": "Giống cái *douce* + ment → **doucement**."
+  },
+  {
+   "id": "a2.ex.adverbesment.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adverbesment",
+   "prompt_vi": "Tạo trạng từ từ « fréquent ».",
+   "answers": [
+    "fréquemment"
+   ],
+   "explain": "**fréquemment**."
+  },
+  {
+   "id": "a2.ex.adverbesment.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adverbesment",
+   "prompt_vi": "Tạo trạng từ từ « quotidien ».",
+   "answers": [
+    "quotidiennement"
+   ],
+   "explain": "Giống cái *quotidienne* + ment."
+  },
+  {
+   "id": "a2.ex.adverbesment.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adverbesment",
+   "prompt_vi": "Viết lại bằng trạng từ: Je conduis de manière lente.",
+   "answers": [
+    "Je conduis lentement."
+   ],
+   "explain": "Ngoại lệ: *lent →* **lentement**."
+  },
+  {
+   "id": "a2.ex.adverbesment.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.adverbesment",
+   "prompt_vi": "Dịch: Anh ấy nói tiếng Anh thạo.",
+   "answers": [
+    "Il parle couramment anglais.",
+    "Il parle anglais couramment."
+   ],
+   "explain": "*courant →* **couramment**."
+  },
+  {
+   "id": "a2.ex.neque.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.neque",
+   "demo": true,
+   "prompt_vi": "Viết lại bằng ne… que: Je travaille seulement quatre jours.",
+   "answers": [
+    "Je ne travaille que quatre jours.",
+    "Je ne travaille que quatre jours par semaine."
+   ],
+   "explain": "**ne** trước động từ, **que** trước *quatre jours*."
+  },
+  {
+   "id": "a2.ex.neque.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.neque",
+   "demo": true,
+   "prompt_vi": "Viết lại bằng ne… que: Nous avons seulement une semaine de congés.",
+   "answers": [
+    "Nous n'avons qu'une semaine de congés."
+   ],
+   "explain": "*que + une* → **qu'une**; mạo từ *une* giữ nguyên."
+  },
+  {
+   "id": "a2.ex.neque.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.neque",
+   "prompt_vi": "Viết lại: Je les vois seulement le soir.",
+   "answers": [
+    "Je ne les vois que le soir."
+   ],
+   "explain": "*Je ne les vois* **que le soir**."
+  },
+  {
+   "id": "a2.ex.neque.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.neque",
+   "prompt_vi": "Viết lại: Elle gagne seulement 900 euros.",
+   "answers": [
+    "Elle ne gagne que 900 euros."
+   ],
+   "explain": "**ne gagne que**."
+  },
+  {
+   "id": "a2.ex.neque.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.neque",
+   "prompt_vi": "Viết lại: Nous sommes seulement huit dans l'entreprise.",
+   "answers": [
+    "Nous ne sommes que huit dans l'entreprise."
+   ],
+   "explain": "**ne sommes que huit**."
+  },
+  {
+   "id": "a2.ex.neque.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.neque",
+   "prompt_vi": "Viết lại: Il commence seulement à dix heures.",
+   "answers": [
+    "Il ne commence qu'à dix heures.",
+    "Il ne commence à travailler qu'à dix heures."
+   ],
+   "explain": "*que + à* → **qu'à**."
+  },
+  {
+   "id": "a2.ex.neque.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.neque",
+   "prompt_vi": "Viết lại: J'ai vu seulement deux films.",
+   "answers": [
+    "Je n'ai vu que deux films."
+   ],
+   "explain": "Passé composé: **n'ai vu que**."
+  },
+  {
+   "id": "a2.ex.neque.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.neque",
+   "prompt_vi": "Chọn câu đúng: « Il n'a que de amis » hay « Il n'a que des amis »?",
+   "answers": [
+    "Il n'a que des amis."
+   ],
+   "explain": "Không phải phủ định nên **des** giữ nguyên."
+  },
+  {
+   "id": "a2.ex.neque.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.neque",
+   "prompt_vi": "Câu « Je ne bois que de l'eau » nghĩa là gì? (tôi chỉ uống nước / tôi không uống nước)",
+   "answers": [
+    "tôi chỉ uống nước",
+    "chỉ uống nước"
+   ],
+   "explain": "ne… que = **chỉ**, không phải phủ định."
+  },
+  {
+   "id": "a2.ex.neque.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.neque",
+   "prompt_vi": "Dịch: Giờ tôi chỉ còn làm việc buổi sáng.",
+   "answers": [
+    "Je ne travaille plus que le matin.",
+    "Maintenant, je ne travaille plus que le matin."
+   ],
+   "explain": "**ne… plus que** = giờ chỉ còn."
+  },
+  {
+   "id": "a2.ex.l18.b1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.18",
+   "set": "b1",
+   "demo": true,
+   "prompt_vi": "« Les femmes ne s'intéressent plus qu'à leur voiture » nghĩa là a, b hay c? (a không quan tâm / b giờ chỉ quan tâm xe / c quan tâm bản thân hơn)",
+   "answers": [
+    "b"
+   ],
+   "explain": "Đáp án của sách: **b**."
+  },
+  {
+   "id": "a2.ex.l18.b1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.18",
+   "set": "b1",
+   "prompt_vi": "Quảng cáo này giới thiệu sản phẩm gì? (une voiture / une machine à laver)",
+   "answers": [
+    "une voiture"
+   ],
+   "explain": "Xe KIAT Merida."
+  },
+  {
+   "id": "a2.ex.l18.b2.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.18",
+   "set": "b2",
+   "demo": true,
+   "prompt_vi": "« Le travail à temps partiel a augmenté dans tous les pays du monde. » (vrai / faux / pas dit)",
+   "answers": [
+    "pas dit"
+   ],
+   "explain": "Không nói đến: phóng sự chỉ nói về châu Âu."
+  },
+  {
+   "id": "a2.ex.l18.b2.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.18",
+   "set": "b2",
+   "prompt_vi": "« C'est en Europe du Nord que cela a le plus de succès. »",
+   "answers": [
+    "vrai"
+   ],
+   "explain": "Đúng: Hà Lan, Anh, Thụy Điển."
+  },
+  {
+   "id": "a2.ex.l18.b2.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.18",
+   "set": "b2",
+   "prompt_vi": "« Thomas et Alicia travaillent tous les deux à mi-temps. »",
+   "answers": [
+    "faux"
+   ],
+   "explain": "Sai: chỉ Thomas làm nửa thời gian, Alicia lương cao hơn."
+  },
+  {
+   "id": "a2.ex.l18.b2.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.18",
+   "set": "b2",
+   "prompt_vi": "« Quand Louise est née, Thomas a arrêté de travailler pendant deux ans. »",
+   "answers": [
+    "vrai"
+   ],
+   "explain": "Đúng: *j'ai pris un congé de deux ans*."
+  },
+  {
+   "id": "a2.ex.l18.b2.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.18",
+   "set": "b2",
+   "prompt_vi": "« Ses amis ne comprennent pas sa décision. »",
+   "answers": [
+    "faux"
+   ],
+   "explain": "Sai: *en général, les réactions sont bonnes*."
+  },
+  {
+   "id": "a2.ex.l18.b4.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.18",
+   "set": "b4",
+   "demo": true,
+   "prompt_vi": "Tìm câu hỏi với ne… que cho câu trả lời: « Non, je travaille aussi l'après-midi. »",
+   "answers": [
+    "Vous ne travaillez que le matin ?",
+    "Tu ne travailles que le matin ?"
+   ],
+   "explain": "Ví dụ của sách."
+  },
+  {
+   "id": "a2.ex.l18.b4.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.18",
+   "set": "b4",
+   "prompt_vi": "Câu trả lời: « Oui, je les vois seulement le soir, après le travail. » Câu hỏi?",
+   "answers": [
+    "Vous ne les voyez que le soir ?",
+    "Tu ne les vois que le soir ?"
+   ],
+   "explain": "**ne les voyez que le soir**."
+  },
+  {
+   "id": "a2.ex.l18.b4.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.18",
+   "set": "b4",
+   "prompt_vi": "Câu trả lời: « Eh oui ! Nous avons seulement une semaine de congés cet été. » Câu hỏi?",
+   "answers": [
+    "Vous n'avez qu'une semaine de congés ?",
+    "Vous n'avez qu'une semaine de vacances ?",
+    "Vous n'avez qu'une semaine de congés cet été ?"
+   ],
+   "explain": "**n'avez qu'une semaine**."
+  },
+  {
+   "id": "a2.ex.l18.b4.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.18",
+   "set": "b4",
+   "prompt_vi": "Câu trả lời: « Oui, c'est ça, on est huit dans l'entreprise. C'est tout. » Câu hỏi?",
+   "answers": [
+    "Vous n'êtes que huit dans l'entreprise ?",
+    "Vous n'êtes que huit employés dans l'entreprise ?"
+   ],
+   "explain": "**n'êtes que huit**."
+  },
+  {
+   "id": "a2.ex.l18.p1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.18",
+   "set": "p1",
+   "demo": true,
+   "prompt_vi": "Câu nghe: « Il faut que je rentre. » Phản ứng ngạc nhiên bằng câu nào?",
+   "answers": [
+    "Tu veux partir tout de suite, vraiment ?!",
+    "Tu veux partir tout de suite, vraiment ?",
+    "Tu veux partir tout de suite vraiment"
+   ],
+   "explain": "Ghép 1 của sách giáo viên."
+  },
+  {
+   "id": "a2.ex.l18.p1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.18",
+   "set": "p1",
+   "prompt_vi": "« Je vais me marier ! » Phản ứng ngạc nhiên với trạng từ -ment?",
+   "answers": [
+    "Tu parles sérieusement ?!",
+    "Tu parles sérieusement ?",
+    "Tu parles sérieusement"
+   ],
+   "explain": "**sérieusement**."
+  },
+  {
+   "id": "a2.ex.l18.p1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.18",
+   "set": "p1",
+   "prompt_vi": "« Il a perdu son travail. » Phản ứng ngạc nhiên với trạng từ -ment?",
+   "answers": [
+    "Il a été licencié récemment ?!",
+    "Il a été licencié récemment ?",
+    "Il a été licencié récemment"
+   ],
+   "explain": "**récemment**."
+  },
+  {
+   "id": "a2.ex.l18.p1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.18",
+   "set": "p1",
+   "prompt_vi": "Trong câu cảm thán ngạc nhiên, giọng ở âm tiết cuối thế nào? (monte / descend)",
+   "answers": [
+    "monte"
+   ],
+   "explain": "Giọng **lên** cao, còn cao hơn câu hỏi."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.mitemps",
+   "fr": "mi-temps",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "nửa thời gian",
+   "example": {
+    "fr": "Il travaille à mi-temps.",
+    "vi": "Anh ấy làm nửa thời gian."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L18"
+  },
+  {
+   "id": "a2.vocab.tempspartiel",
+   "fr": "temps partiel",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "bán thời gian",
+   "example": {
+    "fr": "travailler à temps partiel",
+    "vi": "làm bán thời gian"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L18"
+  },
+  {
+   "id": "a2.vocab.nourrice",
+   "fr": "nourrice",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "người giữ trẻ",
+   "example": {
+    "fr": "payer une nourrice",
+    "vi": "trả tiền người giữ trẻ"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L18"
+  },
+  {
+   "id": "a2.vocab.conge",
+   "fr": "congé",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "kỳ nghỉ phép",
+   "example": {
+    "fr": "un congé de deux ans",
+    "vi": "nghỉ phép hai năm"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L18"
+  },
+  {
+   "id": "a2.vocab.travailleur",
+   "fr": "travailleur",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "người lao động",
+   "example": {
+    "fr": "les travailleurs à temps partiel",
+    "vi": "người lao động bán thời gian"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L18"
+  },
+  {
+   "id": "a2.vocab.reaction",
+   "fr": "réaction",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "phản ứng",
+   "example": {
+    "fr": "Les réactions sont bonnes.",
+    "vi": "Các phản ứng đều tốt."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L18"
+  },
+  {
+   "id": "a2.vocab.concretement",
+   "fr": "concrètement",
+   "pos": "adv",
+   "vi": "cụ thể là",
+   "example": {
+    "fr": "Comment ça s'est passé concrètement ?",
+    "vi": "Cụ thể thì diễn ra thế nào?"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L18"
+  },
+  {
+   "id": "a2.vocab.facilement",
+   "fr": "facilement",
+   "pos": "adv",
+   "vi": "dễ dàng",
+   "example": {
+    "fr": "Je peux facilement travailler à mi-temps.",
+    "vi": "Tôi dễ dàng làm nửa thời gian."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L18"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.reagir",
+   "inf": "réagir",
+   "vi": "phản ứng",
+   "examples": {
+    "present": {
+     "fr": "Les gens réagissent différemment.",
+     "vi": "Mọi người phản ứng khác nhau."
+    },
+    "futur_proche": {
+     "fr": "Comment va-t-il réagir ?",
+     "vi": "Anh ấy sẽ phản ứng thế nào?"
+    },
+    "passe_compose": {
+     "fr": "Elle a bien réagi.",
+     "vi": "Cô ấy phản ứng tốt."
+    },
+    "imparfait": {
+     "fr": "Il réagissait toujours très vite.",
+     "vi": "Anh ấy luôn phản ứng rất nhanh."
+    },
+    "futur_simple": {
+     "fr": "Nous réagirons ensemble.",
+     "vi": "Chúng ta sẽ cùng phản ứng."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "réagis",
+     "tu": "réagis",
+     "il": "réagit",
+     "nous": "réagissons",
+     "vous": "réagissez",
+     "ils": "réagissent"
+    },
+    "passe_compose": {
+     "je": "ai réagi",
+     "tu": "as réagi",
+     "il": "a réagi",
+     "nous": "avons réagi",
+     "vous": "avez réagi",
+     "ils": "ont réagi"
+    },
+    "imparfait": {
+     "je": "réagissais",
+     "tu": "réagissais",
+     "il": "réagissait",
+     "nous": "réagissions",
+     "vous": "réagissiez",
+     "ils": "réagissaient"
+    },
+    "futur_simple": {
+     "je": "réagirai",
+     "tu": "réagiras",
+     "il": "réagira",
+     "nous": "réagirons",
+     "vous": "réagirez",
+     "ils": "réagiront"
+    },
+    "futur_proche": {
+     "je": "vais réagir",
+     "tu": "vas réagir",
+     "il": "va réagir",
+     "nous": "allons réagir",
+     "vous": "allez réagir",
+     "ils": "vont réagir"
+    }
+   },
+   "pp": "réagi",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.reprendre",
+   "inf": "reprendre",
+   "vi": "làm lại, lấy lại",
+   "examples": {
+    "present": {
+     "fr": "Je reprends le travail lundi.",
+     "vi": "Thứ Hai tôi đi làm lại."
+    },
+    "futur_proche": {
+     "fr": "Elle va reprendre ses études.",
+     "vi": "Cô ấy sẽ học lại."
+    },
+    "passe_compose": {
+     "fr": "Ma femme a repris son travail.",
+     "vi": "Vợ tôi đã đi làm lại."
+    },
+    "imparfait": {
+     "fr": "Il reprenait toujours du dessert.",
+     "vi": "Anh ấy luôn ăn thêm tráng miệng."
+    },
+    "futur_simple": {
+     "fr": "Nous reprendrons demain.",
+     "vi": "Mai chúng ta làm tiếp."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "reprends",
+     "tu": "reprends",
+     "il": "reprend",
+     "nous": "reprenons",
+     "vous": "reprenez",
+     "ils": "reprennent"
+    },
+    "passe_compose": {
+     "je": "ai repris",
+     "tu": "as repris",
+     "il": "a repris",
+     "nous": "avons repris",
+     "vous": "avez repris",
+     "ils": "ont repris"
+    },
+    "imparfait": {
+     "je": "reprenais",
+     "tu": "reprenais",
+     "il": "reprenait",
+     "nous": "reprenions",
+     "vous": "repreniez",
+     "ils": "reprenaient"
+    },
+    "futur_simple": {
+     "je": "reprendrai",
+     "tu": "reprendras",
+     "il": "reprendra",
+     "nous": "reprendrons",
+     "vous": "reprendrez",
+     "ils": "reprendront"
+    },
+    "futur_proche": {
+     "je": "vais reprendre",
+     "tu": "vas reprendre",
+     "il": "va reprendre",
+     "nous": "allons reprendre",
+     "vous": "allez reprendre",
+     "ils": "vont reprendre"
+    }
+   },
+   "pp": "repris",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.soccuper",
+   "inf": "s'occuper",
+   "vi": "chăm sóc, lo cho (s'occuper de)",
+   "examples": {
+    "present": {
+     "fr": "Je m'occupe des enfants.",
+     "vi": "Tôi chăm bọn trẻ."
+    },
+    "futur_proche": {
+     "fr": "Il va s'occuper de tout.",
+     "vi": "Anh ấy sẽ lo hết."
+    },
+    "passe_compose": {
+     "fr": "Il s'est occupé de la petite pendant deux ans.",
+     "vi": "Anh ấy chăm bé út suốt hai năm."
+    },
+    "imparfait": {
+     "fr": "Ma grand-mère s'occupait de moi.",
+     "vi": "Bà tôi từng chăm tôi."
+    },
+    "futur_simple": {
+     "fr": "Je m'occuperai des billets.",
+     "vi": "Tôi sẽ lo vé."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "m'occupe",
+     "tu": "t'occupes",
+     "il": "s'occupe",
+     "nous": "nous occupons",
+     "vous": "vous occupez",
+     "ils": "s'occupent"
+    },
+    "passe_compose": {
+     "je": "me suis occupé",
+     "tu": "t'es occupé",
+     "il": "s'est occupé",
+     "nous": "nous sommes occupés",
+     "vous": "vous êtes occupés",
+     "ils": "se sont occupés"
+    },
+    "imparfait": {
+     "je": "m'occupais",
+     "tu": "t'occupais",
+     "il": "s'occupait",
+     "nous": "nous occupions",
+     "vous": "vous occupiez",
+     "ils": "s'occupaient"
+    },
+    "futur_simple": {
+     "je": "m'occuperai",
+     "tu": "t'occuperas",
+     "il": "s'occupera",
+     "nous": "nous occuperons",
+     "vous": "vous occuperez",
+     "ils": "s'occuperont"
+    },
+    "futur_proche": {
+     "je": "vais m'occuper",
+     "tu": "vas t'occuper",
+     "il": "va s'occuper",
+     "nous": "allons nous occuper",
+     "vous": "allez vous occuper",
+     "ils": "vont s'occuper"
+    }
+   },
+   "pp": "occupé",
+   "aux": "etre",
+   "reflexive": true,
+   "sort": "occuper"
+  },
+  {
+   "id": "a2.verb.expliquer",
+   "inf": "expliquer",
+   "vi": "giải thích",
+   "examples": {
+    "present": {
+     "fr": "Il nous explique pourquoi.",
+     "vi": "Anh ấy giải thích cho chúng tôi lý do."
+    },
+    "futur_proche": {
+     "fr": "Je vais t'expliquer.",
+     "vi": "Mình sẽ giải thích cho bạn."
+    },
+    "passe_compose": {
+     "fr": "Le professeur a bien expliqué.",
+     "vi": "Thầy giáo giải thích rõ."
+    },
+    "imparfait": {
+     "fr": "Elle expliquait toujours avec patience.",
+     "vi": "Cô ấy luôn giải thích kiên nhẫn."
+    },
+    "futur_simple": {
+     "fr": "Nous vous expliquerons demain.",
+     "vi": "Mai chúng tôi sẽ giải thích cho bạn."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "explique",
+     "tu": "expliques",
+     "il": "explique",
+     "nous": "expliquons",
+     "vous": "expliquez",
+     "ils": "expliquent"
+    },
+    "passe_compose": {
+     "je": "ai expliqué",
+     "tu": "as expliqué",
+     "il": "a expliqué",
+     "nous": "avons expliqué",
+     "vous": "avez expliqué",
+     "ils": "ont expliqué"
+    },
+    "imparfait": {
+     "je": "expliquais",
+     "tu": "expliquais",
+     "il": "expliquait",
+     "nous": "expliquions",
+     "vous": "expliquiez",
+     "ils": "expliquaient"
+    },
+    "futur_simple": {
+     "je": "expliquerai",
+     "tu": "expliqueras",
+     "il": "expliquera",
+     "nous": "expliquerons",
+     "vous": "expliquerez",
+     "ils": "expliqueront"
+    },
+    "futur_proche": {
+     "je": "vais expliquer",
+     "tu": "vas expliquer",
+     "il": "va expliquer",
+     "nous": "allons expliquer",
+     "vous": "allez expliquer",
+     "ils": "vont expliquer"
+    }
+   },
+   "pp": "expliqué",
+   "aux": "avoir"
+  }
+ ]
+}

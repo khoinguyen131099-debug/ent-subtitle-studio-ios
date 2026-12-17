@@ -1,0 +1,1193 @@
+{
+ "lesson": {
+  "id": "a2.lesson.17",
+  "tag": "Leçon 17 (Taxi 2!)",
+  "title_vi": "Leçon 17 (Taxi 2!): Thất nghiệp",
+  "title_fr": "Leçon 17 : Au chômage",
+  "minutes": 75,
+  "summary": "Mở đầu **Unité 5, Allez ! Au travail !** Ba người từng thất nghiệp kể lại: Lucinda, Max và Elsa. Học **các thì khi kể chuyện**: **présent** cho hiện tại, **passé composé** cho sự việc đã xong, **imparfait** cho hoàn cảnh, thói quen. Đóng vai **phỏng vấn xin việc** và tập nghe phân biệt *je passe / j'ai passé / je passais*.",
+  "goals": [
+   "Hiểu tiêu đề báo về việc làm",
+   "Hiểu lời kể của ba người tìm lại được việc",
+   "Dùng đúng **présent, passé composé, imparfait** trong một câu chuyện",
+   "Kể về học vấn, thực tập, kinh nghiệm trong buổi phỏng vấn",
+   "Nghe ra [ə], [e], [ɛ] để phân biệt ba thì"
+  ],
+  "steps": [
+   {
+    "id": "s1",
+    "title": "Revue de presse",
+    "say": [
+     "**Bài 1**: nối tiêu đề với đoạn trích. Đáp án của sách: **1c, 2b, 3a**.",
+     "Từ về công việc, đáp án của sách: **1c** la population active, un poste de directeur, une grande entreprise; **2b** un stage, une entreprise; **3a** le chômage, des chômeurs, un travail."
+    ],
+    "lines": [
+     {
+      "who": "Tiêu đề 1",
+      "fr": "Pas tous égaux devant le travail",
+      "vi": "Không phải ai cũng bình đẳng trong công việc"
+     },
+     {
+      "who": "Đoạn c",
+      "fr": "En France, les femmes représentent presque la moitié de la population active. Mais elles sont encore très peu à avoir un poste de directeur dans une grande entreprise.",
+      "vi": "Ở Pháp, phụ nữ chiếm gần một nửa lực lượng lao động. Nhưng rất ít người giữ chức giám đốc trong một công ty lớn."
+     },
+     {
+      "who": "Tiêu đề 2",
+      "fr": "Comment trouver un stage ?",
+      "vi": "Làm sao tìm được chỗ thực tập?"
+     },
+     {
+      "who": "Đoạn b",
+      "fr": "Chaque année, les étudiants cherchent une entreprise qui pourrait les accueillir en stage quelques semaines. Un conseil : penser aux petites entreprises.",
+      "vi": "Mỗi năm sinh viên tìm một công ty có thể nhận họ thực tập vài tuần. Một lời khuyên: hãy nghĩ đến các công ty nhỏ."
+     },
+     {
+      "who": "Tiêu đề 3",
+      "fr": "Chômage : leurs petits trucs pour s'en sortir",
+      "vi": "Thất nghiệp: mẹo nhỏ của họ để vượt qua"
+     },
+     {
+      "who": "Đoạn a",
+      "fr": "Trois anciens chômeurs racontent leur histoire et donnent des conseils pour retrouver un travail.",
+      "vi": "Ba người từng thất nghiệp kể chuyện của mình và cho lời khuyên để tìm lại việc làm."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.17",
+     "set": "b1"
+    }
+   },
+   {
+    "id": "s2",
+    "title": "Từ vựng: việc làm",
+    "say": [
+     "Từ mới theo sách giáo viên: **actif, active** (đang làm việc), **le chômeur** (người thất nghiệp), **créer** (lập), **le CV**, **égal** (bình đẳng), **les études** (việc học), **heureux**, **la lettre de candidature** (thư xin việc), **licencier** (sa thải), **le métier** (nghề), **passionnant** (say mê), **représenter** (chiếm, đại diện), **retrouver** (tìm lại), **le salaire** (lương), **le stage** (thực tập). **ANPE** là cơ quan việc làm quốc gia của Pháp thời đó (nay là France Travail)."
+    ],
+    "words": [
+     {
+      "fr": "le chômage",
+      "vi": "tình trạng thất nghiệp",
+      "note": "être au chômage"
+     },
+     {
+      "fr": "un chômeur, une chômeuse",
+      "vi": "người thất nghiệp"
+     },
+     {
+      "fr": "licencier",
+      "vi": "sa thải",
+      "note": "Ils m'ont licenciée."
+     },
+     {
+      "fr": "perdre son travail",
+      "vi": "mất việc"
+     },
+     {
+      "fr": "retrouver un travail",
+      "vi": "tìm lại việc làm"
+     },
+     {
+      "fr": "un métier",
+      "vi": "nghề"
+     },
+     {
+      "fr": "passionnant(e)",
+      "vi": "thú vị, say mê"
+     },
+     {
+      "fr": "un poste",
+      "vi": "vị trí, chức vụ"
+     },
+     {
+      "fr": "le salaire",
+      "vi": "lương"
+     },
+     {
+      "fr": "un stage",
+      "vi": "khóa thực tập, khóa đào tạo"
+     },
+     {
+      "fr": "un, une stagiaire",
+      "vi": "thực tập sinh"
+     },
+     {
+      "fr": "faire des études",
+      "vi": "đi học (đại học)"
+     },
+     {
+      "fr": "un diplôme",
+      "vi": "bằng cấp"
+     },
+     {
+      "fr": "une lettre de candidature",
+      "vi": "thư xin việc"
+     },
+     {
+      "fr": "le CV (curriculum vitae)",
+      "vi": "sơ yếu lý lịch"
+     },
+     {
+      "fr": "créer son entreprise",
+      "vi": "lập công ty riêng"
+     },
+     {
+      "fr": "la population active",
+      "vi": "lực lượng lao động"
+     },
+     {
+      "fr": "égal(e), égaux",
+      "vi": "bình đẳng"
+     }
+    ]
+   },
+   {
+    "id": "au1",
+    "title": "Nghe: Changement de vie professionnelle",
+    "say": [
+     "**Bài 2.1**: bản ghi hợp với **tiêu đề 3** (Chômage : leurs petits trucs pour s'en sortir).",
+     "**Bài 2.2a**, đáp án của sách. **Trước kia**: Lucinda làm dọn dẹp; Max làm ở gara; Elsa là giám đốc kinh doanh ở một công ty lớn. **Khó khăn**: Lucinda thất nghiệp một năm; Max mất việc sáu tháng trước; Elsa thất nghiệp tám tháng. **Giải pháp**: Lucinda học khóa bán hàng rồi được việc ở tiệm bánh; Max tìm lại đúng nghề với lương cao hơn; Elsa lập công ty riêng.",
+     "**Bài 2.2b**: tình huống **trước** khi đổi việc ở **imparfait**; điều gây ra thay đổi và chuyện xảy ra sau đó ở **passé composé**."
+    ],
+    "audios": [
+     {
+      "label": "Trois témoignages",
+      "audio": "a2/l17/c1-44.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Lucinda",
+      "fr": "Alors mon ancienne entreprise m'a licenciée il y a un an et demi. C'était pas un métier passionnant, hein : je faisais des ménages. Mais bon… c'était mon travail.",
+      "vi": "Công ty cũ sa thải tôi cách đây một năm rưỡi. Nghề đó chẳng thú vị gì: tôi làm dọn dẹp. Nhưng mà… đó là công việc của tôi."
+     },
+     {
+      "who": "Lucinda",
+      "fr": "Je suis restée un an au chômage. J'ai pas fait d'études, j'ai pas de diplôme, alors c'était pas facile de retrouver quelque chose.",
+      "vi": "Tôi thất nghiệp một năm. Tôi không đi học, không có bằng cấp, nên chẳng dễ tìm lại việc."
+     },
+     {
+      "who": "Lucinda",
+      "fr": "Alors, j'ai suivi un stage de vendeuse et puis… on m'a parlé d'un travail dans une boulangerie à côté de chez moi. J'y suis allée… et ça a marché…",
+      "vi": "Thế là tôi học một khóa bán hàng rồi… có người kể cho tôi về một việc ở tiệm bánh gần nhà. Tôi đến đó… và được nhận."
+     },
+     {
+      "who": "Max",
+      "fr": "Alors moi… je travaillais dans un garage comme mécanicien et, euh… j'ai perdu mon travail il y a six mois.",
+      "vi": "Còn tôi… tôi làm thợ máy ở một gara và… tôi mất việc cách đây sáu tháng."
+     },
+     {
+      "who": "Max",
+      "fr": "Mais j'ai eu de la chance parce que j'ai retrouvé le même travail avec un salaire plus important. Ce travail, je l'ai trouvé sur Internet… Ouais, ouais, sur Internet.",
+      "vi": "Nhưng tôi gặp may vì tìm lại được đúng việc đó với mức lương cao hơn. Việc này tôi tìm trên mạng… Ừ, trên mạng."
+     },
+     {
+      "who": "Elsa",
+      "fr": "J'avais un poste de directrice commerciale dans une grande entreprise qui a fermé. J'étais sûre de trouver très vite un autre travail mais je suis restée huit mois au chômage.",
+      "vi": "Tôi là giám đốc kinh doanh ở một công ty lớn, rồi công ty đóng cửa. Tôi chắc là sẽ tìm việc khác rất nhanh nhưng tôi thất nghiệp tám tháng."
+     },
+     {
+      "who": "Elsa",
+      "fr": "Vous savez, quand vous avez quarante-huit ans, on pense souvent que vous êtes trop vieille pour faire ce type de travail.",
+      "vi": "Anh biết đấy, khi bốn mươi tám tuổi, người ta hay nghĩ mình quá già để làm loại việc này."
+     },
+     {
+      "who": "Elsa",
+      "fr": "Alors j'ai envoyé des lettres de candidature et des CV dans… cinquante, soixante entreprises peut-être. Finalement, j'ai créé mon entreprise avec l'aide d'une association. Et je suis vraiment très heureuse parce que ça marche très très bien.",
+      "vi": "Thế là tôi gửi thư xin việc và CV cho… năm mươi, sáu mươi công ty. Cuối cùng tôi lập công ty riêng với sự giúp đỡ của một hội. Và tôi thật sự rất vui vì mọi việc đang rất suôn sẻ."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.17",
+     "set": "b2"
+    }
+   },
+   {
+    "id": "s3",
+    "title": "Ngữ pháp: các thì khi kể chuyện",
+    "say": [
+     "Một câu chuyện thường trộn ba thì: **imparfait** vẽ khung cảnh (*Je faisais des ménages*), **passé composé** đẩy câu chuyện đi tới (*Ils m'ont licenciée*), **présent** kết lại ở hiện tại (*Je suis heureuse parce que ça marche*)."
+    ],
+    "grammar": "a2.grammar.tempsrecit"
+   },
+   {
+    "id": "s4",
+    "title": "Luyện tập: các thì khi kể chuyện",
+    "practice": {
+     "grammar": "a2.grammar.tempsrecit"
+    },
+    "say": [
+     "Hỏi mình: đây là **khung cảnh, thói quen** (imparfait) hay **một sự việc đã xong** (passé composé)?"
+    ]
+   },
+   {
+    "id": "s5",
+    "title": "Bài 3 và 4 của sách",
+    "say": [
+     "**Bài 3**: viết tiếp chuyện gì đã thay đổi. Mỗi câu mở đầu ở imparfait (tình huống hay thói quen), bạn thêm một câu ở passé composé. Gợi ý của sách giáo viên ở dưới.",
+     "**Bài 4, Témoignage**: đáp án của sách: **voulais, étaient, pensent, est, ai passé, suis allé, ai décidé, m'ennuyais, était, a commencé**."
+    ],
+    "lines": [
+     {
+      "who": "Câu 1",
+      "fr": "Il détestait son travail alors un jour il a quitté son entreprise et a changé de travail.",
+      "vi": "Anh ấy ghét công việc, rồi một ngày anh nghỉ ở công ty và đổi việc."
+     },
+     {
+      "who": "Câu 2",
+      "fr": "Je passais chaque jour à l'ANPE mais il n'y avait pas d'annonce pour moi et puis un jour j'ai cherché du travail sur Internet et j'en ai trouvé un.",
+      "vi": "Ngày nào tôi cũng qua ANPE mà không có tin nào hợp với tôi, rồi một ngày tôi tìm việc trên mạng và tìm được."
+     },
+     {
+      "who": "Câu 3",
+      "fr": "Son entreprise avait des problèmes financiers, alors un jour elle a dû chercher un autre travail.",
+      "vi": "Công ty cô ấy gặp khó khăn tài chính, rồi một ngày cô phải tìm việc khác."
+     },
+     {
+      "who": "Câu 4",
+      "fr": "Ce n'était pas facile car je n'avais pas de diplôme, mais après deux ans de recherche j'ai suivi un stage pour devenir secrétaire et j'ai tout de suite trouvé du travail.",
+      "vi": "Không dễ vì tôi không có bằng, nhưng sau hai năm tìm kiếm tôi học một khóa thư ký và tìm được việc ngay."
+     },
+     {
+      "who": "Câu 5",
+      "fr": "Quand notre fille est née, on travaillait encore à Poitiers, mais l'année suivante on est partis vivre à Strasbourg.",
+      "vi": "Khi con gái chúng tôi ra đời, chúng tôi còn làm ở Poitiers, nhưng năm sau chúng tôi chuyển đến Strasbourg."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.17",
+     "set": "b4"
+    }
+   },
+   {
+    "id": "s6",
+    "title": "Nói: Entretien professionnel",
+    "say": [
+     "**Bài 5**: đọc tin tuyển dụng của ANPE và đóng vai phỏng vấn. Tin: vị trí **thư ký**, bằng **bac +2**, kinh nghiệm **tối thiểu hai năm**, **tiếng Anh bắt buộc**, thêm một ngoại ngữ nếu có, **35 giờ/tuần**, gửi thư xin việc và CV cho M21 Informatique ở Strasbourg.",
+     "Câu mẫu theo sách giáo viên ở dưới. Ứng viên dùng **passé composé** cho những việc đã làm (*j'ai fait trois stages*) và **imparfait** cho hoàn cảnh (*quand j'étais petite*)."
+    ],
+    "lines": [
+     {
+      "who": "Giám đốc",
+      "fr": "Quels sont vos diplômes ?",
+      "vi": "Anh chị có những bằng cấp gì?"
+     },
+     {
+      "who": "Ứng viên",
+      "fr": "J'ai un bac +2 en secrétariat.",
+      "vi": "Tôi có bằng bac +2 ngành thư ký."
+     },
+     {
+      "who": "Giám đốc",
+      "fr": "Pouvez-vous me parler des stages que vous avez faits ?",
+      "vi": "Anh chị nói về các khóa thực tập đã làm được không?"
+     },
+     {
+      "who": "Ứng viên",
+      "fr": "Après mes études, j'ai fait trois stages en entreprise. J'ai d'abord été stagiaire dans une petite entreprise pendant un mois, puis assistante de la secrétaire de direction pendant trois mois. Ensuite, j'ai fait un stage de six mois chez Hachette Livre.",
+      "vi": "Sau khi học xong, tôi thực tập ở ba công ty. Đầu tiên tôi thực tập một tháng ở một công ty nhỏ, rồi làm trợ lý cho thư ký giám đốc ba tháng. Sau đó tôi thực tập sáu tháng ở Hachette Livre."
+     },
+     {
+      "who": "Giám đốc",
+      "fr": "Est-ce que vous parlez anglais et allemand couramment ?",
+      "vi": "Anh chị có nói thạo tiếng Anh và tiếng Đức không?"
+     },
+     {
+      "who": "Ứng viên",
+      "fr": "J'ai habité six ans en Angleterre avec mes parents quand j'étais petite et j'ai un bon niveau d'allemand.",
+      "vi": "Hồi nhỏ tôi sống sáu năm ở Anh với bố mẹ, và tiếng Đức của tôi khá tốt."
+     },
+     {
+      "who": "Giám đốc",
+      "fr": "Nous cherchons quelqu'un pour travailler 35 heures par semaine : est-ce que vous recherchez un travail à temps plein ?",
+      "vi": "Chúng tôi tìm người làm 35 giờ mỗi tuần: anh chị có tìm việc toàn thời gian không?"
+     }
+    ],
+    "checklist": [
+     "Mình kể được học vấn và kinh nghiệm của mình",
+     "Mình dùng đúng passé composé và imparfait khi kể"
+    ]
+   },
+   {
+    "id": "au2",
+    "title": "Nghe: J'ai été ou j'étais ?",
+    "say": [
+     "**Bài 1**: nghe và chọn câu. Đáp án của sách: **1b** J'ai passé du temps; **2a** Ça se passe comme ça; **3b** Il s'est répété sans arrêt; **4c** Je t'appelais tous les jours; **5a** Je l'ai trouvé sur Internet.",
+     "Mẹo nghe: **présent** *je passe* [ə] câm; **passé composé** có trợ động từ và đuôi **[e]** (*j'ai passé*); **imparfait** đuôi **[ɛ]** (*je passais*). **Bài 2**: nghe và nhắc lại từng cặp câu."
+    ],
+    "audios": [
+     {
+      "label": "Phrases",
+      "audio": "a2/l17/c1-45.mp3"
+     },
+     {
+      "label": "Répétez",
+      "audio": "a2/l17/c1-46.mp3"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Cặp a",
+      "fr": "Je travaillais dans un garage. – J'ai travaillé dans un garage.",
+      "vi": "Tôi từng làm ở gara (khung cảnh). – Tôi đã làm ở gara (việc đã xong)."
+     },
+     {
+      "who": "Cặp b",
+      "fr": "C'était difficile. – Ça a été difficile.",
+      "vi": "Hồi đó khó khăn. – Đã là một giai đoạn khó khăn."
+     },
+     {
+      "who": "Cặp c",
+      "fr": "J'ai été directrice. – J'étais directrice.",
+      "vi": "Tôi đã làm giám đốc. – Hồi đó tôi là giám đốc."
+     },
+     {
+      "who": "Cặp d",
+      "fr": "Je finis mon stage. – J'ai fini mon stage.",
+      "vi": "Tôi đang kết thúc thực tập. – Tôi đã xong thực tập."
+     },
+     {
+      "who": "Cặp e",
+      "fr": "Je réussis à travailler. – J'ai réussi à travailler.",
+      "vi": "Tôi làm việc được. – Tôi đã làm việc được."
+     },
+     {
+      "who": "Cặp f",
+      "fr": "J'ai fait des ménages. – Je fais des ménages.",
+      "vi": "Tôi đã làm dọn dẹp. – Tôi làm dọn dẹp."
+     }
+    ],
+    "practice": {
+     "lesson": "a2.lesson.17",
+     "set": "p1"
+    }
+   },
+   {
+    "id": "s7",
+    "title": "Tổng kết",
+    "say": [
+     "Bạn đã học: từ về việc làm, **ba thì khi kể chuyện**, câu hỏi và câu trả lời khi phỏng vấn, nghe phân biệt ba thì.",
+     "Bấm **Bắt đầu tự luyện** ở trang tổng quan của bài để kiểm tra lại."
+    ],
+    "checklist": [
+     "Mình kể được câu chuyện của Lucinda, Max hoặc Elsa",
+     "Mình biết khi nào dùng imparfait, khi nào passé composé",
+     "Mình trả lời được Quels sont vos diplômes ?",
+     "Mình nghe ra je passe, j'ai passé, je passais"
+    ]
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "id": "a2.grammar.tempsrecit",
+   "title_vi": "Các thì khi kể chuyện",
+   "title_fr": "Les temps du récit : présent, passé composé, imparfait",
+   "practice": "verb",
+   "sections": [
+    {
+     "h": "1. Présent",
+     "p": [
+      "Hành động đang diễn ra lúc nói: *Ils* **racontent** *leur histoire et* **donnent** *des conseils.*",
+      "Tình hình hiện tại: *Je* **suis** *heureuse parce que ça* **marche**."
+     ]
+    },
+    {
+     "h": "2. Passé composé",
+     "p": [
+      "Hành động **đã xong ở một thời điểm rõ** trong quá khứ: *J'***ai perdu** *mon travail il y a six mois.*",
+      "Hành động **có giới hạn thời gian**, dù dài: *J'***ai travaillé** *vingt ans dans cette entreprise.* :warn: Có *vingt ans* vẫn là passé composé, vì khoảng thời gian đã khép lại."
+     ]
+    },
+    {
+     "h": "3. Imparfait",
+     "p": [
+      "**Tình huống** ở một lúc trong quá khứ: *Ce n'***était** *pas un métier passionnant.*",
+      "**Thói quen, trạng thái**: *Je* **passais** *chaque jour à l'ANPE mais c'***était** *toujours la même chose.*",
+      "**Hoàn cảnh** của một sự việc kể ở passé composé: *L'entreprise* **avait** *de gros problèmes économiques alors ils m'***ont licenciée**."
+     ]
+    },
+    {
+     "h": "4. Hai thì trong một câu",
+     "p": [
+      "Imparfait là **phông nền**, passé composé là **sự việc chen vào**: *Je* **travaillais** *dans un garage et j'***ai perdu** *mon travail.*",
+      ":idea: Từ báo hiệu passé composé: *un jour, soudain, tout à coup, il y a six mois, pendant deux ans*. Báo hiệu imparfait: *chaque jour, d'habitude, souvent, à cette époque, quand j'étais petit*."
+     ],
+     "table": {
+      "head": [
+       "Thì",
+       "Dùng để",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "imparfait",
+        "khung cảnh, thói quen, mô tả",
+        "Je faisais des ménages."
+       ],
+       [
+        "passé composé",
+        "sự việc đã xong, thay đổi",
+        "On m'a licenciée."
+       ],
+       [
+        "présent",
+        "kết quả bây giờ",
+        "Ça marche très bien."
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2.ex.tempsrecit.d1",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tempsrecit",
+   "demo": true,
+   "prompt_vi": "Chia: Je (travailler) dans un garage quand j'(perdre) mon travail.",
+   "answers": [
+    "Je travaillais dans un garage quand j'ai perdu mon travail.",
+    "travaillais, ai perdu"
+   ],
+   "explain": "Phông nền **travaillais** (imparfait), sự việc chen vào **ai perdu** (passé composé)."
+  },
+  {
+   "id": "a2.ex.tempsrecit.d2",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tempsrecit",
+   "demo": true,
+   "prompt_vi": "Chia: Chaque jour, je (passer) à l'ANPE.",
+   "answers": [
+    "Chaque jour, je passais à l'ANPE.",
+    "passais"
+   ],
+   "explain": "*chaque jour* = thói quen → imparfait **passais**."
+  },
+  {
+   "id": "a2.ex.tempsrecit.01",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tempsrecit",
+   "prompt_vi": "Chia: Il y a six mois, Max (perdre) son travail.",
+   "answers": [
+    "a perdu",
+    "Il y a six mois, Max a perdu son travail."
+   ],
+   "wrong": {
+    "perdait": {
+     "kind": "grammar",
+     "why": "il y a six mois chỉ một thời điểm rõ → passé composé: a perdu."
+    }
+   },
+   "explain": "Thời điểm rõ → **a perdu**."
+  },
+  {
+   "id": "a2.ex.tempsrecit.02",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tempsrecit",
+   "prompt_vi": "Chia: Ce n'(être) pas un métier passionnant.",
+   "answers": [
+    "était",
+    "Ce n'était pas un métier passionnant."
+   ],
+   "explain": "Mô tả tình huống → imparfait **était**."
+  },
+  {
+   "id": "a2.ex.tempsrecit.03",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tempsrecit",
+   "prompt_vi": "Chia: J'(travailler) vingt ans dans cette entreprise, puis je suis parti.",
+   "answers": [
+    "ai travaillé",
+    "J'ai travaillé vingt ans dans cette entreprise, puis je suis parti."
+   ],
+   "explain": "Khoảng thời gian đã khép lại (*vingt ans*) → **ai travaillé**."
+  },
+  {
+   "id": "a2.ex.tempsrecit.04",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tempsrecit",
+   "prompt_vi": "Chia: L'entreprise (avoir) des problèmes, alors ils m'(licencier).",
+   "answers": [
+    "avait, ont licenciée",
+    "L'entreprise avait des problèmes, alors ils m'ont licenciée.",
+    "avait, ont licencié"
+   ],
+   "explain": "Hoàn cảnh **avait**, sự việc **ont licenciée** (người nói là nữ nên licenciée có e)."
+  },
+  {
+   "id": "a2.ex.tempsrecit.05",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tempsrecit",
+   "prompt_vi": "Chia: Aujourd'hui, je (être) très heureuse.",
+   "answers": [
+    "suis",
+    "Aujourd'hui, je suis très heureuse."
+   ],
+   "explain": "Tình hình hiện tại → présent **suis**."
+  },
+  {
+   "id": "a2.ex.tempsrecit.06",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tempsrecit",
+   "prompt_vi": "Chia: Quand j'(être) petite, j'(habiter) en Angleterre.",
+   "answers": [
+    "étais, habitais",
+    "Quand j'étais petite, j'habitais en Angleterre."
+   ],
+   "explain": "Hoàn cảnh và trạng thái lúc nhỏ → hai imparfait."
+  },
+  {
+   "id": "a2.ex.tempsrecit.07",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tempsrecit",
+   "prompt_vi": "Chia: Un jour, Elsa (créer) son entreprise.",
+   "answers": [
+    "a créé",
+    "Un jour, Elsa a créé son entreprise."
+   ],
+   "explain": "*un jour* + sự việc → **a créé**."
+  },
+  {
+   "id": "a2.ex.tempsrecit.08",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tempsrecit",
+   "prompt_vi": "Dịch: Hồi đó tôi chán, rồi một ngày tôi bỏ học.",
+   "answers": [
+    "Je m'ennuyais, alors un jour j'ai arrêté mes études.",
+    "Je m'ennuyais et un jour j'ai arrêté mes études."
+   ],
+   "explain": "Trạng thái **m'ennuyais**, sự việc **ai arrêté**."
+  },
+  {
+   "id": "a2.ex.tempsrecit.09",
+   "topic": "verbs",
+   "grammar": "a2.grammar.tempsrecit",
+   "prompt_vi": "Chia: Elle (rester) huit mois au chômage.",
+   "answers": [
+    "est restée",
+    "Elle est restée huit mois au chômage."
+   ],
+   "explain": "Khoảng thời gian đã xong → passé composé với être: **est restée** (giống cái)."
+  },
+  {
+   "id": "a2.ex.l17.b1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.17",
+   "set": "b1",
+   "demo": true,
+   "prompt_vi": "Tiêu đề « Comment trouver un stage ? » đi với đoạn nào? (a, b, c)",
+   "answers": [
+    "b"
+   ],
+   "explain": "Đáp án 2b: sinh viên tìm công ty nhận thực tập."
+  },
+  {
+   "id": "a2.ex.l17.b1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.17",
+   "set": "b1",
+   "prompt_vi": "Tiêu đề « Pas tous égaux devant le travail » đi với đoạn nào?",
+   "answers": [
+    "c"
+   ],
+   "explain": "1c: phụ nữ ít giữ chức giám đốc."
+  },
+  {
+   "id": "a2.ex.l17.b1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.17",
+   "set": "b1",
+   "prompt_vi": "Tiêu đề « Chômage : leurs petits trucs pour s'en sortir » đi với đoạn nào?",
+   "answers": [
+    "a"
+   ],
+   "explain": "3a: ba người từng thất nghiệp."
+  },
+  {
+   "id": "a2.ex.l17.b2.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.17",
+   "set": "b2",
+   "demo": true,
+   "prompt_vi": "Trước kia Lucinda làm nghề gì? Trả lời bằng câu của cô ấy.",
+   "answers": [
+    "Je faisais des ménages.",
+    "Elle faisait des ménages."
+   ],
+   "explain": "*Je faisais des ménages* (imparfait: tình huống trước)."
+  },
+  {
+   "id": "a2.ex.l17.b2.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.17",
+   "set": "b2",
+   "prompt_vi": "Max mất việc khi nào? (il y a …)",
+   "answers": [
+    "il y a six mois",
+    "Il a perdu son travail il y a six mois."
+   ],
+   "explain": "*J'ai perdu mon travail il y a six mois.*"
+  },
+  {
+   "id": "a2.ex.l17.b2.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.17",
+   "set": "b2",
+   "prompt_vi": "Elsa thất nghiệp bao lâu?",
+   "answers": [
+    "huit mois",
+    "Elle est restée huit mois au chômage."
+   ],
+   "explain": "*Je suis restée huit mois au chômage.*"
+  },
+  {
+   "id": "a2.ex.l17.b2.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.17",
+   "set": "b2",
+   "prompt_vi": "Giải pháp của Elsa? (Elle a …)",
+   "answers": [
+    "Elle a créé son entreprise.",
+    "Elle a créé son entreprise avec l'aide d'une association."
+   ],
+   "explain": "*J'ai créé mon entreprise avec l'aide d'une association.*"
+  },
+  {
+   "id": "a2.ex.l17.b4.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.17",
+   "set": "b4",
+   "demo": true,
+   "prompt_vi": "Témoignage: À treize ans, je (vouloir) déjà être acteur.",
+   "answers": [
+    "voulais"
+   ],
+   "explain": "Đáp án của sách: **voulais** (trạng thái lúc đó)."
+  },
+  {
+   "id": "a2.ex.l17.b4.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.17",
+   "set": "b4",
+   "prompt_vi": "…mais mes parents n'(être) pas d'accord.",
+   "answers": [
+    "étaient"
+   ],
+   "explain": "**étaient**."
+  },
+  {
+   "id": "a2.ex.l17.b4.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.17",
+   "set": "b4",
+   "prompt_vi": "Aujourd'hui encore, ils (penser) qu'être acteur, ce n'(être) pas un métier très sérieux.",
+   "answers": [
+    "pensent, est",
+    "pensent est"
+   ],
+   "explain": "*Aujourd'hui* → présent: **pensent**, **est**."
+  },
+  {
+   "id": "a2.ex.l17.b4.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.17",
+   "set": "b4",
+   "prompt_vi": "Alors, je (passer) mon bac, je (aller) deux ans en fac d'anglais.",
+   "answers": [
+    "ai passé, suis allé",
+    "ai passé suis allé"
+   ],
+   "explain": "Chuỗi sự việc → **ai passé**, **suis allé**."
+  },
+  {
+   "id": "a2.ex.l17.b4.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.17",
+   "set": "b4",
+   "prompt_vi": "…et puis, un jour, je (décider) d'arrêter mes études. Je (s'ennuyer), c'(être) terrible !",
+   "answers": [
+    "ai décidé, m'ennuyais, était",
+    "ai décidé m'ennuyais était"
+   ],
+   "explain": "*un jour* → **ai décidé**; trạng thái → **m'ennuyais**, **était**."
+  },
+  {
+   "id": "a2.ex.l17.b4.05",
+   "topic": "verbs",
+   "lesson": "a2.lesson.17",
+   "set": "b4",
+   "prompt_vi": "Et c'est comme ça que tout (commencer).",
+   "answers": [
+    "a commencé"
+   ],
+   "explain": "**a commencé**."
+  },
+  {
+   "id": "a2.ex.l17.p1.d1",
+   "topic": "verbs",
+   "lesson": "a2.lesson.17",
+   "set": "p1",
+   "demo": true,
+   "prompt_vi": "Câu 1 nghe được: a Je passais / b J'ai passé / c Je passe du temps?",
+   "answers": [
+    "b"
+   ],
+   "explain": "Đáp án của sách: **1b** J'ai passé du temps."
+  },
+  {
+   "id": "a2.ex.l17.p1.01",
+   "topic": "verbs",
+   "lesson": "a2.lesson.17",
+   "set": "p1",
+   "prompt_vi": "Câu 2: a Ça se passe / b Ça s'est passé / c Ça se passait comme ça?",
+   "answers": [
+    "a"
+   ],
+   "explain": "**2a**: présent, [ə] câm ở cuối."
+  },
+  {
+   "id": "a2.ex.l17.p1.02",
+   "topic": "verbs",
+   "lesson": "a2.lesson.17",
+   "set": "p1",
+   "prompt_vi": "Câu 3: a Il se répète / b Il s'est répété / c Il se répétait sans arrêt?",
+   "answers": [
+    "b"
+   ],
+   "explain": "**3b**: passé composé, nghe có *s'est* và [e]."
+  },
+  {
+   "id": "a2.ex.l17.p1.03",
+   "topic": "verbs",
+   "lesson": "a2.lesson.17",
+   "set": "p1",
+   "prompt_vi": "Câu 4: a Je t'appelle / b Je t'ai appelé / c Je t'appelais tous les jours?",
+   "answers": [
+    "c"
+   ],
+   "explain": "**4c**: imparfait, đuôi [ɛ]."
+  },
+  {
+   "id": "a2.ex.l17.p1.04",
+   "topic": "verbs",
+   "lesson": "a2.lesson.17",
+   "set": "p1",
+   "prompt_vi": "Câu 5: a Je l'ai trouvé / b Je le trouvais / c Je le trouve sur Internet?",
+   "answers": [
+    "a"
+   ],
+   "explain": "**5a**: passé composé."
+  }
+ ],
+ "vocab": [
+  {
+   "id": "a2.vocab.chomage",
+   "fr": "chômage",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "tình trạng thất nghiệp",
+   "example": {
+    "fr": "Je suis restée un an au chômage.",
+    "vi": "Tôi thất nghiệp một năm."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L17"
+  },
+  {
+   "id": "a2.vocab.chomeur",
+   "fr": "chômeur",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "người thất nghiệp",
+   "example": {
+    "fr": "trois anciens chômeurs",
+    "vi": "ba người từng thất nghiệp"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L17"
+  },
+  {
+   "id": "a2.vocab.stage",
+   "fr": "stage",
+   "article": "un",
+   "gender": "m",
+   "pos": "n",
+   "vi": "khóa thực tập",
+   "example": {
+    "fr": "J'ai suivi un stage de vendeuse.",
+    "vi": "Tôi học một khóa bán hàng."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L17"
+  },
+  {
+   "id": "a2.vocab.salaire",
+   "fr": "salaire",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "lương",
+   "example": {
+    "fr": "un salaire plus important",
+    "vi": "mức lương cao hơn"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L17"
+  },
+  {
+   "id": "a2.vocab.lettrecandidature",
+   "fr": "lettre de candidature",
+   "article": "une",
+   "gender": "f",
+   "pos": "n",
+   "vi": "thư xin việc",
+   "example": {
+    "fr": "J'ai envoyé des lettres de candidature.",
+    "vi": "Tôi đã gửi thư xin việc."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L17"
+  },
+  {
+   "id": "a2.vocab.cv",
+   "fr": "CV",
+   "article": "le",
+   "gender": "m",
+   "pos": "n",
+   "vi": "sơ yếu lý lịch",
+   "example": {
+    "fr": "Envoyez votre CV.",
+    "vi": "Hãy gửi CV của bạn."
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L17"
+  },
+  {
+   "id": "a2.vocab.passionnant",
+   "fr": "passionnant",
+   "pos": "adj",
+   "vi": "say mê, rất thú vị",
+   "example": {
+    "fr": "un métier passionnant",
+    "vi": "một nghề rất thú vị"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L17"
+  },
+  {
+   "id": "a2.vocab.egal",
+   "fr": "égal",
+   "pos": "adj",
+   "vi": "bình đẳng, bằng nhau",
+   "example": {
+    "fr": "Pas tous égaux devant le travail",
+    "vi": "Không phải ai cũng bình đẳng trong công việc"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L17"
+  },
+  {
+   "id": "a2.vocab.actif",
+   "fr": "actif",
+   "pos": "adj",
+   "vi": "đang làm việc, năng động",
+   "example": {
+    "fr": "la population active",
+    "vi": "lực lượng lao động"
+   },
+   "level": "A2",
+   "module": "Taxi 2 · L17"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "a2.verb.licencier",
+   "inf": "licencier",
+   "vi": "sa thải",
+   "examples": {
+    "present": {
+     "fr": "L'entreprise licencie dix personnes.",
+     "vi": "Công ty sa thải mười người."
+    },
+    "futur_proche": {
+     "fr": "Ils vont licencier des employés.",
+     "vi": "Họ sắp sa thải nhân viên."
+    },
+    "passe_compose": {
+     "fr": "Mon entreprise m'a licenciée.",
+     "vi": "Công ty đã sa thải tôi."
+    },
+    "imparfait": {
+     "fr": "À cette époque, on licenciait beaucoup.",
+     "vi": "Thời đó người ta sa thải nhiều."
+    },
+    "futur_simple": {
+     "fr": "On ne licenciera personne.",
+     "vi": "Sẽ không sa thải ai."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "licencie",
+     "tu": "licencies",
+     "il": "licencie",
+     "nous": "licencions",
+     "vous": "licenciez",
+     "ils": "licencient"
+    },
+    "passe_compose": {
+     "je": "ai licencié",
+     "tu": "as licencié",
+     "il": "a licencié",
+     "nous": "avons licencié",
+     "vous": "avez licencié",
+     "ils": "ont licencié"
+    },
+    "imparfait": {
+     "je": "licenciais",
+     "tu": "licenciais",
+     "il": "licenciait",
+     "nous": "licenciions",
+     "vous": "licenciiez",
+     "ils": "licenciaient"
+    },
+    "futur_simple": {
+     "je": "licencierai",
+     "tu": "licencieras",
+     "il": "licenciera",
+     "nous": "licencierons",
+     "vous": "licencierez",
+     "ils": "licencieront"
+    },
+    "futur_proche": {
+     "je": "vais licencier",
+     "tu": "vas licencier",
+     "il": "va licencier",
+     "nous": "allons licencier",
+     "vous": "allez licencier",
+     "ils": "vont licencier"
+    }
+   },
+   "pp": "licencié",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.creer",
+   "inf": "créer",
+   "vi": "lập, tạo ra",
+   "examples": {
+    "present": {
+     "fr": "Je crée mon site.",
+     "vi": "Tôi làm trang web của mình."
+    },
+    "futur_proche": {
+     "fr": "Elle va créer une association.",
+     "vi": "Cô ấy sẽ lập một hội."
+    },
+    "passe_compose": {
+     "fr": "J'ai créé mon entreprise.",
+     "vi": "Tôi đã lập công ty riêng."
+    },
+    "imparfait": {
+     "fr": "Il créait des bijoux.",
+     "vi": "Anh ấy từng làm đồ trang sức."
+    },
+    "futur_simple": {
+     "fr": "Nous créerons des emplois.",
+     "vi": "Chúng tôi sẽ tạo việc làm."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "crée",
+     "tu": "crées",
+     "il": "crée",
+     "nous": "créons",
+     "vous": "créez",
+     "ils": "créent"
+    },
+    "passe_compose": {
+     "je": "ai créé",
+     "tu": "as créé",
+     "il": "a créé",
+     "nous": "avons créé",
+     "vous": "avez créé",
+     "ils": "ont créé"
+    },
+    "imparfait": {
+     "je": "créais",
+     "tu": "créais",
+     "il": "créait",
+     "nous": "créions",
+     "vous": "créiez",
+     "ils": "créaient"
+    },
+    "futur_simple": {
+     "je": "créerai",
+     "tu": "créeras",
+     "il": "créera",
+     "nous": "créerons",
+     "vous": "créerez",
+     "ils": "créeront"
+    },
+    "futur_proche": {
+     "je": "vais créer",
+     "tu": "vas créer",
+     "il": "va créer",
+     "nous": "allons créer",
+     "vous": "allez créer",
+     "ils": "vont créer"
+    }
+   },
+   "pp": "créé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.retrouver",
+   "inf": "retrouver",
+   "vi": "tìm lại",
+   "examples": {
+    "present": {
+     "fr": "Je retrouve mes amis au café.",
+     "vi": "Tôi gặp lại bạn bè ở quán."
+    },
+    "futur_proche": {
+     "fr": "Tu vas retrouver du travail.",
+     "vi": "Bạn sẽ tìm lại được việc."
+    },
+    "passe_compose": {
+     "fr": "Max a retrouvé le même travail.",
+     "vi": "Max đã tìm lại đúng việc cũ."
+    },
+    "imparfait": {
+     "fr": "On se retrouvait chaque dimanche.",
+     "vi": "Chúng tôi gặp nhau mỗi Chủ nhật."
+    },
+    "futur_simple": {
+     "fr": "Elle retrouvera ses clés.",
+     "vi": "Cô ấy sẽ tìm lại chìa khóa."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "retrouve",
+     "tu": "retrouves",
+     "il": "retrouve",
+     "nous": "retrouvons",
+     "vous": "retrouvez",
+     "ils": "retrouvent"
+    },
+    "passe_compose": {
+     "je": "ai retrouvé",
+     "tu": "as retrouvé",
+     "il": "a retrouvé",
+     "nous": "avons retrouvé",
+     "vous": "avez retrouvé",
+     "ils": "ont retrouvé"
+    },
+    "imparfait": {
+     "je": "retrouvais",
+     "tu": "retrouvais",
+     "il": "retrouvait",
+     "nous": "retrouvions",
+     "vous": "retrouviez",
+     "ils": "retrouvaient"
+    },
+    "futur_simple": {
+     "je": "retrouverai",
+     "tu": "retrouveras",
+     "il": "retrouvera",
+     "nous": "retrouverons",
+     "vous": "retrouverez",
+     "ils": "retrouveront"
+    },
+    "futur_proche": {
+     "je": "vais retrouver",
+     "tu": "vas retrouver",
+     "il": "va retrouver",
+     "nous": "allons retrouver",
+     "vous": "allez retrouver",
+     "ils": "vont retrouver"
+    }
+   },
+   "pp": "retrouvé",
+   "aux": "avoir"
+  },
+  {
+   "id": "a2.verb.representer",
+   "inf": "représenter",
+   "vi": "chiếm, đại diện",
+   "examples": {
+    "present": {
+     "fr": "Les femmes représentent la moitié de la population active.",
+     "vi": "Phụ nữ chiếm một nửa lực lượng lao động."
+    },
+    "futur_proche": {
+     "fr": "Il va représenter l'entreprise.",
+     "vi": "Anh ấy sẽ đại diện công ty."
+    },
+    "passe_compose": {
+     "fr": "Elle a représenté la France.",
+     "vi": "Cô ấy đã đại diện nước Pháp."
+    },
+    "imparfait": {
+     "fr": "Ce tableau représentait la mer.",
+     "vi": "Bức tranh này vẽ biển."
+    },
+    "futur_simple": {
+     "fr": "Les seniors représenteront un tiers de la population.",
+     "vi": "Người cao tuổi sẽ chiếm một phần ba dân số."
+    }
+   },
+   "tenses": {
+    "present": {
+     "je": "représente",
+     "tu": "représentes",
+     "il": "représente",
+     "nous": "représentons",
+     "vous": "représentez",
+     "ils": "représentent"
+    },
+    "passe_compose": {
+     "je": "ai représenté",
+     "tu": "as représenté",
+     "il": "a représenté",
+     "nous": "avons représenté",
+     "vous": "avez représenté",
+     "ils": "ont représenté"
+    },
+    "imparfait": {
+     "je": "représentais",
+     "tu": "représentais",
+     "il": "représentait",
+     "nous": "représentions",
+     "vous": "représentiez",
+     "ils": "représentaient"
+    },
+    "futur_simple": {
+     "je": "représenterai",
+     "tu": "représenteras",
+     "il": "représentera",
+     "nous": "représenterons",
+     "vous": "représenterez",
+     "ils": "représenteront"
+    },
+    "futur_proche": {
+     "je": "vais représenter",
+     "tu": "vas représenter",
+     "il": "va représenter",
+     "nous": "allons représenter",
+     "vous": "allez représenter",
+     "ils": "vont représenter"
+    }
+   },
+   "pp": "représenté",
+   "aux": "avoir"
+  }
+ ]
+}

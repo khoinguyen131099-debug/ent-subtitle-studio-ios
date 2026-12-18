@@ -95,6 +95,10 @@ final class FrenchNav: ObservableObject {
     @Published private(set) var done: [String: Set<String>] = [:]
     /// Leçon đang mở màn hình tự luyện (nil là đóng).
     @Published var practice: PracticeTarget? = nil
+    /// Công cụ luyện thêm đang mở (thẻ ôn, nghe lặp, chép, nói, động từ, chủ đề, nhắc học).
+    @Published var tool: FrenchToolTarget? = nil
+    /// Từ vừa chạm trên trang bài học để tra.
+    @Published var lookup: LookupItem? = nil
     /// Tăng mỗi khi làm xong một bài tự luyện, để trang đầu hiện điểm mới.
     @Published private(set) var practiceVersion = 0
     @Published var lastLesson: String? = UserDefaults.standard.string(forKey: "french.lastLesson") {
@@ -107,6 +111,12 @@ final class FrenchNav: ObservableObject {
         if args.contains("-frpage") { onHome = false }
         // Máy ảo chụp thử: mở thẳng bài tự luyện, ví dụ -frpractice a1.lesson.1
         if let i = args.firstIndex(of: "-frpractice"), i + 1 < args.count { practice = PracticeTarget(id: args[i + 1]) }
+        if let w = FrenchDemo.arg("-frlookup") { lookup = LookupItem(word: w, sentence: "") }
+        // Máy ảo chụp thử công cụ luyện thêm, ví dụ -frtool cards, -frtool topics:an-uong
+        if let i = args.firstIndex(of: "-frtool"), i + 1 < args.count {
+            let parts = args[i + 1].split(separator: ":").map(String.init)
+            if let t = FrenchTool(rawValue: parts[0]) { tool = FrenchToolTarget(tool: t, topic: parts.count > 1 ? parts[1] : nil) }
+        }
         // Máy ảo chụp thử nút Xem hết của Taxi 1!/Taxi 2!, ví dụ -frbook 2
         if let i = args.firstIndex(of: "-frbook"), i + 1 < args.count, let b = Int(args[i + 1]) {
             Task { @MainActor [weak self] in
@@ -117,7 +127,7 @@ final class FrenchNav: ObservableObject {
         #endif
     }
 
-    func practiceChanged() { practiceVersion += 1 }
+    func practiceChanged() { practiceVersion += 1; FrenchStudy.shared.mark() }
 
     func open(_ hash: String, book: Int? = nil) {
         FrenchSpeech.shared.stop()
@@ -158,6 +168,7 @@ final class FrenchNav: ObservableObject {
         let parts = hash.replacingOccurrences(of: "#", with: "").split(separator: "/").map(String.init)
         if parts.count >= 2, parts[0] == "lessons", FrenchCatalog.lessons.contains(where: { $0.id == parts[1] }) {
             lastLesson = parts[1]
+            FrenchStudy.shared.mark()
         }
     }
 
@@ -236,6 +247,7 @@ struct FrenchHome: View {
                             ForEach(nav.inProgress) { continueCard($0) }
                         }
                     }
+                    FrenchExtrasRow(wide: wide)
                     section("Taxi 1!", more: "#/lessons", book: 1) {
                         ForEach(FrenchCatalog.lessons(book: 1)) { poster($0) }
                     }

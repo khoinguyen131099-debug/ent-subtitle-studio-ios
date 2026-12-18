@@ -2,6 +2,8 @@ name: Thử phần Luyện thêm của mục 8 (iPhone, iPad)
 
 on:
   workflow_dispatch:
+  push:
+    branches: [muc8-tinh-nang]
 
 permissions:
   contents: read

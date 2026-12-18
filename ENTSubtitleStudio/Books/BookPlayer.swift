@@ -64,7 +64,11 @@ final class BookPlayer: ObservableObject {
     @Published private(set) var book: BookMeta? = nil
     @Published private(set) var sentences: [String] = []
     @Published private(set) var paragraphEnds: [Bool] = []
-    @Published private(set) var current = 0
+    @Published private(set) var current = 0 {
+        didSet {
+            if let b = book, b.chapterIndex(of: current) != b.chapterIndex(of: oldValue) { autoCastAI() }
+        }
+    }
     @Published private(set) var playing = false
     @Published private(set) var waiting = false
     @Published private(set) var loadingVoice = false
@@ -78,6 +82,16 @@ final class BookPlayer: ObservableObject {
     @Published private(set) var cast: BookCast? = nil
     @Published private(set) var analyzing = false
     private var castDirty = false
+    /// Tự nhờ AI xác định người nói cho chương đang nghe và chương sau (cho mọi sách).
+    @Published var castAIAuto = UserDefaults.standard.bool(forKey: "book.castAIAuto") {
+        didSet {
+            UserDefaults.standard.set(castAIAuto, forKey: "book.castAIAuto")
+            if castAIAuto { autoCastAI() }
+        }
+    }
+    /// Chương đang chờ AI trả lời.
+    @Published private(set) var castAIBusy: Set<Int> = []
+    @Published var castAIError: String? = nil
     /// Giọng nhân vật đã nạp (ngoài giọng dẫn chuyện), giữ tối đa 2 để đỡ tốn bộ nhớ.
     private var castModels: [String: PiperModel] = [:]
     private var castOrder: [String] = []
@@ -751,7 +765,7 @@ extension BookPlayer {
     func loadCast(_ id: String) {
         cast = nil
         castDirty = false
-        if let c = BookCastStore.load(id) { cast = c; return }
+        if let c = BookCastStore.load(id) { cast = c; autoCastAI(); return }
         let s = sentences, p = paragraphEnds
         analyzing = true
         Task {
@@ -762,6 +776,7 @@ extension BookPlayer {
             analyzing = false
             guard book?.id == id else { return }
             cast = c
+            autoCastAI()
         }
     }
 
@@ -801,19 +816,55 @@ extension BookPlayer {
     }
 
     /// Kế hoạch nhờ AI cho một chương (để báo số token trước khi gửi).
-    func aiPlan(chapter k: Int) -> CastAI.Plan? {
-        guard let b = book, let c = cast else { return nil }
-        return CastAI.plan(chapter: k, range: b.chapterRange(k), sentences: sentences, paragraphEnds: paragraphEnds, cast: c)
+    func aiPlan(chapter k: Int, all: Bool = true) -> CastAI.Plan? {
+        guard let b = book, let c = cast, b.chapters.indices.contains(k) else { return nil }
+        return CastAI.plan(chapter: k, range: b.chapterRange(k), sentences: sentences, paragraphEnds: paragraphEnds,
+                           cast: c, all: all)
     }
 
+    /// Gửi cho AI và ghi kết quả vào bản nhân vật mới nhất (giữ những gì bạn sửa trong lúc chờ).
     func runAI(_ plan: CastAI.Plan) async throws -> Int {
-        guard var c = cast, let id = book?.id else { return 0 }
-        let n = try await CastAI.run(plan, cast: &c)
-        guard book?.id == id else { return n }
+        guard let id = book?.id else { return 0 }
+        castAIBusy.insert(plan.chapter)
+        defer { castAIBusy.remove(plan.chapter) }
+        let results = plan.batches.isEmpty ? [] : try await CastAI.fetch(plan)
+        if !plan.batches.isEmpty && results.isEmpty {
+            throw AudioError.message("AI trả lời không đúng dạng. Thử lại, hoặc đổi model ở bước 2.")
+        }
+        guard book?.id == id, var c = cast else { return 0 }
+        let n = CastAI.apply(results, chapter: plan.chapter, cast: &c)
         cast = c
         castDirty = true
+        castAIError = nil
         BookCastStore.save(c, id: id)
         return n
+    }
+
+    /// Tự nhờ AI cho chương đang nghe rồi chương sau, nếu đã bật và có khóa API. Không mạng hoặc không khóa
+    /// thì giữ kết quả máy tự đoán.
+    func autoCastAI() {
+        guard castAIAuto, let b = book, let c = cast, c.enabled, CastAI.hasKey else { return }
+        let k = b.chapterIndex(of: current)
+        let todo = [k, k + 1].filter { b.chapters.indices.contains($0) && !c.aiChapters.contains($0) && !castAIBusy.contains($0) }
+        guard !todo.isEmpty else { return }
+        let id = b.id
+        Task {
+            for ch in todo {
+                guard book?.id == id, cast?.aiChapters.contains(ch) == false, !castAIBusy.contains(ch),
+                      let p = aiPlan(chapter: ch) else { continue }
+                do {
+                    _ = try await runAI(p)
+                    // Chương đang nghe: đọc lại câu hiện tại bằng giọng mới nếu đang dừng; đang đọc thì các câu sau tự theo.
+                    if book?.id == id, ch == b.chapterIndex(of: current), !playing { applyCastChanges() }
+                } catch let f as ProviderFailure {
+                    castAIError = f.message
+                    return
+                } catch {
+                    castAIError = error.localizedDescription
+                    return
+                }
+            }
+        }
     }
 
     /// Chọn người nói cho các lời thoại của một câu.

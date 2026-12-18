@@ -115,6 +115,33 @@ struct BookCastSheet: View {
                  : "Lời dẫn chuyện vẫn đọc bằng giọng của sách. Giọng chọn cho một nhân vật giữ cho cả sách.")
         }
 
+        Section {
+            if player.castAIBusy.contains(chapter) || aiRunning {
+                HStack(spacing: 10) { ProgressView(); Text("AI đang xác định người nói cho chương này…") }
+            } else if c.aiChapters.contains(chapter) {
+                Label("AI đã xác định người nói cho chương này.", systemImage: "checkmark.circle.fill")
+                    .foregroundColor(Theme.primary)
+            } else if list.talk > 0 {
+                Text("\(list.talk) lời thoại trong chương này đang theo máy đoán, có thể sai.").foregroundColor(Theme.muted)
+            }
+            if list.talk > 0 {
+                Button {
+                    plan = player.aiPlan(chapter: chapter)
+                    if let p = plan, p.lines > 0 { askAI = true } else { alertText = "Chương này không có lời thoại nào cần gửi." }
+                } label: {
+                    Label(c.aiChapters.contains(chapter) ? "Hỏi lại AI cho chương này" : "Nhờ AI xác định cả chương này",
+                          systemImage: "sparkles")
+                }
+                .disabled(aiRunning || player.castAIBusy.contains(chapter))
+            }
+            Toggle("Tự nhờ AI cho mỗi chương", isOn: $player.castAIAuto)
+            if let e = player.castAIError {
+                Text(e).font(.footnote).foregroundColor(.red)
+            }
+        } header: { Text("AI xác định người nói") } footer: {
+            Text(aiFooter(c))
+        }
+
         if c.onlyTwo { defaults(c) }
 
         Section {
@@ -136,29 +163,12 @@ struct BookCastSheet: View {
         if !c.onlyTwo { defaults(c) }
 
         Section {
-            if list.unsure > 0 {
-                Text("\(list.unsure) lời thoại trong chương này máy chưa chắc ai nói.")
-                Button {
-                    plan = player.aiPlan(chapter: chapter)
-                    if let p = plan, p.lines > 0 { askAI = true } else { alertText = "Không có lời thoại nào cần gửi." }
-                } label: {
-                    if aiRunning {
-                        HStack { ProgressView(); Text("Đang hỏi AI…") }
-                    } else {
-                        Label("Nhờ AI xác định", systemImage: "sparkles")
-                    }
-                }
-                .disabled(aiRunning)
-            } else if list.talk > 0 {
-                Text(c.aiChapters.contains(chapter) ? "AI đã xác định người nói cho chương này." : "Máy đã xác định được người nói cho mọi lời thoại trong chương này.")
-                    .foregroundColor(Theme.muted)
-            }
             Button { player.reanalyze(chapter: chapter) } label: {
-                Label("Phân tích lại chương này", systemImage: "arrow.clockwise")
+                Label("Máy đoán lại chương này", systemImage: "arrow.clockwise")
             }
             .disabled(player.analyzing)
-        } header: { Text("Câu chưa chắc") } footer: {
-            Text("AI dùng nhà cung cấp và khóa API ở bước 2 (\(tsettings.provider.title)). Mình báo số token trước khi gửi; chỉ gửi đoạn có câu chưa chắc. Phân tích lại giữ giọng đã chọn và những câu bạn đã tự chọn người nói.")
+        } footer: {
+            Text("Máy đoán không cần mạng nhưng hay sai. Đoán lại giữ giọng đã chọn và những câu bạn đã tự chọn người nói.")
         }
 
         if c.characters.count > list.new.count + list.seen.count {
@@ -188,9 +198,18 @@ struct BookCastSheet: View {
         }
     }
 
+    private func aiFooter(_ c: BookCast) -> String {
+        let t = player.aiPlan(chapter: chapter)?.tokens ?? 0
+        var out = "AI đọc cả chương rồi chọn người nói cho từng lời thoại, dùng \(tsettings.provider.title) (model \(tsettings.model)) và khóa API ở bước 2."
+        if t > 0 { out += " Chương này khoảng \(t.formatted()) token." }
+        out += " Kết quả lưu theo sách, không gửi lại. Bật tự nhờ AI thì app hỏi AI cho chương đang nghe và chương sau; không có mạng hoặc chưa có khóa thì dùng cách máy đoán."
+        if !CastAI.hasKey { out += " Hiện chưa có khóa API cho \(tsettings.provider.title)." }
+        return out
+    }
+
     private var aiMessage: String {
         guard let p = plan else { return "" }
-        return "Gửi \(p.lines) lời thoại chưa chắc (kèm đoạn văn quanh đó) tới \(tsettings.provider.title), model \(tsettings.model), bằng khóa API của bạn. Ước tính khoảng \(p.tokens.formatted()) token."
+        return "Gửi cả chương với \(p.lines) lời thoại tới \(tsettings.provider.title), model \(tsettings.model), bằng khóa API của bạn. Ước tính khoảng \(p.tokens.formatted()) token."
     }
 
     private func runAI() {

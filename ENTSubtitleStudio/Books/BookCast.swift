@@ -582,7 +582,8 @@ enum CastAI {
 
     static let system = """
     Bạn xác định người nói của từng lời thoại trong một đoạn truyện. Các lời thoại cần xác định được đánh dấu [số] ngay trước lời thoại. \
-    Dựa vào lời dẫn xung quanh, cách xưng hô và mạch hội thoại. Dùng đúng tên trong danh sách nhân vật nếu khớp; \
+    Dựa vào lời dẫn xung quanh, cách xưng hô (anh/em, mẹ/con, ông/cháu…) và mạch hội thoại; hai người nói xen kẽ thì theo lượt. \
+    Danh sách nhân vật chỉ là gợi ý do máy đoán, có thể sai. Dùng đúng tên trong danh sách nếu khớp, tên mới thì viết như trong truyện; \
     nếu là nhân vật chưa có tên thì để speaker rỗng và cho biết giới tính nếu đoán được; \
     nếu là người kể chuyện xưng "tôi" thì speaker là "tôi". \
     Chỉ trả về JSON dạng {"lines":[{"id":1,"speaker":"Lan","gender":"female"}]}, gender là male, female hoặc unknown.
@@ -609,8 +610,10 @@ enum CastAI {
         "additionalProperties": false,
     ]
 
-    /// Chuẩn bị gửi: các lời thoại chưa chắc trong chương, kèm đoạn văn trước đó làm ngữ cảnh.
-    static func plan(chapter k: Int, range: Range<Int>, sentences: [String], paragraphEnds: [Bool], cast: BookCast) -> Plan {
+    /// Chuẩn bị gửi. all = true: mọi lời thoại của chương (trừ câu bạn đã tự chọn), gửi kèm cả chương làm ngữ cảnh.
+    /// all = false: chỉ các lời thoại chưa chắc, kèm đoạn văn trước đó.
+    static func plan(chapter k: Int, range: Range<Int>, sentences: [String], paragraphEnds: [Bool], cast: BookCast,
+                     all: Bool = false) -> Plan {
         var paras: [[Int]] = []
         var cur: [Int] = []
         for i in range {
@@ -633,8 +636,9 @@ enum CastAI {
             body = ""; items = []; lastAdded = -1
         }
         for (pi, para) in paras.enumerated() {
-            let needs = para.contains { i in cast.segments[i]?.contains { $0.talk && !$0.sure && !$0.manual } ?? false }
-            guard needs else { continue }
+            func ask(_ s: CastSegment) -> Bool { s.talk && !s.manual && (all || !s.sure) }
+            let needs = para.contains { i in cast.segments[i]?.contains(where: ask) ?? false }
+            guard needs || all else { continue }
             var text = ""
             if pi > 0 && lastAdded != pi - 1 {
                 let prev = paras[pi - 1].map { sentences[$0] }.joined(separator: " ")
@@ -643,7 +647,7 @@ enum CastAI {
             for i in para {
                 if let segs = cast.segments[i] {
                     for (n, s) in segs.enumerated() {
-                        if s.talk && !s.sure && !s.manual {
+                        if ask(s) {
                             text += "[\(nextID)]"
                             items.append(Item(id: nextID, sentence: i, segment: n))
                             nextID += 1
@@ -656,7 +660,7 @@ enum CastAI {
             }
             body += text + "\n"
             lastAdded = pi
-            if items.count >= 60 || body.count > 9000 { close() }
+            if items.count >= 60 || body.count > (all ? 12000 : 9000) { close() }
         }
         close()
         // Tiếng Việt khoảng 3 ký tự một token; trả lời khoảng 20 token một câu.
@@ -668,16 +672,23 @@ enum CastAI {
     struct Line: Decodable { let id: Int; let speaker: String; let gender: String }
     struct Reply: Decodable { let lines: [Line] }
 
-    /// Gửi và ghi kết quả vào cast. Trả về số câu đã xác định.
+    /// Có khóa API cho nhà cung cấp đang chọn ở bước 2 không.
     @MainActor
-    static func run(_ plan: Plan, cast: inout BookCast) async throws -> Int {
+    static var hasKey: Bool {
+        let kind = TranslateSettings.shared.provider
+        return kind == .openaiCompatible || !KeyStore.shared.keys(for: kind).filter(\.enabled).isEmpty
+    }
+
+    /// Gửi từng phần, trả về câu trả lời của AI (chưa ghi vào cast).
+    @MainActor
+    static func fetch(_ plan: Plan) async throws -> [(Batch, Reply)] {
         let s = TranslateSettings.shared
         let kind = s.provider
         let key = KeyStore.shared.keys(for: kind).filter(\.enabled).compactMap { KeyStore.shared.secret(for: $0) }.first
         guard key != nil || kind == .openaiCompatible else {
             throw AudioError.message("Chưa có khóa API cho \(kind.title). Thêm khóa ở bước 2 (Dịch) trước.")
         }
-        var done = 0
+        var out: [(Batch, Reply)] = []
         for b in plan.batches {
             let req = ProviderRequest(systemPrompt: system, payload: b.payload,
                                       schema: kind == .openaiCompatible ? nil : schema,
@@ -686,6 +697,15 @@ enum CastAI {
             var text = r.text.trimmingCharacters(in: .whitespacesAndNewlines)
             if let a = text.firstIndex(of: "{"), let z = text.lastIndex(of: "}"), a < z { text = String(text[a...z]) }
             guard let data = text.data(using: .utf8), let reply = try? JSONDecoder().decode(Reply.self, from: data) else { continue }
+            out.append((b, reply))
+        }
+        return out
+    }
+
+    /// Ghi câu trả lời của AI vào cast (trên bản cast mới nhất). Trả về số câu đã xác định.
+    static func apply(_ results: [(Batch, Reply)], chapter: Int, cast: inout BookCast) -> Int {
+        var done = 0
+        for (b, reply) in results {
             let byID = Dictionary(b.items.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
             for l in reply.lines {
                 guard let it = byID[l.id], var segs = cast.segments[it.sentence], segs.indices.contains(it.segment) else { continue }
@@ -694,6 +714,12 @@ enum CastAI {
                 let low = name.lowercased()
                 if ["tôi", "ta", "người kể chuyện", "narrator"].contains(low) {
                     segs[it.segment].who = nil; segs[it.segment].gender = nil
+                } else if !name.isEmpty, name.count <= 40, !name.contains("\n"), let ch = cast.find(name),
+                          let k = cast.characters.firstIndex(where: { $0.id == ch.id }) {
+                    // AI biết giới tính: sửa giới tính máy đoán (giữ nếu bạn đã tự chọn).
+                    if g != .unknown, !cast.characters[k].genderSet { cast.characters[k].gender = g }
+                    segs[it.segment].who = ch.id
+                    segs[it.segment].gender = nil
                 } else if !name.isEmpty, name.count <= 40, !name.contains("\n") {
                     segs[it.segment].who = cast.addCharacter(name, gender: g, at: it.sentence)
                     segs[it.segment].gender = nil
@@ -705,7 +731,7 @@ enum CastAI {
                 done += 1
             }
         }
-        cast.aiChapters.insert(plan.chapter)
+        cast.aiChapters.insert(chapter)
         cast.recount()
         return done
     }

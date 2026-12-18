@@ -52,6 +52,10 @@ struct BookCastSheet: View {
     @State private var scan: CastAI.ScanPlan? = nil
     @State private var askScan = false
     @State private var scanTok = 0
+    @State private var storyText = ""
+    @State private var storyPlan: CastAI.StoryPlan? = nil
+    @State private var askStory = false
+    @State private var drafting = false
 
     private var chapter: Int { player.book?.chapterIndex(of: player.current) ?? 0 }
     private var range: Range<Int> { player.book?.chapterRange(chapter) ?? 0..<0 }
@@ -76,6 +80,14 @@ struct BookCastSheet: View {
             .onAppear {
                 voices = PiperVoiceStore.list()
                 scanTok = player.scanPlan()?.tokens ?? 0
+                storyText = player.cast?.story ?? ""
+            }
+            .onDisappear { player.setStory(storyText) }
+            .alert("Nhờ AI soạn mô tả truyện", isPresented: $askStory) {
+                Button("Gửi") { draftStory() }
+                Button("Hủy", role: .cancel) {}
+            } message: {
+                Text("Gửi tên sách, mục lục, đầu sách và vài đoạn giữa sách tới \(tsettings.provider.title), model \(tsettings.model), bằng khóa API của bạn. Ước tính khoảng \((storyPlan?.tokens ?? 0).formatted()) token." + (storyText.isEmpty ? "" : " Mô tả AI soạn sẽ thay chữ đang có trong ô."))
             }
             .alert("Nhờ AI xác định người nói", isPresented: $askAI) {
                 Button("Gửi") { runAI() }
@@ -130,6 +142,33 @@ struct BookCastSheet: View {
         }
 
         Section {
+            TextEditor(text: $storyText)
+                .frame(minHeight: 120)
+                .overlay(alignment: .topLeading) {
+                    if storyText.isEmpty {
+                        Text("Ví dụ: Truyện kể ngôi thứ nhất, \"tôi\" là Minh (nam, 17 tuổi). Lan (nữ) là bạn cùng lớp, gọi Minh là \"cậu\". Mẹ Minh hay gọi Minh là \"con\"…")
+                            .foregroundColor(Theme.muted).padding(.top, 8).padding(.leading, 5).allowsHitTesting(false)
+                    }
+                }
+            Button {
+                storyPlan = player.storyPlan()
+                if storyPlan != nil { askStory = true }
+            } label: {
+                HStack {
+                    if drafting { ProgressView() }
+                    Label(drafting ? "AI đang đọc sách…" : "Nhờ AI soạn mô tả", systemImage: "sparkles")
+                }
+            }
+            .disabled(drafting)
+            if !storyText.isEmpty {
+                Button("Lưu mô tả") { player.setStory(storyText) }
+                    .disabled(storyText == (c.story ?? ""))
+            }
+        } header: { Text("Mô tả truyện cho AI") } footer: {
+            Text("Viết tên truyện, bối cảnh, nhân vật (nam hay nữ, quan hệ, cách gọi khác, cách xưng hô). Mô tả gửi kèm mỗi lần nhờ AI xác định người nói hoặc đọc cả sách, giúp AI nhận ra đúng người. Nhờ AI soạn thì bạn đọc, sửa rồi bấm Lưu mô tả. Tối đa \(BookCast.maxStory) ký tự.")
+        }
+
+        Section {
             if let p = player.castScan {
                 HStack(spacing: 10) {
                     ProgressView()
@@ -141,6 +180,7 @@ struct BookCastSheet: View {
                     .foregroundColor(Theme.primary)
             }
             Button {
+                player.setStory(storyText)
                 scan = player.scanPlan()
                 if let p = scan, !p.batches.isEmpty { askScan = true } else { alertText = "Sách này không thấy lời thoại nào." }
             } label: {
@@ -162,6 +202,7 @@ struct BookCastSheet: View {
             }
             if list.talk > 0 {
                 Button {
+                    player.setStory(storyText)
                     plan = player.aiPlan(chapter: chapter)
                     if let p = plan, p.lines > 0 { askAI = true } else { alertText = "Chương này không có lời thoại nào cần gửi." }
                 } label: {
@@ -252,7 +293,25 @@ struct BookCastSheet: View {
         return "Gửi các đoạn có lời thoại của cả sách (\(p.batches.count) phần) tới \(tsettings.provider.title), model \(tsettings.model), bằng khóa API của bạn. Ước tính khoảng \(p.tokens.formatted()) token. Nhân vật và giọng bạn đã chọn được giữ nguyên."
     }
 
+    private func draftStory() {
+        guard let p = storyPlan else { return }
+        drafting = true
+        Task {
+            do {
+                storyText = try await CastAI.draftStory(p)
+                player.setStory(storyText)
+            } catch let f as ProviderFailure {
+                alertText = f.message
+            } catch {
+                alertText = error.localizedDescription
+            }
+            drafting = false
+        }
+    }
+
     private func runScan() {
+        player.setStory(storyText)
+        scan = player.scanPlan()
         guard let p = scan else { return }
         Task {
             do {
@@ -273,6 +332,8 @@ struct BookCastSheet: View {
     }
 
     private func runAI() {
+        player.setStory(storyText)
+        if let p = plan { plan = player.aiPlan(chapter: p.chapter) }
         guard let p = plan else { return }
         aiRunning = true
         Task {

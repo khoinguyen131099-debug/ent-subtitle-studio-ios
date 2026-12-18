@@ -74,6 +74,15 @@ struct BookCast: Codable {
     var twoVoices: Bool? = nil
     /// AI đã đọc cả sách để lập danh sách nhân vật.
     var scanned: Bool? = nil
+    /// Mô tả truyện (tên truyện, bối cảnh, nhân vật, quan hệ, cách xưng hô) bạn viết hoặc nhờ AI soạn;
+    /// gửi kèm mỗi lần nhờ AI để nhận ra người nói đúng hơn.
+    var story: String? = nil
+    static let maxStory = 3000
+    /// Phần mở đầu gửi kèm cho AI (rỗng nếu chưa có mô tả).
+    var storyHeader: String {
+        let t = (story ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
+        return t.isEmpty ? "" : "Mô tả truyện do người nghe cung cấp (coi là đúng):\n" + String(t.prefix(BookCast.maxStory)) + "\n\n"
+    }
     var onlyTwo: Bool { twoVoices ?? false }
 
     func character(_ id: String?) -> CastCharacter? {
@@ -590,6 +599,7 @@ enum CastAI {
     static let system = """
     Bạn xác định người nói của từng lời thoại trong một đoạn truyện. Các lời thoại cần xác định được đánh dấu [số] ngay trước lời thoại. \
     Dựa vào lời dẫn xung quanh, cách xưng hô (anh/em, mẹ/con, ông/cháu…) và mạch hội thoại; hai người nói xen kẽ thì theo lượt. \
+    Nếu có mô tả truyện của người nghe, coi đó là thông tin đúng về nhân vật, quan hệ và cách xưng hô. \
     Danh sách nhân vật chỉ là gợi ý do máy đoán, có thể sai. Dùng đúng tên trong danh sách nếu khớp, tên mới thì viết như trong truyện; \
     nếu là nhân vật chưa có tên thì để speaker rỗng và cho biết giới tính nếu đoán được; \
     nếu là người kể chuyện xưng "tôi" thì speaker là "tôi". \
@@ -640,8 +650,8 @@ enum CastAI {
             if let a = ch.aliases, !a.isEmpty { t += "; còn gọi: " + a.prefix(6).joined(separator: ", ") }
             return t + ")"
         }
-        let header = names.isEmpty ? "Chưa có nhân vật nào." :
-            (cast.scanned == true ? "Danh sách nhân vật của cả sách (đã kiểm tra): " : "Nhân vật máy đoán: ") + names.joined(separator: "; ") + "."
+        let header = cast.storyHeader + (names.isEmpty ? "Chưa có nhân vật nào." :
+            (cast.scanned == true ? "Danh sách nhân vật của cả sách (đã kiểm tra): " : "Nhân vật máy đoán: ") + names.joined(separator: "; ") + ".")
 
         var batches: [Batch] = []
         var body = ""
@@ -695,7 +705,7 @@ enum CastAI {
     Với mỗi nhân vật: name là tên chính (tên riêng nếu có, không thì cách gọi hay dùng nhất như "Mẹ", "ông lão"), \
     gender là male, female hoặc unknown, aliases là các cách khác truyện dùng để chỉ đúng người đó \
     (ví dụ "cô Lan", "con bé", "Hoàng Lan"); không đưa đại từ chung chung như "cô", "anh", "nó" vào aliases. \
-    Gộp các tên cùng một người. Giữ nhân vật đã có trong danh sách, chỉ sửa giới tính nếu chắc chắn và thêm aliases. \
+    Nếu có mô tả truyện của người nghe, dựa vào đó. Gộp các tên cùng một người. Giữ nhân vật đã có trong danh sách, chỉ sửa giới tính nếu chắc chắn và thêm aliases. \
     Chỉ trả về JSON {"characters":[{"name":"Lan","gender":"female","aliases":["cô Lan"]}]}.
     """
 
@@ -754,9 +764,65 @@ enum CastAI {
             if body.count > 14000 { batches.append(body); body = "" }
         }
         if !body.isEmpty { batches.append(body) }
-        let input = batches.reduce(0) { $0 + ($1.count + scanSystem.count + 1500) / 3 }
+        let input = batches.reduce(0) { $0 + ($1.count + scanSystem.count + cast.storyHeader.count + 1500) / 3 }
         let output = batches.count * 600
         return ScanPlan(batches: batches, tokens: input + output)
+    }
+
+    // MARK: Nhờ AI soạn mô tả truyện
+
+    static let storySystem = """
+    Bạn đọc phần đầu và vài đoạn rải rác của một cuốn truyện, rồi viết bằng tiếng Việt một mô tả ngắn (dưới 1500 ký tự) \
+    để giúp một AI khác nhận ra ai đang nói mỗi lời thoại. Gồm: tên truyện nếu biết, thể loại, bối cảnh; \
+    truyện kể ở ngôi nào (người kể xưng "tôi" là ai, nam hay nữ); các nhân vật chính, mỗi người một dòng: \
+    tên, nam hay nữ, tuổi hoặc vai (trẻ con, người già…), quan hệ với người khác, các cách gọi khác, \
+    cách xưng hô thường dùng (ví dụ Lan gọi Minh là "anh", xưng "em"). Chỉ viết điều đọc được trong truyện, \
+    không đoán phần chưa đọc. Chỉ trả về JSON {"story":"…"}.
+    """
+
+    struct StoryPlan { let payload: String; let tokens: Int }
+
+    /// Lấy tên sách, mục lục, đầu sách và ba đoạn ở giữa sách (có lời thoại) để AI soạn mô tả.
+    static func storyPlan(title: String, chapters: [String], sentences: [String], cast: BookCast) -> StoryPlan {
+        var out = "Tên sách: \(title)\n"
+        if !chapters.isEmpty { out += "Mục lục: " + chapters.prefix(40).joined(separator: " | ") + "\n" }
+        var head = ""
+        for t in sentences { if head.count > 7000 { break }; head += t + " " }
+        out += "\nĐầu sách:\n" + head + "\n"
+        let n = sentences.count
+        for f in [0.3, 0.55, 0.8] where n > 400 {
+            var i = Int(Double(n) * f)
+            // Bắt đầu ở câu có lời thoại gần đó.
+            if let k = (i..<min(n, i + 300)).first(where: { cast.segments[$0]?.contains { $0.talk } ?? false }) { i = max(0, k - 3) }
+            var part = ""
+            while i < n && part.count < 2200 { part += sentences[i] + " "; i += 1 }
+            out += "\nĐoạn ở khoảng \(Int(f * 100))% sách:\n" + part + "\n"
+        }
+        return StoryPlan(payload: out, tokens: (out.count + storySystem.count) / 3 + 700)
+    }
+
+    @MainActor
+    static func draftStory(_ plan: StoryPlan) async throws -> String {
+        let s = TranslateSettings.shared
+        let kind = s.provider
+        let key = KeyStore.shared.keys(for: kind).filter(\.enabled).compactMap { KeyStore.shared.secret(for: $0) }.first
+        guard key != nil || kind == .openaiCompatible else {
+            throw AudioError.message("Chưa có khóa API cho \(kind.title). Thêm khóa ở bước 2 (Dịch) trước.")
+        }
+        let schema: [String: Any] = ["type": "object", "properties": ["story": ["type": "string"]],
+                                     "required": ["story"], "additionalProperties": false]
+        let req = ProviderRequest(systemPrompt: storySystem, payload: plan.payload,
+                                  schema: kind == .openaiCompatible ? nil : schema, maxOutputTokens: 3000)
+        let r = try await Providers.send(kind: kind, model: s.model, key: key ?? "", baseURL: s.baseURL, req: req)
+        var text = r.text.trimmingCharacters(in: .whitespacesAndNewlines)
+        if let a = text.firstIndex(of: "{"), let z = text.lastIndex(of: "}"), a < z,
+           let data = String(text[a...z]).data(using: .utf8),
+           let obj = try? JSONSerialization.jsonObject(with: data) as? [String: Any], let st = obj["story"] as? String {
+            text = st
+        }
+        text = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !text.isEmpty else { throw AudioError.message("AI trả lời rỗng. Thử lại, hoặc đổi model ở bước 2.") }
+        return String(text.prefix(BookCast.maxStory))
     }
 
     struct ScanChar: Codable { let name: String; let gender: String; let aliases: [String] }
@@ -764,7 +830,7 @@ enum CastAI {
 
     /// Gửi lần lượt từng phần, mỗi phần kèm danh sách đã có. progress(n): đã xong n phần.
     @MainActor
-    static func scan(_ plan: ScanPlan, start: [ScanChar], progress: @MainActor (Int) -> Void) async throws -> [ScanChar] {
+    static func scan(_ plan: ScanPlan, start: [ScanChar], story: String, progress: @MainActor (Int) -> Void) async throws -> [ScanChar] {
         let s = TranslateSettings.shared
         let kind = s.provider
         let key = KeyStore.shared.keys(for: kind).filter(\.enabled).compactMap { KeyStore.shared.secret(for: $0) }.first
@@ -776,7 +842,7 @@ enum CastAI {
         for (n, b) in plan.batches.enumerated() {
             let known = list.isEmpty ? "Chưa có nhân vật nào." :
                 "Danh sách hiện có: " + list.map { "\($0.name) (\($0.gender); \($0.aliases.joined(separator: ", ")))" }.joined(separator: "; ")
-            let req = ProviderRequest(systemPrompt: scanSystem, payload: known + "\n\n" + b,
+            let req = ProviderRequest(systemPrompt: scanSystem, payload: story + known + "\n\n" + b,
                                       schema: kind == .openaiCompatible ? nil : scanSchema,
                                       maxOutputTokens: 4096)
             let r = try await Providers.send(kind: kind, model: s.model, key: key ?? "", baseURL: s.baseURL, req: req)

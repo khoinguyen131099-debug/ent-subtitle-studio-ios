@@ -874,6 +874,21 @@ extension BookPlayer {
         return CastAI.scanPlan(sentences: sentences, paragraphEnds: paragraphEnds, cast: c)
     }
 
+    /// Kế hoạch nhờ AI soạn mô tả truyện (báo token trước).
+    func storyPlan() -> CastAI.StoryPlan? {
+        guard let b = book, let c = cast else { return nil }
+        return CastAI.storyPlan(title: b.title, chapters: b.chapters.map(\.title), sentences: sentences, cast: c)
+    }
+
+    /// Lưu mô tả truyện (gửi kèm mọi lần nhờ AI sau này).
+    func setStory(_ text: String) {
+        let t = String(text.prefix(BookCast.maxStory))
+        guard var c = cast, let id = book?.id, (c.story ?? "") != t else { return }
+        c.story = t
+        cast = c
+        BookCastStore.save(c, id: id)
+    }
+
     /// AI đọc cả sách: tìm mọi nhân vật, giới tính và các cách gọi khác; các chương nhờ AI sau đó dùng chung danh sách này.
     func runScan(_ plan: CastAI.ScanPlan) async throws {
         guard let id = book?.id, castScan == nil, let c0 = cast else { return }
@@ -881,7 +896,7 @@ extension BookPlayer {
         defer { castScan = nil }
         let start = c0.characters.filter { $0.fromScan == true }
             .map { CastAI.ScanChar(name: $0.name, gender: $0.gender.rawValue, aliases: $0.aliases ?? []) }
-        let list = try await CastAI.scan(plan, start: start) { n in
+        let list = try await CastAI.scan(plan, start: start, story: c0.storyHeader) { n in
             if book?.id == id { castScan = (n, plan.batches.count) }
         }
         guard book?.id == id, var c = cast else { return }

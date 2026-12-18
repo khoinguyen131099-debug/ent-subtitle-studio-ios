@@ -470,6 +470,17 @@ enum DialogueAnalyzer {
             if a == nil, prevLast.trimmingCharacters(in: .whitespaces).hasSuffix(":") {
                 a = attribution(in: prevLast, votes: votes) ?? introSubject(prevLast, votes: votes)
             }
+            // "Minh đưa tiền qua ô cửa: “…”": người làm việc ngay trong đoạn có lời thoại.
+            var beat = false
+            if a == nil, !narration.isEmpty, let b = introSubject(narration, votes: votes) ?? kinIntro(narration),
+               let n = b.name {
+                let colon = narration.trimmingCharacters(in: .whitespaces).hasSuffix(":")
+                // Không có dấu hai chấm: chỉ nhận tên đã biết, tránh coi chữ đầu câu ("Tiếng chuông…") là nhân vật.
+                if colon || c.find(n) != nil || kin[n.lowercased()] != nil {
+                    a = b
+                    beat = !colon
+                }
+            }
             let at = para.first!
             var spk = Spk(who: nil, gender: nil)
             var sure = false
@@ -478,7 +489,7 @@ enum DialogueAnalyzer {
                     spk = Spk(who: nil, gender: nil, narratorSelf: true); sure = true
                 } else if let n = a.name {
                     let id = c.addCharacter(n, gender: a.gender, at: at)
-                    spk = Spk(who: id, gender: nil); sure = true
+                    spk = Spk(who: id, gender: nil); sure = !beat
                 } else if a.noun {
                     // "cô gái hỏi": một người chưa tên, chỉ biết giới tính.
                     spk = Spk(who: nil, gender: a.gender); sure = true

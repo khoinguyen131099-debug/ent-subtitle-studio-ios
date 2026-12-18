@@ -172,7 +172,7 @@ final class FrenchStudy: ObservableObject {
                     let before = max(0, classMinute - 120)
                     c.hour = before / 60; c.minute = before % 60
                     if let w = cal.date(from: c), w > now {
-                        Self.add(center, id: "french.class.\(back).a", title: "Hôm nay có lớp tiếng Pháp lúc \(timeText(classMinute))",
+                        Self.add(center, id: "french.class.\(back).a", title: "Hôm nay có lớp tiếng Pháp lúc \(Self.timeText(classMinute))",
                                  body: "Ôn nhanh thẻ từ và chia động từ 10 phút trước khi lên lớp nhé.", at: c)
                     }
                     if let eve = cal.date(byAdding: .day, value: -1, to: day) {

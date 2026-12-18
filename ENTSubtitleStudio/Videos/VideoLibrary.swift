@@ -14,6 +14,8 @@ struct VideoItem: Codable, Identifiable, Hashable {
     var subtitles: [String] = []
     /// Phụ đề đang bật lần xem trước (nil = tắt).
     var chosenSubtitle: String? = nil
+    /// Phụ đề thứ hai hiện cùng lúc (song ngữ), nhỏ hơn ở phía trên. nil = không dùng.
+    var secondSubtitle: String? = nil
     var duration: Double = 0
     var position: Double = 0
     var addedAt = Date()
@@ -96,6 +98,7 @@ final class VideoLibrary: ObservableObject {
     }
 
     func setChosenSubtitle(_ id: UUID, _ name: String?) { update(id) { $0.chosenSubtitle = name } }
+    func setSecondSubtitle(_ id: UUID, _ name: String?) { update(id) { $0.secondSubtitle = name } }
 
     func rename(_ id: UUID, _ title: String) {
         let t = title.trimmingCharacters(in: .whitespacesAndNewlines)

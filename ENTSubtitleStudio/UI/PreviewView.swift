@@ -185,6 +185,7 @@ struct PreviewView: View {
     @State private var picking = false
     @State private var pickKind: PickKind = .video
     @State private var chosenDefaults = false
+    @State private var editing: EditableCue? = nil
 
     enum PickKind {
         case video, srt, voice
@@ -200,12 +201,30 @@ struct PreviewView: View {
     private var compact: Bool { hsc == .compact }
     private var video: URL? { media.video ?? project.videoURL }
 
-    private var translatedCues: [Cue] {
-        project.doc.entries.compactMap { e in
-            guard !e.parseError, let s = e.startSeconds, let end = e.endSeconds else { return nil }
-            let text = project.spokenText(e).trimmingCharacters(in: .whitespacesAndNewlines)
-            return text.isEmpty ? nil : Cue(start: s, end: end, text: text)
+    private var translatedCues: [Cue] { project.renderCues(bilingual: settings.bilingual) }
+
+    /// Các câu sửa được, cùng thứ tự với baseCues (câu thứ i ở đây là phụ đề thứ i trên hình).
+    private var editItems: [EditableCue] {
+        switch subSource {
+        case .translated:
+            return project.doc.entries.compactMap { e in
+                guard !e.parseError, let s = e.startSeconds, let end = e.endSeconds else { return nil }
+                let text = project.spokenText(e).trimmingCharacters(in: .whitespacesAndNewlines)
+                return text.isEmpty ? nil : EditableCue(key: e.position, start: s, end: end, text: text)
+            }
+        case .captured:
+            return media.capturedCues.enumerated().map { EditableCue(key: $0.offset, start: $0.element.start, end: $0.element.end, text: $0.element.text) }
+        case .file:
+            return fileCues.enumerated().map { EditableCue(key: $0.offset, start: $0.element.start, end: $0.element.end, text: $0.element.text) }
+        case .none:
+            return []
         }
+    }
+
+    /// Chỉ số câu đang hiện trên hình (theo thời gian đã tính đoạn làm chậm).
+    private var currentIndex: Int? {
+        let t = model.player.time
+        return cues.lastIndex(where: { $0.start <= t && t < $0.end })
     }
 
     private var baseCues: [Cue] {
@@ -282,9 +301,59 @@ struct PreviewView: View {
         .alert("Xem thử", isPresented: Binding(get: { model.errorText != nil }, set: { if !$0 { model.errorText = nil } })) {
             Button("Đóng", role: .cancel) {}
         } message: { Text(model.errorText ?? "") }
+        .sheet(item: $editing) { c in
+            let items = editItems
+            let i = items.firstIndex(where: { $0.key == c.key })
+            let prev = i.flatMap { $0 > 0 ? items[$0 - 1] : nil }
+            let next = i.flatMap { $0 + 1 < items.count ? items[$0 + 1] : nil }
+            CueTimingSheet(cue: c,
+                           lowerBound: max(0, min(c.start, prev?.start ?? (c.start - 3)) - 1),
+                           upperBound: max(c.end, next?.end ?? (c.end + 3)) + 1,
+                           playhead: warps.isEmpty && model.player.url != nil ? model.player.time : nil,
+                           title: subSource == .translated ? "Sửa phụ đề #\(c.key)" : "Sửa phụ đề",
+                           onPlay: { a, _ in
+                               model.player.seek(TimeWarp.time(a, warps))
+                               if model.player.player.rate == 0 { model.togglePlay() }
+                           },
+                           onSave: { saveEdit($0) })
+                .presentationDetents([.medium, .large])
+        }
         #if DEBUG
         .onAppear { applyDebugArgs() }
         #endif
+    }
+
+    private func editCurrent() {
+        guard let i = currentIndex, let c = editItems[safe: i] else { return }
+        model.player.player.pause()
+        editing = c
+    }
+
+    /// Ghi câu đã sửa về đúng nơi: bước 2 (có lưu tự động), bước 1, hoặc tệp SRT đang xem.
+    private func saveEdit(_ c: EditableCue) {
+        let text = c.text.trimmingCharacters(in: .whitespacesAndNewlines)
+        switch subSource {
+        case .translated:
+            if let i = project.index(of: c.key) {
+                let e = project.doc.entries[i]
+                if text != project.spokenText(e).trimmingCharacters(in: .whitespacesAndNewlines) {
+                    project.edit(position: c.key, text: text)
+                }
+            }
+            project.retime(position: c.key, start: c.start, end: c.end)
+        case .captured:
+            guard media.capturedCues.indices.contains(c.key) else { return }
+            media.capturedCues[c.key].text = text
+            media.capturedCues[c.key].start = c.start
+            media.capturedCues[c.key].end = c.end
+        case .file:
+            guard fileCues.indices.contains(c.key) else { return }
+            fileCues[c.key].text = text
+            fileCues[c.key].start = c.start
+            fileCues[c.key].end = c.end
+        case .none:
+            break
+        }
     }
 
     // MARK: - Khung video
@@ -294,7 +363,8 @@ struct PreviewView: View {
         if video != nil {
             VStack(spacing: 10) {
                 PreviewScreen(player: model.player, cues: cues, building: model.building,
-                              onExpand: { openFullScreen() })
+                              onExpand: { openFullScreen() },
+                              onEditCurrent: subSource == .none ? nil : { editCurrent() })
                 PreviewTransport(model: model, player: model.player)
             }
         } else {
@@ -353,6 +423,23 @@ struct PreviewView: View {
                     }
                     if !warps.isEmpty {
                         Text("Có \(warps.count) đoạn video làm chậm cho câu dài; bản xem thử làm chậm đúng như khi xuất.")
+                            .font(.footnote).foregroundColor(Theme.muted)
+                    }
+                }
+            }
+            if subSource != .none && !editItems.isEmpty {
+                GroupBoxView(title: "Sửa phụ đề") {
+                    Text("Chạm một câu để sửa chữ và kéo chỉnh thời gian. Câu đang hiện được tô màu.")
+                        .font(.footnote).foregroundColor(Theme.muted)
+                    CueEditList(items: editItems, cues: cues, player: model.player) { i in
+                        let c = cues[safe: i]
+                        if let c { model.player.seek(c.start + 0.01) }
+                        editing = editItems[safe: i]
+                    }
+                    .frame(height: compact ? 260 : 320)
+                    if subSource == .translated {
+                        Toggle("Hai thứ tiếng (câu gốc nhỏ ở trên)", isOn: $settings.bilingual)
+                        Text("Dùng chung với bước 4: bật ở đây thì video xuất cũng có hai dòng.")
                             .font(.footnote).foregroundColor(Theme.muted)
                     }
                 }
@@ -458,11 +545,15 @@ private struct PreviewScreen: View {
     let building: Bool
     /// Có thì hiện nút phóng toàn màn hình ở góc; nil khi đang ở chế độ toàn màn hình.
     var onExpand: (() -> Void)? = nil
+    /// Có thì hiện nút bút chì để sửa câu đang hiện.
+    var onEditCurrent: (() -> Void)? = nil
     @ObservedObject private var settings = RenderSettings.shared
 
     var body: some View {
         let t = player.time
-        let text = cues.first(where: { $0.start <= t && t < $0.end })?.text ?? ""
+        let cue = cues.last(where: { $0.start <= t && t < $0.end })
+        let text = cue?.text ?? ""
+        let second = cue?.second ?? ""
         GeometryReader { geo in
             ZStack {
                 Color.black
@@ -471,10 +562,17 @@ private struct PreviewScreen: View {
                     let unit = geo.size.height / 288
                     VStack {
                         if settings.position != .top { Spacer() }
-                        Text(text)
-                            .font(.custom("ArialMT", size: max(9, settings.size * unit)))
+                        VStack(spacing: 0) {
+                            if !second.isEmpty {
+                                Text(second)
+                                    .font(.custom("ArialMT", size: max(8, settings.size * unit * 0.78)))
+                                    .foregroundColor(Color(red: 1, green: 0.9, blue: 0.55))
+                            }
+                            Text(text)
+                                .font(.custom("ArialMT", size: max(9, settings.size * unit)))
+                                .foregroundColor(Color(UIColor(hex: settings.color)))
+                        }
                             .multilineTextAlignment(.center)
-                            .foregroundColor(Color(UIColor(hex: settings.color)))
                             .shadow(color: settings.box ? .clear : Color(UIColor(hex: settings.outlineColor)),
                                     radius: max(1, settings.outline * unit * 0.6))
                             .padding(.horizontal, settings.box ? 6 : 0).padding(.vertical, settings.box ? 3 : 0)
@@ -504,7 +602,64 @@ private struct PreviewScreen: View {
                 .accessibilityLabel("Xem toàn màn hình")
             }
         }
+        .overlay(alignment: .bottomTrailing) {
+            if let onEditCurrent, cue != nil {
+                Button(action: onEditCurrent) {
+                    Image(systemName: "pencil")
+                        .font(.system(size: 15, weight: .bold)).foregroundColor(.white)
+                        .frame(width: 38, height: 38)
+                        .background(Circle().fill(Color.black.opacity(0.45)))
+                }
+                .buttonStyle(.plain)
+                .padding(10)
+                .accessibilityLabel("Sửa câu đang hiện")
+            }
+        }
         .shadow(color: .black.opacity(onExpand == nil ? 0 : 0.12), radius: 10, y: 4)
+    }
+}
+
+/// Danh sách câu để sửa; tự cuộn theo câu đang hiện.
+private struct CueEditList: View {
+    let items: [EditableCue]
+    /// Phụ đề theo thời gian trên bản xem thử, cùng thứ tự với items.
+    let cues: [Cue]
+    @ObservedObject var player: PlayerModel
+    let onTap: (Int) -> Void
+
+    private var current: Int? {
+        let t = player.time
+        return cues.lastIndex(where: { $0.start <= t && t < $0.end })
+    }
+
+    var body: some View {
+        ScrollViewReader { proxy in
+            ScrollView {
+                LazyVStack(spacing: 4) {
+                    ForEach(Array(items.enumerated()), id: \.offset) { i, c in
+                        Button { onTap(i) } label: {
+                            HStack(alignment: .top, spacing: 8) {
+                                Text(SRTText.timestamp(c.start).prefix(8))
+                                    .font(.caption.monospacedDigit()).foregroundColor(Theme.muted)
+                                Text(c.text).font(.subheadline).foregroundColor(Theme.text)
+                                    .multilineTextAlignment(.leading).lineLimit(3)
+                                Spacer(minLength: 0)
+                                Image(systemName: "pencil").font(.caption).foregroundColor(Theme.muted)
+                            }
+                            .padding(.horizontal, 8).padding(.vertical, 6)
+                            .background(RoundedRectangle(cornerRadius: 8)
+                                .fill(i == current ? Theme.primary.opacity(0.15) : Color.clear))
+                        }
+                        .buttonStyle(.plain)
+                        .id(i)
+                    }
+                }
+            }
+            .onChange(of: current) { i in
+                guard let i else { return }
+                withAnimation(.easeInOut(duration: 0.25)) { proxy.scrollTo(i, anchor: .center) }
+            }
+        }
     }
 }
 

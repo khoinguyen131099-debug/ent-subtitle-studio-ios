@@ -13,6 +13,8 @@ final class RenderSettings: ObservableObject {
     @Published var duckingLevel: Double { didSet { d.set(duckingLevel, forKey: "ren.duckLevel") } }
     @Published var musicVolume: Double { didSet { d.set(musicVolume, forKey: "ren.music") } }
     @Published var burnSubs: Bool { didSet { d.set(burnSubs, forKey: "ren.burn") } }
+    /// Phụ đề hai thứ tiếng: câu gốc nhỏ phía trên, bản dịch phía dưới.
+    @Published var bilingual: Bool { didSet { d.set(bilingual, forKey: "ren.bilingual") } }
     @Published var size: Double { didSet { d.set(size, forKey: "ren.size") } }
     @Published var color: String { didSet { d.set(color, forKey: "ren.color") } }
     @Published var outlineColor: String { didSet { d.set(outlineColor, forKey: "ren.outlineColor") } }
@@ -44,6 +46,7 @@ final class RenderSettings: ObservableObject {
         duckingLevel = d.object(forKey: "ren.duckLevel") as? Double ?? 0.5
         musicVolume = d.object(forKey: "ren.music") as? Double ?? 0.3
         burnSubs = d.object(forKey: "ren.burn") as? Bool ?? true
+        bilingual = d.object(forKey: "ren.bilingual") as? Bool ?? false
         size = d.object(forKey: "ren.size") as? Double ?? 22
         color = d.string(forKey: "ren.color") ?? "#FFFFFF"
         outlineColor = d.string(forKey: "ren.outlineColor") ?? "#000000"
@@ -116,6 +119,47 @@ final class RenderSettings: ObservableObject {
         s.position = position
         return s
     }
+
+    struct OptionError: Error { let message: String }
+
+    /// Gom cài đặt bước 4 thành tùy chọn xuất; kèm danh sách hiệu ứng hình để ghi nhật ký.
+    /// Dùng chung cho bước 4 và quy trình làm nhiều video.
+    func makeOptions(music: URL?) -> Result<(RenderOptions, [String]), OptionError> {
+        var o = RenderOptions()
+        o.origVolume = origVolume
+        o.voiceVolume = voiceVolume
+        o.ducking = ducking
+        o.duckingLevel = duckingLevel
+        o.music = music
+        o.musicVolume = musicVolume
+        o.burnSubs = burnSubs
+        o.style = style
+        o.exportSRT = exportSRT
+        o.quality = quality
+        o.codec = codec
+        o.crf = Int(crf.rounded())
+        o.hflip = hflip
+        switch PixelRect.parseList(blurText) {
+        case .success(let list): o.blurBoxes = list
+        case .failure(let e): return .failure(OptionError(message: "Làm mờ vùng: " + e.localizedDescription))
+        }
+        switch PixelRect.parseList(cropText) {
+        case .success(let list):
+            if list.count > 1 { return .failure(OptionError(message: "Cắt khung chỉ nhận một vùng.")) }
+            o.crop = list.first
+        case .failure(let e): return .failure(OptionError(message: "Cắt khung: " + e.localizedDescription))
+        }
+        if useLogo {
+            guard let url = logoURL else { return .failure(OptionError(message: "Đã bật chèn logo nhưng chưa chọn ảnh logo.")) }
+            o.logo = LogoOptions(url: url, x: logoX, y: logoY, width: logoWidth, opacity: logoOpacity)
+        }
+        var effects: [String] = []
+        if o.crop != nil { effects.append("cắt khung") }
+        if o.hflip { effects.append("lật hình") }
+        if !o.blurBoxes.isEmpty { effects.append("làm mờ \(o.blurBoxes.count) vùng") }
+        if o.logo != nil { effects.append("chèn logo") }
+        return .success((o, effects))
+    }
 }
 
 extension UIColor {
@@ -182,12 +226,15 @@ final class RenderEngine: ObservableObject {
         bg = UIApplication.shared.beginBackgroundTask(withName: "xuat-video") {
             UIApplication.shared.endBackgroundTask(bg)
         }
+        JobNotifier.shared.begin("xuat")
         task = Task { [weak self] in
             guard let self else { return }
+            var outcome: (String, String)? = nil
             defer {
                 self.running = false
                 if bg != .invalid { UIApplication.shared.endBackgroundTask(bg) }
                 UIApplication.shared.isIdleTimerDisabled = false
+                JobNotifier.shared.finish("xuat", title: outcome?.0, body: outcome?.1 ?? "")
             }
             do {
                 let started = Date()
@@ -217,6 +264,7 @@ final class RenderEngine: ObservableObject {
                 self.output = final
                 let secs = Int(Date().timeIntervalSince(started))
                 self.stage = "Xong sau \(secs) giây"
+                outcome = ("Đã xuất xong video", "\(final.lastPathComponent), mất \(clockText(Double(secs))).")
                 self.addLog("Đã xuất \(final.lastPathComponent) vào thư mục \(target == folder ? "Xuất video của app" : target.lastPathComponent).")
                 if options.exportSRT, !input.cues.isEmpty {
                     let srt = target.appendingPathComponent(name + "_vi.srt")
@@ -245,6 +293,7 @@ final class RenderEngine: ObservableObject {
                 try? FileManager.default.removeItem(at: dest)
                 self.stage = "Lỗi"
                 self.addLog(error.localizedDescription, error: true)
+                outcome = ("Xuất video bị lỗi", error.localizedDescription)
             }
         }
     }
@@ -277,13 +326,7 @@ struct RenderView: View {
     }
 
     /// Phụ đề tiếng Việt từ bước 2 (chỉ dòng đã dịch).
-    private var cues: [Cue] {
-        project.doc.entries.compactMap { e in
-            guard !e.parseError, let s = e.startSeconds, let end = e.endSeconds else { return nil }
-            let text = project.spokenText(e).trimmingCharacters(in: .whitespacesAndNewlines)
-            return text.isEmpty ? nil : Cue(start: s, end: end, text: text)
-        }
-    }
+    private var cues: [Cue] { project.renderCues(bilingual: settings.bilingual) }
 
     private var outputName: String {
         if media.video != nil { return media.videoStem }
@@ -410,7 +453,9 @@ struct RenderView: View {
         let t = player.time
         // Đang xem video đã xuất thì chữ đã nằm trong hình, không vẽ thêm.
         let showOverlay = settings.burnSubs && (player.url == nil || player.url != engine.output)
-        let text = showOverlay ? (cues.first(where: { $0.start <= t && t < $0.end })?.text ?? "") : ""
+        let cue = showOverlay ? cues.first(where: { $0.start <= t && t < $0.end }) : nil
+        let text = cue?.text ?? ""
+        let second = cue?.second ?? ""
         return GeometryReader { geo in
             ZStack {
                 VideoPlayer(player: player.player)
@@ -418,10 +463,17 @@ struct RenderView: View {
                     let unit = geo.size.height / 288
                     VStack {
                         if settings.position != .top { Spacer() }
-                        Text(text)
-                            .font(.custom("ArialMT", size: max(8, settings.size * unit)))
+                        VStack(spacing: 0) {
+                            if !second.isEmpty {
+                                Text(second)
+                                    .font(.custom("ArialMT", size: max(7, settings.size * unit * 0.78)))
+                                    .foregroundColor(Color(red: 1, green: 0.9, blue: 0.55))
+                            }
+                            Text(text)
+                                .font(.custom("ArialMT", size: max(8, settings.size * unit)))
+                                .foregroundColor(Color(UIColor(hex: settings.color)))
+                        }
                             .multilineTextAlignment(.center)
-                            .foregroundColor(Color(UIColor(hex: settings.color)))
                             .shadow(color: settings.box ? .clear : Color(UIColor(hex: settings.outlineColor)),
                                     radius: settings.outline * unit * 0.6)
                             .padding(.horizontal, settings.box ? 6 : 0).padding(.vertical, settings.box ? 3 : 0)
@@ -439,7 +491,8 @@ struct RenderView: View {
             SkipButtons(player: player, fullScreenText: { t in
                 // Video đã xuất có sẵn chữ trong hình thì không vẽ thêm.
                 let burned = player.url != nil && player.url == engine.output
-                return settings.burnSubs && !burned ? (cues.first(where: { $0.start <= t && t < $0.end })?.text ?? "") : ""
+                guard settings.burnSubs && !burned, let c = cues.first(where: { $0.start <= t && t < $0.end }) else { return "" }
+                return c.second.isEmpty ? c.text : c.second + "\n" + c.text
             })
         }
         .clipShape(RoundedRectangle(cornerRadius: 8))
@@ -493,6 +546,7 @@ struct RenderView: View {
 
     private var settingsPanel: some View {
         VStack(spacing: 12) {
+            GroupBoxView(title: "Khi chạy lâu") { BackgroundJobRows() }
             GroupBoxView(title: "Âm thanh") {
                 PercentRow(label: "Âm gốc của video", value: $settings.origVolume, range: 0...4)
                 PercentRow(label: "Giọng đọc", value: $settings.voiceVolume, range: 0...4)
@@ -507,6 +561,7 @@ struct RenderView: View {
             GroupBoxView(title: "Phụ đề trên hình") {
                 Toggle("In phụ đề tiếng Việt lên hình", isOn: $settings.burnSubs)
                 if settings.burnSubs {
+                    Toggle("Hai thứ tiếng (câu gốc ở trên)", isOn: $settings.bilingual)
                     NumberRow(label: "Cỡ chữ", value: $settings.size, range: 10...60, step: 1, format: "%.0f")
                     ColorPicker("Màu chữ", selection: hexColorBinding($settings.color), supportsOpacity: false)
                     Toggle("Nền hộp sau chữ", isOn: $settings.box)
@@ -643,43 +698,13 @@ struct RenderView: View {
         if !warps.isEmpty {
             engine.addLog("Làm chậm \(warps.count) đoạn video cho câu dài theo tệp giọng đọc.")
         }
-        var o = RenderOptions()
-        o.origVolume = settings.origVolume
-        o.voiceVolume = settings.voiceVolume
-        o.ducking = settings.ducking
-        o.duckingLevel = settings.duckingLevel
-        o.music = engine.music.url
-        o.musicVolume = settings.musicVolume
-        o.burnSubs = settings.burnSubs
-        o.style = settings.style
-        o.exportSRT = settings.exportSRT
-        o.quality = settings.quality
-        o.codec = settings.codec
-        o.crf = Int(settings.crf.rounded())
-        o.hflip = settings.hflip
-        switch PixelRect.parseList(settings.blurText) {
-        case .success(let list): o.blurBoxes = list
-        case .failure(let e): engine.addLog("Làm mờ vùng: " + e.localizedDescription, error: true); return
+        let o: RenderOptions
+        switch settings.makeOptions(music: engine.music.url) {
+        case .success(let r):
+            o = r.0
+            if !r.1.isEmpty { engine.addLog("Hình: " + r.1.joined(separator: ", ") + ".") }
+        case .failure(let e): engine.addLog(e.message, error: true); return
         }
-        switch PixelRect.parseList(settings.cropText) {
-        case .success(let list):
-            if list.count > 1 { engine.addLog("Cắt khung chỉ nhận một vùng.", error: true); return }
-            o.crop = list.first
-        case .failure(let e): engine.addLog("Cắt khung: " + e.localizedDescription, error: true); return
-        }
-        if settings.useLogo {
-            guard let url = settings.logoURL else {
-                engine.addLog("Đã bật chèn logo nhưng chưa chọn ảnh logo.", error: true); return
-            }
-            o.logo = LogoOptions(url: url, x: settings.logoX, y: settings.logoY,
-                                 width: settings.logoWidth, opacity: settings.logoOpacity)
-        }
-        var effects: [String] = []
-        if o.crop != nil { effects.append("cắt khung") }
-        if o.hflip { effects.append("lật hình") }
-        if !o.blurBoxes.isEmpty { effects.append("làm mờ \(o.blurBoxes.count) vùng") }
-        if o.logo != nil { effects.append("chèn logo") }
-        if !effects.isEmpty { engine.addLog("Hình: " + effects.joined(separator: ", ") + ".") }
         let input = RenderInput(video: v, voice: voice, voiceSpans: spans, cues: cues, warps: warps)
         engine.start(input, options: o, name: outputName, saveToPhotos: settings.saveToPhotos,
                      folder: settings.resolveFolder())

@@ -64,6 +64,8 @@ struct CaptureView: View {
     @State private var editing: Cue? = nil
     @State private var replaceAsk = false
     @State private var alertText: String? = nil
+    @State private var showBatch = false
+    @ObservedObject private var batch = BatchRunner.shared
 
     private var compact: Bool { hsc == .compact }
 
@@ -124,6 +126,7 @@ struct CaptureView: View {
                 if let i = media.capturedCues.firstIndex(where: { $0.id == updated.id }) { media.capturedCues[i] = updated }
             }
         }
+        .sheet(isPresented: $showBatch) { BatchView() }
         .sheet(isPresented: $showSettings) {
             NavigationStack {
                 ScrollView { settingsPanel.padding(12) }
@@ -145,6 +148,10 @@ struct CaptureView: View {
             HStack(spacing: 8) {
                 Button { pickDraft = false; showPicker = true } label: { Label("Chọn video/audio", systemImage: "film") }
                     .buttonStyle(SoftButtonStyle())
+                Button { showBatch = true } label: {
+                    Label(batch.running ? "Làm nhiều video (đang chạy)" : "Làm nhiều video", systemImage: "square.stack.3d.down.forward")
+                }
+                .buttonStyle(SoftButtonStyle())
                 Button { pickDraft = true; showPicker = true } label: {
                     Label("Mở project CapCut", systemImage: "doc.badge.arrow.up")
                 }

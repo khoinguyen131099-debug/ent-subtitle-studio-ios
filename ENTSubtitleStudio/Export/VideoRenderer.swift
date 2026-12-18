@@ -594,7 +594,7 @@ final class SubtitlePainter {
         if cacheSize != frame { cache.removeAll(); cacheSize = frame }
         if let img = cache[i] { lock.unlock(); return img }
         lock.unlock()
-        guard let img = draw(cues[i].text, frame: frame) else { return nil }
+        guard let img = draw(cues[i].text, second: cues[i].second, frame: frame) else { return nil }
         lock.lock()
         if cache.count > 6 { cache.removeAll() }
         cache[i] = img
@@ -602,21 +602,32 @@ final class SubtitlePainter {
         return img
     }
 
-    private func draw(_ text: String, frame: CGSize) -> CIImage? {
+    private func draw(_ text: String, second: String = "", frame: CGSize) -> CIImage? {
         let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !trimmed.isEmpty, frame.width > 10, frame.height > 10 else { return nil }
+        let top = second.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !trimmed.isEmpty || !top.isEmpty, frame.width > 10, frame.height > 10 else { return nil }
         let unit = frame.height / 288
         let fontSize = max(8, CGFloat(style.size) * unit)
         let font = UIFont(name: "ArialMT", size: fontSize) ?? UIFont.systemFont(ofSize: fontSize, weight: .medium)
+        let smallSize = max(7, fontSize * 0.78)
+        let small = UIFont(name: "ArialMT", size: smallSize) ?? UIFont.systemFont(ofSize: smallSize, weight: .medium)
         let outline = CGFloat(style.outline) * unit
         let para = NSMutableParagraphStyle()
         para.alignment = .center
         para.lineBreakMode = .byWordWrapping
         let maxWidth = frame.width * 0.9
-        let fill: [NSAttributedString.Key: Any] = [.font: font, .foregroundColor: style.color, .paragraphStyle: para]
-        let bounds = (trimmed as NSString).boundingRect(with: CGSize(width: maxWidth, height: .greatestFiniteMagnitude),
-                                                         options: [.usesLineFragmentOrigin, .usesFontLeading],
-                                                         attributes: fill, context: nil)
+        // Hai thứ tiếng: câu gốc nhỏ hơn, màu vàng nhạt ở trên; bản dịch cỡ thường ở dưới.
+        let full = NSMutableAttributedString()
+        if !top.isEmpty {
+            full.append(NSAttributedString(string: top, attributes: [
+                .font: small, .foregroundColor: UIColor(red: 1, green: 0.9, blue: 0.55, alpha: 1), .paragraphStyle: para]))
+            if !trimmed.isEmpty { full.append(NSAttributedString(string: "\n", attributes: [.font: small, .paragraphStyle: para])) }
+        }
+        if !trimmed.isEmpty {
+            full.append(NSAttributedString(string: trimmed, attributes: [.font: font, .foregroundColor: style.color, .paragraphStyle: para]))
+        }
+        let bounds = full.boundingRect(with: CGSize(width: maxWidth, height: .greatestFiniteMagnitude),
+                                       options: [.usesLineFragmentOrigin, .usesFontLeading], context: nil)
         let pad = style.box ? fontSize * 0.3 : outline + 2
         let size = CGSize(width: ceil(bounds.width + pad * 2), height: ceil(bounds.height + pad * 2))
         let format = UIGraphicsImageRendererFormat()
@@ -630,14 +641,13 @@ final class SubtitlePainter {
             }
             if outline > 0 && !style.box {
                 // Viền: vẽ nét trước, chữ đè lên sau. strokeWidth tính theo % cỡ chữ, nét nằm giữa nên nhân đôi.
-                var stroke = fill
-                stroke[.strokeColor] = style.outlineColor
-                stroke[.strokeWidth] = outline * 2 / fontSize * 100
-                (trimmed as NSString).draw(with: textRect, options: [.usesLineFragmentOrigin, .usesFontLeading],
-                                           attributes: stroke, context: nil)
+                let stroke = NSMutableAttributedString(attributedString: full)
+                stroke.addAttributes([.strokeColor: style.outlineColor,
+                                      .strokeWidth: outline * 2 / fontSize * 100],
+                                     range: NSRange(location: 0, length: stroke.length))
+                stroke.draw(with: textRect, options: [.usesLineFragmentOrigin, .usesFontLeading], context: nil)
             }
-            (trimmed as NSString).draw(with: textRect, options: [.usesLineFragmentOrigin, .usesFontLeading],
-                                       attributes: fill, context: nil)
+            full.draw(with: textRect, options: [.usesLineFragmentOrigin, .usesFontLeading], context: nil)
         }
         guard let cg = rendered.cgImage else { return nil }
         let margin = CGFloat(style.marginV) * unit

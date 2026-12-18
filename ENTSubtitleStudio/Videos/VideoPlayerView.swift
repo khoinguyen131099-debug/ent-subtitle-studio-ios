@@ -16,6 +16,9 @@ final class VideoPlaybackModel: ObservableObject {
     @Published var ended = false
     @Published private(set) var cues: [Cue] = []
     @Published private(set) var subtitle: String? = nil
+    /// Phụ đề thứ hai (song ngữ).
+    @Published private(set) var secondCues: [Cue] = []
+    @Published private(set) var second: String? = nil
     @Published private(set) var audioOptions: [AVMediaSelectionOption] = []
     @Published private(set) var legibleOptions: [AVMediaSelectionOption] = []
     @Published private(set) var selectedAudio: AVMediaSelectionOption? = nil
@@ -48,6 +51,7 @@ final class VideoPlaybackModel: ObservableObject {
         try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .moviePlayback)
         try? AVAudioSession.sharedInstance().setActive(true)
         if let s = item.chosenSubtitle { chooseSubtitle(s) }
+        if let s = item.secondSubtitle { chooseSecond(s) }
         observer = player.addPeriodicTimeObserver(forInterval: CMTime(seconds: 0.2, preferredTimescale: 600), queue: .main) { [weak self] t in
             Task { @MainActor in self?.tick(t.seconds) }
         }
@@ -155,6 +159,20 @@ final class VideoPlaybackModel: ObservableObject {
         VideoLibrary.shared.setChosenSubtitle(item.id, name)
     }
 
+    func chooseSecond(_ name: String?) {
+        second = name
+        if let name {
+            let url = VideoLibrary.shared.subtitleURL(name)
+            Task {
+                let list = await Task.detached(priority: .userInitiated) { VideoLibrary.loadCues(url) }.value
+                if second == name { secondCues = list }
+            }
+        } else {
+            secondCues = []
+        }
+        VideoLibrary.shared.setSecondSubtitle(item.id, name)
+    }
+
     func chooseEmbedded(_ o: AVMediaSelectionOption?) {
         guard let g = legibleGroup else { return }
         if o != nil { subtitle = nil; cues = [] }
@@ -169,7 +187,10 @@ final class VideoPlaybackModel: ObservableObject {
     }
 
     /// Phụ đề đang hiện ở giây t (tìm nhị phân).
-    func cue(at t: Double) -> Cue? {
+    func cue(at t: Double) -> Cue? { Self.find(cues, t) }
+    func secondCue(at t: Double) -> Cue? { second == nil ? nil : Self.find(secondCues, t) }
+
+    private static func find(_ cues: [Cue], _ t: Double) -> Cue? {
         var lo = 0, hi = cues.count - 1, found = -1
         while lo <= hi {
             let mid = (lo + hi) / 2
@@ -353,12 +374,22 @@ struct VideoPlayerScreen: View {
 
     @ViewBuilder
     private func subtitleView(_ g: GeometryProxy) -> some View {
-        if let c = model.cue(at: model.time) {
+        let main = model.cue(at: model.time)
+        let top = model.secondCue(at: model.time)
+        if main != nil || top != nil {
             let size = max(17, min(g.size.height * 0.052, 36))
             VStack {
                 Spacer()
-                Text(c.text)
-                    .font(.system(size: size, weight: .semibold))
+                VStack(spacing: 2) {
+                    if let t = top, t.text != main?.text {
+                        Text(t.text)
+                            .font(.system(size: size * 0.78, weight: .medium))
+                            .foregroundColor(Color(red: 1, green: 0.9, blue: 0.55))
+                    }
+                    if let c = main {
+                        Text(c.text).font(.system(size: size, weight: .semibold))
+                    }
+                }
                     .multilineTextAlignment(.center)
                     .foregroundColor(.white)
                     .shadow(color: .black, radius: 2, x: 0, y: 1)
@@ -625,6 +656,16 @@ struct VideoPlayerScreen: View {
                             trackRow(o.displayName + " (trong video)", on: o == model.selectedLegible) {
                                 model.chooseEmbedded(o)
                                 VideoLibrary.shared.setChosenSubtitle(model.item.id, nil)
+                            }
+                        }
+                        if v.subtitles.count >= 2 {
+                            Text("Phụ đề thứ hai (hai thứ tiếng)").font(.system(size: 15, weight: .bold))
+                                .foregroundColor(NetflixStyle.secondary).padding(.top, 14).padding(.bottom, 4)
+                            trackRow("Không dùng", on: model.second == nil) { model.chooseSecond(nil) }
+                            ForEach(v.subtitles, id: \.self) { s in
+                                trackRow(VideoPlaybackModel.subtitleLabel(s, video: v), on: model.second == s) {
+                                    model.chooseSecond(s)
+                                }
                             }
                         }
                         if v.subtitles.isEmpty && model.legibleOptions.isEmpty {

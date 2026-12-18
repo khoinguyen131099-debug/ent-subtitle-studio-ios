@@ -181,6 +181,7 @@ final class DubEngine: ObservableObject {
             UIApplication.shared.endBackgroundTask(bg)
         }
         let dest = AudioTools.documentsFolder("Giọng đọc").appendingPathComponent(outputName + "_giong.m4a")
+        JobNotifier.shared.begin("giong")
         task = Task { [weak self] in
             guard let self else { return }
             defer {
@@ -219,13 +220,17 @@ final class DubEngine: ObservableObject {
                 if fixes > 0 {
                     self.addLog("Còn \(fixes) câu bị lùi hoặc đè sang câu sau. Xem mục \"Chỗ cần chỉnh\"; nên rút ngắn bản dịch các câu đó.")
                 }
+                JobNotifier.shared.finish("giong", title: "Đã tạo xong giọng đọc",
+                                          body: "\(dest.lastPathComponent), dài \(clockText(track.duration)).")
                 done(dest, track.lines, warps)
             } catch is CancellationError {
                 self.stage = "Đã dừng"
                 self.addLog("Đã dừng theo yêu cầu.")
+                JobNotifier.shared.finish("giong", title: nil)
             } catch {
                 self.stage = "Lỗi"
                 self.addLog(error.localizedDescription, error: true)
+                JobNotifier.shared.finish("giong", title: "Tạo giọng đọc bị lỗi", body: error.localizedDescription)
             }
         }
     }

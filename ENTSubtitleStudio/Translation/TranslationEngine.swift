@@ -162,6 +162,7 @@ final class TranslationEngine: ObservableObject {
         for e in pending { setStatus(e.position, .pending) }
         running = true
         stopping = false
+        JobNotifier.shared.begin("dich")
         project.addLog("Bắt đầu dịch \(pending.count) dòng bằng \(config.kind.title) / \(model): \(queue.count) batch, \(slots.count) khóa × \(config.perKey) luồng.")
         bgTask = UIApplication.shared.beginBackgroundTask(withName: "dich-phu-de") { [weak self] in
             Task { @MainActor in self?.backgroundExpired() }
@@ -206,6 +207,8 @@ final class TranslationEngine: ObservableObject {
         if capReached { msg = "Đã dừng vì chạm trần token." }
         project.addLog("\(msg) Đã dịch \(project.translatedCount)/\(project.doc.entries.filter { $0.isTranslatable }.count) dòng; còn \(left) dòng chưa dịch (trong đó \(failed) lỗi).")
         project.autosave()
+        JobNotifier.shared.finish("dich", title: stopping && !capReached ? nil : msg,
+                                  body: "Đã dịch \(project.translatedCount) dòng, còn \(left) dòng chưa dịch.")
         queue = []
         running = false
         stopping = false

@@ -85,9 +85,9 @@ struct SubtitleEntry: Identifiable, Codable, Hashable {
 
     let position: Int               // thứ tự khối trong file, bắt đầu từ 1
     let originalID: String          // ID gốc, nguyên văn
-    let startTimestamp: String
-    let endTimestamp: String
-    let timestampLine: String       // nguyên dòng timestamp gốc
+    var startTimestamp: String
+    var endTimestamp: String
+    var timestampLine: String       // nguyên dòng timestamp gốc
     let originalText: String        // nội dung gốc (tiếng Anh), nhiều dòng nối bằng "\n"
     var translatedText: String
     var status: TranslationStatus

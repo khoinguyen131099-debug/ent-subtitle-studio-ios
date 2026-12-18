@@ -16,6 +16,8 @@ struct Cue: Identifiable, Hashable {
     var start: Double
     var end: Double
     var text: String
+    /// Dòng thứ hai khi bật phụ đề hai thứ tiếng (thường là câu gốc tiếng Anh), vẽ nhỏ hơn phía trên.
+    var second = ""
 }
 
 /// Giới hạn khi chia phụ đề (mặc định giống bản Windows).

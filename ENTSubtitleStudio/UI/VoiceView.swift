@@ -232,6 +232,7 @@ struct VoiceView: View {
 
     private var settingsPanel: some View {
         VStack(spacing: 12) {
+            GroupBoxView(title: "Khi chạy lâu") { BackgroundJobRows() }
             GroupBoxView(title: "Giọng đọc") {
                 Picker("", selection: $settings.kind) {
                     ForEach(VoiceKind.allCases) { k in Text(k.title).tag(k) }

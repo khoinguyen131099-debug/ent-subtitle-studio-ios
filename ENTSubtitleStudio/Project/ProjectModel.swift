@@ -41,8 +41,12 @@ final class ProjectModel: ObservableObject {
 
     private static var autosaveURL: URL { AppPaths.support.appendingPathComponent("phien-hien-tai.entproj") }
 
-    init() {
-        restoreAutosave()
+    /// false: dự án tạm (quy trình làm nhiều video), không ghi đè phiên đang mở của bạn.
+    private let persist: Bool
+
+    init(restore: Bool = true) {
+        persist = restore
+        if restore { restoreAutosave() }
     }
 
     // MARK: nhật ký
@@ -149,8 +153,24 @@ final class ProjectModel: ObservableObject {
         return e.translatedText
     }
 
+    /// Phụ đề để in lên hình hay xem thử: bản dịch (hoặc nội dung tệp nếu đã là tiếng Việt).
+    /// bilingual: kèm câu gốc ở dòng phụ khi câu gốc khác bản dịch.
+    func renderCues(bilingual: Bool) -> [Cue] {
+        doc.entries.compactMap { e in
+            guard !e.parseError, let s = e.startSeconds, let end = e.endSeconds else { return nil }
+            let text = spokenText(e).trimmingCharacters(in: .whitespacesAndNewlines)
+            guard !text.isEmpty else { return nil }
+            var c = Cue(start: s, end: end, text: text)
+            if bilingual {
+                let orig = e.sourceText.trimmingCharacters(in: .whitespacesAndNewlines)
+                if !orig.isEmpty && orig != text { c.second = orig }
+            }
+            return c
+        }
+    }
+
     func autosave() {
-        guard !isEmpty, let data = try? projectData() else { return }
+        guard persist, !isEmpty, let data = try? projectData() else { return }
         try? data.write(to: ProjectModel.autosaveURL, options: .atomic)
     }
 
@@ -183,6 +203,19 @@ final class ProjectModel: ObservableObject {
         doc.entries[i].reviewFlags = []
         addLog("Đã sửa bản dịch phụ đề #\(e.displayID).")
         refreshUndo()
+        autosave()
+    }
+
+    /// Đổi thời gian một phụ đề (sửa ở mục 6. Xem thử). Ghi lại dòng thời gian khi xuất SRT.
+    func retime(position: Int, start: Double, end: Double) {
+        guard let i = index(of: position), !doc.entries[i].parseError else { return }
+        let s = max(0, start), e = max(s + 0.05, end)
+        let a = SRTText.timestamp(s), b = SRTText.timestamp(e)
+        if a == doc.entries[i].startTimestamp && b == doc.entries[i].endTimestamp { return }
+        doc.entries[i].startTimestamp = a
+        doc.entries[i].endTimestamp = b
+        doc.entries[i].timestampLine = a + " --> " + b
+        addLog("Đã chỉnh thời gian phụ đề #\(doc.entries[i].displayID): \(a) → \(b).")
         autosave()
     }
 

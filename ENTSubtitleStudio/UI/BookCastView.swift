@@ -49,6 +49,9 @@ struct BookCastSheet: View {
     @State private var renaming: CastCharacter? = nil
     @State private var newName = ""
     @State private var showAll = false
+    @State private var scan: CastAI.ScanPlan? = nil
+    @State private var askScan = false
+    @State private var scanTok = 0
 
     private var chapter: Int { player.book?.chapterIndex(of: player.current) ?? 0 }
     private var range: Range<Int> { player.book?.chapterRange(chapter) ?? 0..<0 }
@@ -70,12 +73,21 @@ struct BookCastSheet: View {
             }
             .navigationTitle(chapterTitle).navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Xong") { dismiss() } } }
-            .onAppear { voices = PiperVoiceStore.list() }
+            .onAppear {
+                voices = PiperVoiceStore.list()
+                scanTok = player.scanPlan()?.tokens ?? 0
+            }
             .alert("Nhờ AI xác định người nói", isPresented: $askAI) {
                 Button("Gửi") { runAI() }
                 Button("Hủy", role: .cancel) {}
             } message: {
                 Text(aiMessage)
+            }
+            .alert("Nhờ AI đọc cả sách", isPresented: $askScan) {
+                Button("Gửi") { runScan() }
+                Button("Hủy", role: .cancel) {}
+            } message: {
+                Text(scanMessage)
             }
             .alert("Nhân vật", isPresented: Binding(get: { alertText != nil }, set: { if !$0 { alertText = nil } })) {
                 Button("Đóng", role: .cancel) {}
@@ -108,11 +120,35 @@ struct BookCastSheet: View {
             if c.enabled {
                 Toggle("Chỉ dùng 2 giọng: một nam, một nữ", isOn: Binding(
                     get: { c.onlyTwo }, set: { v in player.editCast { $0.twoVoices = v } }))
+                Toggle("Tô màu lời thoại khi đọc", isOn: $player.colorTalk)
             }
         } footer: {
-            Text(c.onlyTwo
+            Text((c.onlyTwo
                  ? "Máy tự đoán mỗi lời thoại là nam hay nữ. Thoại nam đọc bằng giọng nam, thoại nữ bằng giọng nữ ở dưới, cho cả sách. Đoán sai thì sửa Nam/Nữ của nhân vật, hoặc nhấn giữ câu thoại trong sách. Thoại chưa rõ nam hay nữ đọc bằng giọng dẫn chuyện."
                  : "Lời dẫn chuyện vẫn đọc bằng giọng của sách. Giọng chọn cho một nhân vật giữ cho cả sách.")
+                + " Tô màu: thoại nam màu xanh, thoại nữ màu hồng; nhấn giữ câu để sửa người nói.")
+        }
+
+        Section {
+            if let p = player.castScan {
+                HStack(spacing: 10) {
+                    ProgressView()
+                    Text("AI đang đọc cả sách để lập danh sách nhân vật… \(p.done)/\(p.total)")
+                }
+            } else if c.scanned == true {
+                Label("AI đã đọc cả sách: \(c.characters.filter { $0.fromScan == true }.count) nhân vật dùng chung cho mọi chương.",
+                      systemImage: "books.vertical.fill")
+                    .foregroundColor(Theme.primary)
+            }
+            Button {
+                scan = player.scanPlan()
+                if let p = scan, !p.batches.isEmpty { askScan = true } else { alertText = "Sách này không thấy lời thoại nào." }
+            } label: {
+                Label(c.scanned == true ? "Cho AI đọc lại cả sách" : "Nhờ AI đọc cả sách trước", systemImage: "books.vertical")
+            }
+            .disabled(player.castScan != nil)
+        } header: { Text("Danh sách nhân vật cả sách") } footer: {
+            Text("AI đọc một lần các đoạn có lời thoại của cả sách, tìm mọi nhân vật, nam hay nữ, và các cách gọi khác của cùng một người (\"Lan\", \"cô Lan\", \"con bé\"). Sau đó mỗi lần AI xác định người nói của một chương, nó dựa vào danh sách chung này nên tên và giọng thống nhất từ đầu đến cuối. \(scanTokens)")
         }
 
         Section {
@@ -207,6 +243,30 @@ struct BookCastSheet: View {
         return out
     }
 
+    private var scanTokens: String {
+        scanTok > 0 ? "Sách này khoảng \(scanTok.formatted()) token." : ""
+    }
+
+    private var scanMessage: String {
+        guard let p = scan else { return "" }
+        return "Gửi các đoạn có lời thoại của cả sách (\(p.batches.count) phần) tới \(tsettings.provider.title), model \(tsettings.model), bằng khóa API của bạn. Ước tính khoảng \(p.tokens.formatted()) token. Nhân vật và giọng bạn đã chọn được giữ nguyên."
+    }
+
+    private func runScan() {
+        guard let p = scan else { return }
+        Task {
+            do {
+                try await player.runScan(p)
+                let n = player.cast?.characters.filter { $0.fromScan == true }.count ?? 0
+                alertText = "AI tìm thấy \(n) nhân vật. Nhờ AI xác định người nói cho từng chương để áp dụng."
+            } catch let f as ProviderFailure {
+                alertText = f.message
+            } catch {
+                alertText = error.localizedDescription
+            }
+        }
+    }
+
     private var aiMessage: String {
         guard let p = plan else { return "" }
         return "Gửi cả chương với \(p.lines) lời thoại tới \(tsettings.provider.title), model \(tsettings.model), bằng khóa API của bạn. Ước tính khoảng \(p.tokens.formatted()) token."
@@ -246,6 +306,10 @@ struct BookCastSheet: View {
                 } label: { Image(systemName: "play.circle.fill").font(.system(size: 24)) }
                 .buttonStyle(.borderless)
                 .accessibilityLabel("Nghe thử giọng \(ch.name)")
+            }
+            if let a = ch.aliases, !a.isEmpty {
+                Text("Còn gọi: " + a.prefix(6).joined(separator: ", "))
+                    .font(.footnote).foregroundColor(Theme.muted).lineLimit(2)
             }
             HStack(spacing: 8) {
                 Picker("Giới tính", selection: Binding(get: { ch.gender }, set: { g in
@@ -372,6 +436,19 @@ struct CastSpeakerMenu: View {
                 Button("Nam chưa rõ tên") { player.assignSpeaker(sentence: sentence, who: nil, gender: .male) }
                 Button("Nữ chưa rõ tên") { player.assignSpeaker(sentence: sentence, who: nil, gender: .female) }
                 Button("Người dẫn chuyện") { player.assignSpeaker(sentence: sentence, who: nil, gender: nil) }
+            }
+            Menu {
+                ForEach(list.new + list.seen) { ch in
+                    Button(ch.name) { player.assignSpeakerFrom(sentence: sentence, who: ch.id, gender: nil) }
+                }
+                Button("Nam chưa rõ tên") { player.assignSpeakerFrom(sentence: sentence, who: nil, gender: .male) }
+                Button("Nữ chưa rõ tên") { player.assignSpeakerFrom(sentence: sentence, who: nil, gender: .female) }
+                Button("Người dẫn chuyện") { player.assignSpeakerFrom(sentence: sentence, who: nil, gender: nil) }
+            } label: {
+                Label(current?.who != nil
+                      ? "Đổi cả các câu sau của \(c.character(current?.who)?.name ?? "người này")"
+                      : "Đổi cả các câu sau giống câu này (trong chương)",
+                      systemImage: "arrow.down.to.line")
             }
         }
     }

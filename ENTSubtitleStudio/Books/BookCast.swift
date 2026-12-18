@@ -35,6 +35,10 @@ struct CastCharacter: Codable, Identifiable, Hashable {
     var lines: Int = 0
     /// Bạn đã tự chọn nam/nữ: phân tích lại không đổi.
     var genderSet = false
+    /// Cách gọi khác của cùng người ("cô Lan", "con bé"…), do AI tìm khi đọc cả sách.
+    var aliases: [String]? = nil
+    /// AI tìm thấy khi đọc cả sách: giữ trong danh sách dù chưa có câu thoại nào.
+    var fromScan: Bool? = nil
 }
 
 /// Một khúc của câu: lời dẫn chuyện hoặc lời thoại của một người.
@@ -68,6 +72,8 @@ struct BookCast: Codable {
     var aiChapters: Set<Int> = []
     /// Chỉ dùng hai giọng (nam, nữ) cho cả sách, bỏ qua giọng riêng của từng nhân vật (vẫn giữ để bật lại).
     var twoVoices: Bool? = nil
+    /// AI đã đọc cả sách để lập danh sách nhân vật.
+    var scanned: Bool? = nil
     var onlyTwo: Bool { twoVoices ?? false }
 
     func character(_ id: String?) -> CastCharacter? {
@@ -140,13 +146,14 @@ struct BookCast: Codable {
             if let f = first[characters[k].id] { characters[k].firstSentence = f }
         }
         // Bỏ nhân vật không còn câu nào, trừ người bạn đã chọn giọng hay giới tính.
-        characters.removeAll { $0.lines == 0 && $0.voice == nil && !$0.genderSet }
+        characters.removeAll { $0.lines == 0 && $0.voice == nil && !$0.genderSet && $0.fromScan != true }
     }
 
     /// Tìm nhân vật theo tên (không phân biệt hoa thường; "Lan" khớp "Hoàng Lan").
     func find(_ name: String) -> CastCharacter? {
         let n = name.lowercased()
         if let c = characters.first(where: { $0.name.lowercased() == n }) { return c }
+        if let c = characters.first(where: { ($0.aliases ?? []).contains { $0.lowercased() == n } }) { return c }
         return characters.first { c in
             let m = c.name.lowercased()
             return m.hasSuffix(" " + n) || n.hasSuffix(" " + m)
@@ -623,8 +630,18 @@ enum CastAI {
         if !cur.isEmpty { paras.append(cur) }
 
         let known = cast.cast(in: range)
-        let names = (known.new + known.seen).map { "\($0.name) (\($0.gender.title.lowercased()))" }
-        let header = names.isEmpty ? "Chưa có nhân vật nào." : "Nhân vật đã biết: " + names.joined(separator: ", ") + "."
+        var people = known.new + known.seen
+        if cast.scanned == true {
+            // Đã đọc cả sách: gửi cả danh sách chung để tên và giới tính thống nhất giữa các chương.
+            for ch in cast.characters where !people.contains(where: { $0.id == ch.id }) { people.append(ch) }
+        }
+        let names = people.prefix(80).map { ch -> String in
+            var t = "\(ch.name) (\(ch.gender.title.lowercased())"
+            if let a = ch.aliases, !a.isEmpty { t += "; còn gọi: " + a.prefix(6).joined(separator: ", ") }
+            return t + ")"
+        }
+        let header = names.isEmpty ? "Chưa có nhân vật nào." :
+            (cast.scanned == true ? "Danh sách nhân vật của cả sách (đã kiểm tra): " : "Nhân vật máy đoán: ") + names.joined(separator: "; ") + "."
 
         var batches: [Batch] = []
         var body = ""
@@ -667,6 +684,177 @@ enum CastAI {
         let input = batches.reduce(0) { $0 + ($1.payload.count + system.count) / 3 }
         let output = batches.reduce(0) { $0 + $1.items.count * 20 }
         return Plan(chapter: k, batches: batches, tokens: input + output)
+    }
+
+    // MARK: Đọc cả sách để lập danh sách nhân vật
+
+    struct ScanPlan { let batches: [String]; let tokens: Int }
+
+    static let scanSystem = """
+    Bạn đọc các đoạn có lời thoại của một cuốn truyện (lời thoại dài đã được rút gọn) và lập danh sách nhân vật có nói. \
+    Với mỗi nhân vật: name là tên chính (tên riêng nếu có, không thì cách gọi hay dùng nhất như "Mẹ", "ông lão"), \
+    gender là male, female hoặc unknown, aliases là các cách khác truyện dùng để chỉ đúng người đó \
+    (ví dụ "cô Lan", "con bé", "Hoàng Lan"); không đưa đại từ chung chung như "cô", "anh", "nó" vào aliases. \
+    Gộp các tên cùng một người. Giữ nhân vật đã có trong danh sách, chỉ sửa giới tính nếu chắc chắn và thêm aliases. \
+    Chỉ trả về JSON {"characters":[{"name":"Lan","gender":"female","aliases":["cô Lan"]}]}.
+    """
+
+    static let scanSchema: [String: Any] = [
+        "type": "object",
+        "properties": [
+            "characters": [
+                "type": "array",
+                "items": [
+                    "type": "object",
+                    "properties": [
+                        "name": ["type": "string"],
+                        "gender": ["type": "string", "enum": ["male", "female", "unknown"]],
+                        "aliases": ["type": "array", "items": ["type": "string"]],
+                    ],
+                    "required": ["name", "gender", "aliases"],
+                    "additionalProperties": false,
+                ],
+            ],
+        ],
+        "required": ["characters"],
+        "additionalProperties": false,
+    ]
+
+    /// Chuẩn bị đọc cả sách: các đoạn có lời thoại (kèm câu dẫn trước đó), lời thoại dài rút gọn để đỡ tốn token.
+    static func scanPlan(sentences: [String], paragraphEnds: [Bool], cast: BookCast) -> ScanPlan {
+        var paras: [[Int]] = []
+        var cur: [Int] = []
+        for i in sentences.indices {
+            cur.append(i)
+            if paragraphEnds.indices.contains(i) && paragraphEnds[i] { paras.append(cur); cur = [] }
+        }
+        if !cur.isEmpty { paras.append(cur) }
+        var batches: [String] = []
+        var body = ""
+        var lastAdded = -1
+        for (pi, para) in paras.enumerated() {
+            let talk = para.contains { cast.segments[$0]?.contains { $0.talk } ?? false }
+            guard talk else { continue }
+            var text = ""
+            if pi > 0 && lastAdded != pi - 1 {
+                let prev = paras[pi - 1].map { sentences[$0] }.joined(separator: " ")
+                text += String(prev.suffix(200)) + "\n"
+            }
+            for i in para {
+                if let segs = cast.segments[i] {
+                    for seg in segs {
+                        text += (seg.talk && seg.text.count > 90 ? String(seg.text.prefix(80)) + "…”" : seg.text) + " "
+                    }
+                } else {
+                    text += sentences[i] + " "
+                }
+            }
+            body += text + "\n"
+            lastAdded = pi
+            if body.count > 14000 { batches.append(body); body = "" }
+        }
+        if !body.isEmpty { batches.append(body) }
+        let input = batches.reduce(0) { $0 + ($1.count + scanSystem.count + 1500) / 3 }
+        let output = batches.count * 600
+        return ScanPlan(batches: batches, tokens: input + output)
+    }
+
+    struct ScanChar: Codable { let name: String; let gender: String; let aliases: [String] }
+    struct ScanReply: Decodable { let characters: [ScanChar] }
+
+    /// Gửi lần lượt từng phần, mỗi phần kèm danh sách đã có. progress(n): đã xong n phần.
+    @MainActor
+    static func scan(_ plan: ScanPlan, start: [ScanChar], progress: @MainActor (Int) -> Void) async throws -> [ScanChar] {
+        let s = TranslateSettings.shared
+        let kind = s.provider
+        let key = KeyStore.shared.keys(for: kind).filter(\.enabled).compactMap { KeyStore.shared.secret(for: $0) }.first
+        guard key != nil || kind == .openaiCompatible else {
+            throw AudioError.message("Chưa có khóa API cho \(kind.title). Thêm khóa ở bước 2 (Dịch) trước.")
+        }
+        var list = start
+        var ok = 0
+        for (n, b) in plan.batches.enumerated() {
+            let known = list.isEmpty ? "Chưa có nhân vật nào." :
+                "Danh sách hiện có: " + list.map { "\($0.name) (\($0.gender); \($0.aliases.joined(separator: ", ")))" }.joined(separator: "; ")
+            let req = ProviderRequest(systemPrompt: scanSystem, payload: known + "\n\n" + b,
+                                      schema: kind == .openaiCompatible ? nil : scanSchema,
+                                      maxOutputTokens: 4096)
+            let r = try await Providers.send(kind: kind, model: s.model, key: key ?? "", baseURL: s.baseURL, req: req)
+            var text = r.text.trimmingCharacters(in: .whitespacesAndNewlines)
+            if let a = text.firstIndex(of: "{"), let z = text.lastIndex(of: "}"), a < z { text = String(text[a...z]) }
+            if let data = text.data(using: .utf8), let reply = try? JSONDecoder().decode(ScanReply.self, from: data) {
+                list = merge(list, reply.characters)
+                ok += 1
+            }
+            progress(n + 1)
+        }
+        if ok == 0 && !plan.batches.isEmpty {
+            throw AudioError.message("AI trả lời không đúng dạng. Thử lại, hoặc đổi model ở bước 2.")
+        }
+        return list
+    }
+
+    /// Gộp danh sách mới vào danh sách cũ theo tên hoặc cách gọi khác.
+    static func merge(_ old: [ScanChar], _ new: [ScanChar]) -> [ScanChar] {
+        var out = old
+        for c in new {
+            let name = c.name.trimmingCharacters(in: .whitespacesAndNewlines)
+            guard !name.isEmpty, name.count <= 40 else { continue }
+            let keys = Set(([name] + c.aliases).map { $0.lowercased() })
+            if let k = out.firstIndex(where: { o in !keys.isDisjoint(with: Set(([o.name] + o.aliases).map { $0.lowercased() })) }) {
+                let o = out[k]
+                var al = o.aliases
+                for a in [name] + c.aliases where a.lowercased() != o.name.lowercased() && !al.contains(where: { $0.lowercased() == a.lowercased() }) {
+                    al.append(a)
+                }
+                let g = c.gender != "unknown" ? c.gender : o.gender
+                out[k] = ScanChar(name: o.name, gender: g, aliases: Array(al.prefix(12)))
+            } else {
+                out.append(ScanChar(name: name, gender: c.gender, aliases: Array(c.aliases.filter { $0.count <= 40 }.prefix(12))))
+            }
+        }
+        return out
+    }
+
+    /// Ghi danh sách nhân vật cả sách vào cast (giữ giọng và giới tính bạn đã chọn).
+    static func applyScan(_ list: [ScanChar], sentences: [String], cast: inout BookCast) {
+        for sc in list {
+            let g = CastGender(rawValue: sc.gender) ?? .unknown
+            var hit: Int? = cast.characters.firstIndex { $0.name.lowercased() == sc.name.lowercased() }
+            if hit == nil {
+                for a in [sc.name] + sc.aliases {
+                    if let c = cast.find(a), let k = cast.characters.firstIndex(where: { $0.id == c.id }) { hit = k; break }
+                }
+            }
+            if let k = hit {
+                if g != .unknown, !cast.characters[k].genderSet { cast.characters[k].gender = g }
+                var al = cast.characters[k].aliases ?? []
+                for a in [sc.name] + sc.aliases where a.lowercased() != cast.characters[k].name.lowercased()
+                    && !al.contains(where: { $0.lowercased() == a.lowercased() }) { al.append(a) }
+                cast.characters[k].aliases = al
+                cast.characters[k].fromScan = true
+            } else {
+                let first = sentences.firstIndex { $0.contains(sc.name) } ?? 0
+                var c = CastCharacter(id: UUID().uuidString, name: sc.name, gender: g, firstSentence: first)
+                c.aliases = sc.aliases
+                c.fromScan = true
+                cast.characters.append(c)
+            }
+        }
+        // Gộp nhân vật máy đoán trùng với cách gọi khác của người AI tìm thấy.
+        for k in cast.characters.indices.reversed() where cast.characters[k].fromScan != true {
+            let n = cast.characters[k].name.lowercased()
+            guard let t = cast.characters.first(where: { $0.fromScan == true && ($0.aliases ?? []).contains { $0.lowercased() == n } }) else { continue }
+            let from = cast.characters[k].id
+            for (i, segs) in cast.segments {
+                var s = segs
+                for j in s.indices where s[j].who == from { s[j].who = t.id }
+                cast.segments[i] = s
+            }
+            cast.characters.remove(at: k)
+        }
+        cast.scanned = true
+        cast.recount()
     }
 
     struct Line: Decodable { let id: Int; let speaker: String; let gender: String }

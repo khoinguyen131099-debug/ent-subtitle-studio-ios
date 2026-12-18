@@ -4,6 +4,7 @@ import Foundation
 import AVFoundation
 import MediaPlayer
 import UIKit
+import SwiftUI
 
 /// Ba cách đọc như app "Đọc sách nói".
 enum BookStyle: String, CaseIterable, Identifiable {
@@ -92,6 +93,12 @@ final class BookPlayer: ObservableObject {
     /// Chương đang chờ AI trả lời.
     @Published private(set) var castAIBusy: Set<Int> = []
     @Published var castAIError: String? = nil
+    /// Tô màu lời thoại theo nam/nữ trong trang đọc (mặc định bật).
+    @Published var colorTalk = UserDefaults.standard.object(forKey: "book.colorTalk") as? Bool ?? true {
+        didSet { UserDefaults.standard.set(colorTalk, forKey: "book.colorTalk") }
+    }
+    /// Đang nhờ AI đọc cả sách: số phần đã xong / tổng số phần.
+    @Published private(set) var castScan: (done: Int, total: Int)? = nil
     /// Giọng nhân vật đã nạp (ngoài giọng dẫn chuyện), giữ tối đa 2 để đỡ tốn bộ nhớ.
     private var castModels: [String: PiperModel] = [:]
     private var castOrder: [String] = []
@@ -571,6 +578,27 @@ final class BookPlayer: ObservableObject {
         pump()
     }
 
+    /// Bỏ các câu đã đọc sẵn phía sau câu đang phát rồi đọc lại (giọng nhân vật vừa đổi).
+    /// Câu đang phát nghe tiếp đúng chỗ; đang dừng thì đọc lại cả câu đang nghe.
+    func refreshAhead() {
+        guard book != nil, !sentences.isEmpty else { return }
+        guard playing, var head = queue.first else { jump(to: current); return }
+        head.offset = min(head.pcm.count, head.offset + max(0, Int(nodeSample() - segStart)))
+        gen += 1
+        synthTask?.cancel()
+        synthTask = nil
+        playGen += 1
+        node.stop()
+        segStart = 0
+        pausedSample = nil
+        queue = [head]
+        bufferedSeconds = head.seconds
+        next = head.index + 1
+        enqueue(head)
+        node.play()
+        pump()
+    }
+
     private func finished(_ i: Int, playGen pg: Int) {
         guard pg == playGen, let k = queue.firstIndex(where: { $0.index == i }) else { return }
         bufferedSeconds = max(0, bufferedSeconds - queue[k].seconds)
@@ -812,7 +840,7 @@ extension BookPlayer {
     func applyCastChanges() {
         guard castDirty else { return }
         castDirty = false
-        if book != nil { jump(to: current) }
+        if book != nil { refreshAhead() }
     }
 
     /// Kế hoạch nhờ AI cho một chương (để báo số token trước khi gửi).
@@ -840,6 +868,30 @@ extension BookPlayer {
         return n
     }
 
+    /// Kế hoạch nhờ AI đọc cả sách để lập danh sách nhân vật (báo token trước).
+    func scanPlan() -> CastAI.ScanPlan? {
+        guard book != nil, let c = cast else { return nil }
+        return CastAI.scanPlan(sentences: sentences, paragraphEnds: paragraphEnds, cast: c)
+    }
+
+    /// AI đọc cả sách: tìm mọi nhân vật, giới tính và các cách gọi khác; các chương nhờ AI sau đó dùng chung danh sách này.
+    func runScan(_ plan: CastAI.ScanPlan) async throws {
+        guard let id = book?.id, castScan == nil, let c0 = cast else { return }
+        castScan = (0, plan.batches.count)
+        defer { castScan = nil }
+        let start = c0.characters.filter { $0.fromScan == true }
+            .map { CastAI.ScanChar(name: $0.name, gender: $0.gender.rawValue, aliases: $0.aliases ?? []) }
+        let list = try await CastAI.scan(plan, start: start) { n in
+            if book?.id == id { castScan = (n, plan.batches.count) }
+        }
+        guard book?.id == id, var c = cast else { return }
+        CastAI.applyScan(list, sentences: sentences, cast: &c)
+        cast = c
+        castDirty = true
+        castAIError = nil
+        BookCastStore.save(c, id: id)
+    }
+
     /// Tự nhờ AI cho chương đang nghe rồi chương sau, nếu đã bật và có khóa API. Không mạng hoặc không khóa
     /// thì giữ kết quả máy tự đoán.
     func autoCastAI() {
@@ -854,8 +906,8 @@ extension BookPlayer {
                       let p = aiPlan(chapter: ch) else { continue }
                 do {
                     _ = try await runAI(p)
-                    // Chương đang nghe: đọc lại câu hiện tại bằng giọng mới nếu đang dừng; đang đọc thì các câu sau tự theo.
-                    if book?.id == id, ch == b.chapterIndex(of: current), !playing { applyCastChanges() }
+                    // Đổi giọng cả những câu đã đọc sẵn; câu đang phát nghe tiếp bình thường.
+                    if book?.id == id, ch == b.chapterIndex(of: current) || ch == b.chapterIndex(of: next) { applyCastChanges() }
                 } catch let f as ProviderFailure {
                     castAIError = f.message
                     return
@@ -882,7 +934,60 @@ extension BookPlayer {
         applyCastChanges()
     }
 
+    /// Đổi người nói cho câu này và mọi câu sau của cùng người đó: cả phần còn lại của sách nếu người cũ
+    /// có tên, chỉ phần còn lại của chương nếu người cũ chưa rõ tên. Trả về số câu đã đổi.
+    @discardableResult
+    func assignSpeakerFrom(sentence i: Int, who: String?, gender: CastGender?) -> Int {
+        guard let c0 = cast, let old = c0.segments[i]?.first(where: { $0.talk }) else { return 0 }
+        let end: Int
+        if old.who != nil { end = sentences.count } else { end = book?.chapterRange(book?.chapterIndex(of: i) ?? 0).upperBound ?? sentences.count }
+        var n = 0
+        editCast { c in
+            for j in c.segments.keys where j >= i && j < end {
+                guard var segs = c.segments[j] else { continue }
+                var hit = false
+                for k in segs.indices where segs[k].talk {
+                    let same = old.who != nil ? segs[k].who == old.who
+                        : (segs[k].who == nil && segs[k].gender == old.gender)
+                    // Câu sau bạn đã tự chọn thì giữ; câu đang nhấn luôn đổi.
+                    guard same, j == i || !segs[k].manual else { continue }
+                    segs[k].who = who
+                    segs[k].gender = who == nil ? gender : nil
+                    segs[k].sure = true
+                    segs[k].manual = true
+                    hit = true
+                }
+                if hit { c.segments[j] = segs; n += 1 }
+            }
+        }
+        applyCastChanges()
+        return n
+    }
+
     func isTalk(_ i: Int) -> Bool { cast?.segments[i]?.contains { $0.talk } ?? false }
+
+    /// Câu có tô màu lời thoại: lời thoại nam màu xanh, nữ màu hồng, lời dẫn giữ màu chữ thường.
+    func coloredSentence(_ i: Int) -> AttributedString? {
+        guard colorTalk, let c = cast, c.enabled, let segs = c.segments[i], sentences.indices.contains(i) else { return nil }
+        let str = sentences[i]
+        var a = AttributedString(str)
+        var from = str.startIndex
+        var any = false
+        for seg in segs {
+            let t = seg.text.trimmingCharacters(in: .whitespaces)
+            guard !t.isEmpty, let r = str.range(of: t, range: from..<str.endIndex) else { continue }
+            from = r.upperBound
+            guard seg.talk else { continue }
+            let g = c.character(seg.who)?.gender ?? seg.gender ?? .unknown
+            guard g != .unknown, let ar = Range(r, in: a) else { continue }
+            a[ar][AttributeScopes.SwiftUIAttributes.ForegroundColorAttribute.self] = g == .male ? BookPlayer.maleColor : BookPlayer.femaleColor
+            any = true
+        }
+        return any ? a : nil
+    }
+
+    static let maleColor: Color = Color(red: 0.30, green: 0.58, blue: 1.0)
+    static let femaleColor: Color = Color(red: 0.96, green: 0.42, blue: 0.68)
 
     /// Giọng Piper (và người đọc) cho một giọng nhân vật; nil = dùng giọng dẫn chuyện.
     private func castModel(_ ref: CastVoice) async throws -> (PiperModel, Int)? {

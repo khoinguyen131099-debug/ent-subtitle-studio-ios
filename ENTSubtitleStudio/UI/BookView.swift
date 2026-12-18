@@ -340,6 +340,12 @@ struct BookReaderView: View {
     }
 
     /// Các đoạn của chương đang đọc, mỗi đoạn là các câu (chạm câu để đọc từ đó).
+    /// Câu trong trang đọc; lời thoại tô màu theo nam/nữ khi đọc bằng giọng nhân vật.
+    private func sentenceText(_ i: Int) -> Text {
+        if let a = player.coloredSentence(i) { return Text(a) }
+        return Text(player.sentences.indices.contains(i) ? player.sentences[i] : "")
+    }
+
     private func paragraphs(_ r: Range<Int>) -> [[Int]] {
         var out: [[Int]] = []
         var cur: [Int] = []
@@ -367,7 +373,7 @@ struct BookReaderView: View {
                     ForEach(paragraphs(range), id: \.[0].paragraphID) { para in
                         VStack(alignment: .leading, spacing: 2) {
                             ForEach(para, id: \.self) { i in
-                                Text(player.sentences.indices.contains(i) ? player.sentences[i] : "")
+                                sentenceText(i)
                                     .font(.system(size: settings.fontSize))
                                     .lineSpacing(4)
                                     .foregroundColor(Theme.text)

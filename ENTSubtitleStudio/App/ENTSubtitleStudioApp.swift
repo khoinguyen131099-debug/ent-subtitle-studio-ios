@@ -40,6 +40,7 @@ struct ENTSubtitleStudioApp: App {
     }
 
     @StateObject private var look = AppLook.shared
+    @Environment(\.scenePhase) private var phase
 
     var body: some Scene {
         WindowGroup {
@@ -52,6 +53,11 @@ struct ENTSubtitleStudioApp: App {
                 .environment(\.colorScheme, .light)
                 .preferredColorScheme(look.dark ? .dark : .light)
                 .tint(Theme.primary)
+        }
+        // Đồng bộ tiến độ tiếng Pháp (nếu đã chọn thư mục): lấy bản mới khi mở app, ghi khi rời app.
+        .onChange(of: phase) { p in
+            if p == .active { Task { await FrenchSync.shared.sync(reason: .open) } }
+            if p == .background { Task { await FrenchSync.shared.sync(reason: .leave) } }
         }
     }
 }

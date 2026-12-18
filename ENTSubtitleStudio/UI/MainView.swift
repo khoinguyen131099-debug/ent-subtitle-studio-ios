@@ -65,6 +65,7 @@ struct MainView: View {
     @ObservedObject private var frenchLook = FrenchLook.shared
     @State private var step: AppStep = .translate
     @State private var showKeys = false
+    @State private var showFrenchSync = false
     @State private var showAbout = false
     @State private var visited: Set<AppStep> = [.translate]
 
@@ -137,6 +138,7 @@ struct MainView: View {
             #endif
         }
         .sheet(isPresented: $showKeys) { KeysSheet() }
+        .sheet(isPresented: $showFrenchSync) { FrenchSyncSheet() }
         .alert("ENT Subtitle Studio", isPresented: $showAbout) {
             Button("Đóng", role: .cancel) {}
         } message: {
@@ -199,6 +201,7 @@ struct MainView: View {
                     ForEach(AppStep.allCases) { s in menuRow(s) }
                     Rectangle().fill(Theme.border).frame(height: 1).padding(.horizontal, 8).padding(.vertical, 10)
                     menuAction("Khóa API", subtitle: "Khóa cho dịch AI và đọc giọng online", icon: "key") { showKeys = true }
+                    menuAction("Đồng bộ tiếng Pháp", subtitle: "Tiến độ mục 8 giữa iPhone và iPad qua iCloud Drive", icon: "arrow.triangle.2.circlepath.icloud") { showFrenchSync = true }
                     menuAction("Giới thiệu", subtitle: "Phiên bản 5.0 cho iPad và iPhone", icon: "info.circle") { showAbout = true }
                 }
                 .padding(.horizontal, 12).padding(.top, 14)

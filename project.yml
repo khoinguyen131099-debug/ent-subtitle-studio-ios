@@ -67,7 +67,8 @@ targets:
           - UIInterfaceOrientationLandscapeLeft
           - UIInterfaceOrientationLandscapeRight
         UIRequiresFullScreen: false
-        NSSpeechRecognitionUsageDescription: App nhận dạng lời nói trong video để tạo phụ đề (bước 1).
+        NSSpeechRecognitionUsageDescription: App nhận dạng lời nói trong video để tạo phụ đề (bước 1) và nghe bạn đọc tiếng Pháp để chỉ ra từ chưa đúng (mục 8).
+        NSMicrophoneUsageDescription: App dùng micrô khi bạn luyện nói tiếng Pháp ở mục 8, để chấm từng từ bạn đọc.
         NSPhotoLibraryAddUsageDescription: App lưu video đã xuất vào ứng dụng Ảnh khi bạn bật tùy chọn này (bước 4).
         UTExportedTypeDeclarations:
           - UTTypeIdentifier: vn.ent.subtitlestudio.project

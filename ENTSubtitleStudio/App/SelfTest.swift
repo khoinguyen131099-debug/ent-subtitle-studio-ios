@@ -542,6 +542,7 @@ enum SelfTest {
         log("PHAP trang a2.lesson.1: " + a2)
         let shelf = FrenchCatalog.lessons.reduce(into: [Int: Int]()) { $0[$1.book, default: 0] += 1 }
         log("PHAP trang đầu: Taxi 1! \(shelf[1] ?? 0) Leçon, Taxi 2! \(shelf[2] ?? 0) Leçon; tự luyện Taxi 2!: \(FrenchCatalog.lessons.filter { $0.book == 2 && tl[$0.id] != nil }.count)")
+        for line in FrenchExtras.selfTest() { log(line) }
         log("PHAP DONE")
     }
 

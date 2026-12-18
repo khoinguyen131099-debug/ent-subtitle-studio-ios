@@ -209,6 +209,8 @@ final class FrenchWeb: NSObject, ObservableObject, WKScriptMessageHandler, WKNav
         }
     }
 
+    func reloadScripts() { installScripts() }
+
     private func installScripts() {
         let uc = webView.configuration.userContentController
         uc.removeAllUserScripts()
@@ -221,6 +223,9 @@ final class FrenchWeb: NSObject, ObservableObject, WKScriptMessageHandler, WKNav
         uc.addUserScript(WKUserScript(source: TuLuyen.webScript, injectionTime: .atDocumentEnd, forMainFrameOnly: true))
         // Danh sách Leçon chia theo quyển: Taxi 1! và Taxi 2!.
         uc.addUserScript(WKUserScript(source: TaxiBooks.webScript, injectionTime: .atDocumentEnd, forMainFrameOnly: true))
+        // Tốc độ 0,75 cho audio sách và chạm từ để tra (FrenchExtras.swift).
+        uc.addUserScript(WKUserScript(source: FrenchExtras.earlyScript, injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        uc.addUserScript(WKUserScript(source: FrenchExtras.webScript, injectionTime: .atDocumentEnd, forMainFrameOnly: true))
     }
 
     /// Thay speechSynthesis của trang: thêm giọng "Piper · Siwis" vào danh sách giọng; chọn giọng này
@@ -245,7 +250,7 @@ final class FrenchWeb: NSObject, ObservableObject, WKScriptMessageHandler, WKNav
             speak: function (u) {
               if (state.installed && isPiper(u.voice)) {
                 if (real) real.cancel();
-                bridge.postMessage({ cmd: 'speak', text: String(u.text || ''), rate: Number(u.rate) || 1 });
+                bridge.postMessage({ cmd: 'speak', text: String(u.text || ''), rate: (Number(u.rate) || 1) * (window.__entRate || 1) });
                 return;
               }
               bridge.postMessage({ cmd: 'stop' });
@@ -253,7 +258,7 @@ final class FrenchWeb: NSObject, ObservableObject, WKScriptMessageHandler, WKNav
               var r = new RealU(u.text);
               r.lang = u.lang || 'fr-FR';
               if (u.voice && !isPiper(u.voice)) r.voice = u.voice;
-              r.rate = u.rate; r.pitch = u.pitch; r.volume = u.volume;
+              r.rate = (Number(u.rate) || 1) * (window.__entRate || 1); r.pitch = u.pitch; r.volume = u.volume;
               if (u.onend) r.onend = u.onend;
               if (u.onerror) r.onerror = u.onerror;
               if (u.onstart) r.onstart = u.onstart;
@@ -291,6 +296,12 @@ final class FrenchWeb: NSObject, ObservableObject, WKScriptMessageHandler, WKNav
             FrenchSpeech.shared.stop()
         case "route":
             FrenchNav.shared.routeChanged(body["hash"] as? String ?? "")
+        case "lookup":
+            let w = body["word"] as? String ?? ""
+            let sentence = body["sentence"] as? String ?? ""
+            if FrenchData.lookup(w, sentence: sentence) != nil {
+                FrenchNav.shared.lookup = LookupItem(word: w, sentence: sentence)
+            }
         case "practice":
             if let id = body["lesson"] as? String, TuLuyen.items[id] != nil {
                 FrenchSpeech.shared.stop()
@@ -464,6 +475,8 @@ struct FrenchView: View {
                     .buttonStyle(.plain)
                     .glass(Capsule(), interactive: true)
                     Spacer()
+                    FrenchWebRateButton()
+                    FrenchLookupToggle()
                     FrenchLookButton().glass(Circle(), interactive: true)
                 }
                 .padding(.horizontal, 12).padding(.bottom, 6)
@@ -476,6 +489,11 @@ struct FrenchView: View {
                 FrenchHome().transition(.opacity)
             }
         }
+        .fullScreenCover(item: $nav.tool, onDismiss: { FrenchSay.stop(); LinePlayer.shared.stop() }) { t in
+            FrenchExtras.view(t)
+        }
+        .sheet(item: Binding(get: { nav.tool == nil && nav.practice == nil ? nav.lookup : nil },
+                             set: { nav.lookup = $0 })) { FrenchLookupSheet(item: $0) }
         .background(FP.bg.ignoresSafeArea())
         .environment(\.colorScheme, FP.scheme)
         .foregroundColor(FP.fg)

@@ -262,6 +262,62 @@ struct MainView: View {
     }
 
     #if DEBUG
+    /// Thử giọng theo nhân vật: sách có lời thoại, ghi kết quả phân tích vào nhật ký.
+    static func debugCastBook() {
+        let text = """
+        Chương 1. Chuyến xe sớm
+        Trời còn tối, Lan đã dậy nhóm bếp. Mẹ ngồi bên hiên, tay cầm chiếc quạt nan.
+        “Con đi sớm thế à?” mẹ hỏi.
+        “Dạ, con phải ra bến xe trước sáu giờ,” Lan đáp.
+        Ngoài ngõ có tiếng xe máy. Anh Minh dừng lại trước cổng.
+        – Lan ơi, nhanh lên kẻo lỡ chuyến! – Minh gọi với vào.
+        – Em ra ngay đây – cô nói.
+        Mẹ đứng dậy, dúi vào tay Lan gói xôi còn ấm.
+        “Đi đường cẩn thận nhé.”
+        “Con biết rồi mà mẹ.”
+        Chương 2. Bến xe
+        Bến xe đông nghịt người. Một cô gái bán vé ngồi sau ô cửa nhỏ.
+        “Anh chị đi đâu ạ?” cô gái hỏi.
+        Minh đưa tiền qua ô cửa: “Hai vé lên Sa Pa.”
+        “Xe chạy lúc sáu giờ mười lăm, anh nhé.”
+        Ông lão ngồi cạnh khẽ lẩm bẩm: “Năm nào cũng đông thế này.”
+        Lan quay sang hỏi: “Ông cũng lên Sa Pa ạ?”
+        “Ừ, ta về thăm con gái,” ông lão cười.
+        """
+        do {
+            let b = try BookLibrary.shared.add(title: "Thử nhân vật", parts: [BookPart(title: nil, text: text)])
+            Task {
+                await BookPlayer.shared.open(b)
+                for _ in 0..<40 where BookPlayer.shared.cast == nil { try? await Task.sleep(nanoseconds: 250_000_000) }
+                guard let c = BookPlayer.shared.cast else { PlayerModel.debug("nhân vật: chưa phân tích xong"); return }
+                PlayerModel.debug("nhân vật: \(c.characters.map { "\($0.name) (\($0.gender.title), \($0.lines) câu)" }.joined(separator: "; "))")
+                for i in c.segments.keys.sorted() {
+                    let line = c.segments[i]!.map { s -> String in
+                        let who = s.talk ? (c.character(s.who)?.name ?? (s.gender?.title ?? "dẫn")) : "dẫn"
+                        return "[\(who)\(s.sure ? "" : "?")] \(s.text)"
+                    }.joined(separator: " | ")
+                    PlayerModel.debug("câu \(i): \(line)")
+                }
+                let k = b.chapters.count
+                PlayerModel.debug("số chương: \(k)")
+                // Thử hạ giọng.
+                let sine = (0..<24000).map { Float(sin(Double($0) * 2 * .pi * 440 / 24000)) * 0.3 }
+                do {
+                    let out = try PitchShift.apply(sine, semitones: -4)
+                    let rms = sqrt(out.reduce(0) { $0 + $1 * $1 } / Float(max(1, out.count)))
+                    PlayerModel.debug("hạ giọng: vào \(sine.count) mẫu, ra \(out.count) mẫu, rms \(rms)")
+                } catch {
+                    PlayerModel.debug("hạ giọng lỗi: \(error.localizedDescription)")
+                }
+                if let p = BookPlayer.shared.aiPlan(chapter: 0) {
+                    PlayerModel.debug("AI chương 1: \(p.lines) câu, khoảng \(p.tokens) token")
+                }
+            }
+        } catch {
+            PlayerModel.debug("không thêm được sách thử: \(error.localizedDescription)")
+        }
+    }
+
     /// Chỉ dùng khi chụp ảnh màn hình trên máy ảo: -demo nạp phụ đề mẫu, -tab N mở bước N, -keys mở bảng khóa API.
     private func applyDebugLaunchArgs() {
         PlayerModel.debug("tham số: \(ProcessInfo.processInfo.arguments.dropFirst().joined(separator: " "))")
@@ -352,6 +408,7 @@ struct MainView: View {
                 }
             }
         }
+        if args.contains("-castbook") { Self.debugCastBook() }
         if args.contains("-playvideo") {
             DispatchQueue.main.asyncAfter(deadline: .now() + 3) {
                 VideoLibrary.shared.rescan()

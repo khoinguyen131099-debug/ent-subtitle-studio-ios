@@ -79,6 +79,20 @@ jobs:
             gh release create "$TAG" ENTSubtitleStudio.ipa --title "ENT Subtitle Studio cho iPad (bản mới nhất)" --notes "$NOTE" --target "$GITHUB_SHA"
           fi
 
+      - name: Đăng bản thử của nhánh vào mục Releases (bản thử)
+        if: github.ref != 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="ban-thu"
+          NOTE="Bản thử từ nhánh ${GITHUB_REF_NAME} ($(date -u +%Y-%m-%d), commit ${GITHUB_SHA::7}), chưa gộp vào bản chính."
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" ENTSubtitleStudio.ipa --clobber
+            gh release edit "$TAG" --notes "$NOTE" --prerelease
+          else
+            gh release create "$TAG" ENTSubtitleStudio.ipa --title "ENT Subtitle Studio (bản thử)" --notes "$NOTE" --prerelease --target "$GITHUB_SHA"
+          fi
+
       - name: Lưu nhật ký dựng
         if: always()
         uses: actions/upload-artifact@v4
@@ -87,7 +101,7 @@ jobs:
           path: xcodebuild.log
 
       - name: Dừng máy còn lại (đã có tệp cài)
-        if: success() && github.ref == 'refs/heads/main'
+        if: success()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

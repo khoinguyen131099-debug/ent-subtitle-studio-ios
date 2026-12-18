@@ -242,6 +242,9 @@ struct BookReaderView: View {
             .sheet(isPresented: $showCast, onDismiss: { player.applyCastChanges() }) { BookCastSheet() }
             #if DEBUG
             .onAppear {
+                if ProcessInfo.processInfo.arguments.contains("-castsheet") {
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 3) { showCast = true }
+                }
                 if ProcessInfo.processInfo.arguments.contains("-minibar") { miniBar = true }
             }
             #endif

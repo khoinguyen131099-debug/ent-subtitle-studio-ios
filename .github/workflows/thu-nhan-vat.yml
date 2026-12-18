@@ -69,11 +69,14 @@ jobs:
             rm -f "$D/Documents/xem-thu.log"
             sleep 1
             xcrun simctl launch "$DEV" vn.ent.subtitlestudio -demo -tab 5 -castbook -castsheet
-            sleep 30
+            sleep 45
             xcrun simctl io "$DEV" screenshot "/tmp/$NAME.png"
             sips -Z 1400 -s format jpeg -s formatOptions 72 "/tmp/$NAME.png" --out "/tmp/$NAME.jpg" >/dev/null
             echo "== ANH-BAT-DAU $NAME =="; base64 -i "/tmp/$NAME.jpg" | fold -w 1000; echo "== ANH-KET-THUC $NAME =="
             echo "== Nhật ký $NAME =="; cat "$D/Documents/xem-thu.log" 2>&1 || echo "không có"
+          echo "== App còn chạy? =="; xcrun simctl spawn "$DEV" launchctl list 2>/dev/null | grep -i subtitlestudio || echo "app không chạy"
+          echo "== Báo lỗi =="; ls -t ~/Library/Logs/DiagnosticReports 2>/dev/null | grep -i ENTSubtitle | head -3 | while read f; do head -c 6000 ~/Library/Logs/DiagnosticReports/"$f"; echo; done
+          xcrun simctl spawn "$DEV" log show --last 4m --style compact --predicate 'process == "ENTSubtitleStudio"' 2>/dev/null | grep -iE "fault|crash|fatal|terminat|error" | tail -25 || true
             xcrun simctl shutdown "$DEV"
           }
           run_on "$(pick iPhone)" nhan-vat-iphone

@@ -249,6 +249,8 @@ enum DialogueAnalyzer {
         var name: String?
         var gender: CastGender
         var narratorSelf = false
+        /// "cô gái", "ông lão", "bà mẹ": một người chưa tên, không phải đại từ chỉ người vừa nhắc.
+        var noun = false
     }
 
     /// Tìm "Lan nói", "cô gái hỏi", "anh ta đáp", "mẹ bảo"… trong một đoạn lời dẫn.
@@ -287,7 +289,7 @@ enum DialogueAnalyzer {
             if p == 0 || titles[t[p - 1].lower] == nil {
                 return Attribution(name: String(w.word.prefix(1)).uppercased() + w.word.dropFirst(), gender: g)
             }
-            return Attribution(name: nil, gender: g)
+            return Attribution(name: nil, gender: g, noun: true)
         }
         if isNameWord(w) {
             var s = p
@@ -302,7 +304,7 @@ enum DialogueAnalyzer {
         // "cô gái", "chàng trai", "người phụ nữ", "ông lão"…
         if let tg = nounTails[w.lower], p > 0, let g0 = titles[t[p - 1].lower] {
             let g = tg != .unknown ? tg : g0
-            return Attribution(name: nil, gender: g)
+            return Attribution(name: nil, gender: g, noun: true)
         }
         if let g = titles[w.lower] { return Attribution(name: nil, gender: g) }
         return nil
@@ -332,7 +334,8 @@ enum DialogueAnalyzer {
         var out: [String: CastGender] = [:]
         for n in Set(m.keys).union(f.keys) {
             let a = m[n] ?? 0, b = f[n] ?? 0
-            if a >= 2 * max(1, b) { out[n] = .male } else if b >= 2 * max(1, a) { out[n] = .female }
+            if b == 0, a > 0 { out[n] = .male } else if a == 0, b > 0 { out[n] = .female }
+            else if a >= 2 * b { out[n] = .male } else if b >= 2 * a { out[n] = .female }
         }
         return out
     }
@@ -417,6 +420,10 @@ enum DialogueAnalyzer {
         var history: [Spk] = []
         var prevWasTalk = false
         var prevLast = ""
+        /// Nhân vật đứng đầu đoạn lời dẫn ngay trước ("Mẹ đứng dậy, …").
+        var prevActor: String?
+        let kinNames = Set(kin.keys)
+        func isKin(_ id: String) -> Bool { kinNames.contains(c.character(id)?.name.lowercased() ?? "") }
 
         func remember(_ id: String, _ i: Int) {
             let g = c.character(id)?.gender ?? .unknown
@@ -438,6 +445,11 @@ enum DialogueAnalyzer {
             guard talk else {
                 prevWasTalk = false
                 prevLast = sentences[para.last!]
+                prevActor = nil
+                if let a = introSubject(sentences[para.first!], votes: votes) ?? kinIntro(sentences[para.first!]),
+                   let n = a.name, let ch = c.find(n) {
+                    prevActor = ch.id
+                }
                 // Nhắc tên nhân vật đã biết trong lời dẫn: cập nhật người vừa xuất hiện.
                 if !c.characters.isEmpty {
                     var byWord: [Substring: String] = [:]
@@ -464,18 +476,31 @@ enum DialogueAnalyzer {
                 } else if let n = a.name {
                     let id = c.addCharacter(n, gender: a.gender, at: at)
                     spk = Spk(who: id, gender: nil); sure = true
+                } else if a.noun {
+                    // "cô gái hỏi": một người chưa tên, chỉ biết giới tính.
+                    spk = Spk(who: nil, gender: a.gender); sure = true
                 } else if a.gender != .unknown {
-                    // Đại từ: người gần nhất cùng giới tính.
-                    let same = recent.filter { $0.gender == a.gender && at - $0.at < 60 }
-                    if let last = same.last {
-                        spk = Spk(who: last.id, gender: nil)
-                        sure = Set(same.map { $0.id }).count == 1
+                    // Đại từ "cô", "anh"…: người gần nhất cùng giới tính (hoặc chưa rõ), ưu tiên người không phải
+                    // người thân (mẹ, bố…), vì người thân thường được gọi thẳng.
+                    let near = recent.filter { at - $0.at < 60 && ($0.gender == a.gender || $0.gender == .unknown) }
+                    let pick = near.last(where: { !isKin($0.id) }) ?? near.last(where: { $0.gender == a.gender })
+                    if let pick {
+                        spk = Spk(who: pick.id, gender: nil)
+                        sure = Set(near.filter { $0.gender == a.gender }.map { $0.id }).subtracting([pick.id]).isEmpty
+                        // Đại từ cho biết giới tính của nhân vật chưa rõ.
+                        if pick.gender == .unknown, let k = c.characters.firstIndex(where: { $0.id == pick.id }),
+                           !c.characters[k].genderSet {
+                            c.characters[k].gender = a.gender
+                        }
                     } else {
                         spk = Spk(who: nil, gender: a.gender); sure = true
                     }
                 } else if let last = recent.last, at - last.at < 30 {
                     spk = Spk(who: last.id, gender: nil); sure = false
                 }
+            } else if !prevWasTalk, let actor = prevActor {
+                // "Mẹ đứng dậy, …" rồi một câu thoại: đoán là người vừa làm.
+                spk = Spk(who: actor, gender: nil); sure = false
             } else if prevWasTalk, history.count >= 2, history[history.count - 2] != history[history.count - 1] {
                 // Hai người nói xen kẽ: đoán người nói trước đó.
                 spk = history[history.count - 2]; sure = false
@@ -498,9 +523,16 @@ enum DialogueAnalyzer {
             if history.count > 4 { history.removeFirst() }
             prevWasTalk = true
             prevLast = sentences[para.last!]
+            prevActor = nil
         }
         c.recount()
         return c
+    }
+
+    /// "Mẹ đứng dậy, …" → người thân đứng đầu câu.
+    private static func kinIntro(_ text: String) -> Attribution? {
+        guard let first = tokens(text).first, let g = kin[first.lower], first.cap else { return nil }
+        return Attribution(name: String(first.word.prefix(1)).uppercased() + first.word.dropFirst(), gender: g)
     }
 
     /// "Lan quay sang Minh:" → chủ ngữ đứng đầu câu.

@@ -214,6 +214,7 @@ struct FrenchExtrasRow: View {
                 }
                 Spacer(minLength: 0)
             }
+            .frame(maxHeight: .infinity, alignment: .leading)
             .padding(12)
             .background(RoundedRectangle(cornerRadius: 10).fill(FP.panel))
             .overlay(RoundedRectangle(cornerRadius: 10).strokeBorder(FP.line, lineWidth: 1))

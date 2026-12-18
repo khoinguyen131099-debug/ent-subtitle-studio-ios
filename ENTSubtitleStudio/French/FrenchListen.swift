@@ -440,7 +440,7 @@ struct FrenchLineSession: View {
             }
             HStack(spacing: 8) {
                 option("Lặp \(repeats) lần", on: repeats > 1) { repeats = repeats >= 3 ? 1 : repeats + 1 }
-                option("Chừa lúc nhắc lại", on: gap) { gap.toggle() }
+                option("Dừng để nói theo", on: gap) { gap.toggle() }
                 option("Dịch", on: showVi) { showVi.toggle() }
             }
             Button {

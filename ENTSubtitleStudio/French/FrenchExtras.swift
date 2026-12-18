@@ -209,8 +209,8 @@ struct FrenchExtrasRow: View {
                     .frame(width: 36, height: 36)
                     .background(RoundedRectangle(cornerRadius: 9).fill(Color(hex: FrenchStyle.pairs[c % FrenchStyle.pairs.count].0)))
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(title).font(.system(size: 15, weight: .bold)).lineLimit(1)
-                    Text(sub).font(.system(size: 12, weight: .medium)).foregroundColor(FP.secondary).lineLimit(1)
+                    Text(title).font(.system(size: 15, weight: .bold)).lineLimit(2).minimumScaleFactor(0.85).fixedSize(horizontal: false, vertical: true)
+                    Text(sub).font(.system(size: 12, weight: .medium)).foregroundColor(FP.secondary).lineLimit(1).minimumScaleFactor(0.8)
                 }
                 Spacer(minLength: 0)
             }

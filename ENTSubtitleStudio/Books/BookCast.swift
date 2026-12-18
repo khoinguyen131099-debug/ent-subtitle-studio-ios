@@ -450,7 +450,7 @@ enum DialogueAnalyzer {
                 }
                 continue
             }
-            let narration = ps.filter { !$0.2 }.map(\.1).joined(separator: " ")
+            let narration = ps.filter { !$0.2 }.map { $0.1 }.joined(separator: " ")
             var a = attribution(in: narration, votes: votes)
             if a == nil, prevLast.trimmingCharacters(in: .whitespaces).hasSuffix(":") {
                 a = attribution(in: prevLast, votes: votes) ?? introSubject(prevLast, votes: votes)
@@ -469,7 +469,7 @@ enum DialogueAnalyzer {
                     let same = recent.filter { $0.gender == a.gender && at - $0.at < 60 }
                     if let last = same.last {
                         spk = Spk(who: last.id, gender: nil)
-                        sure = Set(same.map(\.id)).count == 1
+                        sure = Set(same.map { $0.id }).count == 1
                     } else {
                         spk = Spk(who: nil, gender: a.gender); sure = true
                     }

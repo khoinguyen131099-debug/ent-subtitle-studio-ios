@@ -74,6 +74,13 @@ final class BookPlayer: ObservableObject {
     @Published var sleepChapter = false
     @Published var message: String? = nil
     @Published var errorText: String? = nil
+    /// Nhân vật và lời thoại của sách đang mở (nil: chưa phân tích xong).
+    @Published private(set) var cast: BookCast? = nil
+    @Published private(set) var analyzing = false
+    private var castDirty = false
+    /// Giọng nhân vật đã nạp (ngoài giọng dẫn chuyện), giữ tối đa 2 để đỡ tốn bộ nhớ.
+    private var castModels: [String: PiperModel] = [:]
+    private var castOrder: [String] = []
 
     private let settings = BookSettings.shared
     private let engine = AVAudioEngine()
@@ -162,6 +169,7 @@ final class BookPlayer: ObservableObject {
             resumeOffset = pos == saved.position ? (saved.offset ?? 0) : 0
             UserDefaults.standard.set(saved.id, forKey: Self.lastOpenKey)
             updateNowPlaying()
+            loadCast(saved.id)
         } catch {
             errorText = "Không mở được sách: \(error.localizedDescription)"
         }
@@ -174,6 +182,9 @@ final class BookPlayer: ObservableObject {
         book = nil
         sentences = []
         paragraphEnds = []
+        cast = nil
+        castModels = [:]
+        castOrder = []
         MPNowPlayingInfoCenter.default().nowPlayingInfo = nil
     }
 
@@ -281,6 +292,8 @@ final class BookPlayer: ObservableObject {
         rules = VoiceSettings.shared.rules
         let list = PiperVoiceStore.list()
         if let v = settings.resolvedVoice(list), modelKey != key(v) { model = nil }
+        castModels = [:]
+        castOrder = []
         if book != nil { jump(to: current) }
     }
 
@@ -350,11 +363,29 @@ final class BookPlayer: ObservableObject {
         modelKey = k
     }
 
+    var currentModel: PiperModel? { model }
+    var currentSpeaker: Int { speaker }
+    func prepareNarrator() async throws { try await ensureModel() }
+
+    func playSample(_ pcm: [Float]) throws {
+        let url = AudioTools.tempURL("wav")
+        try AudioTools.write(pcm, to: url)
+        try AVAudioSession.sharedInstance().setCategory(.playback, mode: .spokenAudio)
+        try AVAudioSession.sharedInstance().setActive(true)
+        let p = try AVAudioPlayer(contentsOf: url)
+        p.enableRate = true
+        p.rate = Float(settings.rate)
+        samplePlayer = p
+        p.play()
+    }
+
     /// Nhả mô hình khi không đọc nữa để đỡ tốn bộ nhớ.
     func releaseVoice() {
         guard !playing else { return }
         model = nil
         modelKey = ""
+        castModels = [:]
+        castOrder = []
     }
 
     /// Đọc thử một câu ngắn bằng giọng và cách đọc đang chọn.
@@ -404,7 +435,17 @@ final class BookPlayer: ObservableObject {
             var pcm: [Float] = []
             if text.contains(where: { $0.isLetter || $0.isNumber }) {
                 do {
-                    pcm = try await m.generate(text, speaker: speaker, speed: 1)
+                    if let segs = cast?.needsVoices(i) {
+                        do {
+                            pcm = try await synthCast(segs, narrator: m)
+                        } catch is CancellationError {
+                            return
+                        } catch {
+                            pcm = try await m.generate(text, speaker: speaker, speed: 1)
+                        }
+                    } else {
+                        pcm = try await m.generate(text, speaker: speaker, speed: 1)
+                    }
                 } catch is CancellationError {
                     return
                 } catch {
@@ -699,5 +740,176 @@ final class BookPlayer: ObservableObject {
         let tones: Set<UInt32> = [0x300, 0x301, 0x303, 0x309, 0x323]
         let scalars = s.decomposedStringWithCanonicalMapping.unicodeScalars.filter { !tones.contains($0.value) }
         return String(String.UnicodeScalarView(scalars)).precomposedStringWithCanonicalMapping
+    }
+}
+
+
+// MARK: - Giọng theo nhân vật
+
+extension BookPlayer {
+    /// Nạp kết quả đã lưu; sách chưa phân tích thì tìm lời thoại ngay trên máy (chạy nền).
+    func loadCast(_ id: String) {
+        cast = nil
+        castDirty = false
+        if let c = BookCastStore.load(id) { cast = c; return }
+        let s = sentences, p = paragraphEnds
+        analyzing = true
+        Task {
+            let c = await Task.detached(priority: .utility) {
+                DialogueAnalyzer.analyze(sentences: s, paragraphEnds: p, range: 0..<s.count, into: BookCast())
+            }.value
+            BookCastStore.save(c, id: id)
+            analyzing = false
+            guard book?.id == id else { return }
+            cast = c
+        }
+    }
+
+    /// Phân tích lại một chương (giữ giọng đã chọn và câu bạn đã tự chọn người nói).
+    func reanalyze(chapter k: Int) {
+        guard let b = book, let c = cast else { return }
+        let r = b.chapterRange(k)
+        let s = sentences, p = paragraphEnds
+        analyzing = true
+        Task {
+            var out = await Task.detached(priority: .userInitiated) {
+                DialogueAnalyzer.analyze(sentences: s, paragraphEnds: p, range: r, into: c)
+            }.value
+            out.aiChapters.remove(k)
+            analyzing = false
+            guard book?.id == b.id else { return }
+            cast = out
+            castDirty = true
+            BookCastStore.save(out, id: b.id)
+        }
+    }
+
+    /// Sửa danh sách nhân vật; đọc lại theo giọng mới khi đóng bảng nhân vật.
+    func editCast(_ change: (inout BookCast) -> Void) {
+        guard var c = cast, let id = book?.id else { return }
+        change(&c)
+        c.recount()
+        cast = c
+        castDirty = true
+        BookCastStore.save(c, id: id)
+    }
+
+    func applyCastChanges() {
+        guard castDirty else { return }
+        castDirty = false
+        if book != nil { jump(to: current) }
+    }
+
+    /// Kế hoạch nhờ AI cho một chương (để báo số token trước khi gửi).
+    func aiPlan(chapter k: Int) -> CastAI.Plan? {
+        guard let b = book, let c = cast else { return nil }
+        return CastAI.plan(chapter: k, range: b.chapterRange(k), sentences: sentences, paragraphEnds: paragraphEnds, cast: c)
+    }
+
+    func runAI(_ plan: CastAI.Plan) async throws -> Int {
+        guard var c = cast, let id = book?.id else { return 0 }
+        let n = try await CastAI.run(plan, cast: &c)
+        guard book?.id == id else { return n }
+        cast = c
+        castDirty = true
+        BookCastStore.save(c, id: id)
+        return n
+    }
+
+    /// Chọn người nói cho các lời thoại của một câu.
+    func assignSpeaker(sentence i: Int, who: String?, gender: CastGender?) {
+        editCast { c in
+            guard var segs = c.segments[i] else { return }
+            for k in segs.indices where segs[k].talk {
+                segs[k].who = who
+                segs[k].gender = who == nil ? gender : nil
+                segs[k].sure = true
+                segs[k].manual = true
+            }
+            c.segments[i] = segs
+        }
+        applyCastChanges()
+    }
+
+    func isTalk(_ i: Int) -> Bool { cast?.segments[i]?.contains { $0.talk } ?? false }
+
+    /// Giọng Piper (và người đọc) cho một giọng nhân vật; nil = dùng giọng dẫn chuyện.
+    private func castModel(_ ref: CastVoice) async throws -> (PiperModel, Int)? {
+        guard !ref.voice.isEmpty else { return nil }
+        let list = PiperVoiceStore.list()
+        guard let v = list.first(where: { $0.name == ref.voice }) else { return nil }
+        let spk = v.speakers.isEmpty ? 0 : min(max(0, ref.speaker), v.speakers.count - 1)
+        if let narr = settings.resolvedVoice(list), narr.name == v.name, let m = model { return (m, spk) }
+        let k = "\(v.folder.path)|\(settings.style.rawValue)"
+        if let m = castModels[k] {
+            castOrder.removeAll { $0 == k }
+            castOrder.append(k)
+            return (m, spk)
+        }
+        let n = castNoise(v)
+        let threads = max(1, min(4, ProcessInfo.processInfo.activeProcessorCount))
+        let m = try await Task.detached(priority: .userInitiated) {
+            try PiperModel(voice: v, expressive: false, threads: threads, noise: n)
+        }.value
+        castModels[k] = m
+        castOrder.append(k)
+        while castOrder.count > 2 { castModels[castOrder.removeFirst()] = nil }
+        return (m, spk)
+    }
+
+    private func castNoise(_ v: PiperVoice) -> (Float, Float) {
+        switch settings.style {
+        case .even: return (0.4, 0.5)
+        case .expressive: return (0.8, 0.9)
+        case .voice: return (0.667, 0.8)
+        }
+    }
+
+    /// Đọc một câu nhiều giọng: từng khúc bằng giọng của người nói, nối lại.
+    fileprivate func synthCast(_ segs: [CastSegment], narrator m: PiperModel) async throws -> [Float] {
+        let rules = VoiceSettings.shared.rules
+        var out: [Float] = []
+        let gap = [Float](repeating: 0, count: Int(AudioTools.sampleRate * 0.12))
+        for s in segs {
+            let t = VNText.normalize(s.text, rules)
+            guard t.contains(where: { $0.isLetter || $0.isNumber }) else { continue }
+            let ref = cast?.voice(for: s)
+            let pcm = try await speak(t, ref: ref, narrator: m)
+            if pcm.isEmpty { continue }
+            if !out.isEmpty { out += gap }
+            out += pcm
+        }
+        return out
+    }
+
+    private func speak(_ text: String, ref: CastVoice?, narrator m: PiperModel) async throws -> [Float] {
+        var pcm: [Float]
+        if let ref, let pair = try await castModel(ref) {
+            pcm = try await pair.0.generate(text, speaker: pair.1, speed: 1)
+        } else {
+            pcm = try await m.generate(text, speaker: currentSpeaker, speed: 1)
+        }
+        if let ref, ref.pitch != 0 {
+            let p = pcm, st = ref.pitch
+            pcm = (try? await Task.detached(priority: .userInitiated) { try PitchShift.apply(p, semitones: st) }.value) ?? pcm
+        }
+        return pcm
+    }
+
+    /// Nghe thử giọng của một nhân vật (hoặc giọng mặc định nam/nữ).
+    func sampleVoice(_ ref: CastVoice?, text: String) {
+        Task {
+            do {
+                if playing { pause() }
+                try await prepareNarrator()
+                guard let m = currentModel else { return }
+                let rules = VoiceSettings.shared.rules
+                let line = String(text.prefix(160))
+                let pcm = try await speak(VNText.normalize(line, rules), ref: ref, narrator: m)
+                try playSample(pcm)
+            } catch {
+                errorText = error.localizedDescription
+            }
+        }
     }
 }

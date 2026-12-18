@@ -102,6 +102,7 @@ final class BookLibrary: ObservableObject {
 
     func remove(_ id: String) {
         try? FileManager.default.removeItem(at: Self.folder.appendingPathComponent(id + ".json"))
+        BookCastStore.remove(id)
         books.removeAll { $0.id == id }
         saveIndex()
     }

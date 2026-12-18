@@ -1,0 +1,341 @@
+// Bảng "Nhân vật" của mục Sách: người nói trong chương đang đọc, chọn nam/nữ, chọn giọng và nghe thử.
+import SwiftUI
+
+/// Một lựa chọn giọng trong menu: giọng Piper + người đọc.
+struct CastVoiceOption: Hashable {
+    let title: String
+    let voice: String
+    let speaker: Int
+
+    static func all(_ voices: [PiperVoice]) -> [CastVoiceOption] {
+        var out: [CastVoiceOption] = []
+        for v in voices {
+            let short = shortName(v.name)
+            if v.speakers.count > 1 {
+                for (k, sp) in v.speakers.enumerated() { out.append(CastVoiceOption(title: "\(short) · \(sp)", voice: v.name, speaker: k)) }
+            } else {
+                out.append(CastVoiceOption(title: short, voice: v.name, speaker: 0))
+            }
+        }
+        return out
+    }
+
+    static func shortName(_ n: String) -> String {
+        n.replacingOccurrences(of: "vi_VN-", with: "").replacingOccurrences(of: "-medium", with: "")
+            .replacingOccurrences(of: "-low", with: "").replacingOccurrences(of: "-x_low", with: "")
+    }
+
+    static func describe(_ v: CastVoice?, _ voices: [PiperVoice]) -> String {
+        guard let v else { return "Giọng dẫn chuyện" }
+        var t = v.voice.isEmpty ? "Giọng dẫn chuyện" : shortName(v.voice)
+        if !v.voice.isEmpty, let pv = voices.first(where: { $0.name == v.voice }), pv.speakers.count > 1,
+           pv.speakers.indices.contains(v.speaker) {
+            t += " · " + pv.speakers[v.speaker]
+        }
+        if v.pitch != 0 { t += v.pitch > 0 ? ", cao \(v.pitch)" : ", trầm \(-v.pitch)" }
+        return t
+    }
+}
+
+struct BookCastSheet: View {
+    @Environment(\.dismiss) private var dismiss
+    @ObservedObject private var player = BookPlayer.shared
+    @ObservedObject private var tsettings = TranslateSettings.shared
+    @State private var voices: [PiperVoice] = []
+    @State private var plan: CastAI.Plan? = nil
+    @State private var askAI = false
+    @State private var aiRunning = false
+    @State private var alertText: String? = nil
+    @State private var renaming: CastCharacter? = nil
+    @State private var newName = ""
+    @State private var showAll = false
+
+    private var chapter: Int { player.book?.chapterIndex(of: player.current) ?? 0 }
+    private var range: Range<Int> { player.book?.chapterRange(chapter) ?? 0..<0 }
+
+    var body: some View {
+        NavigationStack {
+            Form {
+                if let c = player.cast {
+                    content(c)
+                } else {
+                    Section {
+                        HStack(spacing: 10) {
+                            ProgressView()
+                            Text("Đang tìm lời thoại và người nói trong sách… (chỉ làm một lần cho mỗi sách)")
+                                .foregroundColor(Theme.muted)
+                        }
+                    }
+                }
+            }
+            .navigationTitle(chapterTitle).navigationBarTitleDisplayMode(.inline)
+            .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Xong") { dismiss() } } }
+            .onAppear { voices = PiperVoiceStore.list() }
+            .alert("Nhờ AI xác định người nói", isPresented: $askAI) {
+                Button("Gửi") { runAI() }
+                Button("Hủy", role: .cancel) {}
+            } message: {
+                Text(aiMessage)
+            }
+            .alert("Nhân vật", isPresented: Binding(get: { alertText != nil }, set: { if !$0 { alertText = nil } })) {
+                Button("Đóng", role: .cancel) {}
+            } message: { Text(alertText ?? "") }
+            .alert("Đổi tên nhân vật", isPresented: Binding(get: { renaming != nil }, set: { if !$0 { renaming = nil } })) {
+                TextField("Tên", text: $newName)
+                Button("Lưu") {
+                    if let r = renaming {
+                        let n = newName.trimmingCharacters(in: .whitespacesAndNewlines)
+                        if !n.isEmpty { player.editCast { c in if let k = c.characters.firstIndex(where: { $0.id == r.id }) { c.characters[k].name = String(n.prefix(40)) } } }
+                    }
+                    renaming = nil
+                }
+                Button("Hủy", role: .cancel) { renaming = nil }
+            }
+        }
+    }
+
+    private var chapterTitle: String {
+        guard let b = player.book, b.chapters.indices.contains(chapter) else { return "Nhân vật" }
+        return "Nhân vật · " + b.chapters[chapter].title
+    }
+
+    @ViewBuilder
+    private func content(_ c: BookCast) -> some View {
+        let list = c.cast(in: range)
+        Section {
+            Toggle("Đọc lời thoại bằng giọng nhân vật", isOn: Binding(
+                get: { c.enabled }, set: { v in player.editCast { $0.enabled = v } }))
+        } footer: {
+            Text("Lời dẫn chuyện vẫn đọc bằng giọng của sách. Giọng chọn cho một nhân vật giữ cho cả sách.")
+        }
+
+        Section {
+            if player.analyzing {
+                HStack(spacing: 10) { ProgressView(); Text("Đang phân tích…").foregroundColor(Theme.muted) }
+            }
+            if list.new.isEmpty && list.seen.isEmpty {
+                Text(list.talk == 0 ? "Chương này không thấy lời thoại." : "Chưa rõ tên người nói trong chương này.")
+                    .foregroundColor(Theme.muted)
+            }
+            ForEach(list.new) { ch in row(ch, isNew: true, c) }
+            ForEach(list.seen) { ch in row(ch, isNew: false, c) }
+        } header: {
+            Text("Nhân vật trong chương (\(list.talk) lời thoại)")
+        } footer: {
+            Text("Nhân vật mới xuất hiện ở chương này đứng đầu. Nhấn giữ một câu thoại trong sách để chọn lại người nói.")
+        }
+
+        Section {
+            defaultRow("Nhân vật nam", c.maleVoice, sample: "Tôi đã nói với cô rồi, ngày mai chúng ta sẽ đi sớm.") { v in
+                player.editCast { $0.maleVoice = v }
+            }
+            defaultRow("Nhân vật nữ", c.femaleVoice, sample: "Anh đừng lo, em sẽ tự lo được mà.") { v in
+                player.editCast { $0.femaleVoice = v }
+            }
+            if Set(voices.map(\.name)).count < 2 {
+                Text("Máy mới có một giọng Piper nên vai nam đang đọc bằng chính giọng đó, hạ thấp xuống. Nhập thêm một giọng nam ở bước 3 để nghe tự nhiên hơn.")
+                    .font(.footnote).foregroundColor(Theme.muted)
+            }
+        } header: { Text("Giọng mặc định") } footer: {
+            Text("Nhân vật chưa chọn giọng riêng đọc bằng giọng nam hoặc nữ ở đây. Lời thoại chưa rõ nam hay nữ đọc bằng giọng dẫn chuyện.")
+        }
+
+        Section {
+            if list.unsure > 0 {
+                Text("\(list.unsure) lời thoại trong chương này máy chưa chắc ai nói.")
+                Button {
+                    plan = player.aiPlan(chapter: chapter)
+                    if let p = plan, p.lines > 0 { askAI = true } else { alertText = "Không có lời thoại nào cần gửi." }
+                } label: {
+                    if aiRunning {
+                        HStack { ProgressView(); Text("Đang hỏi AI…") }
+                    } else {
+                        Label("Nhờ AI xác định", systemImage: "sparkles")
+                    }
+                }
+                .disabled(aiRunning)
+            } else if list.talk > 0 {
+                Text(c.aiChapters.contains(chapter) ? "AI đã xác định người nói cho chương này." : "Máy đã xác định được người nói cho mọi lời thoại trong chương này.")
+                    .foregroundColor(Theme.muted)
+            }
+            Button { player.reanalyze(chapter: chapter) } label: {
+                Label("Phân tích lại chương này", systemImage: "arrow.clockwise")
+            }
+            .disabled(player.analyzing)
+        } header: { Text("Câu chưa chắc") } footer: {
+            Text("AI dùng nhà cung cấp và khóa API ở bước 2 (\(tsettings.provider.title)). Mình báo số token trước khi gửi; chỉ gửi đoạn có câu chưa chắc. Phân tích lại giữ giọng đã chọn và những câu bạn đã tự chọn người nói.")
+        }
+
+        if c.characters.count > list.new.count + list.seen.count {
+            Section {
+                DisclosureGroup("Mọi nhân vật trong sách (\(c.characters.count))", isExpanded: $showAll) {
+                    ForEach(c.characters.sorted { $0.lines > $1.lines }) { ch in row(ch, isNew: false, c) }
+                }
+            }
+        }
+    }
+
+    private var aiMessage: String {
+        guard let p = plan else { return "" }
+        return "Gửi \(p.lines) lời thoại chưa chắc (kèm đoạn văn quanh đó) tới \(tsettings.provider.title), model \(tsettings.model), bằng khóa API của bạn. Ước tính khoảng \(p.tokens.formatted()) token."
+    }
+
+    private func runAI() {
+        guard let p = plan else { return }
+        aiRunning = true
+        Task {
+            do {
+                let n = try await player.runAI(p)
+                alertText = "AI đã xác định \(n) lời thoại."
+            } catch let f as ProviderFailure {
+                alertText = f.message
+            } catch {
+                alertText = error.localizedDescription
+            }
+            aiRunning = false
+        }
+    }
+
+    private func row(_ ch: CastCharacter, isNew: Bool, _ c: BookCast) -> some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(spacing: 8) {
+                Text(ch.name).font(.system(size: 16, weight: .semibold)).lineLimit(1)
+                if isNew {
+                    Text("Mới").font(.system(size: 11, weight: .bold)).foregroundColor(Theme.selectedTabText)
+                        .padding(.horizontal, 6).padding(.vertical, 2)
+                        .background(Capsule().fill(Theme.selectedTab))
+                }
+                Spacer()
+                Text("\(ch.lines) câu").font(.footnote).foregroundColor(Theme.muted)
+                Button {
+                    let line = c.firstLine(of: ch.id, in: range) ?? c.firstLine(of: ch.id, in: 0..<player.sentences.count)
+                    player.sampleVoice(c.voice(for: CastSegment(text: "", talk: true, who: ch.id)),
+                                       text: line ?? "Xin chào, tôi là \(ch.name).")
+                } label: { Image(systemName: "play.circle.fill").font(.system(size: 24)) }
+                .buttonStyle(.borderless)
+                .accessibilityLabel("Nghe thử giọng \(ch.name)")
+            }
+            HStack(spacing: 8) {
+                Picker("Giới tính", selection: Binding(get: { ch.gender }, set: { g in
+                    player.editCast { c in
+                        if let k = c.characters.firstIndex(where: { $0.id == ch.id }) {
+                            c.characters[k].gender = g
+                            c.characters[k].genderSet = true
+                        }
+                    }
+                })) {
+                    ForEach(CastGender.allCases) { Text($0.title).tag($0) }
+                }
+                .pickerStyle(.segmented)
+                .frame(maxWidth: 200)
+                Spacer()
+                voiceMenu(current: ch.voice, inherit: true) { v in
+                    player.editCast { c in
+                        if let k = c.characters.firstIndex(where: { $0.id == ch.id }) { c.characters[k].voice = v }
+                    }
+                }
+            }
+            if let v = ch.voice {
+                pitchStepper(v) { nv in
+                    player.editCast { c in
+                        if let k = c.characters.firstIndex(where: { $0.id == ch.id }) { c.characters[k].voice = nv }
+                    }
+                }
+            }
+        }
+        .padding(.vertical, 2)
+        .contextMenu {
+            Button { newName = ch.name; renaming = ch } label: { Label("Đổi tên", systemImage: "pencil") }
+            Menu {
+                ForEach(c.characters.filter { $0.id != ch.id }.sorted { $0.name < $1.name }) { other in
+                    Button(other.name) { merge(ch.id, into: other.id) }
+                }
+            } label: { Label("Gộp vào nhân vật khác", systemImage: "arrow.triangle.merge") }
+        }
+    }
+
+    private func merge(_ from: String, into to: String) {
+        player.editCast { c in
+            for (i, segs) in c.segments {
+                var s = segs
+                var changed = false
+                for k in s.indices where s[k].who == from { s[k].who = to; changed = true }
+                if changed { c.segments[i] = s }
+            }
+            c.characters.removeAll { $0.id == from }
+        }
+    }
+
+    private func defaultRow(_ title: String, _ v: CastVoice, sample: String, set: @escaping (CastVoice) -> Void) -> some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack {
+                Text(title).font(.system(size: 16, weight: .semibold))
+                Spacer()
+                Button { player.sampleVoice(v, text: sample) } label: {
+                    Image(systemName: "play.circle.fill").font(.system(size: 24))
+                }
+                .buttonStyle(.borderless)
+                .accessibilityLabel("Nghe thử giọng \(title.lowercased())")
+            }
+            HStack {
+                Spacer()
+                voiceMenu(current: v, inherit: false) { nv in set(nv ?? .narrator) }
+            }
+            pitchStepper(v, set: set)
+        }
+        .padding(.vertical, 2)
+    }
+
+    private func pitchStepper(_ v: CastVoice, set: @escaping (CastVoice) -> Void) -> some View {
+        Stepper(value: Binding(get: { v.pitch }, set: { p in var nv = v; nv.pitch = p; set(nv) }), in: -8...6) {
+            Text(v.pitch == 0 ? "Độ cao: giữ nguyên" : v.pitch > 0 ? "Độ cao: cao hơn \(v.pitch)" : "Độ cao: trầm hơn \(-v.pitch)")
+                .font(.footnote).foregroundColor(Theme.muted)
+        }
+    }
+
+    /// Menu chọn giọng. inherit: có mục "Theo giọng mặc định" (bỏ giọng riêng).
+    private func voiceMenu(current: CastVoice?, inherit: Bool, set: @escaping (CastVoice?) -> Void) -> some View {
+        Menu {
+            if inherit {
+                Button("Theo giọng mặc định nam/nữ") { set(nil) }
+            }
+            Button("Giọng dẫn chuyện") { set(.narrator) }
+            ForEach(CastVoiceOption.all(voices), id: \.self) { o in
+                Button(o.title) { set(CastVoice(voice: o.voice, speaker: o.speaker, pitch: 0)) }
+            }
+        } label: {
+            HStack(spacing: 4) {
+                Image(systemName: "waveform")
+                Text(current == nil && inherit ? "Giọng mặc định" : CastVoiceOption.describe(current, voices)).lineLimit(1)
+                Image(systemName: "chevron.up.chevron.down").font(.system(size: 11))
+            }
+            .font(.footnote)
+        }
+    }
+}
+
+/// Menu "Ai nói câu này?" khi nhấn giữ một câu thoại trong sách.
+struct CastSpeakerMenu: View {
+    @ObservedObject private var player = BookPlayer.shared
+    let sentence: Int
+
+    var body: some View {
+        if let c = player.cast, player.isTalk(sentence), let b = player.book {
+            let k = b.chapterIndex(of: sentence)
+            let list = c.cast(in: b.chapterRange(k))
+            let current = c.segments[sentence]?.first { $0.talk }
+            Section("Ai nói câu này?") {
+                ForEach(list.new + list.seen) { ch in
+                    Button {
+                        player.assignSpeaker(sentence: sentence, who: ch.id, gender: nil)
+                    } label: {
+                        if current?.who == ch.id { Label(ch.name, systemImage: "checkmark") } else { Text(ch.name) }
+                    }
+                }
+                Button("Nam chưa rõ tên") { player.assignSpeaker(sentence: sentence, who: nil, gender: .male) }
+                Button("Nữ chưa rõ tên") { player.assignSpeaker(sentence: sentence, who: nil, gender: .female) }
+                Button("Người dẫn chuyện") { player.assignSpeaker(sentence: sentence, who: nil, gender: nil) }
+            }
+        }
+    }
+}

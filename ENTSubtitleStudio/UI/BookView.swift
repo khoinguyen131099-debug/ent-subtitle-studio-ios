@@ -199,6 +199,7 @@ struct BookReaderView: View {
     @ObservedObject private var player = BookPlayer.shared
     @ObservedObject private var settings = BookSettings.shared
     @State private var showSettings = false
+    @State private var showCast = false
     /// Chữ tự cuộn theo câu đang đọc; tắt khi bạn tự lướt đi chỗ khác.
     @State private var following = true
     /// Vị trí câu đang đọc trên màn hình (nil: đã lướt ra xa, câu đó chưa được vẽ).
@@ -238,6 +239,7 @@ struct BookReaderView: View {
             }
             .animation(.spring(response: 0.38, dampingFraction: 0.82), value: miniBar)
             .sheet(isPresented: $showSettings, onDismiss: { player.settingsChanged() }) { BookSettingsSheet() }
+            .sheet(isPresented: $showCast, onDismiss: { player.applyCastChanges() }) { BookCastSheet() }
             #if DEBUG
             .onAppear {
                 if ProcessInfo.processInfo.arguments.contains("-minibar") { miniBar = true }
@@ -313,6 +315,11 @@ struct BookReaderView: View {
                 .glass(Capsule(), shadow: false)
                 .layoutPriority(-1)
             Spacer(minLength: 4)
+            Button { showCast = true } label: {
+                Image(systemName: "person.2.wave.2").font(.system(size: 15, weight: .semibold))
+            }
+            .buttonStyle(SoftButtonStyle())
+            .accessibilityLabel("Nhân vật và giọng đọc")
             if let b = book, b.chapters.count > 1 {
                 Menu {
                     ForEach(Array(b.chapters.enumerated()), id: \.offset) { item in
@@ -372,6 +379,7 @@ struct BookReaderView: View {
                                     }
                                     .contentShape(Rectangle())
                                     .onTapGesture { player.jump(to: i, play: true) }
+                                    .contextMenu { CastSpeakerMenu(sentence: i) }
                                     .background {
                                         if i == player.current {
                                             GeometryReader { g in

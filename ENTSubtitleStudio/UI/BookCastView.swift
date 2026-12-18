@@ -105,9 +105,17 @@ struct BookCastSheet: View {
         Section {
             Toggle("Đọc lời thoại bằng giọng nhân vật", isOn: Binding(
                 get: { c.enabled }, set: { v in player.editCast { $0.enabled = v } }))
+            if c.enabled {
+                Toggle("Chỉ dùng 2 giọng: một nam, một nữ", isOn: Binding(
+                    get: { c.onlyTwo }, set: { v in player.editCast { $0.twoVoices = v } }))
+            }
         } footer: {
-            Text("Lời dẫn chuyện vẫn đọc bằng giọng của sách. Giọng chọn cho một nhân vật giữ cho cả sách.")
+            Text(c.onlyTwo
+                 ? "Máy tự đoán mỗi lời thoại là nam hay nữ. Thoại nam đọc bằng giọng nam, thoại nữ bằng giọng nữ ở dưới, cho cả sách. Đoán sai thì sửa Nam/Nữ của nhân vật, hoặc nhấn giữ câu thoại trong sách. Thoại chưa rõ nam hay nữ đọc bằng giọng dẫn chuyện."
+                 : "Lời dẫn chuyện vẫn đọc bằng giọng của sách. Giọng chọn cho một nhân vật giữ cho cả sách.")
         }
+
+        if c.onlyTwo { defaults(c) }
 
         Section {
             if player.analyzing {
@@ -125,20 +133,7 @@ struct BookCastSheet: View {
             Text("Nhân vật mới xuất hiện ở chương này đứng đầu. Nhấn giữ một câu thoại trong sách để chọn lại người nói.")
         }
 
-        Section {
-            defaultRow("Nhân vật nam", c.maleVoice, sample: "Tôi đã nói với cô rồi, ngày mai chúng ta sẽ đi sớm.") { v in
-                player.editCast { $0.maleVoice = v }
-            }
-            defaultRow("Nhân vật nữ", c.femaleVoice, sample: "Anh đừng lo, em sẽ tự lo được mà.") { v in
-                player.editCast { $0.femaleVoice = v }
-            }
-            if Set(voices.map(\.name)).count < 2 {
-                Text("Máy mới có một giọng Piper nên vai nam đang đọc bằng chính giọng đó, hạ thấp xuống. Nhập thêm một giọng nam ở bước 3 để nghe tự nhiên hơn.")
-                    .font(.footnote).foregroundColor(Theme.muted)
-            }
-        } header: { Text("Giọng mặc định") } footer: {
-            Text("Nhân vật chưa chọn giọng riêng đọc bằng giọng nam hoặc nữ ở đây. Lời thoại chưa rõ nam hay nữ đọc bằng giọng dẫn chuyện.")
-        }
+        if !c.onlyTwo { defaults(c) }
 
         Section {
             if list.unsure > 0 {
@@ -172,6 +167,24 @@ struct BookCastSheet: View {
                     ForEach(c.characters.sorted { $0.lines > $1.lines }) { ch in row(ch, isNew: false, c) }
                 }
             }
+        }
+    }
+
+    @ViewBuilder
+    private func defaults(_ c: BookCast) -> some View {
+        Section {
+            defaultRow("Nhân vật nam", c.maleVoice, sample: "Tôi đã nói với cô rồi, ngày mai chúng ta sẽ đi sớm.") { v in
+                player.editCast { $0.maleVoice = v }
+            }
+            defaultRow("Nhân vật nữ", c.femaleVoice, sample: "Anh đừng lo, em sẽ tự lo được mà.") { v in
+                player.editCast { $0.femaleVoice = v }
+            }
+            if Set(voices.map(\.name)).count < 2 {
+                Text("Máy mới có một giọng Piper nên vai nam đang đọc bằng chính giọng đó, hạ thấp xuống. Nhập thêm một giọng nam ở bước 3 để nghe tự nhiên hơn.")
+                    .font(.footnote).foregroundColor(Theme.muted)
+            }
+        } header: { Text(c.onlyTwo ? "Giọng cho cả sách" : "Giọng mặc định") } footer: {
+            Text(c.onlyTwo ? "Mọi thoại nam dùng giọng nam, mọi thoại nữ dùng giọng nữ ở đây." : "Nhân vật chưa chọn giọng riêng đọc bằng giọng nam hoặc nữ ở đây. Lời thoại chưa rõ nam hay nữ đọc bằng giọng dẫn chuyện.")
         }
     }
 
@@ -229,13 +242,18 @@ struct BookCastSheet: View {
                 .pickerStyle(.segmented)
                 .frame(maxWidth: 200)
                 Spacer()
+                if c.onlyTwo {
+                    Text(ch.gender == .male ? "Giọng nam chung" : ch.gender == .female ? "Giọng nữ chung" : "Giọng dẫn chuyện")
+                        .font(.footnote).foregroundColor(Theme.muted)
+                } else {
                 voiceMenu(current: ch.voice, inherit: true) { v in
                     player.editCast { c in
                         if let k = c.characters.firstIndex(where: { $0.id == ch.id }) { c.characters[k].voice = v }
                     }
                 }
+                }
             }
-            if let v = ch.voice {
+            if !c.onlyTwo, let v = ch.voice {
                 pitchStepper(v) { nv in
                     player.editCast { c in
                         if let k = c.characters.firstIndex(where: { $0.id == ch.id }) { c.characters[k].voice = nv }

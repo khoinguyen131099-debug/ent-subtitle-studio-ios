@@ -66,6 +66,9 @@ struct BookCast: Codable {
     var segments: [Int: [CastSegment]] = [:]
     /// Chương đã nhờ AI xác định.
     var aiChapters: Set<Int> = []
+    /// Chỉ dùng hai giọng (nam, nữ) cho cả sách, bỏ qua giọng riêng của từng nhân vật (vẫn giữ để bật lại).
+    var twoVoices: Bool? = nil
+    var onlyTwo: Bool { twoVoices ?? false }
 
     func character(_ id: String?) -> CastCharacter? {
         guard let id else { return nil }
@@ -77,7 +80,7 @@ struct BookCast: Codable {
         guard s.talk else { return nil }
         let g: CastGender
         if let c = character(s.who) {
-            if let v = c.voice { return v }
+            if !onlyTwo, let v = c.voice { return v }
             g = c.gender
         } else {
             g = s.gender ?? .unknown

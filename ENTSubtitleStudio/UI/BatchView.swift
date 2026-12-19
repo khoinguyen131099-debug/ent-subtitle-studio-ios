@@ -24,6 +24,9 @@ struct BatchView: View {
     @State private var picking = false
     @State private var pickLibrary = false
     @State private var askCapCut = false
+    @State private var askDraft = false
+    @State private var estimate: (Int, Int) = (0, 0)
+    @ObservedObject private var tsettings = TranslateSettings.shared
 
     var body: some View {
         NavigationStack {
@@ -31,6 +34,17 @@ struct BatchView: View {
                 Section {
                     stepRow(1, "Lấy phụ đề", capture.source.title, on: .constant(true), fixed: true)
                     stepRow(2, "Dịch sang tiếng Việt", "Bỏ qua nếu phụ đề đã là tiếng Việt", on: $runner.doTranslate)
+                    if runner.doTranslate {
+                        Toggle(isOn: $runner.autoDraft) {
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text("Tự nhờ AI soạn lời dặn cho mỗi video")
+                                Text("AI đọc lướt phụ đề rồi viết chủ đề, thuật ngữ, văn phong riêng trước khi dịch")
+                                    .font(.footnote).foregroundColor(Theme.muted)
+                            }
+                        }
+                        .disabled(runner.running)
+                        .padding(.leading, 18)
+                    }
                     stepRow(3, "Tạo giọng đọc", "Giọng đang chọn ở bước 3", on: $runner.doVoice)
                     stepRow(4, "Xuất video", "Kiểu chữ, âm lượng, logo… như bước 4", on: $runner.doRender)
                     Toggle("Thêm kết quả vào mục 7. Video", isOn: $runner.addToLibrary)
@@ -78,7 +92,14 @@ struct BatchView: View {
                         .disabled(runner.stopping)
                     } else {
                         Button {
-                            if capture.source == .capcut { askCapCut = true } else { runner.start() }
+                            if runner.doTranslate && runner.autoDraft {
+                                Task {
+                                    estimate = await runner.draftEstimate()
+                                    askDraft = true
+                                }
+                            } else {
+                                startOrAskCapCut()
+                            }
                         } label: {
                             Label("Bắt đầu \(runner.waitingCount) video", systemImage: "play.fill").bold()
                         }
@@ -93,6 +114,12 @@ struct BatchView: View {
             .sheet(isPresented: $pickLibrary) {
                 LibraryPicker { runner.addFromLibrary($0) }
             }
+            .alert("Soạn lời dặn dịch bằng AI", isPresented: $askDraft) {
+                Button("Tiếp tục") { DispatchQueue.main.async { startOrAskCapCut() } }
+                Button("Hủy", role: .cancel) {}
+            } message: {
+                Text("Trước khi dịch, mỗi video gửi thêm một lượt phụ đề đã lấy mẫu tới \(tsettings.provider.title), model \(tsettings.model), bằng khóa API của bạn để soạn lời dặn riêng. Ước tính khoảng \(estimate.0.formatted()) token cho \(runner.waitingCount) video (nhiều nhất khoảng \(estimate.1.formatted())), chưa kể phần dịch. Video đã có yêu cầu riêng bạn tự viết thì giữ nguyên, không soạn lại.")
+            }
             .alert("Gửi âm thanh lên mạng", isPresented: $askCapCut) {
                 Button("Gửi \(runner.waitingCount) video lên CapCut") { runner.start() }
                 Button("Hủy", role: .cancel) {}
@@ -100,6 +127,10 @@ struct BatchView: View {
                 Text("Âm thanh của \(runner.waitingCount) video sẽ được gửi lên máy chủ của CapCut để nhận dạng. Đây là cách gọi không chính thức, CapCut có thể đổi hoặc chặn bất cứ lúc nào. Đừng dùng với video có thông tin bệnh nhân chưa được phép chia sẻ. Muốn nhận dạng ngay trên máy thì đổi ở cài đặt bước 1.")
             }
         }
+    }
+
+    private func startOrAskCapCut() {
+        if capture.source == .capcut { askCapCut = true } else { runner.start() }
     }
 
     private func stepRow(_ n: Int, _ title: String, _ sub: String, on: Binding<Bool>, fixed: Bool = false) -> some View {

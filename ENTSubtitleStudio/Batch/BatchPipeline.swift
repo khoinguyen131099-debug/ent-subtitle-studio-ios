@@ -56,6 +56,8 @@ final class BatchRunner: ObservableObject {
     @Published var doVoice: Bool { didSet { d.set(doVoice, forKey: "batch.voice") } }
     @Published var doRender: Bool { didSet { d.set(doRender, forKey: "batch.render") } }
     @Published var addToLibrary: Bool { didSet { d.set(addToLibrary, forKey: "batch.library") } }
+    /// Trước khi dịch mỗi video, nhờ AI đọc lướt phụ đề và soạn lời dặn dịch riêng cho video đó.
+    @Published var autoDraft: Bool { didSet { d.set(autoDraft, forKey: "batch.autoDraft") } }
 
     private let capture = CaptureEngine()
     private let translator = TranslationEngine()
@@ -70,6 +72,22 @@ final class BatchRunner: ObservableObject {
         doVoice = d.object(forKey: "batch.voice") as? Bool ?? true
         doRender = d.object(forKey: "batch.render") as? Bool ?? true
         addToLibrary = d.object(forKey: "batch.library") as? Bool ?? false
+        autoDraft = d.object(forKey: "batch.autoDraft") as? Bool ?? false
+    }
+
+    /// Ước tính token cho phần soạn lời dặn của các video đang chờ (theo độ dài video; phụ đề lấy mẫu tối đa
+    /// \(PromptStore.maxSampleChars) ký tự mỗi video). Trả về (ước tính, tối đa).
+    func draftEstimate() async -> (Int, Int) {
+        let fixed = PromptStore.draftPrompt.count / 3 + 1000   // phần dặn AI + câu trả lời khoảng 2500 ký tự
+        var est = 0, cap = 0
+        for j in jobs where j.state == .waiting {
+            let secs = (try? await AudioTools.duration(of: j.url)) ?? 0
+            // Lời giảng khoảng 900 ký tự mỗi phút, tiếng Anh khoảng 4 ký tự một token.
+            let chars = secs > 0 ? min(PromptStore.maxSampleChars, Int(secs / 60 * 900)) : PromptStore.maxSampleChars
+            est += chars / 4 + fixed
+            cap += PromptStore.maxSampleChars / 4 + fixed
+        }
+        return (est, cap)
     }
 
     // MARK: danh sách
@@ -173,6 +191,30 @@ final class BatchRunner: ObservableObject {
         log.last(where: { $0.isError })?.text ?? "Không rõ lỗi."
     }
 
+    /// Soạn lời dặn dịch riêng cho video này (như nút "Nhờ AI soạn đề xuất cho file này" ở bước 2) và lưu
+    /// làm yêu cầu riêng của file, để bước dịch dùng. Đã có yêu cầu riêng bạn tự viết thì giữ nguyên.
+    /// Không soạn được thì dịch bằng yêu cầu chung, không dừng video.
+    private func draftInstructions(_ i: Int, project: ProjectModel, name: String, folder: URL) async {
+        let key = PromptStore.fileKey(project.doc)
+        guard PromptStore.load(key).isEmpty else { return }
+        set(i) { $0.state = .working(.translate); $0.progress = 0; $0.detail = "AI đang soạn lời dặn dịch cho video này…" }
+        let s = TranslateSettings.shared
+        let apiKey = KeyStore.shared.keys(for: s.provider).first(where: { $0.enabled }).flatMap { KeyStore.shared.secret(for: $0) } ?? ""
+        guard !apiKey.isEmpty || s.provider == .openaiCompatible else { return }
+        do {
+            let text = try await PromptStore.draft(doc: project.doc, kind: s.provider, model: s.model, key: apiKey, baseURL: s.baseURL)
+            PromptStore.save(key, text)
+            let file = folder.appendingPathComponent(name + "_loi-dan-dich.txt")
+            try? text.write(to: file, atomically: true, encoding: .utf8)
+            set(i) { $0.outputs.append(file) }
+            project.addLog("AI đã soạn lời dặn dịch riêng cho video này.")
+        } catch let f as ProviderFailure {
+            project.addLog("Không soạn được lời dặn dịch (\(f.status == -1 ? f.code : f.message)); dịch bằng yêu cầu chung.")
+        } catch {
+            project.addLog("Không soạn được lời dặn dịch (\(error.localizedDescription)); dịch bằng yêu cầu chung.")
+        }
+    }
+
     private func process(_ i: Int) async {
         let job = jobs[i]
         let name = job.name
@@ -200,6 +242,8 @@ final class BatchRunner: ObservableObject {
             return fail(i, "Đọc phụ đề: \(error.localizedDescription)")
         }
         if doTranslate && !project.sourceIsVietnamese {
+            if autoDraft { await draftInstructions(i, project: project, name: name, folder: outFolder) }
+            guard !stopping else { return fail(i, "") }
             set(i) { $0.state = .working(.translate); $0.progress = 0; $0.detail = "Đang dịch…" }
             if let err = translator.start(project: project, config: TranslateSettings.shared.engineConfig) {
                 return fail(i, "Dịch: " + err)
